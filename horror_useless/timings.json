@@ -1,0 +1,533 @@
+{
+  "total_seconds": 81.16,
+  "scenes": [
+    {
+      "scene": 1,
+      "name": "Cabin: we split up",
+      "start": 0.0,
+      "end": 17.26
+    },
+    {
+      "scene": 2,
+      "name": "Basement ritual",
+      "start": 17.26,
+      "end": 33.32
+    },
+    {
+      "scene": 3,
+      "name": "Hallway: the trip",
+      "start": 33.32,
+      "end": 46.08
+    },
+    {
+      "scene": 4,
+      "name": "Closet: Mom calls",
+      "start": 46.08,
+      "end": 58.56
+    },
+    {
+      "scene": 5,
+      "name": "Faint: killer leaves",
+      "start": 58.56,
+      "end": 66.56
+    },
+    {
+      "scene": 6,
+      "name": "Morning + credits",
+      "start": 66.56,
+      "end": 81.16
+    }
+  ],
+  "lines": [
+    {
+      "id": "l01",
+      "scene": 1,
+      "speaker": "narrator",
+      "text": "[nervous] I woke up inside a horror movie. [pause] It's fine. I've seen hundreds of these. Rule one: never split up.",
+      "file": "audio/l01_narrator.mp3",
+      "start": 2.4,
+      "duration": 9.28,
+      "words": [
+        {
+          "word": "I",
+          "start": 2.56,
+          "end": 2.64
+        },
+        {
+          "word": "woke",
+          "start": 2.688,
+          "end": 2.88
+        },
+        {
+          "word": "up",
+          "start": 2.96,
+          "end": 3.12
+        },
+        {
+          "word": "inside",
+          "start": 3.166,
+          "end": 3.44
+        },
+        {
+          "word": "a",
+          "start": 3.48,
+          "end": 3.52
+        },
+        {
+          "word": "horror",
+          "start": 3.566,
+          "end": 3.84
+        },
+        {
+          "word": "movie.",
+          "start": 3.92,
+          "end": 4.4
+        },
+        {
+          "word": "It's",
+          "start": 6.062,
+          "end": 6.16
+        },
+        {
+          "word": "fine.",
+          "start": 6.24,
+          "end": 7.2
+        },
+        {
+          "word": "I've",
+          "start": 7.24,
+          "end": 7.36
+        },
+        {
+          "word": "seen",
+          "start": 7.392,
+          "end": 7.52
+        },
+        {
+          "word": "hundreds",
+          "start": 7.564,
+          "end": 7.92
+        },
+        {
+          "word": "of",
+          "start": 7.947,
+          "end": 8.0
+        },
+        {
+          "word": "these.",
+          "start": 8.067,
+          "end": 8.92
+        },
+        {
+          "word": "Rule",
+          "start": 9.024,
+          "end": 9.44
+        },
+        {
+          "word": "one:",
+          "start": 9.56,
+          "end": 10.0
+        },
+        {
+          "word": "never",
+          "start": 10.12,
+          "end": 10.72
+        },
+        {
+          "word": "split",
+          "start": 10.773,
+          "end": 11.04
+        },
+        {
+          "word": "up.",
+          "start": 11.147,
+          "end": 11.68
+        }
+      ]
+    },
+    {
+      "id": "l02",
+      "scene": 1,
+      "speaker": "final_girl",
+      "text": "Okay, we split up.",
+      "file": "audio/l02_final_girl.mp3",
+      "start": 12.18,
+      "duration": 1.36,
+      "words": [
+        {
+          "word": "Okay,",
+          "start": 12.18,
+          "end": 12.5
+        },
+        {
+          "word": "we",
+          "start": 12.553,
+          "end": 12.66
+        },
+        {
+          "word": "split",
+          "start": 12.713,
+          "end": 12.98
+        },
+        {
+          "word": "up.",
+          "start": 13.06,
+          "end": 13.54
+        }
+      ]
+    },
+    {
+      "id": "l03",
+      "scene": 1,
+      "speaker": "narrator",
+      "text": "[deadpan] Great.",
+      "file": "audio/l03_narrator.mp3",
+      "start": 13.94,
+      "duration": 1.92,
+      "words": [
+        {
+          "word": "Great.",
+          "start": 14.58,
+          "end": 15.86
+        }
+      ]
+    },
+    {
+      "id": "l04",
+      "scene": 2,
+      "speaker": "genius",
+      "text": "[fast] These symbols match a seventeenth-century ritual. If we reverse the circle and burn the salt at midnight, the curse breaks.",
+      "file": "audio/l04_genius.mp3",
+      "start": 19.06,
+      "duration": 6.56,
+      "words": [
+        {
+          "word": "These",
+          "start": 19.187,
+          "end": 19.22
+        },
+        {
+          "word": "symbols",
+          "start": 19.27,
+          "end": 19.62
+        },
+        {
+          "word": "match",
+          "start": 19.66,
+          "end": 19.86
+        },
+        {
+          "word": "a",
+          "start": 19.9,
+          "end": 19.94
+        },
+        {
+          "word": "seventeenth-century",
+          "start": 19.986,
+          "end": 20.74
+        },
+        {
+          "word": "ritual.",
+          "start": 20.809,
+          "end": 21.3
+        },
+        {
+          "word": "If",
+          "start": 21.46,
+          "end": 21.78
+        },
+        {
+          "word": "we",
+          "start": 21.807,
+          "end": 21.86
+        },
+        {
+          "word": "reverse",
+          "start": 21.91,
+          "end": 22.26
+        },
+        {
+          "word": "the",
+          "start": 22.28,
+          "end": 22.34
+        },
+        {
+          "word": "circle",
+          "start": 22.397,
+          "end": 22.74
+        },
+        {
+          "word": "and",
+          "start": 22.8,
+          "end": 22.98
+        },
+        {
+          "word": "burn",
+          "start": 23.028,
+          "end": 23.22
+        },
+        {
+          "word": "the",
+          "start": 23.24,
+          "end": 23.3
+        },
+        {
+          "word": "salt",
+          "start": 23.364,
+          "end": 23.62
+        },
+        {
+          "word": "at",
+          "start": 23.647,
+          "end": 23.7
+        },
+        {
+          "word": "midnight,",
+          "start": 23.744,
+          "end": 24.34
+        },
+        {
+          "word": "the",
+          "start": 24.36,
+          "end": 24.42
+        },
+        {
+          "word": "curse",
+          "start": 24.487,
+          "end": 24.82
+        },
+        {
+          "word": "breaks.",
+          "start": 24.911,
+          "end": 25.62
+        }
+      ]
+    },
+    {
+      "id": "l05",
+      "scene": 2,
+      "speaker": "final_girl",
+      "text": "Smart. Let's go.",
+      "file": "audio/l05_final_girl.mp3",
+      "start": 26.12,
+      "duration": 2.0,
+      "words": [
+        {
+          "word": "Smart.",
+          "start": 26.12,
+          "end": 26.6
+        },
+        {
+          "word": "Let's",
+          "start": 26.72,
+          "end": 27.24
+        },
+        {
+          "word": "go.",
+          "start": 27.293,
+          "end": 27.48
+        }
+      ]
+    },
+    {
+      "id": "l06",
+      "scene": 2,
+      "speaker": "narrator",
+      "text": "[quietly] I was gonna suggest... running?",
+      "file": "audio/l06_narrator.mp3",
+      "start": 28.52,
+      "duration": 3.6,
+      "words": [
+        {
+          "word": "I",
+          "start": 28.808,
+          "end": 28.84
+        },
+        {
+          "word": "was",
+          "start": 28.88,
+          "end": 29.0
+        },
+        {
+          "word": "gonna",
+          "start": 29.04,
+          "end": 29.24
+        },
+        {
+          "word": "suggest...",
+          "start": 29.35,
+          "end": 30.2
+        },
+        {
+          "word": "running?",
+          "start": 30.42,
+          "end": 32.12
+        }
+      ]
+    },
+    {
+      "id": "l07",
+      "scene": 3,
+      "speaker": "narrator",
+      "text": "[screams] AAAH! [pause] [embarrassed] ...Sorry. That was me. I tripped over the floor.",
+      "file": "audio/l07_narrator.mp3",
+      "start": 37.52,
+      "duration": 6.96,
+      "words": [
+        {
+          "word": "AAAH!",
+          "start": 37.83,
+          "end": 38.16
+        },
+        {
+          "word": "...Sorry.",
+          "start": 40.206,
+          "end": 40.496
+        },
+        {
+          "word": "That",
+          "start": 40.688,
+          "end": 41.456
+        },
+        {
+          "word": "was",
+          "start": 41.496,
+          "end": 41.616
+        },
+        {
+          "word": "me.",
+          "start": 41.723,
+          "end": 42.016
+        },
+        {
+          "word": "I",
+          "start": 42.576,
+          "end": 43.136
+        },
+        {
+          "word": "tripped",
+          "start": 43.176,
+          "end": 43.456
+        },
+        {
+          "word": "over",
+          "start": 43.488,
+          "end": 43.616
+        },
+        {
+          "word": "the",
+          "start": 43.636,
+          "end": 43.696
+        },
+        {
+          "word": "floor.",
+          "start": 43.763,
+          "end": 44.496
+        }
+      ]
+    },
+    {
+      "id": "l08",
+      "scene": 4,
+      "speaker": "narrator",
+      "text": "[whispers] [panicked] Not now, Mom. [pause] Why is my ringtone so loud?!",
+      "file": "audio/l08_narrator.mp3",
+      "start": 50.28,
+      "duration": 5.28,
+      "words": [
+        {
+          "word": "Not",
+          "start": 50.5,
+          "end": 50.52
+        },
+        {
+          "word": "now,",
+          "start": 50.6,
+          "end": 51.08
+        },
+        {
+          "word": "Mom.",
+          "start": 51.14,
+          "end": 51.4
+        },
+        {
+          "word": "Why",
+          "start": 53.4,
+          "end": 53.48
+        },
+        {
+          "word": "is",
+          "start": 53.56,
+          "end": 53.72
+        },
+        {
+          "word": "my",
+          "start": 53.773,
+          "end": 53.88
+        },
+        {
+          "word": "ringtone",
+          "start": 53.96,
+          "end": 54.52
+        },
+        {
+          "word": "so",
+          "start": 54.627,
+          "end": 54.84
+        },
+        {
+          "word": "loud?!",
+          "start": 54.968,
+          "end": 55.56
+        }
+      ]
+    },
+    {
+      "id": "l09",
+      "scene": 6,
+      "speaker": "genius",
+      "text": "[shocked] How did YOU survive?",
+      "file": "audio/l09_genius.mp3",
+      "start": 69.16,
+      "duration": 1.92,
+      "words": [
+        {
+          "word": "How",
+          "start": 69.37,
+          "end": 69.4
+        },
+        {
+          "word": "did",
+          "start": 69.46,
+          "end": 69.64
+        },
+        {
+          "word": "YOU",
+          "start": 69.74,
+          "end": 70.04
+        },
+        {
+          "word": "survive?",
+          "start": 70.16,
+          "end": 71.08
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "scene": 6,
+      "speaker": "narrator",
+      "text": "[pause] [proud] ...Strategy.",
+      "file": "audio/l10_narrator.mp3",
+      "start": 71.58,
+      "duration": 2.08,
+      "words": [
+        {
+          "word": "...Strategy.",
+          "start": 72.057,
+          "end": 73.66
+        }
+      ]
+    }
+  ]
+}

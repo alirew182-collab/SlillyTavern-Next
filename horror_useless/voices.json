@@ -1,0 +1,20 @@
+{
+  "narrator": {
+    "voice_id": "bIHbv24MWmeRgasZH58o",
+    "name": "Will",
+    "description": "Young male, 20s, nervous inner monologue, self-aware, voice cracks when scared, awkward humor, close mic",
+    "source": "premade fallback (Voice Design permission missing). Delete this entry and the matching audio/lXX_*.mp3/json files to regenerate with a designed voice."
+  },
+  "final_girl": {
+    "voice_id": "EXAVITQu4vr4xnSDxMaL",
+    "name": "Sarah",
+    "description": "Young female, calm, sharp, focused, brave, speaks fast and clearly under pressure",
+    "source": "premade fallback (Voice Design permission missing). Delete this entry and the matching audio/lXX_*.mp3/json files to regenerate with a designed voice."
+  },
+  "genius": {
+    "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+    "name": "Liam",
+    "description": "Young male, nerdy, very confident, speaks quickly like he already solved everything",
+    "source": "premade fallback (Voice Design permission missing). Delete this entry and the matching audio/lXX_*.mp3/json files to regenerate with a designed voice."
+  }
+}
