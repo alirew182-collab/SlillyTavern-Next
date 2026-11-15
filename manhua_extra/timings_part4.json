@@ -1,0 +1,829 @@
+{
+  "draft": true,
+  "note": "DRAFT: estimated timings from guide tracks (ElevenLabs credits ran out). Re-run manhua_extra_part4.py when credits are available to replace them with real word timings.",
+  "total_seconds": 80.671,
+  "scenes": [
+    {
+      "scene": 0,
+      "name": "Recap: previously...",
+      "start": 0.0,
+      "end": 7.99
+    },
+    {
+      "scene": 1,
+      "name": "Frozen battlefield: the author's break",
+      "start": 7.99,
+      "end": 26.8
+    },
+    {
+      "scene": 2,
+      "name": "Stairway to the author's sky",
+      "start": 26.8,
+      "end": 34.87
+    },
+    {
+      "scene": 3,
+      "name": "Our edits don't count",
+      "start": 34.87,
+      "end": 44.45
+    },
+    {
+      "scene": 4,
+      "name": "MY plot item",
+      "start": 44.45,
+      "end": 59.88
+    },
+    {
+      "scene": 5,
+      "name": "The author returns: RUN!",
+      "start": 59.88,
+      "end": 71.88
+    },
+    {
+      "scene": 6,
+      "name": "The rock cracks / Part 5",
+      "start": 71.88,
+      "end": 80.671
+    }
+  ],
+  "lines": [
+    {
+      "id": "r01",
+      "scene": 0,
+      "speaker": "narrator",
+      "text": "[fast] Previously: I got a rock, the villain wants me dead, and the world froze. Also, I met a maid.",
+      "file": ".cache/part4_draft/r01_narrator.mp3",
+      "start": 0.2,
+      "duration": 7.49,
+      "words": [
+        {
+          "word": "Previously:",
+          "start": 0.45,
+          "end": 1.468
+        },
+        {
+          "word": "I",
+          "start": 1.468,
+          "end": 1.56
+        },
+        {
+          "word": "got",
+          "start": 1.56,
+          "end": 1.838
+        },
+        {
+          "word": "a",
+          "start": 1.838,
+          "end": 1.931
+        },
+        {
+          "word": "rock,",
+          "start": 1.931,
+          "end": 2.393
+        },
+        {
+          "word": "the",
+          "start": 2.393,
+          "end": 2.671
+        },
+        {
+          "word": "villain",
+          "start": 2.671,
+          "end": 3.319
+        },
+        {
+          "word": "wants",
+          "start": 3.319,
+          "end": 3.781
+        },
+        {
+          "word": "me",
+          "start": 3.781,
+          "end": 3.966
+        },
+        {
+          "word": "dead,",
+          "start": 3.966,
+          "end": 4.429
+        },
+        {
+          "word": "and",
+          "start": 4.429,
+          "end": 4.707
+        },
+        {
+          "word": "the",
+          "start": 4.707,
+          "end": 4.984
+        },
+        {
+          "word": "world",
+          "start": 4.984,
+          "end": 5.447
+        },
+        {
+          "word": "froze.",
+          "start": 5.447,
+          "end": 6.002
+        },
+        {
+          "word": "Also,",
+          "start": 6.002,
+          "end": 6.465
+        },
+        {
+          "word": "I",
+          "start": 6.465,
+          "end": 6.557
+        },
+        {
+          "word": "met",
+          "start": 6.557,
+          "end": 6.835
+        },
+        {
+          "word": "a",
+          "start": 6.835,
+          "end": 6.927
+        },
+        {
+          "word": "maid.",
+          "start": 6.927,
+          "end": 7.39
+        }
+      ],
+      "draft": true
+    },
+    {
+      "id": "r02",
+      "scene": 1,
+      "speaker": "narrator",
+      "text": "[nervous] So... why is everything frozen?",
+      "file": ".cache/part4_draft/r02_narrator.mp3",
+      "start": 9.19,
+      "duration": 2.7,
+      "words": [
+        {
+          "word": "So...",
+          "start": 9.44,
+          "end": 9.838
+        },
+        {
+          "word": "why",
+          "start": 9.838,
+          "end": 10.077
+        },
+        {
+          "word": "is",
+          "start": 10.077,
+          "end": 10.236
+        },
+        {
+          "word": "everything",
+          "start": 10.236,
+          "end": 11.033
+        },
+        {
+          "word": "frozen?",
+          "start": 11.033,
+          "end": 11.59
+        }
+      ],
+      "draft": true
+    },
+    {
+      "id": "r03",
+      "scene": 1,
+      "speaker": "stranger_girl",
+      "text": "[deadpan] The author's on break. When he stops writing, the world stops. Extras like us can still move.",
+      "file": ".cache/part4_draft/r03_stranger_girl.mp3",
+      "start": 12.29,
+      "duration": 6.77,
+      "words": [
+        {
+          "word": "The",
+          "start": 12.54,
+          "end": 12.782
+        },
+        {
+          "word": "author's",
+          "start": 12.782,
+          "end": 13.429
+        },
+        {
+          "word": "on",
+          "start": 13.429,
+          "end": 13.59
+        },
+        {
+          "word": "break.",
+          "start": 13.59,
+          "end": 14.075
+        },
+        {
+          "word": "When",
+          "start": 14.075,
+          "end": 14.398
+        },
+        {
+          "word": "he",
+          "start": 14.398,
+          "end": 14.559
+        },
+        {
+          "word": "stops",
+          "start": 14.559,
+          "end": 14.963
+        },
+        {
+          "word": "writing,",
+          "start": 14.963,
+          "end": 15.61
+        },
+        {
+          "word": "the",
+          "start": 15.61,
+          "end": 15.852
+        },
+        {
+          "word": "world",
+          "start": 15.852,
+          "end": 16.256
+        },
+        {
+          "word": "stops.",
+          "start": 16.256,
+          "end": 16.74
+        },
+        {
+          "word": "Extras",
+          "start": 16.74,
+          "end": 17.225
+        },
+        {
+          "word": "like",
+          "start": 17.225,
+          "end": 17.548
+        },
+        {
+          "word": "us",
+          "start": 17.548,
+          "end": 17.71
+        },
+        {
+          "word": "can",
+          "start": 17.71,
+          "end": 17.952
+        },
+        {
+          "word": "still",
+          "start": 17.952,
+          "end": 18.356
+        },
+        {
+          "word": "move.",
+          "start": 18.356,
+          "end": 18.76
+        }
+      ],
+      "draft": true
+    },
+    {
+      "id": "r04",
+      "scene": 1,
+      "speaker": "narrator",
+      "text": "[panicked] How long are his breaks?",
+      "file": ".cache/part4_draft/r04_narrator.mp3",
+      "start": 19.46,
+      "duration": 2.45,
+      "words": [
+        {
+          "word": "How",
+          "start": 19.71,
+          "end": 19.995
+        },
+        {
+          "word": "long",
+          "start": 19.995,
+          "end": 20.375
+        },
+        {
+          "word": "are",
+          "start": 20.375,
+          "end": 20.66
+        },
+        {
+          "word": "his",
+          "start": 20.66,
+          "end": 20.945
+        },
+        {
+          "word": "breaks?",
+          "start": 20.945,
+          "end": 21.61
+        }
+      ],
+      "draft": true
+    },
+    {
+      "id": "r05",
+      "scene": 1,
+      "speaker": "stranger_girl",
+      "text": "[sighs] Authors? Could be a week. Could be a year.",
+      "file": ".cache/part4_draft/r05_stranger_girl.mp3",
+      "start": 22.31,
+      "duration": 3.89,
+      "words": [
+        {
+          "word": "Authors?",
+          "start": 22.56,
+          "end": 23.346
+        },
+        {
+          "word": "Could",
+          "start": 23.346,
+          "end": 23.837
+        },
+        {
+          "word": "be",
+          "start": 23.837,
+          "end": 24.033
+        },
+        {
+          "word": "a",
+          "start": 24.033,
+          "end": 24.132
+        },
+        {
+          "word": "week.",
+          "start": 24.132,
+          "end": 24.623
+        },
+        {
+          "word": "Could",
+          "start": 24.623,
+          "end": 25.114
+        },
+        {
+          "word": "be",
+          "start": 25.114,
+          "end": 25.311
+        },
+        {
+          "word": "a",
+          "start": 25.311,
+          "end": 25.409
+        },
+        {
+          "word": "year.",
+          "start": 25.409,
+          "end": 25.9
+        }
+      ],
+      "draft": true
+    },
+    {
+      "id": "r06",
+      "scene": 2,
+      "speaker": "narrator",
+      "text": "[whispers] There it is. My death. In pencil.",
+      "file": ".cache/part4_draft/r06_narrator.mp3",
+      "start": 31.0,
+      "duration": 3.17,
+      "words": [
+        {
+          "word": "There",
+          "start": 31.25,
+          "end": 31.735
+        },
+        {
+          "word": "it",
+          "start": 31.735,
+          "end": 31.929
+        },
+        {
+          "word": "is.",
+          "start": 31.929,
+          "end": 32.22
+        },
+        {
+          "word": "My",
+          "start": 32.22,
+          "end": 32.414
+        },
+        {
+          "word": "death.",
+          "start": 32.414,
+          "end": 32.997
+        },
+        {
+          "word": "In",
+          "start": 32.997,
+          "end": 33.191
+        },
+        {
+          "word": "pencil.",
+          "start": 33.191,
+          "end": 33.87
+        }
+      ],
+      "draft": true
+    },
+    {
+      "id": "r07",
+      "scene": 3,
+      "speaker": "stranger_girl",
+      "text": "[sighs] Figures. We're extras. Our edits don't count.",
+      "file": ".cache/part4_draft/r07_stranger_girl.mp3",
+      "start": 37.47,
+      "duration": 3.17,
+      "words": [
+        {
+          "word": "Figures.",
+          "start": 37.72,
+          "end": 38.257
+        },
+        {
+          "word": "We're",
+          "start": 38.257,
+          "end": 38.593
+        },
+        {
+          "word": "extras.",
+          "start": 38.593,
+          "end": 39.064
+        },
+        {
+          "word": "Our",
+          "start": 39.064,
+          "end": 39.265
+        },
+        {
+          "word": "edits",
+          "start": 39.265,
+          "end": 39.601
+        },
+        {
+          "word": "don't",
+          "start": 39.601,
+          "end": 39.937
+        },
+        {
+          "word": "count.",
+          "start": 39.937,
+          "end": 40.34
+        }
+      ],
+      "draft": true
+    },
+    {
+      "id": "r08",
+      "scene": 3,
+      "speaker": "narrator",
+      "text": "[frustrated] Then what's the point of us?!",
+      "file": ".cache/part4_draft/r08_narrator.mp3",
+      "start": 41.04,
+      "duration": 2.81,
+      "words": [
+        {
+          "word": "Then",
+          "start": 41.29,
+          "end": 41.667
+        },
+        {
+          "word": "what's",
+          "start": 41.667,
+          "end": 42.232
+        },
+        {
+          "word": "the",
+          "start": 42.232,
+          "end": 42.514
+        },
+        {
+          "word": "point",
+          "start": 42.514,
+          "end": 42.985
+        },
+        {
+          "word": "of",
+          "start": 42.985,
+          "end": 43.173
+        },
+        {
+          "word": "us?!",
+          "start": 43.173,
+          "end": 43.55
+        }
+      ],
+      "draft": true
+    },
+    {
+      "id": "r09",
+      "scene": 4,
+      "speaker": "narrator",
+      "text": "[slowly] Wait. The author gave me this rock for no reason. [pause] Authors don't do things for no reason.",
+      "file": ".cache/part4_draft/r09_narrator.mp3",
+      "start": 45.45,
+      "duration": 7.32,
+      "words": [
+        {
+          "word": "Wait.",
+          "start": 45.7,
+          "end": 46.17
+        },
+        {
+          "word": "The",
+          "start": 46.17,
+          "end": 46.452
+        },
+        {
+          "word": "author",
+          "start": 46.452,
+          "end": 47.016
+        },
+        {
+          "word": "gave",
+          "start": 47.016,
+          "end": 47.392
+        },
+        {
+          "word": "me",
+          "start": 47.392,
+          "end": 47.58
+        },
+        {
+          "word": "this",
+          "start": 47.58,
+          "end": 47.957
+        },
+        {
+          "word": "rock",
+          "start": 47.957,
+          "end": 48.333
+        },
+        {
+          "word": "for",
+          "start": 48.333,
+          "end": 48.615
+        },
+        {
+          "word": "no",
+          "start": 48.615,
+          "end": 48.803
+        },
+        {
+          "word": "reason.",
+          "start": 48.803,
+          "end": 49.461
+        },
+        {
+          "word": "Authors",
+          "start": 49.461,
+          "end": 50.119
+        },
+        {
+          "word": "don't",
+          "start": 50.119,
+          "end": 50.589
+        },
+        {
+          "word": "do",
+          "start": 50.589,
+          "end": 50.777
+        },
+        {
+          "word": "things",
+          "start": 50.777,
+          "end": 51.342
+        },
+        {
+          "word": "for",
+          "start": 51.342,
+          "end": 51.624
+        },
+        {
+          "word": "no",
+          "start": 51.624,
+          "end": 51.812
+        },
+        {
+          "word": "reason.",
+          "start": 51.812,
+          "end": 52.47
+        }
+      ],
+      "draft": true
+    },
+    {
+      "id": "r10",
+      "scene": 4,
+      "speaker": "stranger_girl",
+      "text": "[surprised] A plot item... for an extra?",
+      "file": ".cache/part4_draft/r10_stranger_girl.mp3",
+      "start": 53.27,
+      "duration": 3.06,
+      "words": [
+        {
+          "word": "A",
+          "start": 53.52,
+          "end": 53.629
+        },
+        {
+          "word": "plot",
+          "start": 53.629,
+          "end": 54.066
+        },
+        {
+          "word": "item...",
+          "start": 54.066,
+          "end": 54.829
+        },
+        {
+          "word": "for",
+          "start": 54.829,
+          "end": 55.157
+        },
+        {
+          "word": "an",
+          "start": 55.157,
+          "end": 55.375
+        },
+        {
+          "word": "extra?",
+          "start": 55.375,
+          "end": 56.03
+        }
+      ],
+      "draft": true
+    },
+    {
+      "id": "r11",
+      "scene": 4,
+      "speaker": "narrator",
+      "text": "[determined] Then it's MY plot item.",
+      "file": ".cache/part4_draft/r11_narrator.mp3",
+      "start": 56.73,
+      "duration": 2.45,
+      "words": [
+        {
+          "word": "Then",
+          "start": 56.98,
+          "end": 57.38
+        },
+        {
+          "word": "it's",
+          "start": 57.38,
+          "end": 57.78
+        },
+        {
+          "word": "MY",
+          "start": 57.78,
+          "end": 57.98
+        },
+        {
+          "word": "plot",
+          "start": 57.98,
+          "end": 58.38
+        },
+        {
+          "word": "item.",
+          "start": 58.38,
+          "end": 58.88
+        }
+      ],
+      "draft": true
+    },
+    {
+      "id": "r12",
+      "scene": 5,
+      "speaker": "author",
+      "text": "[yawns] Okay... break's over. Where was I? [pause] Ah, right. The sidekick's death scene.",
+      "file": ".cache/part4_draft/r12_author.mp3",
+      "start": 61.48,
+      "duration": 5.77,
+      "words": [
+        {
+          "word": "Okay...",
+          "start": 61.73,
+          "end": 62.319
+        },
+        {
+          "word": "break's",
+          "start": 62.319,
+          "end": 62.909
+        },
+        {
+          "word": "over.",
+          "start": 62.909,
+          "end": 63.33
+        },
+        {
+          "word": "Where",
+          "start": 63.33,
+          "end": 63.751
+        },
+        {
+          "word": "was",
+          "start": 63.751,
+          "end": 64.003
+        },
+        {
+          "word": "I?",
+          "start": 64.003,
+          "end": 64.172
+        },
+        {
+          "word": "Ah,",
+          "start": 64.172,
+          "end": 64.424
+        },
+        {
+          "word": "right.",
+          "start": 64.424,
+          "end": 64.929
+        },
+        {
+          "word": "The",
+          "start": 64.929,
+          "end": 65.182
+        },
+        {
+          "word": "sidekick's",
+          "start": 65.182,
+          "end": 66.024
+        },
+        {
+          "word": "death",
+          "start": 66.024,
+          "end": 66.445
+        },
+        {
+          "word": "scene.",
+          "start": 66.445,
+          "end": 66.95
+        }
+      ],
+      "draft": true
+    },
+    {
+      "id": "r13",
+      "scene": 5,
+      "speaker": "narrator",
+      "text": "[panicked] He's back! RUN!",
+      "file": ".cache/part4_draft/r13_narrator.mp3",
+      "start": 67.75,
+      "duration": 1.73,
+      "words": [
+        {
+          "word": "He's",
+          "start": 68.0,
+          "end": 68.363
+        },
+        {
+          "word": "back!",
+          "start": 68.363,
+          "end": 68.817
+        },
+        {
+          "word": "RUN!",
+          "start": 68.817,
+          "end": 69.18
+        }
+      ],
+      "draft": true
+    },
+    {
+      "id": "r14",
+      "scene": 6,
+      "speaker": "stranger_girl",
+      "text": "[shouting] WHAT DID IT DO?!",
+      "file": ".cache/part4_draft/r14_stranger_girl.mp3",
+      "start": 74.08,
+      "duration": 2.091,
+      "words": [
+        {
+          "word": "WHAT",
+          "start": 74.33,
+          "end": 74.804
+        },
+        {
+          "word": "DID",
+          "start": 74.804,
+          "end": 75.159
+        },
+        {
+          "word": "IT",
+          "start": 75.159,
+          "end": 75.396
+        },
+        {
+          "word": "DO?!",
+          "start": 75.396,
+          "end": 75.87
+        }
+      ],
+      "draft": true
+    }
+  ]
+}

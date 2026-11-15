@@ -34,5 +34,11 @@
     "name": "Laura",
     "description": "Young female, 20s, sarcastic and tired, casual modern way of speaking, dry humor",
     "source": "premade fallback (Voice Design needs a paid ElevenLabs plan). Delete this entry and audio/part3/q*_stranger_girl.* to regenerate with a designed voice."
+  },
+  "author": {
+    "voice_id": "CwhRBWXzGAHq8TQ4Fs17",
+    "name": "Roger",
+    "description": "Tired adult male, 30s, sleepy and casual, mumbling to himself, slightly booming like a voice from the sky",
+    "source": "premade fallback (Voice Design needs a paid ElevenLabs plan). Delete this entry and audio/part4/r*_author.* to regenerate with a designed voice."
   }
 }

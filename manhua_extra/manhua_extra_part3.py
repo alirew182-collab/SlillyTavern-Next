@@ -113,11 +113,11 @@ def bubble(p, pw, ph, lid, t, anchor, pref=(None, None), maxw=560, size=50):
     """White speech bubble. The current sentence is measured with the font and wrapped; the bubble
     grows to fit it and is clamped inside the panel. Its rectangle is registered so SFX avoid it."""
     L = M.TL["lines"][lid]
-    if not (L["words"][0]["start"] - 0.1 <= t < L["start"] + L["duration"] + 0.5):
+    if not (L["words"][0]["start"] <= t < L["start"] + L["duration"] + 0.5):
         return None
     chunk = _chunks(L["words"])[0]
     for c in _chunks(L["words"]):
-        if t >= c[0]["start"] - 0.1:
+        if t >= c[0]["start"]:
             chunk = c
     f = M.font(size * p.k, "bold")
     sp = f.getlength(" ") / p.k
@@ -166,6 +166,7 @@ def sfx(p, pw, ph, text, x, y, size, fill, rot=0.0, scale=1.0, **kw):
         r = (cx - w / 2, cy - h / 2, cx + w / 2, cy + h / 2)
         if not any(_overlap(r, o) for o in p.occupied):
             break
+    p.occupied.append(r)                     # later SFX avoid this one too
     M.sfx_text(p.img, p.k, text, cx, cy, size, fill, rot, scale, **kw)
 
 
