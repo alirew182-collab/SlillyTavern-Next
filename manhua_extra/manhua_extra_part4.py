@@ -566,10 +566,14 @@ def main():
     ap.add_argument("--preview", action="store_true")
     ap.add_argument("--final", action="store_true")
     ap.add_argument("--sheet", action="store_true")
+    ap.add_argument("--draft-only", action="store_true", help="old path: all ElevenLabs or draft guide tracks")
     ap.add_argument("--workers", type=int, default=os.cpu_count() or 4)
     a = ap.parse_args()
-    usage, _, draft = A4.generate_all()
-    tl = A4.build_timeline(draft)
+    if a.draft_only:
+        usage, _, draft = A4.generate_all()          # all-ElevenLabs path (or draft guide tracks)
+    else:
+        usage = A4.generate_mixed()                  # ElevenLabs subset + Piper for the rest
+    tl = A4.build_timeline(False)
     A4.save_timings(tl)
     M.TL = tl
     EV = compute_events()

@@ -160,10 +160,11 @@ def build_timeline(draft):
     AP.LINES, AP.BEATS, AP.SCENE_NAMES = LINES, BEATS, SCENE_NAMES
     # each line comes from audio/part4 if it exists there, else from the draft guide track
     real = {lid for lid, _, spk, _ in LINES if os.path.exists(os.path.join(AUDIO4, f"{lid}_{spk}.mp3"))}
+    piper = {lid for lid, _, spk, _ in LINES if lid not in real and os.path.exists(os.path.join(AUDIO4, "piper", f"{lid}_{spk}.mp3"))}
     tmp = os.path.join(HERE, ".cache", "part4_mixed")
     os.makedirs(tmp, exist_ok=True)
     for lid, _, spk, _ in LINES:
-        src = AUDIO4 if lid in real else DRAFT
+        src = AUDIO4 if lid in real else (os.path.join(AUDIO4, "piper") if lid in piper else DRAFT)
         for ext in (".mp3", ".json"):
             dst = os.path.join(tmp, f"{lid}_{spk}{ext}")
             if os.path.lexists(dst):
@@ -172,8 +173,10 @@ def build_timeline(draft):
     AP.AUDIO = tmp
     tl = AP.build_timeline()
     for L in tl["lines"].values():
-        L["draft"] = L["id"] not in real
-        L["file"] = ("audio/part4/" if not L["draft"] else ".cache/part4_draft/") + os.path.basename(L["file"])
+        L["draft"] = L["id"] not in real and L["id"] not in piper
+        L["tts"] = "elevenlabs" if L["id"] in real else ("piper" if L["id"] in piper else "draft")
+        L["file"] = {"elevenlabs": "audio/part4/", "piper": "audio/part4/piper/", "draft": ".cache/part4_draft/"}[L["tts"]] \
+            + os.path.basename(L["file"])
     tl["draft"] = any(L["draft"] for L in tl["lines"].values())
     return tl
 
@@ -182,7 +185,9 @@ def save_timings(tl):
     out = {"draft": tl["draft"],
            "note": ("DRAFT: estimated timings from guide tracks (ElevenLabs credits ran out). Re-run "
                     "manhua_extra_part4.py when credits are available to replace them with real word timings.")
-           if tl["draft"] else "Word timings from ElevenLabs text-to-speech with timestamps.",
+           if tl["draft"] else ("Mixed voiceover: lines with tts=elevenlabs have real word timings from ElevenLabs "
+                                "text-to-speech with timestamps; lines with tts=piper were voiced locally with Piper "
+                                "(no timestamp output) and their word timings are spread over the voiced span."),
            "total_seconds": tl["total"], "scenes": tl["scenes"],
            "lines": [{k: v for k, v in L.items() if k != "mouth"} for L in tl["lines"].values()]}
     AP._save(TIMINGS4, out)
@@ -282,3 +287,76 @@ def build_mix(tl, ev, out_wav):
         w.setsampwidth(2)
         w.setframerate(SR)
         w.writeframes((mix.T * 32767).astype(np.int16).tobytes())
+
+
+# ==========================================================================
+# MIXED MODE (chosen by the user): the remaining ElevenLabs credits voice these short narrator lines
+# with the series voice; every other line is voiced locally with Piper (free, no credits).
+# ==========================================================================
+ELEVEN_LINES = ("r02", "r04", "r06", "r08", "r11", "r13")       # 227 characters
+PIPER_DIR = os.path.join(AUDIO4, "piper")
+PIPER_MODELS = os.path.join(HERE, ".cache", "piper")
+PIPER_VOICE = {"narrator": "en_US-joe-medium", "stranger_girl": "en_US-amy-medium", "author": "en_US-ryan-high"}
+
+
+def generate_eleven_subset():
+    client = AP.get_client()
+    usage_path = os.path.join(AUDIO4, "elevenlabs_usage.json")
+    usage = AP._load(usage_path, {"tts_characters": 0, "voice_design_preview_characters": 0, "sfx_seconds": 0.0})
+    vj = AP._load(AP.VOICES_JSON, {})
+    subset = [L for L in LINES if L[0] in ELEVEN_LINES]
+    need = sum(len(L[3]) for L in subset if not os.path.exists(os.path.join(AUDIO4, f"{L[0]}_{L[2]}.mp3")))
+    sub = client.user.subscription.get()
+    left = sub.character_limit - sub.character_count
+    if need > left:
+        sys.exit(f"STOP: {need} credits needed for the ElevenLabs subset, {left} left.")
+    AP.AUDIO, AP.LINES, AP.USAGE_JSON = AUDIO4, subset, usage_path
+    AP.ensure_lines(client, vj, usage)
+    AP._save(usage_path, usage)
+    return usage
+
+
+def piper_line(lid, spk, text):
+    """Voice one line with Piper (tags stripped). Word timings: words spread over the voiced span,
+    proportional to their length (Piper has no timestamp output)."""
+    os.makedirs(PIPER_DIR, exist_ok=True)
+    mp3, js = os.path.join(PIPER_DIR, f"{lid}_{spk}.mp3"), os.path.join(PIPER_DIR, f"{lid}_{spk}.json")
+    if os.path.exists(mp3) and os.path.exists(js):
+        return
+    clean = re.sub(r"\s+", " ", re.sub(r"\[[^\]]*\]", " ", text)).strip()
+    wav = mp3[:-4] + ".wav"
+    model = os.path.join(PIPER_MODELS, PIPER_VOICE[spk] + ".onnx")
+    length_scale = {"author": "1.15", "stranger_girl": "0.95"}.get(spk, "1.0")
+    subprocess.run([sys.executable, "-m", "piper", "-m", model, "-f", wav, "--length-scale", length_scale],
+                   input=clean.encode(), check=True, capture_output=True)
+    pad = os.path.join(PIPER_DIR, "tmp_pad.wav")
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", wav, "-af", "adelay=150|150,apad=pad_dur=0.25", "-ar", str(AP.SR), pad], check=True)
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", pad, "-b:a", "128k", mp3], check=True)
+    os.remove(wav)
+    os.remove(pad)
+    sig = AP.decode(mp3).mean(axis=0)
+    hop = AP.SR // 100
+    e = np.array([np.sqrt(np.mean(sig[i:i + hop] ** 2)) for i in range(0, len(sig) - hop, hop)])
+    on = np.where(e > e.max() * 0.06)[0]
+    t0, t1 = (on[0] / 100, on[-1] / 100) if len(on) else (0.15, len(sig) / AP.SR - 0.25)
+    masked = re.sub(r"\[[^\]]*\]", lambda m: " " * len(m.group(0)), text)
+    spans = [(m.start(), m.end()) for m in re.finditer(r"\S+", masked)]
+    tot = sum(b - a + 1.5 for a, b in spans)
+    chars, st, en = list(text), [0.0] * len(text), [0.0] * len(text)
+    cur = t0
+    for a, b in spans:
+        wd = (t1 - t0) * (b - a + 1.5) / tot
+        for i in range(a, b):
+            st[i] = cur + wd * (i - a) / (b - a)
+            en[i] = cur + wd * (i - a + 1) / (b - a)
+        cur += wd
+    with open(js, "w") as f:
+        json.dump({"text": text, "chars": chars, "start": st, "end": en, "tts": "piper", "voice": PIPER_VOICE[spk]}, f)
+
+
+def generate_mixed():
+    usage = generate_eleven_subset()
+    for lid, _, spk, txt in LINES:
+        if lid not in ELEVEN_LINES and not os.path.exists(os.path.join(AUDIO4, f"{lid}_{spk}.mp3")):
+            piper_line(lid, spk, txt)
+    return usage
