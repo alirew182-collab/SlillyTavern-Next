@@ -16,5 +16,11 @@
     "name": "Charlie",
     "description": "Arrogant young male, nasal, smug, loud, villain who laughs a lot",
     "source": "premade fallback (Voice Design permission missing). Delete this entry and the matching audio/lXX_*.mp3/json files to regenerate with a designed voice."
+  },
+  "system": {
+    "voice_id": "cgSgspJ2msm6clMCkdW9",
+    "name": "Jessica",
+    "description": "Robotic cheerful female AI voice, bright, slightly glitchy, like a game notification",
+    "source": "premade fallback (Voice Design needs a paid ElevenLabs plan). Delete this entry and audio/part2/p*_system.* to regenerate with a designed voice."
   }
 }
