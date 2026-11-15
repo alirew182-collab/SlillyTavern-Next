@@ -45,6 +45,13 @@ VOICES = {
                      "Arrogant young male, nasal, smug, loud, villain who laughs a lot"),
 }
 
+# Used only if the key cannot use Voice Design (premade ElevenLabs voices)
+PREMADE_FALLBACK = {
+    "narrator": ("TX3LPaxmHKxFdv7VOQHJ", "Liam"),
+    "protagonist": ("cjVigY5qzO86Huf0OWal", "Eric"),
+    "young_master": ("IKne3meq5aSn9XLyUdCD", "Charlie"),
+}
+
 # --------------------------------------------------------------------------
 # Script: (id, scene, speaker, text). Order = order on the timeline.
 # --------------------------------------------------------------------------
@@ -64,19 +71,19 @@ LINES = [
 
 # Scene beats: ("wait", seconds) | ("line", id, breathing_room_after)
 BEATS = {
-    1: [("wait", 1.6), ("line", "l01", 0.6)],
-    2: [("wait", 0.5), ("line", "l02", 0.4), ("wait", 2.2), ("line", "l03", 0.6)],
-    3: [("wait", 2.2), ("line", "l04", 0.5), ("line", "l05", 0.6)],
-    4: [("wait", 1.2), ("line", "l06", 1.2), ("line", "l07", 0.6)],
-    5: [("wait", 1.8), ("line", "l08", 0.5), ("line", "l09", 0.7)],
-    6: [("wait", 2.4), ("line", "l10", 0.7), ("wait", 0.4), ("line", "l11", 0.5), ("wait", 3.4)],
+    1: [("wait", 2.2), ("line", "l01", 0.7)],
+    2: [("wait", 0.6), ("line", "l02", 0.5), ("wait", 3.0), ("line", "l03", 0.7)],
+    3: [("wait", 3.0), ("line", "l04", 0.7), ("line", "l05", 0.7)],
+    4: [("wait", 1.6), ("line", "l06", 1.6), ("line", "l07", 0.8)],
+    5: [("wait", 2.2), ("line", "l08", 0.5), ("line", "l09", 0.9)],
+    6: [("wait", 2.6), ("line", "l10", 0.9), ("wait", 0.6), ("line", "l11", 0.6), ("wait", 4.4)],
 }
 SCENE_NAMES = {1: "Wake up in a manhua", 2: "No system", 3: "The real main character", 4: "Young Master's aura blast",
                5: "Tournament extra", 6: "Twist: chapter three"}
 
 # name: (prompt, seconds, loop)
 SFX = {
-    "courtyard_ambience": ("Peaceful ancient Chinese temple courtyard ambience, soft wind, distant birds, wind chimes", 10.0, True),
+    "courtyard_ambience": ("Peaceful ancient Chinese temple courtyard ambience, soft wind, distant birds, wind chimes", 8.0, True),
     "power_whoosh": ("Dramatic anime power-up whoosh that fizzles out into nothing", 1.5, False),
     "crickets": ("Awkward silence, a few crickets chirping", 2.5, False),
     "crow_caw": ("Single crow cawing while flying past, wings flapping", 1.8, False),
@@ -91,7 +98,7 @@ SFX = {
     "dramatic_sting": ("Short ominous dramatic orchestral sting, doom", 1.8, False),
     "running_whoosh": ("Cartoon fast running footsteps and whoosh, fleeing", 1.8, False),
     "tbc_sting": ("Short comedic Chinese gong hit and pipa flourish ending sting", 2.0, False),
-    "music_bg": ("Light epic Chinese style background music loop, guzheng melody with taiko drums, adventurous but gentle, 90 bpm", 20.0, True),
+    "music_bg": ("Light epic Chinese style background music loop, guzheng melody with taiko drums, adventurous but gentle, 90 bpm", 15.0, True),
 }
 
 
@@ -148,15 +155,22 @@ def ensure_voices(client, usage):
         if role in vj:
             print(f"  cached  voice '{role}' -> {vj[role]['voice_id']}")
             continue
-        r = client.text_to_voice.design(voice_description=desc, model_id=DESIGN_MODEL, auto_generate_text=True)
-        usage["voice_design_preview_characters"] += len(getattr(r, "text", "") or "")
-        prev = r.previews[0]
-        v = client.text_to_voice.create(voice_name=name, voice_description=desc,
-                                        generated_voice_id=prev.generated_voice_id)
-        vj[role] = {"voice_id": v.voice_id, "name": name, "description": desc}
+        try:
+            r = client.text_to_voice.design(voice_description=desc, model_id=DESIGN_MODEL, auto_generate_text=True)
+            usage["voice_design_preview_characters"] += len(getattr(r, "text", "") or "")
+            prev = r.previews[0]
+            v = client.text_to_voice.create(voice_name=name, voice_description=desc,
+                                            generated_voice_id=prev.generated_voice_id)
+            vj[role] = {"voice_id": v.voice_id, "name": name, "description": desc, "source": "voice_design"}
+        except Exception as e:  # noqa: BLE001 - key without voice_generation permission
+            pid, pname = PREMADE_FALLBACK[role]
+            print(f"  Voice Design unavailable ({_err(e)}) -> premade '{pname}' for {role}")
+            vj[role] = {"voice_id": pid, "name": pname, "description": desc,
+                        "source": "premade fallback (Voice Design permission missing). Delete this entry and "
+                                  "the matching audio/lXX_*.mp3/json files to regenerate with a designed voice."}
         _save(VOICES_JSON, vj)
         _save(USAGE_JSON, usage)
-        print(f"  created voice '{role}' -> {v.voice_id}")
+        print(f"  voice '{role}' -> {vj[role]['voice_id']} ({vj[role]['name']})")
     return vj
 
 
@@ -241,7 +255,8 @@ def mouth_envelope(sig):
     mono = np.abs(sig).mean(axis=0)
     hop = SR // FPS
     n = len(mono) // hop + 1
-    rms = np.array([np.sqrt(np.mean(mono[i * hop:(i + 1) * hop] ** 2) + 1e-12) for i in range(n)])
+    rms = np.array([np.sqrt(np.mean(mono[i * hop:(i + 1) * hop] ** 2) + 1e-12) if len(mono[i * hop:(i + 1) * hop]) else 0.0
+                    for i in range(n)])
     ref = np.percentile(rms[rms > 1e-4], 90) if (rms > 1e-4).any() else 1.0
     env = np.clip((rms / ref - 0.12) * 1.25, 0, 1)
     env = np.convolve(env, [0.25, 0.5, 0.25], mode="same")
