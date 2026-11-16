@@ -1,0 +1,678 @@
+{
+  "voice_engine": "piper (en_US-amy-medium, whisper vocoder)",
+  "total_seconds": 90.339,
+  "scenes": [
+    {
+      "scene": "D",
+      "name": "Disclaimer (headphones, in the dark)",
+      "start": 0.0,
+      "end": 2.0
+    },
+    {
+      "scene": "H",
+      "name": "Hook: \"Don't turn around.\"",
+      "start": 2.0,
+      "end": 4.072
+    },
+    {
+      "scene": "1",
+      "name": "The bedroom, lit by your phone",
+      "start": 4.072,
+      "end": 15.738
+    },
+    {
+      "scene": "2",
+      "name": "The open door",
+      "start": 15.738,
+      "end": 25.756
+    },
+    {
+      "scene": "3",
+      "name": "Something in the doorway",
+      "start": 25.756,
+      "end": 33.32
+    },
+    {
+      "scene": "4",
+      "name": "Closer every cut",
+      "start": 33.32,
+      "end": 48.842
+    },
+    {
+      "scene": "5",
+      "name": "The reflection (pure black)",
+      "start": 48.842,
+      "end": 69.922
+    },
+    {
+      "scene": "6",
+      "name": "It's right behind you: \"...hi.\"",
+      "start": 69.922,
+      "end": 73.377
+    },
+    {
+      "scene": "7",
+      "name": "\"It just wanted to see your face.\"",
+      "start": 73.377,
+      "end": 90.339
+    }
+  ],
+  "marks": {
+    "disc": 0.0,
+    "hook": 2.0,
+    "bed": 4.072,
+    "door": 15.738,
+    "creak": 24.216,
+    "fig1": 25.756,
+    "step1": 32.2,
+    "fig2": 33.32,
+    "blk1": 35.72,
+    "fig3": 36.72,
+    "blk2": 45.442,
+    "fig4": 46.442,
+    "silence1": 48.842,
+    "black": 50.342,
+    "silence2": 68.422,
+    "behind": 69.922,
+    "drop": 71.877,
+    "end": 73.377,
+    "fade": 84.539,
+    "saw": 86.539,
+    "face": 89.339
+  },
+  "lines": [
+    {
+      "id": "w01",
+      "scene": "H",
+      "speaker": "whisperer",
+      "text": "[whispers] Don't turn around.",
+      "file": "audio/w01.mp3",
+      "start": 2.3,
+      "duration": 1.772,
+      "words": [
+        {
+          "word": "Don't",
+          "start": 2.42,
+          "end": 2.88
+        },
+        {
+          "word": "turn",
+          "start": 2.88,
+          "end": 3.27
+        },
+        {
+          "word": "around.",
+          "start": 3.27,
+          "end": 3.872
+        }
+      ]
+    },
+    {
+      "id": "w02",
+      "scene": "1",
+      "speaker": "whisperer",
+      "text": "[softly] Hi. [pause] You're watching this on your phone. [pause] It's late. [long pause] And it's quiet where you are.",
+      "file": "audio/w02.mp3",
+      "start": 5.192,
+      "duration": 9.846,
+      "words": [
+        {
+          "word": "Hi.",
+          "start": 5.312,
+          "end": 5.898
+        },
+        {
+          "word": "You're",
+          "start": 6.773,
+          "end": 7.217
+        },
+        {
+          "word": "watching",
+          "start": 7.217,
+          "end": 7.78
+        },
+        {
+          "word": "this",
+          "start": 7.78,
+          "end": 8.106
+        },
+        {
+          "word": "on",
+          "start": 8.106,
+          "end": 8.314
+        },
+        {
+          "word": "your",
+          "start": 8.314,
+          "end": 8.64
+        },
+        {
+          "word": "phone.",
+          "start": 8.64,
+          "end": 9.084
+        },
+        {
+          "word": "It's",
+          "start": 9.959,
+          "end": 10.396
+        },
+        {
+          "word": "late.",
+          "start": 10.396,
+          "end": 10.913
+        },
+        {
+          "word": "And",
+          "start": 12.913,
+          "end": 13.176
+        },
+        {
+          "word": "it's",
+          "start": 13.176,
+          "end": 13.496
+        },
+        {
+          "word": "quiet",
+          "start": 13.496,
+          "end": 13.876
+        },
+        {
+          "word": "where",
+          "start": 13.876,
+          "end": 14.255
+        },
+        {
+          "word": "you",
+          "start": 14.255,
+          "end": 14.517
+        },
+        {
+          "word": "are.",
+          "start": 14.517,
+          "end": 14.838
+        }
+      ]
+    },
+    {
+      "id": "w03",
+      "scene": "2",
+      "speaker": "whisperer",
+      "text": "[gently] You have your headphones in. [pause] That's good. [pause] It means you can't hear what's behind you.",
+      "file": "audio/w03.mp3",
+      "start": 16.298,
+      "duration": 7.918,
+      "words": [
+        {
+          "word": "You",
+          "start": 16.418,
+          "end": 16.678
+        },
+        {
+          "word": "have",
+          "start": 16.678,
+          "end": 16.995
+        },
+        {
+          "word": "your",
+          "start": 16.995,
+          "end": 17.312
+        },
+        {
+          "word": "headphones",
+          "start": 17.312,
+          "end": 17.975
+        },
+        {
+          "word": "in.",
+          "start": 17.975,
+          "end": 18.234
+        },
+        {
+          "word": "That's",
+          "start": 19.109,
+          "end": 19.644
+        },
+        {
+          "word": "good.",
+          "start": 19.644,
+          "end": 20.107
+        },
+        {
+          "word": "It",
+          "start": 20.982,
+          "end": 21.208
+        },
+        {
+          "word": "means",
+          "start": 21.208,
+          "end": 21.627
+        },
+        {
+          "word": "you",
+          "start": 21.627,
+          "end": 21.918
+        },
+        {
+          "word": "can't",
+          "start": 21.918,
+          "end": 22.338
+        },
+        {
+          "word": "hear",
+          "start": 22.338,
+          "end": 22.693
+        },
+        {
+          "word": "what's",
+          "start": 22.693,
+          "end": 23.177
+        },
+        {
+          "word": "behind",
+          "start": 23.177,
+          "end": 23.661
+        },
+        {
+          "word": "you.",
+          "start": 23.661,
+          "end": 24.016
+        }
+      ]
+    },
+    {
+      "id": "w04",
+      "scene": "3",
+      "speaker": "whisperer",
+      "text": "[slowly] It doesn't move when you look at it. [pause] Only when you look away.",
+      "file": "audio/w04.mp3",
+      "start": 26.596,
+      "duration": 5.604,
+      "words": [
+        {
+          "word": "It",
+          "start": 26.716,
+          "end": 26.927
+        },
+        {
+          "word": "doesn't",
+          "start": 26.927,
+          "end": 27.438
+        },
+        {
+          "word": "move",
+          "start": 27.438,
+          "end": 27.769
+        },
+        {
+          "word": "when",
+          "start": 27.769,
+          "end": 28.1
+        },
+        {
+          "word": "you",
+          "start": 28.1,
+          "end": 28.37
+        },
+        {
+          "word": "look",
+          "start": 28.37,
+          "end": 28.701
+        },
+        {
+          "word": "at",
+          "start": 28.701,
+          "end": 28.912
+        },
+        {
+          "word": "it.",
+          "start": 28.912,
+          "end": 29.182
+        },
+        {
+          "word": "Only",
+          "start": 30.057,
+          "end": 30.446
+        },
+        {
+          "word": "when",
+          "start": 30.446,
+          "end": 30.834
+        },
+        {
+          "word": "you",
+          "start": 30.834,
+          "end": 31.152
+        },
+        {
+          "word": "look",
+          "start": 31.152,
+          "end": 31.541
+        },
+        {
+          "word": "away.",
+          "start": 31.541,
+          "end": 32.0
+        }
+      ]
+    },
+    {
+      "id": "w05",
+      "scene": "4",
+      "speaker": "whisperer",
+      "text": "[softly] It's been standing there since the video started. [long pause] It likes the light from your screen.",
+      "file": "audio/w05.mp3",
+      "start": 36.72,
+      "duration": 8.222,
+      "words": [
+        {
+          "word": "It's",
+          "start": 36.84,
+          "end": 37.183
+        },
+        {
+          "word": "been",
+          "start": 37.183,
+          "end": 37.526
+        },
+        {
+          "word": "standing",
+          "start": 37.526,
+          "end": 38.119
+        },
+        {
+          "word": "there",
+          "start": 38.119,
+          "end": 38.524
+        },
+        {
+          "word": "since",
+          "start": 38.524,
+          "end": 38.93
+        },
+        {
+          "word": "the",
+          "start": 38.93,
+          "end": 39.21
+        },
+        {
+          "word": "video",
+          "start": 39.21,
+          "end": 39.616
+        },
+        {
+          "word": "started.",
+          "start": 39.616,
+          "end": 40.208
+        },
+        {
+          "word": "It",
+          "start": 42.208,
+          "end": 42.427
+        },
+        {
+          "word": "likes",
+          "start": 42.427,
+          "end": 42.834
+        },
+        {
+          "word": "the",
+          "start": 42.834,
+          "end": 43.115
+        },
+        {
+          "word": "light",
+          "start": 43.115,
+          "end": 43.522
+        },
+        {
+          "word": "from",
+          "start": 43.522,
+          "end": 43.866
+        },
+        {
+          "word": "your",
+          "start": 43.866,
+          "end": 44.21
+        },
+        {
+          "word": "screen.",
+          "start": 44.21,
+          "end": 44.742
+        }
+      ]
+    },
+    {
+      "id": "w06",
+      "scene": "5",
+      "speaker": "whisperer",
+      "text": "[whispers] Look at your screen. [long pause] Do you see your face? [long pause] Now look over your shoulder. [pause] In the reflection. [long pause] Not behind you. In the reflection.",
+      "file": "audio/w06.mp3",
+      "start": 50.742,
+      "duration": 16.48,
+      "words": [
+        {
+          "word": "Look",
+          "start": 50.862,
+          "end": 51.198
+        },
+        {
+          "word": "at",
+          "start": 51.198,
+          "end": 51.412
+        },
+        {
+          "word": "your",
+          "start": 51.412,
+          "end": 51.748
+        },
+        {
+          "word": "screen.",
+          "start": 51.748,
+          "end": 52.267
+        },
+        {
+          "word": "Do",
+          "start": 54.267,
+          "end": 54.499
+        },
+        {
+          "word": "you",
+          "start": 54.499,
+          "end": 54.796
+        },
+        {
+          "word": "see",
+          "start": 54.796,
+          "end": 55.094
+        },
+        {
+          "word": "your",
+          "start": 55.094,
+          "end": 55.458
+        },
+        {
+          "word": "face?",
+          "start": 55.458,
+          "end": 55.888
+        },
+        {
+          "word": "Now",
+          "start": 57.888,
+          "end": 58.172
+        },
+        {
+          "word": "look",
+          "start": 58.172,
+          "end": 58.519
+        },
+        {
+          "word": "over",
+          "start": 58.519,
+          "end": 58.866
+        },
+        {
+          "word": "your",
+          "start": 58.866,
+          "end": 59.213
+        },
+        {
+          "word": "shoulder.",
+          "start": 59.213,
+          "end": 59.875
+        },
+        {
+          "word": "In",
+          "start": 60.75,
+          "end": 60.969
+        },
+        {
+          "word": "the",
+          "start": 60.969,
+          "end": 61.249
+        },
+        {
+          "word": "reflection.",
+          "start": 61.249,
+          "end": 62.03
+        },
+        {
+          "word": "Not",
+          "start": 64.03,
+          "end": 64.384
+        },
+        {
+          "word": "behind",
+          "start": 64.384,
+          "end": 64.974
+        },
+        {
+          "word": "you.",
+          "start": 64.974,
+          "end": 65.407
+        },
+        {
+          "word": "In",
+          "start": 65.407,
+          "end": 65.683
+        },
+        {
+          "word": "the",
+          "start": 65.683,
+          "end": 66.037
+        },
+        {
+          "word": "reflection.",
+          "start": 66.037,
+          "end": 67.022
+        }
+      ]
+    },
+    {
+      "id": "o07",
+      "scene": "6",
+      "speaker": "other",
+      "text": "[slowly] ...hi.",
+      "file": "audio/o07.mp3",
+      "start": 70.922,
+      "duration": 0.955,
+      "words": [
+        {
+          "word": "...hi.",
+          "start": 71.042,
+          "end": 71.598
+        }
+      ]
+    },
+    {
+      "id": "w08",
+      "scene": "7",
+      "speaker": "whisperer",
+      "text": "[gently] It's okay. [pause] It's not here for you. [long pause] Not tonight. [pause] It just wanted to see your face.",
+      "file": "audio/w08.mp3",
+      "start": 73.377,
+      "duration": 10.562,
+      "words": [
+        {
+          "word": "It's",
+          "start": 73.497,
+          "end": 73.92
+        },
+        {
+          "word": "okay.",
+          "start": 73.92,
+          "end": 74.421
+        },
+        {
+          "word": "It's",
+          "start": 75.296,
+          "end": 75.628
+        },
+        {
+          "word": "not",
+          "start": 75.628,
+          "end": 75.899
+        },
+        {
+          "word": "here",
+          "start": 75.899,
+          "end": 76.23
+        },
+        {
+          "word": "for",
+          "start": 76.23,
+          "end": 76.502
+        },
+        {
+          "word": "you.",
+          "start": 76.502,
+          "end": 76.833
+        },
+        {
+          "word": "Not",
+          "start": 78.833,
+          "end": 79.229
+        },
+        {
+          "word": "tonight.",
+          "start": 79.229,
+          "end": 80.063
+        },
+        {
+          "word": "It",
+          "start": 80.938,
+          "end": 81.207
+        },
+        {
+          "word": "just",
+          "start": 81.207,
+          "end": 81.629
+        },
+        {
+          "word": "wanted",
+          "start": 81.629,
+          "end": 82.204
+        },
+        {
+          "word": "to",
+          "start": 82.204,
+          "end": 82.473
+        },
+        {
+          "word": "see",
+          "start": 82.473,
+          "end": 82.818
+        },
+        {
+          "word": "your",
+          "start": 82.818,
+          "end": 83.24
+        },
+        {
+          "word": "face.",
+          "start": 83.24,
+          "end": 83.739
+        }
+      ]
+    }
+  ]
+}

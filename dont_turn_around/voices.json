@@ -1,0 +1,12 @@
+{
+  "whisperer": {
+    "voice_id": "cgSgspJ2msm6clMCkdW9",
+    "name": "Jessica",
+    "description": "Young adult female, extremely close ASMR whisper, soft, gentle, kind and calm, almost caring, never raising her voice, slow pacing, intimate mic, slightly too calm",
+    "source": "premade fallback (Voice Design needs a paid ElevenLabs plan)"
+  },
+  "other": {
+    "same_as": "whisperer",
+    "note": "whisperer -5 semitones, slowed, + quiet reversed copy (ffmpeg); not a new voice"
+  }
+}
