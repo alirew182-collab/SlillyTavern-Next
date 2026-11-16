@@ -1,0 +1,18 @@
+{
+  "narrator": {
+    "voice_id": "bIHbv24MWmeRgasZH58o",
+    "name": "Will",
+    "description": "Young male, 20s, quiet, shaky breathing, whispering inner monologue, close mic, getting more terrified over time",
+    "source": "premade fallback (Voice Design needs a paid ElevenLabs plan)"
+  },
+  "mother": {
+    "voice_id": "XrExE9yKIg1WjnnlVkGX",
+    "name": "Matilda",
+    "description": "Warm middle-aged woman, but speaking too slowly and too sweetly, unnaturally calm, uncanny, like something imitating a mother",
+    "source": "premade fallback (Voice Design needs a paid ElevenLabs plan)"
+  },
+  "double": {
+    "same_as": "narrator",
+    "note": "narrator audio pitched down + quiet reversed copy (ffmpeg), not a new voice"
+  }
+}

@@ -1,0 +1,726 @@
+{
+  "voice_engine": "piper (narrator: en_US-bryce-medium, mother: en_GB-jenny_dioco-medium)",
+  "total_seconds": 142.0,
+  "scenes": [
+    {
+      "scene": "D",
+      "name": "Disclaimer (headphones)",
+      "start": 0.0,
+      "end": 2.0
+    },
+    {
+      "scene": "H",
+      "name": "Hook: the bloody smile",
+      "start": 2.0,
+      "end": 4.0
+    },
+    {
+      "scene": "1",
+      "name": "Bedroom, 3:33",
+      "start": 4.0,
+      "end": 18.241
+    },
+    {
+      "scene": "2",
+      "name": "The wrong house",
+      "start": 18.241,
+      "end": 33.875
+    },
+    {
+      "scene": "3",
+      "name": "Kitchen: Mother (SCARE 1)",
+      "start": 33.875,
+      "end": 50.637
+    },
+    {
+      "scene": "4",
+      "name": "The endless hallway",
+      "start": 50.637,
+      "end": 64.69
+    },
+    {
+      "scene": "5",
+      "name": "The mirror",
+      "start": 64.69,
+      "end": 83.098
+    },
+    {
+      "scene": "6",
+      "name": "Phone call from ME + nightmares",
+      "start": 83.098,
+      "end": 100.814
+    },
+    {
+      "scene": "7",
+      "name": "The bathtub",
+      "start": 100.814,
+      "end": 112.261
+    },
+    {
+      "scene": "8",
+      "name": "Morning... 3:33 (SCARE 2)",
+      "start": 112.261,
+      "end": 142.0
+    }
+  ],
+  "marks": {
+    "disc": 0.0,
+    "hook": 2.0,
+    "sleep": 14.229,
+    "wake1": 18.241,
+    "photos": 26.159,
+    "kitchen": 33.875,
+    "turn": 45.237,
+    "silence1": 47.037,
+    "scare1": 48.037,
+    "hall": 50.637,
+    "mirror": 64.69,
+    "stopcopy": 69.319,
+    "ring": 83.098,
+    "answer": 85.698,
+    "montage": 94.014,
+    "tub": 100.814,
+    "under": 108.861,
+    "morning": 112.261,
+    "relief": 113.861,
+    "walk": 123.896,
+    "clock333": 127.908,
+    "turn2": 130.108,
+    "silence2": 134.3,
+    "scare2": 135.3,
+    "black": 136.6,
+    "sleepwell": 138.6
+  },
+  "lines": [
+    {
+      "id": "h00",
+      "scene": "H",
+      "speaker": "double",
+      "text": "[whispers] Don't wake up.",
+      "file": "audio/h00.mp3",
+      "start": 2.35,
+      "duration": 1.255,
+      "words": [
+        {
+          "word": "Don't",
+          "start": 2.47,
+          "end": 2.838
+        },
+        {
+          "word": "wake",
+          "start": 2.838,
+          "end": 3.15
+        },
+        {
+          "word": "up.",
+          "start": 3.15,
+          "end": 3.405
+        }
+      ]
+    },
+    {
+      "id": "n01",
+      "scene": "1",
+      "speaker": "narrator",
+      "text": "[whispers] I always have the same nightmare. [pause] Tonight, I think I didn't wake up from it.",
+      "file": "audio/n01.mp3",
+      "start": 7.395,
+      "duration": 6.834,
+      "words": [
+        {
+          "word": "I",
+          "start": 7.515,
+          "end": 7.689
+        },
+        {
+          "word": "always",
+          "start": 7.689,
+          "end": 8.213
+        },
+        {
+          "word": "have",
+          "start": 8.213,
+          "end": 8.597
+        },
+        {
+          "word": "the",
+          "start": 8.597,
+          "end": 8.911
+        },
+        {
+          "word": "same",
+          "start": 8.911,
+          "end": 9.295
+        },
+        {
+          "word": "nightmare.",
+          "start": 9.295,
+          "end": 10.098
+        },
+        {
+          "word": "Tonight,",
+          "start": 10.798,
+          "end": 11.444
+        },
+        {
+          "word": "I",
+          "start": 11.444,
+          "end": 11.614
+        },
+        {
+          "word": "think",
+          "start": 11.614,
+          "end": 12.056
+        },
+        {
+          "word": "I",
+          "start": 12.056,
+          "end": 12.227
+        },
+        {
+          "word": "didn't",
+          "start": 12.227,
+          "end": 12.737
+        },
+        {
+          "word": "wake",
+          "start": 12.737,
+          "end": 13.111
+        },
+        {
+          "word": "up",
+          "start": 13.111,
+          "end": 13.349
+        },
+        {
+          "word": "from",
+          "start": 13.349,
+          "end": 13.723
+        },
+        {
+          "word": "it.",
+          "start": 13.723,
+          "end": 14.029
+        }
+      ]
+    },
+    {
+      "id": "n02",
+      "scene": "2",
+      "speaker": "narrator",
+      "text": "[breathing heavily] Everything is my house... but nothing is right.",
+      "file": "audio/n02.mp3",
+      "start": 22.253,
+      "duration": 3.907,
+      "words": [
+        {
+          "word": "Everything",
+          "start": 22.373,
+          "end": 23.166
+        },
+        {
+          "word": "is",
+          "start": 23.166,
+          "end": 23.407
+        },
+        {
+          "word": "my",
+          "start": 23.407,
+          "end": 23.649
+        },
+        {
+          "word": "house...",
+          "start": 23.649,
+          "end": 24.304
+        },
+        {
+          "word": "but",
+          "start": 24.304,
+          "end": 24.614
+        },
+        {
+          "word": "nothing",
+          "start": 24.614,
+          "end": 25.201
+        },
+        {
+          "word": "is",
+          "start": 25.201,
+          "end": 25.442
+        },
+        {
+          "word": "right.",
+          "start": 25.442,
+          "end": 25.959
+        }
+      ]
+    },
+    {
+      "id": "m03",
+      "scene": "3",
+      "speaker": "mother",
+      "text": "[slowly] Sweetie... dinner's ready.",
+      "file": "audio/m03.mp3",
+      "start": 38.504,
+      "duration": 1.508,
+      "words": [
+        {
+          "word": "Sweetie...",
+          "start": 38.624,
+          "end": 39.103
+        },
+        {
+          "word": "dinner's",
+          "start": 39.103,
+          "end": 39.499
+        },
+        {
+          "word": "ready.",
+          "start": 39.499,
+          "end": 39.812
+        }
+      ]
+    },
+    {
+      "id": "n04",
+      "scene": "3",
+      "speaker": "narrator",
+      "text": "[whispers] Mom? What are you making?",
+      "file": "audio/n04.mp3",
+      "start": 40.812,
+      "duration": 2.136,
+      "words": [
+        {
+          "word": "Mom?",
+          "start": 40.932,
+          "end": 41.282
+        },
+        {
+          "word": "What",
+          "start": 41.282,
+          "end": 41.632
+        },
+        {
+          "word": "are",
+          "start": 41.632,
+          "end": 41.919
+        },
+        {
+          "word": "you",
+          "start": 41.919,
+          "end": 42.206
+        },
+        {
+          "word": "making?",
+          "start": 42.206,
+          "end": 42.748
+        }
+      ]
+    },
+    {
+      "id": "m05",
+      "scene": "3",
+      "speaker": "mother",
+      "text": "[softly] Your favorite.",
+      "file": "audio/m05.mp3",
+      "start": 43.948,
+      "duration": 1.289,
+      "words": [
+        {
+          "word": "Your",
+          "start": 44.068,
+          "end": 44.401
+        },
+        {
+          "word": "favorite.",
+          "start": 44.401,
+          "end": 45.037
+        }
+      ]
+    },
+    {
+      "id": "n06",
+      "scene": "4",
+      "speaker": "narrator",
+      "text": "[breathing heavily] The stairs had twelve steps. I've counted fifty.",
+      "file": "audio/n06.mp3",
+      "start": 54.031,
+      "duration": 4.487,
+      "words": [
+        {
+          "word": "The",
+          "start": 54.151,
+          "end": 54.505
+        },
+        {
+          "word": "stairs",
+          "start": 54.505,
+          "end": 55.095
+        },
+        {
+          "word": "had",
+          "start": 55.095,
+          "end": 55.448
+        },
+        {
+          "word": "twelve",
+          "start": 55.448,
+          "end": 56.038
+        },
+        {
+          "word": "steps.",
+          "start": 56.038,
+          "end": 56.628
+        },
+        {
+          "word": "I've",
+          "start": 56.628,
+          "end": 57.06
+        },
+        {
+          "word": "counted",
+          "start": 57.06,
+          "end": 57.728
+        },
+        {
+          "word": "fifty.",
+          "start": 57.728,
+          "end": 58.318
+        }
+      ]
+    },
+    {
+      "id": "d07",
+      "scene": "5",
+      "speaker": "double",
+      "text": "[slowly] You know why you're here.",
+      "file": "audio/d07.mp3",
+      "start": 70.819,
+      "duration": 2.131,
+      "words": [
+        {
+          "word": "You",
+          "start": 70.939,
+          "end": 71.225
+        },
+        {
+          "word": "know",
+          "start": 71.225,
+          "end": 71.575
+        },
+        {
+          "word": "why",
+          "start": 71.575,
+          "end": 71.86
+        },
+        {
+          "word": "you're",
+          "start": 71.86,
+          "end": 72.337
+        },
+        {
+          "word": "here.",
+          "start": 72.337,
+          "end": 72.75
+        }
+      ]
+    },
+    {
+      "id": "n08",
+      "scene": "5",
+      "speaker": "narrator",
+      "text": "[crying] I don't! I don't know!",
+      "file": "audio/n08.mp3",
+      "start": 73.55,
+      "duration": 2.274,
+      "words": [
+        {
+          "word": "I",
+          "start": 73.67,
+          "end": 73.861
+        },
+        {
+          "word": "don't!",
+          "start": 73.861,
+          "end": 74.436
+        },
+        {
+          "word": "I",
+          "start": 74.436,
+          "end": 74.628
+        },
+        {
+          "word": "don't",
+          "start": 74.628,
+          "end": 75.126
+        },
+        {
+          "word": "know!",
+          "start": 75.126,
+          "end": 75.624
+        }
+      ]
+    },
+    {
+      "id": "d09",
+      "scene": "5",
+      "speaker": "double",
+      "text": "[whispers] You do. You just made yourself forget.",
+      "file": "audio/d09.mp3",
+      "start": 76.424,
+      "duration": 3.588,
+      "words": [
+        {
+          "word": "You",
+          "start": 76.544,
+          "end": 76.89
+        },
+        {
+          "word": "do.",
+          "start": 76.89,
+          "end": 77.236
+        },
+        {
+          "word": "You",
+          "start": 77.236,
+          "end": 77.582
+        },
+        {
+          "word": "just",
+          "start": 77.582,
+          "end": 78.005
+        },
+        {
+          "word": "made",
+          "start": 78.005,
+          "end": 78.428
+        },
+        {
+          "word": "yourself",
+          "start": 78.428,
+          "end": 79.158
+        },
+        {
+          "word": "forget.",
+          "start": 79.158,
+          "end": 79.812
+        }
+      ]
+    },
+    {
+      "id": "d10",
+      "scene": "6",
+      "speaker": "double",
+      "text": "[softly] Every nightmare you ever had... I kept them. [pause] All of them. For you.",
+      "file": "audio/d10.mp3",
+      "start": 87.898,
+      "duration": 5.716,
+      "words": [
+        {
+          "word": "Every",
+          "start": 88.018,
+          "end": 88.391
+        },
+        {
+          "word": "nightmare",
+          "start": 88.391,
+          "end": 88.993
+        },
+        {
+          "word": "you",
+          "start": 88.993,
+          "end": 89.251
+        },
+        {
+          "word": "ever",
+          "start": 89.251,
+          "end": 89.566
+        },
+        {
+          "word": "had...",
+          "start": 89.566,
+          "end": 89.996
+        },
+        {
+          "word": "I",
+          "start": 89.996,
+          "end": 90.139
+        },
+        {
+          "word": "kept",
+          "start": 90.139,
+          "end": 90.455
+        },
+        {
+          "word": "them.",
+          "start": 90.455,
+          "end": 90.827
+        },
+        {
+          "word": "All",
+          "start": 91.527,
+          "end": 91.874
+        },
+        {
+          "word": "of",
+          "start": 91.874,
+          "end": 92.143
+        },
+        {
+          "word": "them.",
+          "start": 92.143,
+          "end": 92.644
+        },
+        {
+          "word": "For",
+          "start": 92.644,
+          "end": 92.99
+        },
+        {
+          "word": "you.",
+          "start": 92.99,
+          "end": 93.414
+        }
+      ]
+    },
+    {
+      "id": "n11",
+      "scene": "7",
+      "speaker": "narrator",
+      "text": "[screams] Wake up. Wake up. WAKE UP!",
+      "file": "audio/n11.mp3",
+      "start": 105.751,
+      "duration": 3.11,
+      "words": [
+        {
+          "word": "Wake",
+          "start": 105.871,
+          "end": 106.383
+        },
+        {
+          "word": "up.",
+          "start": 106.383,
+          "end": 106.801
+        },
+        {
+          "word": "Wake",
+          "start": 106.801,
+          "end": 107.312
+        },
+        {
+          "word": "up.",
+          "start": 107.312,
+          "end": 107.731
+        },
+        {
+          "word": "WAKE",
+          "start": 107.731,
+          "end": 108.242
+        },
+        {
+          "word": "UP!",
+          "start": 108.242,
+          "end": 108.661
+        }
+      ]
+    },
+    {
+      "id": "n12",
+      "scene": "8",
+      "speaker": "narrator",
+      "text": "[softly] It was just a dream.",
+      "file": "audio/n12.mp3",
+      "start": 118.861,
+      "duration": 1.901,
+      "words": [
+        {
+          "word": "It",
+          "start": 118.981,
+          "end": 119.216
+        },
+        {
+          "word": "was",
+          "start": 119.216,
+          "end": 119.519
+        },
+        {
+          "word": "just",
+          "start": 119.519,
+          "end": 119.889
+        },
+        {
+          "word": "a",
+          "start": 119.889,
+          "end": 120.057
+        },
+        {
+          "word": "dream.",
+          "start": 120.057,
+          "end": 120.562
+        }
+      ]
+    },
+    {
+      "id": "m13",
+      "scene": "8",
+      "speaker": "mother",
+      "text": "Sweetie... breakfast is ready.",
+      "file": "audio/m13.mp3",
+      "start": 121.962,
+      "duration": 1.934,
+      "words": [
+        {
+          "word": "Sweetie...",
+          "start": 122.082,
+          "end": 122.644
+        },
+        {
+          "word": "breakfast",
+          "start": 122.644,
+          "end": 123.158
+        },
+        {
+          "word": "is",
+          "start": 123.158,
+          "end": 123.329
+        },
+        {
+          "word": "ready.",
+          "start": 123.329,
+          "end": 123.696
+        }
+      ]
+    },
+    {
+      "id": "d14",
+      "scene": "8",
+      "speaker": "double",
+      "text": "[whispers] You never woke up.",
+      "file": "audio/d14.mp3",
+      "start": 132.708,
+      "duration": 1.592,
+      "words": [
+        {
+          "word": "You",
+          "start": 132.828,
+          "end": 133.1
+        },
+        {
+          "word": "never",
+          "start": 133.1,
+          "end": 133.494
+        },
+        {
+          "word": "woke",
+          "start": 133.494,
+          "end": 133.827
+        },
+        {
+          "word": "up.",
+          "start": 133.827,
+          "end": 134.1
+        }
+      ]
+    }
+  ]
+}
