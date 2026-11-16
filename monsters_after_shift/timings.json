@@ -1,0 +1,892 @@
+{
+  "voice_engine": "piper (gary: ryan, mother: jenny_dioco, lost guy: bryce, boss: alan)",
+  "total_seconds": 68.195,
+  "scenes": [
+    {
+      "scene": "H",
+      "name": "Hook: Gary in the doorway (light on)",
+      "start": 0.0,
+      "end": 2.0
+    },
+    {
+      "scene": "1",
+      "name": "Break room: 'I learned how to make lasagna'",
+      "start": 2.0,
+      "end": 14.053
+    },
+    {
+      "scene": "2",
+      "name": "Mother at the microwave: nuggets",
+      "start": 14.053,
+      "end": 26.514
+    },
+    {
+      "scene": "3",
+      "name": "Lost Guy bursts in",
+      "start": 26.514,
+      "end": 37.29
+    },
+    {
+      "scene": "4",
+      "name": "Boss: performance review",
+      "start": 37.29,
+      "end": 53.079
+    },
+    {
+      "scene": "5",
+      "name": "A kitten. Everybody screams.",
+      "start": 53.079,
+      "end": 59.193
+    },
+    {
+      "scene": "6",
+      "name": "Calling in sick / MONSTERS ARE PEOPLE TOO",
+      "start": 59.193,
+      "end": 68.195
+    }
+  ],
+  "marks": {
+    "hook": 0.0,
+    "click": 0.0,
+    "room": 2.0,
+    "badum1": 13.503,
+    "micro": 14.053,
+    "nuggets": 25.964,
+    "burst": 26.514,
+    "freeze1": 35.89,
+    "boss": 37.29,
+    "flicker": 53.079,
+    "turn": 54.679,
+    "kitten": 55.679,
+    "table": 58.193,
+    "freeze2": 59.193,
+    "badum2": 63.195,
+    "title": 63.895,
+    "post": 66.195
+  },
+  "punchlines": {
+    "g03": 12.651,
+    "g05": 20.963,
+    "m06": 25.363,
+    "g08": 31.907,
+    "l09": 35.404,
+    "b10": 41.61,
+    "b11": 47.42,
+    "g13": 51.429,
+    "g16": 62.202
+  },
+  "lines": [
+    {
+      "id": "g01",
+      "scene": "1",
+      "speaker": "gary",
+      "text": "[sighs] Stood behind a guy for three hours last night.",
+      "file": "audio/g01.mp3",
+      "start": 2.35,
+      "duration": 2.906,
+      "words": [
+        {
+          "word": "Stood",
+          "start": 2.45,
+          "end": 2.785,
+          "punch": false
+        },
+        {
+          "word": "behind",
+          "start": 2.785,
+          "end": 3.172,
+          "punch": false
+        },
+        {
+          "word": "a",
+          "start": 3.172,
+          "end": 3.301,
+          "punch": false
+        },
+        {
+          "word": "guy",
+          "start": 3.301,
+          "end": 3.533,
+          "punch": false
+        },
+        {
+          "word": "for",
+          "start": 3.533,
+          "end": 3.765,
+          "punch": false
+        },
+        {
+          "word": "three",
+          "start": 3.765,
+          "end": 4.1,
+          "punch": false
+        },
+        {
+          "word": "hours",
+          "start": 4.1,
+          "end": 4.436,
+          "punch": false
+        },
+        {
+          "word": "last",
+          "start": 4.436,
+          "end": 4.719,
+          "punch": false
+        },
+        {
+          "word": "night.",
+          "start": 4.719,
+          "end": 5.106,
+          "punch": false
+        }
+      ]
+    },
+    {
+      "id": "m02",
+      "scene": "1",
+      "speaker": "mother",
+      "text": "[excited] Ooh! Did he turn around?",
+      "file": "audio/m02.mp3",
+      "start": 5.756,
+      "duration": 2.001,
+      "words": [
+        {
+          "word": "Ooh!",
+          "start": 5.856,
+          "end": 6.206,
+          "punch": false
+        },
+        {
+          "word": "Did",
+          "start": 6.206,
+          "end": 6.493,
+          "punch": false
+        },
+        {
+          "word": "he",
+          "start": 6.493,
+          "end": 6.715,
+          "punch": false
+        },
+        {
+          "word": "turn",
+          "start": 6.715,
+          "end": 7.066,
+          "punch": false
+        },
+        {
+          "word": "around?",
+          "start": 7.066,
+          "end": 7.607,
+          "punch": false
+        }
+      ]
+    },
+    {
+      "id": "g03",
+      "scene": "1",
+      "speaker": "gary",
+      "text": "He was watching cooking videos. [pause] I learned how to make lasagna.",
+      "file": "audio/g03.mp3",
+      "start": 8.757,
+      "duration": 4.496,
+      "words": [
+        {
+          "word": "He",
+          "start": 8.857,
+          "end": 9.052,
+          "punch": false
+        },
+        {
+          "word": "was",
+          "start": 9.052,
+          "end": 9.304,
+          "punch": false
+        },
+        {
+          "word": "watching",
+          "start": 9.304,
+          "end": 9.835,
+          "punch": false
+        },
+        {
+          "word": "cooking",
+          "start": 9.835,
+          "end": 10.311,
+          "punch": false
+        },
+        {
+          "word": "videos.",
+          "start": 10.311,
+          "end": 10.786,
+          "punch": false
+        },
+        {
+          "word": "I",
+          "start": 11.486,
+          "end": 11.605,
+          "punch": false
+        },
+        {
+          "word": "learned",
+          "start": 11.605,
+          "end": 12.009,
+          "punch": false
+        },
+        {
+          "word": "how",
+          "start": 12.009,
+          "end": 12.223,
+          "punch": false
+        },
+        {
+          "word": "to",
+          "start": 12.223,
+          "end": 12.39,
+          "punch": false
+        },
+        {
+          "word": "make",
+          "start": 12.39,
+          "end": 12.651,
+          "punch": false
+        },
+        {
+          "word": "lasagna.",
+          "start": 12.651,
+          "end": 13.103,
+          "punch": true
+        }
+      ]
+    },
+    {
+      "id": "m04",
+      "scene": "2",
+      "speaker": "mother",
+      "text": "[sweetly] I told my kid, 'Dinner's ready.' [pause] He said, 'What is it?' I said, 'Your favorite.'",
+      "file": "audio/m04.mp3",
+      "start": 14.453,
+      "duration": 5.81,
+      "words": [
+        {
+          "word": "I",
+          "start": 14.553,
+          "end": 14.677,
+          "punch": false
+        },
+        {
+          "word": "told",
+          "start": 14.677,
+          "end": 14.949,
+          "punch": false
+        },
+        {
+          "word": "my",
+          "start": 14.949,
+          "end": 15.123,
+          "punch": false
+        },
+        {
+          "word": "kid,",
+          "start": 15.123,
+          "end": 15.395,
+          "punch": false
+        },
+        {
+          "word": "'Dinner's",
+          "start": 15.395,
+          "end": 15.916,
+          "punch": false
+        },
+        {
+          "word": "ready.'",
+          "start": 15.916,
+          "end": 16.337,
+          "punch": false
+        },
+        {
+          "word": "He",
+          "start": 17.037,
+          "end": 17.242,
+          "punch": false
+        },
+        {
+          "word": "said,",
+          "start": 17.242,
+          "end": 17.623,
+          "punch": false
+        },
+        {
+          "word": "'What",
+          "start": 17.623,
+          "end": 18.004,
+          "punch": false
+        },
+        {
+          "word": "is",
+          "start": 18.004,
+          "end": 18.209,
+          "punch": false
+        },
+        {
+          "word": "it?'",
+          "start": 18.209,
+          "end": 18.531,
+          "punch": false
+        },
+        {
+          "word": "I",
+          "start": 18.531,
+          "end": 18.677,
+          "punch": false
+        },
+        {
+          "word": "said,",
+          "start": 18.677,
+          "end": 19.058,
+          "punch": false
+        },
+        {
+          "word": "'Your",
+          "start": 19.058,
+          "end": 19.439,
+          "punch": false
+        },
+        {
+          "word": "favorite.'",
+          "start": 19.439,
+          "end": 20.113,
+          "punch": false
+        }
+      ]
+    },
+    {
+      "id": "g05",
+      "scene": "2",
+      "speaker": "gary",
+      "text": "[deadpan] Classic.",
+      "file": "audio/g05.mp3",
+      "start": 20.863,
+      "duration": 0.874,
+      "words": [
+        {
+          "word": "Classic.",
+          "start": 20.963,
+          "end": 21.587,
+          "punch": true
+        }
+      ]
+    },
+    {
+      "id": "m06",
+      "scene": "2",
+      "speaker": "mother",
+      "text": "[annoyed] He said, 'Nuggets?' [pause] So now I have to buy nuggets.",
+      "file": "audio/m06.mp3",
+      "start": 22.437,
+      "duration": 3.528,
+      "words": [
+        {
+          "word": "He",
+          "start": 22.537,
+          "end": 22.697,
+          "punch": false
+        },
+        {
+          "word": "said,",
+          "start": 22.697,
+          "end": 22.995,
+          "punch": false
+        },
+        {
+          "word": "'Nuggets?'",
+          "start": 22.995,
+          "end": 23.523,
+          "punch": false
+        },
+        {
+          "word": "So",
+          "start": 24.223,
+          "end": 24.389,
+          "punch": false
+        },
+        {
+          "word": "now",
+          "start": 24.389,
+          "end": 24.603,
+          "punch": false
+        },
+        {
+          "word": "I",
+          "start": 24.603,
+          "end": 24.722,
+          "punch": false
+        },
+        {
+          "word": "have",
+          "start": 24.722,
+          "end": 24.983,
+          "punch": false
+        },
+        {
+          "word": "to",
+          "start": 24.983,
+          "end": 25.149,
+          "punch": false
+        },
+        {
+          "word": "buy",
+          "start": 25.149,
+          "end": 25.363,
+          "punch": false
+        },
+        {
+          "word": "nuggets.",
+          "start": 25.363,
+          "end": 25.814,
+          "punch": true
+        }
+      ]
+    },
+    {
+      "id": "l07",
+      "scene": "3",
+      "speaker": "lost",
+      "text": "[nervous] Sorry, sorry, sorry, I'm late, I got lost!",
+      "file": "audio/l07.mp3",
+      "start": 27.214,
+      "duration": 3.129,
+      "words": [
+        {
+          "word": "Sorry,",
+          "start": 27.314,
+          "end": 27.774,
+          "punch": false
+        },
+        {
+          "word": "sorry,",
+          "start": 27.774,
+          "end": 28.233,
+          "punch": false
+        },
+        {
+          "word": "sorry,",
+          "start": 28.233,
+          "end": 28.693,
+          "punch": false
+        },
+        {
+          "word": "I'm",
+          "start": 28.693,
+          "end": 28.968,
+          "punch": false
+        },
+        {
+          "word": "late,",
+          "start": 28.968,
+          "end": 29.366,
+          "punch": false
+        },
+        {
+          "word": "I",
+          "start": 29.366,
+          "end": 29.52,
+          "punch": false
+        },
+        {
+          "word": "got",
+          "start": 29.52,
+          "end": 29.795,
+          "punch": false
+        },
+        {
+          "word": "lost!",
+          "start": 29.795,
+          "end": 30.193,
+          "punch": false
+        }
+      ]
+    },
+    {
+      "id": "g08",
+      "scene": "3",
+      "speaker": "gary",
+      "text": "[deadpan] You're always lost.",
+      "file": "audio/g08.mp3",
+      "start": 30.743,
+      "duration": 1.775,
+      "words": [
+        {
+          "word": "You're",
+          "start": 30.843,
+          "end": 31.375,
+          "punch": false
+        },
+        {
+          "word": "always",
+          "start": 31.375,
+          "end": 31.907,
+          "punch": false
+        },
+        {
+          "word": "lost.",
+          "start": 31.907,
+          "end": 32.368,
+          "punch": true
+        }
+      ]
+    },
+    {
+      "id": "l09",
+      "scene": "3",
+      "speaker": "lost",
+      "text": "...It's literally my whole thing, Gary.",
+      "file": "audio/l09.mp3",
+      "start": 33.418,
+      "duration": 2.471,
+      "words": [
+        {
+          "word": "...It's",
+          "start": 33.518,
+          "end": 33.957,
+          "punch": false
+        },
+        {
+          "word": "literally",
+          "start": 33.957,
+          "end": 34.5,
+          "punch": false
+        },
+        {
+          "word": "my",
+          "start": 34.5,
+          "end": 34.681,
+          "punch": false
+        },
+        {
+          "word": "whole",
+          "start": 34.681,
+          "end": 35.016,
+          "punch": false
+        },
+        {
+          "word": "thing,",
+          "start": 35.016,
+          "end": 35.404,
+          "punch": false
+        },
+        {
+          "word": "Gary.",
+          "start": 35.404,
+          "end": 35.74,
+          "punch": true
+        }
+      ]
+    },
+    {
+      "id": "b10",
+      "scene": "4",
+      "speaker": "boss",
+      "text": "[excited] Team! Performance review! [pause] Scares this month: zero. [pause] BUT! The comments say...",
+      "file": "audio/b10.mp3",
+      "start": 37.89,
+      "duration": 6.515,
+      "words": [
+        {
+          "word": "Team!",
+          "start": 37.99,
+          "end": 38.369,
+          "punch": false
+        },
+        {
+          "word": "Performance",
+          "start": 38.369,
+          "end": 39.1,
+          "punch": false
+        },
+        {
+          "word": "review!",
+          "start": 39.1,
+          "end": 39.596,
+          "punch": false
+        },
+        {
+          "word": "Scares",
+          "start": 40.296,
+          "end": 40.777,
+          "punch": false
+        },
+        {
+          "word": "this",
+          "start": 40.777,
+          "end": 41.129,
+          "punch": false
+        },
+        {
+          "word": "month:",
+          "start": 41.129,
+          "end": 41.61,
+          "punch": false
+        },
+        {
+          "word": "zero.",
+          "start": 41.61,
+          "end": 42.027,
+          "punch": true
+        },
+        {
+          "word": "BUT!",
+          "start": 42.727,
+          "end": 43.038,
+          "punch": false
+        },
+        {
+          "word": "The",
+          "start": 43.038,
+          "end": 43.293,
+          "punch": false
+        },
+        {
+          "word": "comments",
+          "start": 43.293,
+          "end": 43.83,
+          "punch": false
+        },
+        {
+          "word": "say...",
+          "start": 43.83,
+          "end": 44.255,
+          "punch": false
+        }
+      ]
+    },
+    {
+      "id": "b11",
+      "scene": "4",
+      "speaker": "boss",
+      "text": "Not scary, but the mom is kinda cute.",
+      "file": "audio/b11.mp3",
+      "start": 45.105,
+      "duration": 2.871,
+      "words": [
+        {
+          "word": "Not",
+          "start": 45.205,
+          "end": 45.486,
+          "punch": false
+        },
+        {
+          "word": "scary,",
+          "start": 45.486,
+          "end": 45.954,
+          "punch": false
+        },
+        {
+          "word": "but",
+          "start": 45.954,
+          "end": 46.234,
+          "punch": false
+        },
+        {
+          "word": "the",
+          "start": 46.234,
+          "end": 46.515,
+          "punch": false
+        },
+        {
+          "word": "mom",
+          "start": 46.515,
+          "end": 46.796,
+          "punch": false
+        },
+        {
+          "word": "is",
+          "start": 46.796,
+          "end": 47.015,
+          "punch": false
+        },
+        {
+          "word": "kinda",
+          "start": 47.015,
+          "end": 47.42,
+          "punch": false
+        },
+        {
+          "word": "cute.",
+          "start": 47.42,
+          "end": 47.826,
+          "punch": true
+        }
+      ]
+    },
+    {
+      "id": "m12",
+      "scene": "4",
+      "speaker": "mother",
+      "text": "[flattered] Oh, stop.",
+      "file": "audio/m12.mp3",
+      "start": 48.176,
+      "duration": 1.131,
+      "words": [
+        {
+          "word": "Oh,",
+          "start": 48.276,
+          "end": 48.636,
+          "punch": false
+        },
+        {
+          "word": "stop.",
+          "start": 48.636,
+          "end": 49.157,
+          "punch": false
+        }
+      ]
+    },
+    {
+      "id": "g13",
+      "scene": "4",
+      "speaker": "gary",
+      "text": "[sighs] I have been haunting for three hundred years.",
+      "file": "audio/g13.mp3",
+      "start": 50.107,
+      "duration": 2.472,
+      "words": [
+        {
+          "word": "I",
+          "start": 50.207,
+          "end": 50.318,
+          "punch": false
+        },
+        {
+          "word": "have",
+          "start": 50.318,
+          "end": 50.562,
+          "punch": false
+        },
+        {
+          "word": "been",
+          "start": 50.562,
+          "end": 50.807,
+          "punch": false
+        },
+        {
+          "word": "haunting",
+          "start": 50.807,
+          "end": 51.229,
+          "punch": false
+        },
+        {
+          "word": "for",
+          "start": 51.229,
+          "end": 51.429,
+          "punch": false
+        },
+        {
+          "word": "three",
+          "start": 51.429,
+          "end": 51.718,
+          "punch": true
+        },
+        {
+          "word": "hundred",
+          "start": 51.718,
+          "end": 52.095,
+          "punch": true
+        },
+        {
+          "word": "years.",
+          "start": 52.095,
+          "end": 52.429,
+          "punch": true
+        }
+      ]
+    },
+    {
+      "id": "a14",
+      "scene": "5",
+      "speaker": "all",
+      "text": "[screams] AAAAAAAH!",
+      "file": "audio/a14.mp3",
+      "start": 56.579,
+      "duration": 1.614,
+      "words": [
+        {
+          "word": "AAAAAAAH!",
+          "start": 56.679,
+          "end": 58.093,
+          "punch": false
+        }
+      ]
+    },
+    {
+      "id": "l15",
+      "scene": "6",
+      "speaker": "lost",
+      "text": "[whispers] ...Is it gone?",
+      "file": "audio/l15.mp3",
+      "start": 59.593,
+      "duration": 1.04,
+      "words": [
+        {
+          "word": "...Is",
+          "start": 59.693,
+          "end": 60.004,
+          "punch": false
+        },
+        {
+          "word": "it",
+          "start": 60.004,
+          "end": 60.171,
+          "punch": false
+        },
+        {
+          "word": "gone?",
+          "start": 60.171,
+          "end": 60.483,
+          "punch": false
+        }
+      ]
+    },
+    {
+      "id": "g16",
+      "scene": "6",
+      "speaker": "gary",
+      "text": "[whispers] I'm calling in sick tomorrow.",
+      "file": "audio/g16.mp3",
+      "start": 61.233,
+      "duration": 1.962,
+      "words": [
+        {
+          "word": "I'm",
+          "start": 61.333,
+          "end": 61.57,
+          "punch": false
+        },
+        {
+          "word": "calling",
+          "start": 61.57,
+          "end": 62.018,
+          "punch": false
+        },
+        {
+          "word": "in",
+          "start": 62.018,
+          "end": 62.202,
+          "punch": false
+        },
+        {
+          "word": "sick",
+          "start": 62.202,
+          "end": 62.492,
+          "punch": true
+        },
+        {
+          "word": "tomorrow.",
+          "start": 62.492,
+          "end": 63.045,
+          "punch": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "gary": {
+    "voice_id": "pqHfZKP75CvOlQylNhV4",
+    "name": "Bill",
+    "description": "Deep, slow, extremely tired middle-aged male, sounds like an office worker on his fifth coffee, monotone",
+    "source": "premade fallback (Voice Design needs a paid plan)"
+  },
+  "mother": {
+    "voice_id": "XrExE9yKIg1WjnnlVkGX",
+    "name": "Matilda",
+    "description": "Warm middle-aged woman, sweet and slow like a horror mom, but gossipy and chatty",
+    "source": "premade fallback (Voice Design needs a paid plan)"
+  },
+  "lost": {
+    "voice_id": "bIHbv24MWmeRgasZH58o",
+    "name": "Will",
+    "description": "Young male, 20s, nervous, fast-talking, a bit confused, apologizes a lot",
+    "source": "premade fallback (Voice Design needs a paid plan)"
+  },
+  "boss": {
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+    "name": "George",
+    "description": "Older male, cheerful corporate manager voice, way too enthusiastic, fake positive",
+    "source": "premade fallback (Voice Design needs a paid plan)"
+  }
+}
