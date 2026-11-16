@@ -1,0 +1,12 @@
+{
+  "narrator": {
+    "voice_id": "bIHbv24MWmeRgasZH58o",
+    "name": "Will",
+    "description": "Young male, 20s, quiet and breathy, recorded on a cheap camcorder mic, calm at first, slowly losing hope, close and intimate",
+    "source": "premade fallback (Voice Design needs a paid ElevenLabs plan)"
+  },
+  "echo": {
+    "same_as": "narrator",
+    "note": "not a voice: narrator audio + ffmpeg lowpass/reverb/volume"
+  }
+}

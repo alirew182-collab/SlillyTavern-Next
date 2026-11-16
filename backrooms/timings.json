@@ -1,0 +1,474 @@
+{
+  "voice_engine": "piper (en_US-bryce-medium)",
+  "total_seconds": 82.682,
+  "scenes": [
+    {
+      "scene": 1,
+      "name": "Bedroom: fell through the wall",
+      "start": 0.0,
+      "end": 4.622
+    },
+    {
+      "scene": 2,
+      "name": "HOUR 1: the Backrooms",
+      "start": 4.622,
+      "end": 20.573
+    },
+    {
+      "scene": 3,
+      "name": "Montage: my arrow",
+      "start": 20.573,
+      "end": 40.858
+    },
+    {
+      "scene": 4,
+      "name": "DAY ???: the voice, the door",
+      "start": 40.858,
+      "end": 58.924
+    },
+    {
+      "scene": 5,
+      "name": "The note + tally walls",
+      "start": 58.924,
+      "end": 68.147
+    },
+    {
+      "scene": 6,
+      "name": "One more / LEVEL 0. FOREVER.",
+      "start": 68.147,
+      "end": 81.682
+    },
+    {
+      "scene": 7,
+      "name": "Loop seam: back in the bedroom",
+      "start": 81.682,
+      "end": 82.682
+    }
+  ],
+  "marks": {
+    "lean": 1.2,
+    "h6": 20.573,
+    "draw": 23.173,
+    "h19": 26.173,
+    "d3": 29.173,
+    "found": 31.773,
+    "run": 49.088,
+    "door": 51.888,
+    "same": 53.888,
+    "note": 58.924,
+    "tally": 71.448,
+    "pull": 72.848,
+    "forever": 76.848
+  },
+  "lines": [
+    {
+      "id": "b01",
+      "scene": 1,
+      "speaker": "narrator",
+      "text": "[nervous] I leaned on my wall... and fell through it.",
+      "file": "audio/b01_narrator.mp3",
+      "start": 1.2,
+      "duration": 3.172,
+      "words": [
+        {
+          "word": "I",
+          "start": 1.35,
+          "end": 1.495
+        },
+        {
+          "word": "leaned",
+          "start": 1.495,
+          "end": 1.932
+        },
+        {
+          "word": "on",
+          "start": 1.932,
+          "end": 2.136
+        },
+        {
+          "word": "my",
+          "start": 2.136,
+          "end": 2.339
+        },
+        {
+          "word": "wall...",
+          "start": 2.339,
+          "end": 2.834
+        },
+        {
+          "word": "and",
+          "start": 2.834,
+          "end": 3.096
+        },
+        {
+          "word": "fell",
+          "start": 3.096,
+          "end": 3.416
+        },
+        {
+          "word": "through",
+          "start": 3.416,
+          "end": 3.91
+        },
+        {
+          "word": "it.",
+          "start": 3.91,
+          "end": 4.172
+        }
+      ]
+    },
+    {
+      "id": "b02",
+      "scene": 2,
+      "speaker": "narrator",
+      "text": "[calm] Okay. I know this place. The Backrooms. [pause] There's always an exit. You just have to keep walking.",
+      "file": "audio/b02_narrator.mp3",
+      "start": 8.222,
+      "duration": 9.151,
+      "words": [
+        {
+          "word": "Okay.",
+          "start": 8.372,
+          "end": 8.913
+        },
+        {
+          "word": "I",
+          "start": 8.913,
+          "end": 9.121
+        },
+        {
+          "word": "know",
+          "start": 9.121,
+          "end": 9.578
+        },
+        {
+          "word": "this",
+          "start": 9.578,
+          "end": 10.035
+        },
+        {
+          "word": "place.",
+          "start": 10.035,
+          "end": 10.659
+        },
+        {
+          "word": "The",
+          "start": 10.659,
+          "end": 11.033
+        },
+        {
+          "word": "Backrooms.",
+          "start": 11.033,
+          "end": 11.989
+        },
+        {
+          "word": "There's",
+          "start": 12.589,
+          "end": 13.239
+        },
+        {
+          "word": "always",
+          "start": 13.239,
+          "end": 13.812
+        },
+        {
+          "word": "an",
+          "start": 13.812,
+          "end": 14.079
+        },
+        {
+          "word": "exit.",
+          "start": 14.079,
+          "end": 14.576
+        },
+        {
+          "word": "You",
+          "start": 14.576,
+          "end": 14.919
+        },
+        {
+          "word": "just",
+          "start": 14.919,
+          "end": 15.34
+        },
+        {
+          "word": "have",
+          "start": 15.34,
+          "end": 15.76
+        },
+        {
+          "word": "to",
+          "start": 15.76,
+          "end": 16.027
+        },
+        {
+          "word": "keep",
+          "start": 16.027,
+          "end": 16.447
+        },
+        {
+          "word": "walking.",
+          "start": 16.447,
+          "end": 17.173
+        }
+      ]
+    },
+    {
+      "id": "b03",
+      "scene": 3,
+      "speaker": "narrator",
+      "text": "[whispers] That's my arrow. [long pause] I walked in a straight line.",
+      "file": "audio/b03_narrator.mp3",
+      "start": 32.573,
+      "duration": 5.685,
+      "words": [
+        {
+          "word": "That's",
+          "start": 32.723,
+          "end": 33.271
+        },
+        {
+          "word": "my",
+          "start": 33.271,
+          "end": 33.527
+        },
+        {
+          "word": "arrow.",
+          "start": 33.527,
+          "end": 34.074
+        },
+        {
+          "word": "I",
+          "start": 35.674,
+          "end": 35.861
+        },
+        {
+          "word": "walked",
+          "start": 35.861,
+          "end": 36.419
+        },
+        {
+          "word": "in",
+          "start": 36.419,
+          "end": 36.68
+        },
+        {
+          "word": "a",
+          "start": 36.68,
+          "end": 36.866
+        },
+        {
+          "word": "straight",
+          "start": 36.866,
+          "end": 37.574
+        },
+        {
+          "word": "line.",
+          "start": 37.574,
+          "end": 38.058
+        }
+      ]
+    },
+    {
+      "id": "e04",
+      "scene": 4,
+      "speaker": "echo",
+      "text": "I leaned on my wall... and fell through it.",
+      "file": "audio/e04_echo.mp3",
+      "start": 42.858,
+      "duration": 3.172,
+      "words": [
+        {
+          "word": "I",
+          "start": 42.908,
+          "end": 43.054
+        },
+        {
+          "word": "leaned",
+          "start": 43.054,
+          "end": 43.49
+        },
+        {
+          "word": "on",
+          "start": 43.49,
+          "end": 43.694
+        },
+        {
+          "word": "my",
+          "start": 43.694,
+          "end": 43.897
+        },
+        {
+          "word": "wall...",
+          "start": 43.897,
+          "end": 44.392
+        },
+        {
+          "word": "and",
+          "start": 44.392,
+          "end": 44.654
+        },
+        {
+          "word": "fell",
+          "start": 44.654,
+          "end": 44.974
+        },
+        {
+          "word": "through",
+          "start": 44.974,
+          "end": 45.468
+        },
+        {
+          "word": "it.",
+          "start": 45.468,
+          "end": 45.73
+        }
+      ]
+    },
+    {
+      "id": "b05",
+      "scene": 4,
+      "speaker": "narrator",
+      "text": "[breathing] Hello?! Someone's here!",
+      "file": "audio/b05_narrator.mp3",
+      "start": 46.73,
+      "duration": 2.358,
+      "words": [
+        {
+          "word": "Hello?!",
+          "start": 46.88,
+          "end": 47.55
+        },
+        {
+          "word": "Someone's",
+          "start": 47.55,
+          "end": 48.376
+        },
+        {
+          "word": "here!",
+          "start": 48.376,
+          "end": 48.888
+        }
+      ]
+    },
+    {
+      "id": "e06",
+      "scene": 4,
+      "speaker": "echo",
+      "text": "There's always an exit.",
+      "file": "audio/e06_echo.mp3",
+      "start": 54.788,
+      "duration": 2.336,
+      "words": [
+        {
+          "word": "There's",
+          "start": 54.838,
+          "end": 55.487
+        },
+        {
+          "word": "always",
+          "start": 55.487,
+          "end": 56.06
+        },
+        {
+          "word": "an",
+          "start": 56.06,
+          "end": 56.328
+        },
+        {
+          "word": "exit.",
+          "start": 56.328,
+          "end": 56.824
+        }
+      ]
+    },
+    {
+      "id": "b07",
+      "scene": 5,
+      "speaker": "narrator",
+      "text": "[long pause] [softly] ...That's my handwriting.",
+      "file": "audio/b07_narrator.mp3",
+      "start": 61.724,
+      "duration": 3.423,
+      "words": [
+        {
+          "word": "...That's",
+          "start": 63.474,
+          "end": 64.037
+        },
+        {
+          "word": "my",
+          "start": 64.037,
+          "end": 64.224
+        },
+        {
+          "word": "handwriting.",
+          "start": 64.224,
+          "end": 64.947
+        }
+      ]
+    },
+    {
+      "id": "b08",
+      "scene": 6,
+      "speaker": "narrator",
+      "text": "[laughs nervously] Okay. One more.",
+      "file": "audio/b08_narrator.mp3",
+      "start": 69.347,
+      "duration": 2.101,
+      "words": [
+        {
+          "word": "Okay.",
+          "start": 69.497,
+          "end": 70.148
+        },
+        {
+          "word": "One",
+          "start": 70.148,
+          "end": 70.598
+        },
+        {
+          "word": "more.",
+          "start": 70.598,
+          "end": 71.248
+        }
+      ]
+    },
+    {
+      "id": "e09",
+      "scene": 6,
+      "speaker": "echo",
+      "text": "I leaned on my wall...",
+      "file": "audio/e09_echo.mp3",
+      "start": 79.048,
+      "duration": 1.834,
+      "words": [
+        {
+          "word": "I",
+          "start": 79.098,
+          "end": 79.244
+        },
+        {
+          "word": "leaned",
+          "start": 79.244,
+          "end": 79.68
+        },
+        {
+          "word": "on",
+          "start": 79.68,
+          "end": 79.884
+        },
+        {
+          "word": "my",
+          "start": 79.884,
+          "end": 80.087
+        },
+        {
+          "word": "wall...",
+          "start": 80.087,
+          "end": 80.582
+        }
+      ]
+    }
+  ]
+}
