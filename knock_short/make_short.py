@@ -42,8 +42,8 @@ def load_timeline():
     t_twist = twist_words[-1]["start"]                        # "...keeping it IN."
     knock_words = [w["start"] for w in words if w["line"] == 13]
     last_end = words[-1]["end"]
-    final_knocks = [last_end + 0.35, last_end + 0.72, last_end + 1.09]
-    total = round((final_knocks[-1] + 0.55) * FPS) / FPS
+    final_knocks = [last_end + 0.28, last_end + 0.6, last_end + 0.92]
+    total = round((final_knocks[-1] + 0.5) * FPS) / FPS
     return {"words": words, "starts": starts, "t_twist": t_twist,
             "knocks": knock_words, "final_knocks": final_knocks,
             "hook_knocks": [], "total": total, "voice_dur": d["duration"]}
