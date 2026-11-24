@@ -1,0 +1,797 @@
+{
+ "duration": 54.96,
+ "words": [
+  {
+   "text": "Someone",
+   "start": 0.203,
+   "end": 0.716,
+   "line": 0
+  },
+  {
+   "text": "knocked",
+   "start": 0.729,
+   "end": 1.045,
+   "line": 0
+  },
+  {
+   "text": "three",
+   "start": 1.058,
+   "end": 1.334,
+   "line": 0
+  },
+  {
+   "text": "times",
+   "start": 1.347,
+   "end": 1.795,
+   "line": 0
+  },
+  {
+   "text": "at",
+   "start": 1.808,
+   "end": 1.913,
+   "line": 0
+  },
+  {
+   "text": "3 AM",
+   "start": 1.926,
+   "end": 2.795,
+   "line": 0
+  },
+  {
+   "text": "Grandma",
+   "start": 3.095,
+   "end": 3.503,
+   "line": 1
+  },
+  {
+   "text": "had",
+   "start": 3.516,
+   "end": 3.753,
+   "line": 1
+  },
+  {
+   "text": "one",
+   "start": 3.766,
+   "end": 4.056,
+   "line": 1
+  },
+  {
+   "text": "rule",
+   "start": 4.069,
+   "end": 4.345,
+   "line": 1
+  },
+  {
+   "text": "in",
+   "start": 4.358,
+   "end": 4.451,
+   "line": 1
+  },
+  {
+   "text": "this",
+   "start": 4.464,
+   "end": 4.648,
+   "line": 1
+  },
+  {
+   "text": "house",
+   "start": 4.661,
+   "end": 5.2,
+   "line": 1
+  },
+  {
+   "text": "Real",
+   "start": 5.5,
+   "end": 5.843,
+   "line": 2
+  },
+  {
+   "text": "people",
+   "start": 5.856,
+   "end": 6.211,
+   "line": 2
+  },
+  {
+   "text": "knock",
+   "start": 6.224,
+   "end": 6.514,
+   "line": 2
+  },
+  {
+   "text": "twice",
+   "start": 6.527,
+   "end": 7.171,
+   "line": 2
+  },
+  {
+   "text": "Never",
+   "start": 7.471,
+   "end": 7.919,
+   "line": 2
+  },
+  {
+   "text": "open",
+   "start": 7.932,
+   "end": 8.248,
+   "line": 2
+  },
+  {
+   "text": "for",
+   "start": 8.261,
+   "end": 8.445,
+   "line": 2
+  },
+  {
+   "text": "three",
+   "start": 8.458,
+   "end": 8.932,
+   "line": 2
+  },
+  {
+   "text": "So",
+   "start": 9.232,
+   "end": 9.534,
+   "line": 3
+  },
+  {
+   "text": "I",
+   "start": 9.548,
+   "end": 9.627,
+   "line": 3
+  },
+  {
+   "text": "didn't",
+   "start": 9.64,
+   "end": 9.942,
+   "line": 3
+  },
+  {
+   "text": "move",
+   "start": 9.955,
+   "end": 10.469,
+   "line": 3
+  },
+  {
+   "text": "Then",
+   "start": 10.769,
+   "end": 11.005,
+   "line": 4
+  },
+  {
+   "text": "my",
+   "start": 11.019,
+   "end": 11.163,
+   "line": 4
+  },
+  {
+   "text": "mom's",
+   "start": 11.176,
+   "end": 11.597,
+   "line": 4
+  },
+  {
+   "text": "voice",
+   "start": 11.611,
+   "end": 12.005,
+   "line": 4
+  },
+  {
+   "text": "came",
+   "start": 12.019,
+   "end": 12.282,
+   "line": 4
+  },
+  {
+   "text": "through",
+   "start": 12.295,
+   "end": 12.518,
+   "line": 4
+  },
+  {
+   "text": "the",
+   "start": 12.532,
+   "end": 12.637,
+   "line": 4
+  },
+  {
+   "text": "door",
+   "start": 12.65,
+   "end": 13.124,
+   "line": 4
+  },
+  {
+   "text": "Honey",
+   "start": 13.424,
+   "end": 13.845,
+   "line": 5
+  },
+  {
+   "text": "it's",
+   "start": 14.134,
+   "end": 14.345,
+   "line": 5
+  },
+  {
+   "text": "freezing",
+   "start": 14.358,
+   "end": 14.95,
+   "line": 5
+  },
+  {
+   "text": "Let",
+   "start": 15.25,
+   "end": 15.46,
+   "line": 5
+  },
+  {
+   "text": "me",
+   "start": 15.474,
+   "end": 15.645,
+   "line": 5
+  },
+  {
+   "text": "in",
+   "start": 15.658,
+   "end": 15.974,
+   "line": 5
+  },
+  {
+   "text": "Mom",
+   "start": 16.274,
+   "end": 16.656,
+   "line": 6
+  },
+  {
+   "text": "lives",
+   "start": 16.669,
+   "end": 16.959,
+   "line": 6
+  },
+  {
+   "text": "four",
+   "start": 16.972,
+   "end": 17.274,
+   "line": 6
+  },
+  {
+   "text": "hours",
+   "start": 17.288,
+   "end": 17.643,
+   "line": 6
+  },
+  {
+   "text": "away",
+   "start": 17.656,
+   "end": 18.143,
+   "line": 6
+  },
+  {
+   "text": "I",
+   "start": 18.443,
+   "end": 18.601,
+   "line": 7
+  },
+  {
+   "text": "texted",
+   "start": 18.614,
+   "end": 19.101,
+   "line": 7
+  },
+  {
+   "text": "her",
+   "start": 19.114,
+   "end": 19.443,
+   "line": 7
+  },
+  {
+   "text": "Are",
+   "start": 19.743,
+   "end": 19.887,
+   "line": 7
+  },
+  {
+   "text": "you",
+   "start": 19.901,
+   "end": 20.032,
+   "line": 7
+  },
+  {
+   "text": "outside",
+   "start": 20.045,
+   "end": 20.716,
+   "line": 7
+  },
+  {
+   "text": "She",
+   "start": 21.016,
+   "end": 21.319,
+   "line": 8
+  },
+  {
+   "text": "answered",
+   "start": 21.332,
+   "end": 21.714,
+   "line": 8
+  },
+  {
+   "text": "instantly",
+   "start": 21.727,
+   "end": 22.45,
+   "line": 8
+  },
+  {
+   "text": "Don't",
+   "start": 22.75,
+   "end": 23.027,
+   "line": 8
+  },
+  {
+   "text": "open",
+   "start": 23.04,
+   "end": 23.342,
+   "line": 8
+  },
+  {
+   "text": "it",
+   "start": 23.356,
+   "end": 23.579,
+   "line": 8
+  },
+  {
+   "text": "Check",
+   "start": 23.879,
+   "end": 24.195,
+   "line": 8
+  },
+  {
+   "text": "the",
+   "start": 24.208,
+   "end": 24.313,
+   "line": 8
+  },
+  {
+   "text": "peephole",
+   "start": 24.327,
+   "end": 24.971,
+   "line": 8
+  },
+  {
+   "text": "The",
+   "start": 25.271,
+   "end": 25.429,
+   "line": 9
+  },
+  {
+   "text": "porch",
+   "start": 25.442,
+   "end": 25.811,
+   "line": 9
+  },
+  {
+   "text": "was",
+   "start": 25.824,
+   "end": 26.034,
+   "line": 9
+  },
+  {
+   "text": "empty",
+   "start": 26.048,
+   "end": 26.521,
+   "line": 9
+  },
+  {
+   "text": "But",
+   "start": 26.821,
+   "end": 26.966,
+   "line": 10
+  },
+  {
+   "text": "the",
+   "start": 26.979,
+   "end": 27.058,
+   "line": 10
+  },
+  {
+   "text": "knocking",
+   "start": 27.071,
+   "end": 27.518,
+   "line": 10
+  },
+  {
+   "text": "didn't",
+   "start": 27.532,
+   "end": 27.795,
+   "line": 10
+  },
+  {
+   "text": "stop",
+   "start": 27.808,
+   "end": 28.347,
+   "line": 10
+  },
+  {
+   "text": "Because",
+   "start": 28.647,
+   "end": 28.989,
+   "line": 11
+  },
+  {
+   "text": "it",
+   "start": 29.003,
+   "end": 29.108,
+   "line": 11
+  },
+  {
+   "text": "wasn't",
+   "start": 29.121,
+   "end": 29.45,
+   "line": 11
+  },
+  {
+   "text": "coming",
+   "start": 29.463,
+   "end": 29.792,
+   "line": 11
+  },
+  {
+   "text": "from",
+   "start": 29.805,
+   "end": 29.963,
+   "line": 11
+  },
+  {
+   "text": "the",
+   "start": 29.976,
+   "end": 30.042,
+   "line": 11
+  },
+  {
+   "text": "front",
+   "start": 30.055,
+   "end": 30.345,
+   "line": 11
+  },
+  {
+   "text": "door",
+   "start": 30.358,
+   "end": 30.805,
+   "line": 11
+  },
+  {
+   "text": "It",
+   "start": 31.105,
+   "end": 31.263,
+   "line": 12
+  },
+  {
+   "text": "was",
+   "start": 31.276,
+   "end": 31.434,
+   "line": 12
+  },
+  {
+   "text": "coming",
+   "start": 31.447,
+   "end": 31.776,
+   "line": 12
+  },
+  {
+   "text": "from",
+   "start": 31.789,
+   "end": 31.934,
+   "line": 12
+  },
+  {
+   "text": "my",
+   "start": 31.947,
+   "end": 32.079,
+   "line": 12
+  },
+  {
+   "text": "closet",
+   "start": 32.092,
+   "end": 32.724,
+   "line": 12
+  },
+  {
+   "text": "Knock",
+   "start": 33.144,
+   "end": 33.776,
+   "line": 13
+  },
+  {
+   "text": "Knock",
+   "start": 34.196,
+   "end": 34.827,
+   "line": 13
+  },
+  {
+   "text": "Knock",
+   "start": 35.247,
+   "end": 35.879,
+   "line": 13
+  },
+  {
+   "text": "I",
+   "start": 36.179,
+   "end": 36.364,
+   "line": 14
+  },
+  {
+   "text": "called",
+   "start": 36.377,
+   "end": 36.719,
+   "line": 14
+  },
+  {
+   "text": "Mom",
+   "start": 36.732,
+   "end": 37.206,
+   "line": 14
+  },
+  {
+   "text": "Her",
+   "start": 37.506,
+   "end": 37.69,
+   "line": 14
+  },
+  {
+   "text": "phone",
+   "start": 37.703,
+   "end": 38.058,
+   "line": 14
+  },
+  {
+   "text": "was",
+   "start": 38.071,
+   "end": 38.256,
+   "line": 14
+  },
+  {
+   "text": "off",
+   "start": 38.269,
+   "end": 38.769,
+   "line": 14
+  },
+  {
+   "text": "So",
+   "start": 39.069,
+   "end": 39.345,
+   "line": 15
+  },
+  {
+   "text": "who",
+   "start": 39.358,
+   "end": 39.529,
+   "line": 15
+  },
+  {
+   "text": "was",
+   "start": 39.542,
+   "end": 39.74,
+   "line": 15
+  },
+  {
+   "text": "texting",
+   "start": 39.753,
+   "end": 40.226,
+   "line": 15
+  },
+  {
+   "text": "me",
+   "start": 40.24,
+   "end": 40.503,
+   "line": 15
+  },
+  {
+   "text": "I",
+   "start": 40.803,
+   "end": 40.974,
+   "line": 16
+  },
+  {
+   "text": "scrolled",
+   "start": 40.987,
+   "end": 41.434,
+   "line": 16
+  },
+  {
+   "text": "up",
+   "start": 41.447,
+   "end": 41.763,
+   "line": 16
+  },
+  {
+   "text": "Every",
+   "start": 42.063,
+   "end": 42.379,
+   "line": 16
+  },
+  {
+   "text": "message",
+   "start": 42.392,
+   "end": 42.853,
+   "line": 16
+  },
+  {
+   "text": "came",
+   "start": 42.866,
+   "end": 43.129,
+   "line": 16
+  },
+  {
+   "text": "from",
+   "start": 43.142,
+   "end": 43.274,
+   "line": 16
+  },
+  {
+   "text": "my",
+   "start": 43.287,
+   "end": 43.471,
+   "line": 16
+  },
+  {
+   "text": "own",
+   "start": 43.484,
+   "end": 43.682,
+   "line": 16
+  },
+  {
+   "text": "number",
+   "start": 43.695,
+   "end": 44.155,
+   "line": 16
+  },
+  {
+   "text": "That's",
+   "start": 44.455,
+   "end": 44.784,
+   "line": 17
+  },
+  {
+   "text": "when",
+   "start": 44.797,
+   "end": 44.916,
+   "line": 17
+  },
+  {
+   "text": "I",
+   "start": 44.929,
+   "end": 45.047,
+   "line": 17
+  },
+  {
+   "text": "understood",
+   "start": 45.06,
+   "end": 45.56,
+   "line": 17
+  },
+  {
+   "text": "Grandma's",
+   "start": 45.574,
+   "end": 46.166,
+   "line": 17
+  },
+  {
+   "text": "rule",
+   "start": 46.179,
+   "end": 46.587,
+   "line": 17
+  },
+  {
+   "text": "It",
+   "start": 47.137,
+   "end": 47.281,
+   "line": 18
+  },
+  {
+   "text": "was",
+   "start": 47.295,
+   "end": 47.452,
+   "line": 18
+  },
+  {
+   "text": "never",
+   "start": 47.466,
+   "end": 47.781,
+   "line": 18
+  },
+  {
+   "text": "about",
+   "start": 47.795,
+   "end": 48.084,
+   "line": 18
+  },
+  {
+   "text": "keeping",
+   "start": 48.097,
+   "end": 48.479,
+   "line": 18
+  },
+  {
+   "text": "it",
+   "start": 48.492,
+   "end": 48.558,
+   "line": 18
+  },
+  {
+   "text": "out",
+   "start": 48.571,
+   "end": 48.979,
+   "line": 18
+  },
+  {
+   "text": "It",
+   "start": 49.579,
+   "end": 49.736,
+   "line": 19
+  },
+  {
+   "text": "was",
+   "start": 49.75,
+   "end": 49.908,
+   "line": 19
+  },
+  {
+   "text": "about",
+   "start": 49.921,
+   "end": 50.223,
+   "line": 19
+  },
+  {
+   "text": "keeping",
+   "start": 50.237,
+   "end": 50.631,
+   "line": 19
+  },
+  {
+   "text": "it",
+   "start": 50.644,
+   "end": 50.737,
+   "line": 19
+  },
+  {
+   "text": "in",
+   "start": 50.75,
+   "end": 51.065,
+   "line": 19
+  },
+  {
+   "text": "And",
+   "start": 51.565,
+   "end": 51.763,
+   "line": 20
+  },
+  {
+   "text": "tonight",
+   "start": 51.776,
+   "end": 52.263,
+   "line": 20
+  },
+  {
+   "text": "it",
+   "start": 52.526,
+   "end": 52.631,
+   "line": 20
+  },
+  {
+   "text": "knocked",
+   "start": 52.644,
+   "end": 53.0,
+   "line": 20
+  },
+  {
+   "text": "three",
+   "start": 53.013,
+   "end": 53.289,
+   "line": 20
+  },
+  {
+   "text": "times",
+   "start": 53.302,
+   "end": 53.947,
+   "line": 20
+  }
+ ]
+}

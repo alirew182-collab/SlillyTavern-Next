@@ -1,0 +1,5 @@
+build/
+shots/
+__pycache__/
+voice_norm.wav
+voice_raw.mp3
