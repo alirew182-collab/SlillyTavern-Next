@@ -44,8 +44,11 @@ SILERO_VOICES = {"xenia", "baya", "kseniya", "aidar", "eugene"}
 # --------------------------------------------------------------------------
 # 1. Подготовка текста
 # --------------------------------------------------------------------------
-# Ударения в трудных словах. Ставим комбинируемый знак U+0301 после ударной
-# гласной (edge-tts), для Silero он автоматически превращается в «+».
+# Ударения в трудных словах (знак U+0301 после ударной гласной; для Silero
+# превращается в «+»). Проверка Whisper показала, что edge-tts знак U+0301
+# НЕ понимает и рвёт слово («у скорения», «подставлять мягкий знак»), а сами
+# эти слова голоса Microsoft и так произносят верно. Поэтому для edge ударения
+# не ставятся (STRESS_ENGINES), а для Silero — ставятся.
 STRESS = {
     "тяготения": "тяготе́ния",
     "всемирного": "всеми́рного",
@@ -76,12 +79,17 @@ STRESS = {
     "окружности": "окру́жности",
 }
 
+STRESS_ENGINES = {"silero"}
+
 # Поправки произношения: то, что движок/Whisper показали искажённым.
 # Ключ — исходная фраза, значение — как её отдать синтезатору.
 # Заполнено по результатам проверки Whisper (см. verify_report.txt).
 PRONUNCIATION_FIXES = {
-    "edge": {},
-    "silero": {},
+    # «гэ эм» сливалось в «гм» — отделяем буквы запятой (короткая пауза).
+    # «выводу: на яблоко» -> Whisper слышал «Улока»: даём паузу-точку.
+    "edge": {"гэ эм, делённое": "гэ, эм, делённое",
+             "выводу: на яблоко": "выводу. На яблоко"},
+    "silero": {"гэ эм, делённое": "гэ, эм, делённое"},
 }
 
 SYMBOLS = {
@@ -203,7 +211,8 @@ def apply_fixes(text, engine):
 def prepare(text, engine):
     t, changes = verbalize(text)
     t = apply_fixes(t, engine)
-    t = apply_stress(t)
+    if engine in STRESS_ENGINES:
+        t = apply_stress(t)
     return t, changes
 
 
@@ -452,13 +461,23 @@ def norm_words(text):
 # Whisper часто пишет числа цифрами, буквы-переменные латиницей и т.п.
 # Такие расхождения — особенность распознавания, а не ошибка произношения.
 WHISPER_EQUIV = [
-    r"^\d", r"^[a-z]+$",
+    r"\d", r"[a-z]",
 ]
 
 
+LETTER_NAMES = {"эф": "ф", "гэ": "г", "эр": "р", "жэ": "ж", "эм": "м",
+                "аш": "аж", "пи": "п"}
+
+
 def benign(a, b):
+    # буквы-переменные: Whisper пишет «г», «р», «гм» вместо «гэ», «эр», «гэ эм»
+    if a and all(w in LETTER_NAMES for w in a):
+        short = "".join(LETTER_NAMES[w] for w in a)
+        if "".join(b) in (short, "".join(a)) or (len(b) == len(a) and all(
+                LETTER_NAMES[x] == y for x, y in zip(a, b))):
+            return True
     joined_b = " ".join(b)
-    if any(re.match(p, w) for w in b for p in WHISPER_EQUIV):
+    if any(re.search(p, w) for w in b for p in WHISPER_EQUIV):
         return True
     ja, jb = "".join(a), "".join(b)
     if ja == jb:            # «во-первых» / «во первых», слитно/раздельно
@@ -469,14 +488,24 @@ def benign(a, b):
     return False
 
 
+def decode16k(path):
+    """MP3 -> float32 16 кГц моно через ffmpeg (не зависим от версии PyAV)."""
+    import numpy as np
+    r = subprocess.run(["ffmpeg", "-v", "error", "-i", str(path), "-f", "f32le",
+                        "-ac", "1", "-ar", "16000", "-"], capture_output=True)
+    return np.frombuffer(r.stdout, dtype=np.float32)
+
+
 def verify(sections, outdir, report_path):
+    # Xet-сервер HF бывает закрыт прокси — качаем модель обычным HTTP.
+    os.environ.setdefault("HF_HUB_DISABLE_XET", "1")
     from faster_whisper import WhisperModel
     print("\n== Проверка Whisper (small, ru) ==")
     model = WhisperModel("small", device="cpu", compute_type="int8")
     lines, problems = [], []
     total_ref = total_err = 0
     for s in sections:
-        segs, _ = model.transcribe(str(outdir / s["file"]), language="ru",
+        segs, _ = model.transcribe(decode16k(outdir / s["file"]), language="ru",
                                    beam_size=5, vad_filter=False)
         hyp = " ".join(x.text for x in segs)
         ref_text = " ".join(([s["intro"]] if s.get("intro") else [])
@@ -577,6 +606,8 @@ def main():
     ap.add_argument("--samples", action="store_true",
                     help="только пробы обоих голосов по 15 секунд")
     ap.add_argument("--no-verify", action="store_true", help="без проверки Whisper")
+    ap.add_argument("--verify-only", action="store_true",
+                    help="только проверка Whisper уже собранных файлов")
     args = ap.parse_args()
 
     for tool in ("ffmpeg", "ffprobe"):
@@ -589,6 +620,10 @@ def main():
     outdir.mkdir(parents=True, exist_ok=True)
     tmp = outdir / ".tmp"
     tmp.mkdir(exist_ok=True)
+
+    if args.verify_only:
+        verify(sections, outdir, outdir / "verify_report.txt")
+        return
 
     if args.samples:
         make_samples(args, title, sections, outdir, tmp)
