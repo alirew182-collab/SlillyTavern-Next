@@ -56,7 +56,7 @@ TRAILER = {
     "items": [
         ("new", "T001", {"visual": "archive_red | kai:shock closeup erasing | ui:timer 72 red", "hit": True,
                          "chime": True}),
-        ("clip", "And my name tag finally said Kai. Not butler number two. Kai.", {"alts": ["name_tag | text:KAI"]}),
+        ("clip", "And my name tag finally said Kai. Not butler number two. Kai.", {"visual": "manor_dawn | kai:smirk", "alts": ["name_tag | text:KAI"]}),
         ("clip", "Then I blinked, and one letter was gone.", {"visual": "name_tag | text:KA", "hit": True}),
         ("clip", "Unauthorized character detected. Deletion scheduled in seventy-two hours.", {}),
         ("clip", "Seventy-two hours? I just survived three chapters! Can I at least get a weekend?", {}),

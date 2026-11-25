@@ -91,8 +91,15 @@ def book_page(w, h, t, text=None, flags=()):
     pw, ph = int(min(w * 0.7, h * 0.95)), int(min(h * (0.74 if land else 0.86), w * 1.3))
     page = _parchment(pw, ph, 2, burn="burning" in flags)
     d = ImageDraw.Draw(page)
-    d.text((pw / 2, 60), "CHAPTER 3", font=font("anton", 54), fill=(80, 40, 40, 255), anchor="mm")
+    head = "CHAPTER 297" if "red_ink" in flags else ("DRAFT" if "crossed" in flags else "CHAPTER 3")
+    d.text((pw / 2, 60), head, font=font("anton", 54), fill=(80, 40, 40, 255), anchor="mm")
     _faux_text(d, 60, 120, pw - 120, max(4, (ph - 200) // 40), 40)
+    if "red_ink" in flags:
+        for r_ in range(2, 9):
+            d.line([(60, 120 + r_ * 40 + 6), (pw - 60, 120 + r_ * 40 + 2)], fill=(190, 20, 30, 220), width=6)
+    if "crossed" in flags:
+        for r_ in range(1, 12, 2):
+            d.line([(60, 120 + r_ * 40 + 6), (pw - 60, 120 + r_ * 40 + 2)], fill=(160, 30, 40, 200), width=5)
     if "highlight" in flags:
         d.rectangle([60, 120 + 40 * 6 - 8, pw - 60, 120 + 40 * 6 + 22], fill=(255, 220, 60, 140))
     if "elsa_name" in flags:
@@ -179,7 +186,34 @@ def uniform_tag(w, h, t, **kw):
 CLUES = [("CURTAINS", "LAMP OIL"), ("SEAL", "GREY ASH INK"), ("SONG", "NORTHERN LULLABY")]
 
 
+RULES_EP2 = [("RULE 1", "A NAMED CHARACTER SAYS 'KAI' = MORE TIME"),
+             ("RULE 2", "THE EDITOR CAN'T TOUCH A WATCHED SCENE")]
+
+
+def rules_board(w, h, t, flags=()):
+    im = _canvas(w, h, (60, 40, 30), (40, 28, 22))
+    d = ImageDraw.Draw(im)
+    d.text((w / 2, h * 0.1), "HOW TO NOT BE DELETED", font=font("anton", int(min(w, h) * 0.07)),
+           fill=(245, 235, 210, 255), anchor="mm", stroke_width=4, stroke_fill=INK)
+    show = 2 if "watched" in flags else 1
+    for i, (k, v) in enumerate(RULES_EP2[:show]):
+        y = h * (0.32 + i * 0.22)
+        cw, ch = w * 0.7, h * 0.16
+        a = ease_out((t - (0.2 if i == show - 1 else -1)) / 0.4)
+        d.rectangle([w / 2 - cw / 2 + 10, y - ch / 2 + 12, w / 2 + cw / 2 + 10, y + ch / 2 + 12], fill=(0, 0, 0, 120))
+        d.rectangle([w / 2 - cw / 2, y - ch / 2, w / 2 + cw / 2, y + ch / 2], fill=(240, 232, 210, int(255 * a)),
+                    outline=INK, width=5)
+        d.text((w / 2, y - ch * 0.18), k, font=font("anton", int(ch * 0.3)), fill=(120, 30, 30, int(255 * a)), anchor="mm")
+        d.text((w / 2, y + ch * 0.2), v, font=font("sans", int(ch * 0.2)), fill=(30, 30, 40, int(255 * a)), anchor="mm")
+        if i == show - 1:
+            BGS.glow(im, CYAN, (w / 2 - cw * 0.6, y - ch, w / 2 + cw * 0.6, y + ch), 50, 70)
+            d = ImageDraw.Draw(im)
+    return im
+
+
 def evidence_board(w, h, t, flags=()):
+    if any(f in ("watch", "watched") for f in flags):
+        return rules_board(w, h, t, flags)
     im = _canvas(w, h, (60, 40, 30), (40, 28, 22))
     d = ImageDraw.Draw(im)
     rng = np.random.default_rng(8)
