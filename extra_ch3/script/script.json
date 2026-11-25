@@ -1299,6 +1299,61 @@
    "id": "L126",
    "scene": "s05_spy",
    "speaker": "Kai_inner",
+   "text": "But a reader's memory isn't proof. So that night, I searched his room.",
+   "emotion": "tense",
+   "sfx": [
+    "footsteps",
+    "door_creak"
+   ],
+   "visual": "tobias_room | kai:tense"
+  },
+  {
+   "id": "L127",
+   "scene": "s05_spy",
+   "speaker": "Kai_inner",
+   "text": "Under the mattress: letters sealed with grey ash wax. Duke Varn's seal.",
+   "emotion": "tense",
+   "sfx": [
+    "paper_rustle"
+   ],
+   "visual": "tobias_room | letters grey_seal"
+  },
+  {
+   "id": "L128",
+   "scene": "s05_spy",
+   "speaker": "Kai_inner",
+   "text": "And one more page. A pencil drawing. Of my face.",
+   "emotion": "dread",
+   "sfx": [
+    "sub_drop"
+   ],
+   "visual": "drawing closeup | kai_sketch"
+  },
+  {
+   "id": "L129",
+   "scene": "s05_spy",
+   "speaker": "Kai_inner",
+   "text": "Under it, one word. Reader.",
+   "emotion": "dread",
+   "sfx": [
+    "silence",
+    "heartbeat"
+   ],
+   "visual": "drawing closeup | text:READER"
+  },
+  {
+   "id": "L130",
+   "scene": "s05_spy",
+   "speaker": "Kai",
+   "text": "Okay. That is definitely not in the book.",
+   "emotion": "shaken",
+   "sfx": [],
+   "visual": "tobias_room | kai:shock"
+  },
+  {
+   "id": "L131",
+   "scene": "s05_spy",
+   "speaker": "Kai_inner",
    "text": "I ran to the only person who could stop him. The person who hated me most.",
    "emotion": "determined",
    "sfx": [
@@ -1307,7 +1362,7 @@
    "visual": "corridor_night | kai:determined"
   },
   {
-   "id": "L127",
+   "id": "L132",
    "scene": "s05_spy",
    "speaker": "Kai",
    "text": "Elsa. It's Tobias. He's Varn's spy. Check his room. Check his hands.",
@@ -1316,7 +1371,7 @@
    "visual": "elsa_office | kai:urgent | elsa:calm"
   },
   {
-   "id": "L128",
+   "id": "L133",
    "scene": "s05_spy",
    "speaker": "Elsa",
    "text": "I know.",
@@ -1327,7 +1382,7 @@
    "visual": "elsa_office | elsa:calm closeup"
   },
   {
-   "id": "L129",
+   "id": "L134",
    "scene": "s05_spy",
    "speaker": "Kai",
    "text": "You... know?",
@@ -1336,7 +1391,7 @@
    "visual": "elsa_office | kai:shock"
   },
   {
-   "id": "L130",
+   "id": "L135",
    "scene": "s05_spy",
    "speaker": "Elsa",
    "text": "I have watched Tobias for a month. I watched you because I thought you were his partner.",
@@ -1345,7 +1400,7 @@
    "visual": "elsa_office | elsa:serious"
   },
   {
-   "id": "L131",
+   "id": "L136",
    "scene": "s05_spy",
    "speaker": "Elsa",
    "text": "Then you saved Lucien. Twice. Spies don't save their targets.",
@@ -1354,7 +1409,7 @@
    "visual": "elsa_office | elsa:serious"
   },
   {
-   "id": "L132",
+   "id": "L137",
    "scene": "s05_spy",
    "speaker": "Kai_inner",
    "text": "Elsa wasn't the villain's spy. She was the main character's shield.",
@@ -1363,7 +1418,7 @@
    "visual": "elsa_office | elsa:calm | rim_light gold"
   },
   {
-   "id": "L133",
+   "id": "L138",
    "scene": "s05_spy",
    "speaker": "Kai_inner",
    "text": "The book never told us. She dies in chapter three too, with no lines at all.",
@@ -1372,7 +1427,7 @@
    "visual": "book_page | elsa_name crossed"
   },
   {
-   "id": "L134",
+   "id": "L139",
    "scene": "s05_spy",
    "speaker": "System",
    "text": "Hidden ally acquired. Survival chance: thirty-one percent.",
@@ -1384,7 +1439,7 @@
    "visual": "ui:survival 17 to 31%"
   },
   {
-   "id": "L135",
+   "id": "L140",
    "scene": "s05_spy",
    "speaker": "Elsa",
    "text": "The Duke comes tomorrow night. Whatever you know, butler two, tell me now.",
@@ -1393,7 +1448,7 @@
    "visual": "elsa_office | elsa:serious"
   },
   {
-   "id": "L136",
+   "id": "L141",
    "scene": "s05_spy",
    "speaker": "Kai",
    "text": "Call me Kai. And get Lucien out of the east wing before midnight.",
@@ -1402,7 +1457,7 @@
    "visual": "elsa_office | kai:determined"
   },
   {
-   "id": "L137",
+   "id": "L142",
    "scene": "s05_spy",
    "speaker": "Elsa",
    "text": "And Tobias?",
@@ -1411,7 +1466,7 @@
    "visual": "elsa_office | elsa:serious"
   },
   {
-   "id": "L138",
+   "id": "L143",
    "scene": "s05_spy",
    "speaker": "Kai",
    "text": "Lock him somewhere quiet. No windows. The book can't use a spy it can't reach.",
@@ -1420,7 +1475,7 @@
    "visual": "elsa_office | kai:determined"
   },
   {
-   "id": "L139",
+   "id": "L144",
    "scene": "s05_spy",
    "speaker": "Elsa",
    "text": "You talk about this house like it's a book.",
@@ -1429,7 +1484,7 @@
    "visual": "elsa_office | elsa:suspicious"
   },
   {
-   "id": "L140",
+   "id": "L145",
    "scene": "s05_spy",
    "speaker": "Kai",
    "text": "Trust me. You don't want to read the version where we lose.",
@@ -1438,7 +1493,7 @@
    "visual": "elsa_office | kai:serious closeup"
   },
   {
-   "id": "L141",
+   "id": "L146",
    "scene": "s06_attack",
    "speaker": "Kai_inner",
    "text": "Chapter three. The night I was written to die.",
@@ -1450,7 +1505,7 @@
    "visual": "manor_ext_night | moon"
   },
   {
-   "id": "L142",
+   "id": "L147",
    "scene": "s06_attack",
    "speaker": "Kai_inner",
    "text": "We locked Tobias in the wine cellar. We moved Lucien to the west tower.",
@@ -1461,7 +1516,7 @@
    "visual": "west_tower | lucien:tense"
   },
   {
-   "id": "L143",
+   "id": "L148",
    "scene": "s06_attack",
    "speaker": "Kai_inner",
    "text": "For one hour, the night was quiet. Too quiet. The book hates quiet.",
@@ -1472,7 +1527,7 @@
    "visual": "corridor_night | kai:tense"
   },
   {
-   "id": "L144",
+   "id": "L149",
    "scene": "s06_attack",
    "speaker": "Kai_inner",
    "text": "Then the east wing caught fire anyway.",
@@ -1484,7 +1539,7 @@
    "visual": "east_wing_fire | impact_frame"
   },
   {
-   "id": "L145",
+   "id": "L150",
    "scene": "s06_attack",
    "speaker": "System",
    "text": "Plot correction in progress.",
@@ -1496,7 +1551,7 @@
    "visual": "ui:plot correction red"
   },
   {
-   "id": "L146",
+   "id": "L151",
    "scene": "s06_attack",
    "speaker": "Kai",
    "text": "You've got to be kidding me. We removed the spy!",
@@ -1507,7 +1562,7 @@
    "visual": "east_wing_fire | kai:angry"
   },
   {
-   "id": "L147",
+   "id": "L152",
    "scene": "s06_attack",
    "speaker": "Kai_inner",
    "text": "The story didn't need a spy. It just needed the fire. It would find a way.",
@@ -1516,7 +1571,7 @@
    "visual": "hall_fire | kai:tense"
   },
   {
-   "id": "L148",
+   "id": "L153",
    "scene": "s06_attack",
    "speaker": "Kai_inner",
    "text": "Smoke. Screaming. Servants running past me in both directions.",
@@ -1528,7 +1583,7 @@
    "visual": "hall_fire | crowd_silhouettes"
   },
   {
-   "id": "L149",
+   "id": "L154",
    "scene": "s06_attack",
    "speaker": "System",
    "text": "Survival chance: twelve percent.",
@@ -1540,7 +1595,7 @@
    "visual": "ui:survival 31 to 12% red"
   },
   {
-   "id": "L150",
+   "id": "L155",
    "scene": "s06_attack",
    "speaker": "System",
    "text": "Survival chance: six percent.",
@@ -1552,7 +1607,7 @@
    "visual": "ui:survival 6% red"
   },
   {
-   "id": "L151",
+   "id": "L156",
    "scene": "s06_attack",
    "speaker": "Kai_inner",
    "text": "It was going down. Fast.",
@@ -1563,7 +1618,7 @@
    "visual": "kai:panic | ui:6%"
   },
   {
-   "id": "L152",
+   "id": "L157",
    "scene": "s06_attack",
    "speaker": "Elsa",
    "text": "Kai! The west tower stairs are burning! Lucien went back for the servants!",
@@ -1574,7 +1629,7 @@
    "visual": "hall_fire | elsa:panic"
   },
   {
-   "id": "L153",
+   "id": "L158",
    "scene": "s06_attack",
    "speaker": "Kai_inner",
    "text": "Of course he did. That's why he's the main character.",
@@ -1583,7 +1638,69 @@
    "visual": "hall_fire | kai:smirk"
   },
   {
-   "id": "L154",
+   "id": "L159",
+   "scene": "s06_attack",
+   "speaker": "Kai_inner",
+   "text": "The main stairs were gone. Burning beams, no way through.",
+   "emotion": "panic",
+   "sfx": [
+    "fire_roar"
+   ],
+   "visual": "hall_fire | burning_stairs"
+  },
+  {
+   "id": "L160",
+   "scene": "s06_attack",
+   "speaker": "Kai_inner",
+   "text": "Then I saw a silver tray on the wall. My one and only skill.",
+   "emotion": "determined",
+   "sfx": [],
+   "visual": "hall_fire | silver_tray glint"
+  },
+  {
+   "id": "L161",
+   "scene": "s06_attack",
+   "speaker": "System",
+   "text": "Skill activated: Polishing silverware. Level two.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime",
+    "ui_tick"
+   ],
+   "visual": "ui:skill silverware lvl2"
+  },
+  {
+   "id": "L162",
+   "scene": "s06_attack",
+   "speaker": "Kai_inner",
+   "text": "Ten seconds of furious polishing. A mirror. I caught the moonlight and threw it into the smoke.",
+   "emotion": "determined",
+   "sfx": [
+    "cutlery",
+    "magic_flare"
+   ],
+   "visual": "hall_fire | light_beam"
+  },
+  {
+   "id": "L163",
+   "scene": "s06_attack",
+   "speaker": "Elsa",
+   "text": "There! Kai's signal! Everyone, through the servants' passage!",
+   "emotion": "urgent",
+   "sfx": [],
+   "visual": "hall_fire | elsa:urgent"
+  },
+  {
+   "id": "L164",
+   "scene": "s06_attack",
+   "speaker": "Kai_inner",
+   "text": "Twelve servants got out. Never laugh at a silverware skill.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "hall_fire | kai:smirk"
+  },
+  {
+   "id": "L165",
    "scene": "s06_attack",
    "speaker": "Kai_inner",
    "text": "I ran through the east corridor. And someone was standing in the smoke.",
@@ -1595,7 +1712,7 @@
    "visual": "east_wing_fire | silhouette"
   },
   {
-   "id": "L155",
+   "id": "L166",
    "scene": "s06_attack",
    "speaker": "Tobias",
    "text": "Running toward the fire, Kai? That's not in your chapter.",
@@ -1604,7 +1721,7 @@
    "visual": "east_wing_fire | tobias:smile"
   },
   {
-   "id": "L156",
+   "id": "L167",
    "scene": "s06_attack",
    "speaker": "Kai",
    "text": "You were locked in the cellar. I turned the key myself.",
@@ -1613,7 +1730,7 @@
    "visual": "east_wing_fire | kai:shock"
   },
   {
-   "id": "L157",
+   "id": "L168",
    "scene": "s06_attack",
    "speaker": "Tobias",
    "text": "Locks are just sentences. Sentences can be rewritten.",
@@ -1624,7 +1741,7 @@
    "visual": "east_wing_fire | tobias:smile glitch"
   },
   {
-   "id": "L158",
+   "id": "L169",
    "scene": "s06_attack",
    "speaker": "Tobias",
    "text": "The story always finds a way. Go on. Let's see what you change.",
@@ -1635,7 +1752,7 @@
    "visual": "east_wing_fire | tobias:fade in smoke"
   },
   {
-   "id": "L159",
+   "id": "L170",
    "scene": "s06_attack",
    "speaker": "Kai_inner",
    "text": "When the smoke cleared, he was gone. No footprints. Nothing.",
@@ -1646,7 +1763,7 @@
    "visual": "east_wing_fire | empty"
   },
   {
-   "id": "L160",
+   "id": "L171",
    "scene": "s06_attack",
    "speaker": "Kai_inner",
    "text": "I found him in the great hall. Surrounded by fire.",
@@ -1657,7 +1774,7 @@
    "visual": "great_hall_fire | lucien:tense"
   },
   {
-   "id": "L161",
+   "id": "L172",
    "scene": "s06_attack",
    "speaker": "Kai_inner",
    "text": "And at the door, walking slowly through the flames, was Duke Varn.",
@@ -1669,7 +1786,7 @@
    "visual": "great_hall_fire | varn:calm full"
   },
   {
-   "id": "L162",
+   "id": "L173",
    "scene": "s06_attack",
    "speaker": "Varn",
    "text": "So. The forgotten son. Still alive.",
@@ -1680,7 +1797,7 @@
    "visual": "great_hall_fire | varn:closeup red eyes"
   },
   {
-   "id": "L163",
+   "id": "L174",
    "scene": "s06_attack",
    "speaker": "Lucien",
    "text": "Stay back! I'll... I'll fight you!",
@@ -1691,7 +1808,7 @@
    "visual": "great_hall_fire | lucien:shock | blue_flame weak"
   },
   {
-   "id": "L164",
+   "id": "L175",
    "scene": "s06_attack",
    "speaker": "Varn",
    "text": "With a candle flame? Your father taught you nothing.",
@@ -1700,7 +1817,7 @@
    "visual": "great_hall_fire | varn:smirk"
   },
   {
-   "id": "L165",
+   "id": "L176",
    "scene": "s06_attack",
    "speaker": "Kai_inner",
    "text": "In the book, this is where Lucien loses everything.",
@@ -1709,7 +1826,7 @@
    "visual": "book_page burning"
   },
   {
-   "id": "L166",
+   "id": "L177",
    "scene": "s06_attack",
    "speaker": "Kai_inner",
    "text": "Varn kills everyone in this room. Lucien survives by hiding under the bodies.",
@@ -1720,7 +1837,7 @@
    "visual": "great_hall_fire | varn:silhouette"
   },
   {
-   "id": "L167",
+   "id": "L178",
    "scene": "s06_attack",
    "speaker": "Kai_inner",
    "text": "Including the butler. Including me.",
@@ -1731,7 +1848,7 @@
    "visual": "kai:closeup sweat"
   },
   {
-   "id": "L168",
+   "id": "L179",
    "scene": "s06_attack",
    "speaker": "Varn",
    "text": "Step aside, servant. You are not in this story.",
@@ -1742,7 +1859,7 @@
    "visual": "great_hall_fire | varn:blade"
   },
   {
-   "id": "L169",
+   "id": "L180",
    "scene": "s06_attack",
    "speaker": "Kai_inner",
    "text": "He was right. I wasn't. I was an extra with a silverware skill.",
@@ -1751,7 +1868,7 @@
    "visual": "kai:closeup"
   },
   {
-   "id": "L170",
+   "id": "L181",
    "scene": "s06_attack",
    "speaker": "Kai_inner",
    "text": "But I was also the only person in this world who had read the last chapter.",
@@ -1762,7 +1879,7 @@
    "visual": "kai:determined | rim_light cyan"
   },
   {
-   "id": "L171",
+   "id": "L182",
    "scene": "s06_attack",
    "speaker": "Kai",
    "text": "No. I'm staying.",
@@ -1773,7 +1890,7 @@
    "visual": "great_hall_fire | kai:determined | speed_lines"
   },
   {
-   "id": "L172",
+   "id": "L183",
    "scene": "s06_attack",
    "speaker": "Varn",
    "text": "Then you will burn with him.",
@@ -1784,7 +1901,7 @@
    "visual": "great_hall_fire | varn:angry | speed_lines"
   },
   {
-   "id": "L173",
+   "id": "L184",
    "scene": "s06_attack",
    "speaker": "Lucien",
    "text": "No!",
@@ -1796,7 +1913,7 @@
    "visual": "great_hall_fire | lucien:shout | blue_flame"
   },
   {
-   "id": "L174",
+   "id": "L185",
    "scene": "s06_attack",
    "speaker": "Kai_inner",
    "text": "The candle flame from the garden. Lucien threw it at the blade.",
@@ -1807,7 +1924,7 @@
    "visual": "great_hall_fire | blue_flame wall"
   },
   {
-   "id": "L175",
+   "id": "L186",
    "scene": "s06_attack",
    "speaker": "Kai_inner",
    "text": "Three days of training. It bought me exactly two seconds.",
@@ -1818,7 +1935,7 @@
    "visual": "great_hall_fire | varn:shock | flame_wall"
   },
   {
-   "id": "L176",
+   "id": "L187",
    "scene": "s06_attack",
    "speaker": "Kai_inner",
    "text": "Two seconds is enough for one sentence. If it's the right one.",
@@ -1829,7 +1946,7 @@
    "visual": "kai:determined closeup"
   },
   {
-   "id": "L177",
+   "id": "L188",
    "scene": "s06_attack",
    "speaker": "Kai",
    "text": "Mira is alive.",
@@ -1841,7 +1958,7 @@
    "visual": "great_hall_fire | kai:shout | impact_frame"
   },
   {
-   "id": "L178",
+   "id": "L189",
    "scene": "s06_attack",
    "speaker": "Kai_inner",
    "text": "The blade stopped an inch from my throat.",
@@ -1852,7 +1969,7 @@
    "visual": "blade_closeup | kai:shock"
   },
   {
-   "id": "L179",
+   "id": "L190",
    "scene": "s06_attack",
    "speaker": "Varn",
    "text": "...What did you say?",
@@ -1861,7 +1978,7 @@
    "visual": "varn:shock closeup"
   },
   {
-   "id": "L180",
+   "id": "L191",
    "scene": "s06_attack",
    "speaker": "Kai",
    "text": "Your sister. Mira. You think Lucien's father let her die in the winter siege.",
@@ -1870,7 +1987,7 @@
    "visual": "great_hall_fire | kai:serious"
   },
   {
-   "id": "L181",
+   "id": "L192",
    "scene": "s06_attack",
    "speaker": "Kai",
    "text": "He didn't. She was taken north. The Emperor hid her to control you.",
@@ -1879,7 +1996,7 @@
    "visual": "flashback_north | silhouette girl"
   },
   {
-   "id": "L182",
+   "id": "L193",
    "scene": "s06_attack",
    "speaker": "Kai",
    "text": "You burn this house, and you burn the only people who know where she is.",
@@ -1888,7 +2005,7 @@
    "visual": "great_hall_fire | kai:serious closeup"
   },
   {
-   "id": "L183",
+   "id": "L194",
    "scene": "s06_attack",
    "speaker": "Kai_inner",
    "text": "Chapter two hundred ninety-seven. The secret Varn learns after it's too late.",
@@ -1897,7 +2014,7 @@
    "visual": "book_page | glow"
   },
   {
-   "id": "L184",
+   "id": "L195",
    "scene": "s06_attack",
    "speaker": "Kai_inner",
    "text": "After he's already killed everyone who could have helped him.",
@@ -1906,7 +2023,7 @@
    "visual": "book_page burning"
   },
   {
-   "id": "L185",
+   "id": "L196",
    "scene": "s06_attack",
    "speaker": "Varn",
    "text": "No servant could know that name.",
@@ -1917,7 +2034,7 @@
    "visual": "varn:shock | flames"
   },
   {
-   "id": "L186",
+   "id": "L197",
    "scene": "s06_attack",
    "speaker": "Kai",
    "text": "I'm not a servant. I'm a reader.",
@@ -1928,7 +2045,7 @@
    "visual": "great_hall_fire | kai:smirk | rim_light cyan"
   },
   {
-   "id": "L187",
+   "id": "L198",
    "scene": "s06_attack",
    "speaker": "Kai_inner",
    "text": "For a long time, the only sound was the fire.",
@@ -1939,7 +2056,7 @@
    "visual": "great_hall_fire | wide"
   },
   {
-   "id": "L188",
+   "id": "L199",
    "scene": "s06_attack",
    "speaker": "Kai_inner",
    "text": "Then Duke Varn lowered his sword.",
@@ -1950,7 +2067,7 @@
    "visual": "great_hall_fire | varn:calm sword_down"
   },
   {
-   "id": "L189",
+   "id": "L200",
    "scene": "s06_attack",
    "speaker": "Varn",
    "text": "If you are lying, butler, I will come back for you myself.",
@@ -1959,7 +2076,7 @@
    "visual": "great_hall_fire | varn:closeup"
   },
   {
-   "id": "L190",
+   "id": "L201",
    "scene": "s06_attack",
    "speaker": "Varn",
    "text": "Put out the fire. All of it.",
@@ -1970,7 +2087,7 @@
    "visual": "great_hall_fire | varn:calm turning"
   },
   {
-   "id": "L191",
+   "id": "L202",
    "scene": "s06_attack",
    "speaker": "Varn",
    "text": "And you, boy. Grow up quickly. The next time we meet, nobody will save you.",
@@ -1981,7 +2098,7 @@
    "visual": "great_hall_fire | varn:closeup | lucien:tense"
   },
   {
-   "id": "L192",
+   "id": "L203",
    "scene": "s06_attack",
    "speaker": "System",
    "text": "Major plot deviation. Chapter three rewritten.",
@@ -1994,7 +2111,7 @@
    "visual": "ui:chapter rewritten"
   },
   {
-   "id": "L193",
+   "id": "L204",
    "scene": "s07_after",
    "speaker": "Kai_inner",
    "text": "By sunrise, the east wing was black and wet. But nobody was dead.",
@@ -2005,7 +2122,7 @@
    "visual": "manor_dawn | smoke"
   },
   {
-   "id": "L194",
+   "id": "L205",
    "scene": "s07_after",
    "speaker": "Kai_inner",
    "text": "Not the servants. Not Elsa. Not butler number two.",
@@ -2014,7 +2131,7 @@
    "visual": "manor_dawn | elsa:calm | kai:calm"
   },
   {
-   "id": "L195",
+   "id": "L206",
    "scene": "s07_after",
    "speaker": "Lucien",
    "text": "Kai. Why did you really do all this?",
@@ -2023,7 +2140,7 @@
    "visual": "manor_dawn | lucien:calm"
   },
   {
-   "id": "L196",
+   "id": "L207",
    "scene": "s07_after",
    "speaker": "Kai",
    "text": "Honestly? I hated how this story ended. Somebody had to fix it.",
@@ -2032,7 +2149,7 @@
    "visual": "manor_dawn | kai:smirk"
   },
   {
-   "id": "L197",
+   "id": "L208",
    "scene": "s07_after",
    "speaker": "Elsa",
    "text": "Then fix it properly. You start lessons with the young master tomorrow. Six sharp.",
@@ -2041,7 +2158,7 @@
    "visual": "manor_dawn | elsa:smirk"
   },
   {
-   "id": "L198",
+   "id": "L209",
    "scene": "s07_after",
    "speaker": "Kai",
    "text": "Six in the morning? I survived a fire for this?",
@@ -2052,7 +2169,7 @@
    "visual": "manor_dawn | kai:shock"
   },
   {
-   "id": "L199",
+   "id": "L210",
    "scene": "s07_after",
    "speaker": "Lucien",
    "text": "A raven came at dawn. From Duke Varn. One word. North.",
@@ -2063,7 +2180,7 @@
    "visual": "manor_dawn | lucien:serious | letter"
   },
   {
-   "id": "L200",
+   "id": "L211",
    "scene": "s07_after",
    "speaker": "Kai_inner",
    "text": "He was going to find his sister. Two hundred chapters early.",
@@ -2072,7 +2189,7 @@
    "visual": "map_north | glow"
   },
   {
-   "id": "L201",
+   "id": "L212",
    "scene": "s07_after",
    "speaker": "Elsa",
    "text": "Is that good or bad?",
@@ -2081,7 +2198,7 @@
    "visual": "manor_dawn | elsa:calm"
   },
   {
-   "id": "L202",
+   "id": "L213",
    "scene": "s07_after",
    "speaker": "Kai",
    "text": "For the book? A disaster. For us? I honestly have no idea anymore.",
@@ -2090,7 +2207,7 @@
    "visual": "manor_dawn | kai:smirk"
   },
   {
-   "id": "L203",
+   "id": "L214",
    "scene": "s07_after",
    "speaker": "Kai_inner",
    "text": "And for the first time since I woke up here, that felt amazing.",
@@ -2099,7 +2216,7 @@
    "visual": "manor_dawn | wide sunrise"
   },
   {
-   "id": "L204",
+   "id": "L215",
    "scene": "s07_after",
    "speaker": "System",
    "text": "Chapter three complete. Survival chance: one hundred percent.",
@@ -2111,7 +2228,7 @@
    "visual": "ui:survival 100% gold"
   },
   {
-   "id": "L205",
+   "id": "L216",
    "scene": "s07_after",
    "speaker": "Kai_inner",
    "text": "One hundred percent. I actually did it.",
@@ -2120,7 +2237,7 @@
    "visual": "kai:calm | ui:100%"
   },
   {
-   "id": "L206",
+   "id": "L217",
    "scene": "s07_after",
    "speaker": "Kai_inner",
    "text": "I broke the plot, and the plot didn't break me.",
@@ -2129,7 +2246,7 @@
    "visual": "manor_dawn | wide"
   },
   {
-   "id": "L207",
+   "id": "L218",
    "scene": "s07_after",
    "speaker": "Elsa",
    "text": "One more thing. We searched the cellar. Tobias was never there.",
@@ -2138,7 +2255,7 @@
    "visual": "manor_dawn | elsa:serious"
   },
   {
-   "id": "L208",
+   "id": "L219",
    "scene": "s07_after",
    "speaker": "Elsa",
    "text": "The door was still locked. From the outside.",
@@ -2147,7 +2264,7 @@
    "visual": "cellar_door | lock"
   },
   {
-   "id": "L209",
+   "id": "L220",
    "scene": "s07_after",
    "speaker": "Kai_inner",
    "text": "Something about that bothered me. Something I had ignored.",
@@ -2156,7 +2273,7 @@
    "visual": "kai:thoughtful"
   },
   {
-   "id": "L210",
+   "id": "L221",
    "scene": "s07_after",
    "speaker": "Kai_inner",
    "text": "Tobias called me Kai. On the very first night. Nobody in this book knows that name.",
@@ -2167,7 +2284,7 @@
    "visual": "servant_hall_night | tobias:smile memory"
   },
   {
-   "id": "L211",
+   "id": "L222",
    "scene": "s07_after",
    "speaker": "Kai_inner",
    "text": "Nobody except the person who put me here.",
@@ -2178,7 +2295,7 @@
    "visual": "kai:shock closeup"
   },
   {
-   "id": "L212",
+   "id": "L223",
    "scene": "s07_after",
    "speaker": "System",
    "text": "Warning.",
@@ -2190,7 +2307,7 @@
    "visual": "ui:glitch red"
   },
   {
-   "id": "L213",
+   "id": "L224",
    "scene": "s07_after",
    "speaker": "System",
    "text": "Unauthorized edits detected in Crown of Ash.",
@@ -2202,7 +2319,7 @@
    "visual": "ui:red window glitch"
   },
   {
-   "id": "L214",
+   "id": "L225",
    "scene": "s07_after",
    "speaker": "System",
    "text": "The Author has noticed you.",
@@ -2214,7 +2331,7 @@
    "visual": "ui:author noticed red | impact_frame"
   },
   {
-   "id": "L215",
+   "id": "L226",
    "scene": "s07_after",
    "speaker": "Kai_inner",
    "text": "Remember that comment I left? I could write it better?",
@@ -2223,7 +2340,7 @@
    "visual": "phone_comment | glitch"
   },
   {
-   "id": "L216",
+   "id": "L227",
    "scene": "s07_after",
    "speaker": "Kai_inner",
    "text": "I think somebody read it.",
@@ -2235,7 +2352,7 @@
    "visual": "kai:shock closeup | red_light"
   },
   {
-   "id": "L217",
+   "id": "L228",
    "scene": "s07_after",
    "speaker": "Kai",
    "text": "If you want to know what the Author does next... you know what to do.",
@@ -2246,5 +2363,5 @@
    "visual": "kai:smirk breaking fourth wall"
   }
  ],
- "word_count": 2142
+ "word_count": 2255
 }

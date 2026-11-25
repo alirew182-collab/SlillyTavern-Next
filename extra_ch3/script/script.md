@@ -1,6 +1,6 @@
 # I Became the Extra Who Dies in Chapter 3 — So I Broke the Plot
 
-Words: 2142 · Lines: 217
+Words: 2255 · Lines: 228
 
 ## s01_hook — Cold open: the manor burns
 
@@ -141,6 +141,11 @@ Words: 2142 · Lines: 217
 - **Kai (thinks)** _(dread)_: And as he walked away, he started humming.
 - **Kai (thinks)** _(dread)_: A slow, northern lullaby.
 - **Kai (thinks)** _(dread)_: Three for three. The nicest man in the manor would open the door for the Duke.
+- **Kai (thinks)** _(tense)_: But a reader's memory isn't proof. So that night, I searched his room.
+- **Kai (thinks)** _(tense)_: Under the mattress: letters sealed with grey ash wax. Duke Varn's seal.
+- **Kai (thinks)** _(dread)_: And one more page. A pencil drawing. Of my face.
+- **Kai (thinks)** _(dread)_: Under it, one word. Reader.
+- **Kai** _(shaken)_: Okay. That is definitely not in the book.
 - **Kai (thinks)** _(determined)_: I ran to the only person who could stop him. The person who hated me most.
 - **Kai** _(urgent)_: Elsa. It's Tobias. He's Varn's spy. Check his room. Check his hands.
 - **Elsa** _(cold)_: I know.
@@ -172,6 +177,12 @@ Words: 2142 · Lines: 217
 - **Kai (thinks)** _(panic)_: It was going down. Fast.
 - **Elsa** _(panic)_: Kai! The west tower stairs are burning! Lucien went back for the servants!
 - **Kai (thinks)** _(deadpan)_: Of course he did. That's why he's the main character.
+- **Kai (thinks)** _(panic)_: The main stairs were gone. Burning beams, no way through.
+- **Kai (thinks)** _(determined)_: Then I saw a silver tray on the wall. My one and only skill.
+- **System** _(cold)_: Skill activated: Polishing silverware. Level two.
+- **Kai (thinks)** _(determined)_: Ten seconds of furious polishing. A mirror. I caught the moonlight and threw it into the smoke.
+- **Elsa** _(urgent)_: There! Kai's signal! Everyone, through the servants' passage!
+- **Kai (thinks)** _(smirk)_: Twelve servants got out. Never laugh at a silverware skill.
 - **Kai (thinks)** _(dread)_: I ran through the east corridor. And someone was standing in the smoke.
 - **Tobias** _(calm)_: Running toward the fire, Kai? That's not in your chapter.
 - **Kai** _(shock)_: You were locked in the cellar. I turned the key myself.

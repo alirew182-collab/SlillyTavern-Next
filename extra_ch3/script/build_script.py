@@ -278,6 +278,16 @@ L("Kai_inner", "A slow, northern lullaby.", "dread", ["humming", "heartbeat"],
   "corridor_night | tobias:silhouette")
 L("Kai_inner", "Three for three. The nicest man in the manor would open the door for the Duke.", "dread",
   [], "evidence_board | tobias_card red")
+L("Kai_inner", "But a reader's memory isn't proof. So that night, I searched his room.", "tense",
+  ["footsteps", "door_creak"], "tobias_room | kai:tense")
+L("Kai_inner", "Under the mattress: letters sealed with grey ash wax. Duke Varn's seal.", "tense",
+  ["paper_rustle"], "tobias_room | letters grey_seal")
+L("Kai_inner", "And one more page. A pencil drawing. Of my face.", "dread", ["sub_drop"],
+  "drawing closeup | kai_sketch")
+L("Kai_inner", "Under it, one word. Reader.", "dread", ["silence", "heartbeat"],
+  "drawing closeup | text:READER")
+L("Kai", "Okay. That is definitely not in the book.", "shaken", [],
+  "tobias_room | kai:shock")
 L("Kai_inner", "I ran to the only person who could stop him. The person who hated me most.", "determined",
   ["footsteps_run"], "corridor_night | kai:determined")
 L("Kai", "Elsa. It's Tobias. He's Varn's spy. Check his room. Check his hands.", "urgent", [],
@@ -332,6 +342,18 @@ L("Kai_inner", "It was going down. Fast.", "panic", ["heartbeat_fast"], "kai:pan
 L("Elsa", "Kai! The west tower stairs are burning! Lucien went back for the servants!", "panic",
   ["fire_crackle"], "hall_fire | elsa:panic")
 L("Kai_inner", "Of course he did. That's why he's the main character.", "deadpan", [],
+  "hall_fire | kai:smirk")
+L("Kai_inner", "The main stairs were gone. Burning beams, no way through.", "panic",
+  ["fire_roar"], "hall_fire | burning_stairs")
+L("Kai_inner", "Then I saw a silver tray on the wall. My one and only skill.", "determined",
+  [], "hall_fire | silver_tray glint")
+L("System", "Skill activated: Polishing silverware. Level two.", "cold",
+  ["system_chime", "ui_tick"], "ui:skill silverware lvl2")
+L("Kai_inner", "Ten seconds of furious polishing. A mirror. I caught the moonlight and threw it into the smoke.", "determined",
+  ["cutlery", "magic_flare"], "hall_fire | light_beam")
+L("Elsa", "There! Kai's signal! Everyone, through the servants' passage!", "urgent", [],
+  "hall_fire | elsa:urgent")
+L("Kai_inner", "Twelve servants got out. Never laugh at a silverware skill.", "smirk", [],
   "hall_fire | kai:smirk")
 L("Kai_inner", "I ran through the east corridor. And someone was standing in the smoke.", "dread",
   ["footsteps_run", "fire_crackle"], "east_wing_fire | silhouette")
