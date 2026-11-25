@@ -658,14 +658,15 @@ def mix(tl):
 
 def master(inp, out, target=-14.0):
     import subprocess
-    flt = f"loudnorm=I={target}:TP=-1.0:LRA=11"
+    flt = f"loudnorm=I={target}:TP=-1.5:LRA=11"
     r = subprocess.run(["ffmpeg", "-hide_banner", "-i", str(inp), "-af", flt + ":print_format=json",
                         "-f", "null", "-"], capture_output=True, text=True)
     js = json.loads(r.stderr[r.stderr.rindex("{"):r.stderr.rindex("}") + 1])
     flt2 = (f"{flt}:measured_I={js['input_i']}:measured_TP={js['input_tp']}:measured_LRA={js['input_lra']}"
             f":measured_thresh={js['input_thresh']}:offset={js['target_offset']}:linear=false")
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(inp), "-af",
-                    "highpass=f=30," + flt2, "-ar", str(SR), "-ac", "2", "-c:a", "pcm_s16le",
+                    "highpass=f=30," + flt2 + ",alimiter=limit=0.82:level=false:attack=2:release=50",
+                    "-ar", str(SR), "-ac", "2", "-c:a", "pcm_s16le",
                     str(out)], check=True)
 
 

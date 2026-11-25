@@ -120,7 +120,9 @@ def mux(video_list, audio, out, t_limit=None):
     cmd = ["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-i", str(audio)]
     if t_limit:
         cmd += ["-t", str(t_limit)]
-    cmd += ["-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "320k", "-ar", "48000",
+    # final encode: H.264 veryfast CRF 18 with an 8 Mbit/s cap (grain otherwise bloats the file to ~5 GB)
+    cmd += ["-map", "0:v", "-map", "1:a", "-c:v", "libx264", "-preset", "veryfast", "-crf", "18",
+            "-maxrate", "8M", "-bufsize", "16M", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "320k", "-ar", "48000",
             "-ac", "2", "-shortest", "-movflags", "+faststart", str(out)]
     subprocess.run(cmd, check=True)
 

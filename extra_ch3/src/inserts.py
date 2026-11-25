@@ -151,8 +151,9 @@ def phone(w, h, t, flags=(), text=None):
         arr = np.asarray(im).copy()
         rng = np.random.default_rng(int(t * 24))
         for _ in range(10):
-            y = rng.integers(0, h - 30)
-            arr[y:y + rng.integers(5, 30)] = np.roll(arr[y:y + 30][:1], 0, axis=1)[0] if False else np.roll(arr[y:y + rng.integers(5, 30)], rng.integers(-60, 60), axis=1)
+            y = int(rng.integers(0, h - 30))
+            k = int(rng.integers(5, 30))
+            arr[y:y + k] = np.roll(arr[y:y + k], int(rng.integers(-60, 60)), axis=1)
         arr[..., 0] = np.roll(arr[..., 0], 8, axis=1)
         im = Image.fromarray(arr, "RGBA")
         BGS.glow(im, FIRE, (0, 0, w, h), 200, 60)
