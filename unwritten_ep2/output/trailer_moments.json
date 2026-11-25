@@ -1,0 +1,92 @@
+[
+ {
+  "id": "L001",
+  "start": 0.94,
+  "end": 4.145,
+  "timecode": "0:00",
+  "speaker": "System",
+  "text": "Character deletion in progress. Butler number two.",
+  "why": "Cold open: Kai flickering out of existence"
+ },
+ {
+  "id": "L013",
+  "start": 52.328,
+  "end": 54.688,
+  "timecode": "0:52",
+  "speaker": "Kai_inner",
+  "text": "Then I blinked, and one letter was gone.",
+  "why": "Name tag loses a letter — simple, creepy visual hook"
+ },
+ {
+  "id": "L017",
+  "start": 65.063,
+  "end": 70.198,
+  "timecode": "1:05",
+  "speaker": "Kai",
+  "text": "Seventy-two hours? I just survived three chapters! Can I at least get a weekend?",
+  "why": "Best joke of the cold open"
+ },
+ {
+  "id": "L033",
+  "start": 128.331,
+  "end": 129.896,
+  "timecode": "2:08",
+  "speaker": "Elsa",
+  "text": "I'm sorry. Who are you again?",
+  "why": "Elsa forgets him — emotional gut punch"
+ },
+ {
+  "id": "L061",
+  "start": 237.486,
+  "end": 241.532,
+  "timecode": "3:57",
+  "speaker": "Lucien",
+  "text": "Kai. Kai! Yes, Kai. Is this a test? Why does it feel like a test?",
+  "why": "Operation Say My Name — comedy peak"
+ },
+ {
+  "id": "L071",
+  "start": 282.563,
+  "end": 284.922,
+  "timecode": "4:42",
+  "speaker": "Editor",
+  "text": "Hello, Kai. Or should I say, hello, typo.",
+  "why": "The Editor's entrance — new villain"
+ },
+ {
+  "id": "L080",
+  "start": 314.555,
+  "end": 318.95,
+  "timecode": "5:14",
+  "speaker": "Editor",
+  "text": "So here is a generous offer. Walk out of the story quietly, and I send you home.",
+  "why": "The temptation"
+ },
+ {
+  "id": "L146",
+  "start": 598.504,
+  "end": 599.332,
+  "timecode": "9:58",
+  "speaker": "Kai_inner",
+  "text": "Kai. Keep?",
+  "why": "The Author's margin note — mystery hook for the series"
+ },
+ {
+  "id": "L165",
+  "start": 669.787,
+  "end": 670.833,
+  "timecode": "11:09",
+  "speaker": "Kai",
+  "text": "Then let's read.",
+  "why": "Climax line before the reading"
+ },
+ {
+  "id": "L201",
+  "start": 811.15,
+  "end": 813.504,
+  "timecode": "13:31",
+  "speaker": "System",
+  "text": "You said you could write it better. Prove it.",
+  "why": "Gold Author window — cliffhanger for Ep. 3"
+ }
+]
