@@ -1,0 +1,2250 @@
+{
+ "title": "I Became the Extra Who Dies in Chapter 3 — So I Broke the Plot",
+ "scenes": [
+  {
+   "scene": "s01_hook",
+   "title": "Cold open: the manor burns",
+   "ambience": "fire",
+   "music": "tension_pulse"
+  },
+  {
+   "scene": "s02_awake",
+   "title": "Waking up inside the book",
+   "ambience": "manor_day",
+   "music": "dark_pad"
+  },
+  {
+   "scene": "s03_escape",
+   "title": "The plot won't let him go",
+   "ambience": "manor_day",
+   "music": "dark_pad"
+  },
+  {
+   "scene": "s04_lucien",
+   "title": "Training the future emperor early",
+   "ambience": "garden_day",
+   "music": "light_ostinato"
+  },
+  {
+   "scene": "s05_spy",
+   "title": "Who opens the door for the Duke?",
+   "ambience": "manor_night",
+   "music": "investigation"
+  },
+  {
+   "scene": "s06_attack",
+   "title": "The night of the fire",
+   "ambience": "fire",
+   "music": "climax"
+  },
+  {
+   "scene": "s07_after",
+   "title": "A morning that wasn't supposed to exist",
+   "ambience": "manor_dawn",
+   "music": "resolve"
+  }
+ ],
+ "lines": [
+  {
+   "id": "L001",
+   "scene": "s01_hook",
+   "speaker": "System",
+   "text": "Warning. Survival chance: zero point three percent.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime",
+    "sub_drop"
+   ],
+   "visual": "hall_fire | ui:survival 0.3% red"
+  },
+  {
+   "id": "L002",
+   "scene": "s01_hook",
+   "speaker": "Kai_inner",
+   "text": "In the original story, I die in exactly three chapters.",
+   "emotion": "tense",
+   "sfx": [
+    "fire_crackle"
+   ],
+   "visual": "hall_fire | kai:shock"
+  },
+  {
+   "id": "L003",
+   "scene": "s01_hook",
+   "speaker": "Kai_inner",
+   "text": "This is chapter two.",
+   "emotion": "dread",
+   "sfx": [
+    "silence",
+    "impact"
+   ],
+   "visual": "hall_fire | varn:silhouette | impact_frame"
+  },
+  {
+   "id": "L004",
+   "scene": "s01_hook",
+   "speaker": "Kai_inner",
+   "text": "Okay. Let me back up.",
+   "emotion": "dry",
+   "sfx": [
+    "whoosh",
+    "page_turn"
+   ],
+   "visual": "page_turn | title:THREE DAYS EARLIER"
+  },
+  {
+   "id": "L005",
+   "scene": "s02_awake",
+   "speaker": "Kai_inner",
+   "text": "Three days earlier, I was a normal nineteen-year-old with one bad habit.",
+   "emotion": "dry",
+   "sfx": [],
+   "visual": "bedroom | kai:calm"
+  },
+  {
+   "id": "L006",
+   "scene": "s02_awake",
+   "speaker": "Kai_inner",
+   "text": "Reading web novels until four in the morning.",
+   "emotion": "dry",
+   "sfx": [],
+   "visual": "bedroom_phone | kai:smirk"
+  },
+  {
+   "id": "L007",
+   "scene": "s02_awake",
+   "speaker": "Kai_inner",
+   "text": "The novel was called Crown of Ash. Three hundred chapters. I finished the last one at dawn.",
+   "emotion": "neutral",
+   "sfx": [],
+   "visual": "book_cover | title:CROWN OF ASH"
+  },
+  {
+   "id": "L008",
+   "scene": "s02_awake",
+   "speaker": "Kai_inner",
+   "text": "The ending was terrible. So I left a comment.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "phone_comment"
+  },
+  {
+   "id": "L009",
+   "scene": "s02_awake",
+   "speaker": "Kai_inner",
+   "text": "\"Worst ending ever. I could write it better.\"",
+   "emotion": "smirk",
+   "sfx": [
+    "keyboard"
+   ],
+   "visual": "phone_comment | text:I could write it better"
+  },
+  {
+   "id": "L010",
+   "scene": "s02_awake",
+   "speaker": "Kai_inner",
+   "text": "Then I closed my eyes. Just for a second.",
+   "emotion": "calm",
+   "sfx": [
+    "whoosh"
+   ],
+   "visual": "fade_black"
+  },
+  {
+   "id": "L011",
+   "scene": "s02_awake",
+   "speaker": "Kai_inner",
+   "text": "When I opened them, there was a ceiling I did not know.",
+   "emotion": "confused",
+   "sfx": [
+    "bell_distant"
+   ],
+   "visual": "servant_room | kai:confused"
+  },
+  {
+   "id": "L012",
+   "scene": "s02_awake",
+   "speaker": "Kai_inner",
+   "text": "Wooden beams. A candle. And a uniform hanging on the door, with a name tag.",
+   "emotion": "confused",
+   "sfx": [],
+   "visual": "servant_room | uniform:BUTLER #2"
+  },
+  {
+   "id": "L013",
+   "scene": "s02_awake",
+   "speaker": "Kai_inner",
+   "text": "Butler number two.",
+   "emotion": "deadpan",
+   "sfx": [
+    "impact_soft"
+   ],
+   "visual": "uniform_tag closeup"
+  },
+  {
+   "id": "L014",
+   "scene": "s02_awake",
+   "speaker": "Kai",
+   "text": "No. No, no, no. Not even a name?",
+   "emotion": "panic",
+   "sfx": [],
+   "visual": "servant_room | kai:shock"
+  },
+  {
+   "id": "L015",
+   "scene": "s02_awake",
+   "speaker": "System",
+   "text": "Welcome, reader. You have entered: Crown of Ash.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime"
+   ],
+   "visual": "servant_room | ui:window welcome"
+  },
+  {
+   "id": "L016",
+   "scene": "s02_awake",
+   "speaker": "System",
+   "text": "Role: Background Extra. Name: none. Survival chance: zero point three percent.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime"
+   ],
+   "visual": "servant_room | ui:status 0.3%"
+  },
+  {
+   "id": "L017",
+   "scene": "s02_awake",
+   "speaker": "Kai_inner",
+   "text": "Every manhwa reader knows this moment. The blue window. The status screen.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "servant_room | kai:smirk | ui:status"
+  },
+  {
+   "id": "L018",
+   "scene": "s02_awake",
+   "speaker": "Kai_inner",
+   "text": "Normally you get a cheat skill. Infinite mana. A sword that talks.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "cliche_panel | sword_sparkle"
+  },
+  {
+   "id": "L019",
+   "scene": "s02_awake",
+   "speaker": "Kai",
+   "text": "So, uh. What's my skill?",
+   "emotion": "hopeful",
+   "sfx": [],
+   "visual": "servant_room | kai:calm"
+  },
+  {
+   "id": "L020",
+   "scene": "s02_awake",
+   "speaker": "System",
+   "text": "Skill: Polishing silverware. Level one.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime"
+   ],
+   "visual": "servant_room | ui:skill silverware"
+  },
+  {
+   "id": "L021",
+   "scene": "s02_awake",
+   "speaker": "Kai",
+   "text": "Fantastic. I'll polish my way out of a fire.",
+   "emotion": "deadpan",
+   "sfx": [],
+   "visual": "servant_room | kai:smirk"
+  },
+  {
+   "id": "L022",
+   "scene": "s02_awake",
+   "speaker": "Kai_inner",
+   "text": "Rule one of waking up in a novel: don't tell anyone you're from another world.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "cliche_panel | rule_one"
+  },
+  {
+   "id": "L023",
+   "scene": "s02_awake",
+   "speaker": "Kai_inner",
+   "text": "Rule two: don't fall in love with the villainess. Rule three: never, ever be an extra.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "cliche_panel | rule_three crossed"
+  },
+  {
+   "id": "L024",
+   "scene": "s02_awake",
+   "speaker": "Kai_inner",
+   "text": "I had already failed rule three.",
+   "emotion": "deadpan",
+   "sfx": [
+    "comedic_sting"
+   ],
+   "visual": "servant_room | kai:deadpan"
+  },
+  {
+   "id": "L025",
+   "scene": "s02_awake",
+   "speaker": "Kai_inner",
+   "text": "And there would be a fire. I knew, because I'd read it.",
+   "emotion": "tense",
+   "sfx": [
+    "sub_drop"
+   ],
+   "visual": "flash_fire_memory"
+  },
+  {
+   "id": "L026",
+   "scene": "s02_awake",
+   "speaker": "Kai_inner",
+   "text": "In chapter three, Duke Varn burns the Ashford manor to the ground.",
+   "emotion": "tense",
+   "sfx": [],
+   "visual": "manor_ext_night | varn:silhouette"
+  },
+  {
+   "id": "L027",
+   "scene": "s02_awake",
+   "speaker": "Kai_inner",
+   "text": "The villain. Tall, quiet, red eyes. He never shouts. He doesn't need to.",
+   "emotion": "dread",
+   "sfx": [
+    "heartbeat"
+   ],
+   "visual": "varn_portrait | varn:calm"
+  },
+  {
+   "id": "L028",
+   "scene": "s02_awake",
+   "speaker": "Kai_inner",
+   "text": "Every servant in the east wing dies that night. Including butler number two.",
+   "emotion": "dread",
+   "sfx": [],
+   "visual": "east_wing_corridor | candles"
+  },
+  {
+   "id": "L029",
+   "scene": "s02_awake",
+   "speaker": "Kai_inner",
+   "text": "The book gave him exactly one line before he died.",
+   "emotion": "deadpan",
+   "sfx": [],
+   "visual": "book_page | highlight"
+  },
+  {
+   "id": "L030",
+   "scene": "s02_awake",
+   "speaker": "Kai_inner",
+   "text": "\"Aaagh.\" That was it. That was my whole character arc.",
+   "emotion": "deadpan",
+   "sfx": [
+    "comedic_sting"
+   ],
+   "visual": "book_page | text:Aaagh"
+  },
+  {
+   "id": "L031",
+   "scene": "s02_awake",
+   "speaker": "Kai_inner",
+   "text": "Then there was Lucien. The real main character.",
+   "emotion": "neutral",
+   "sfx": [],
+   "visual": "garden_day | lucien:calm"
+  },
+  {
+   "id": "L032",
+   "scene": "s02_awake",
+   "speaker": "Kai_inner",
+   "text": "Right now he's a weak younger son that everyone ignores.",
+   "emotion": "neutral",
+   "sfx": [],
+   "visual": "garden_day | lucien:sad"
+  },
+  {
+   "id": "L033",
+   "scene": "s02_awake",
+   "speaker": "Kai_inner",
+   "text": "In chapter two hundred, he becomes emperor. If he survives the fire.",
+   "emotion": "neutral",
+   "sfx": [],
+   "visual": "garden_day | lucien:calm | crown_ghost"
+  },
+  {
+   "id": "L034",
+   "scene": "s02_awake",
+   "speaker": "Kai_inner",
+   "text": "And Head Maid Elsa. Strict bun, sharp eyes. In the book she barely speaks.",
+   "emotion": "neutral",
+   "sfx": [
+    "footsteps"
+   ],
+   "visual": "corridor_day | elsa:calm"
+  },
+  {
+   "id": "L035",
+   "scene": "s02_awake",
+   "speaker": "Elsa",
+   "text": "Butler two. You are late. And you are staring.",
+   "emotion": "cold",
+   "sfx": [],
+   "visual": "corridor_day | elsa:angry"
+  },
+  {
+   "id": "L036",
+   "scene": "s02_awake",
+   "speaker": "Kai",
+   "text": "Sorry, ma'am. First day. Well. First day of being alive here.",
+   "emotion": "nervous",
+   "sfx": [],
+   "visual": "corridor_day | kai:nervous"
+  },
+  {
+   "id": "L037",
+   "scene": "s02_awake",
+   "speaker": "Elsa",
+   "text": "Then try not to make it your last.",
+   "emotion": "cold",
+   "sfx": [],
+   "visual": "corridor_day | elsa:calm closeup"
+  },
+  {
+   "id": "L038",
+   "scene": "s02_awake",
+   "speaker": "Kai_inner",
+   "text": "She had no idea how right she was.",
+   "emotion": "dry",
+   "sfx": [
+    "whoosh"
+   ],
+   "visual": "corridor_day | kai:smirk"
+  },
+  {
+   "id": "L039",
+   "scene": "s03_escape",
+   "speaker": "Kai_inner",
+   "text": "Plan A was simple. Leave the manor before chapter three.",
+   "emotion": "determined",
+   "sfx": [],
+   "visual": "manor_gate_day | kai:determined"
+  },
+  {
+   "id": "L040",
+   "scene": "s03_escape",
+   "speaker": "Kai_inner",
+   "text": "No manor, no fire. No fire, no dead butler.",
+   "emotion": "determined",
+   "sfx": [],
+   "visual": "manor_gate_day | kai:smirk"
+  },
+  {
+   "id": "L041",
+   "scene": "s03_escape",
+   "speaker": "Kai_inner",
+   "text": "I packed one loaf of bread, two candles, and my silverware skill.",
+   "emotion": "deadpan",
+   "sfx": [],
+   "visual": "servant_room | bag"
+  },
+  {
+   "id": "L042",
+   "scene": "s03_escape",
+   "speaker": "Kai_inner",
+   "text": "At midnight I walked through the front gate.",
+   "emotion": "tense",
+   "sfx": [
+    "footsteps"
+   ],
+   "visual": "manor_gate_night | kai:tense"
+  },
+  {
+   "id": "L043",
+   "scene": "s03_escape",
+   "speaker": "Kai_inner",
+   "text": "And walked straight back into the kitchen.",
+   "emotion": "confused",
+   "sfx": [
+    "whoosh",
+    "impact_soft"
+   ],
+   "visual": "kitchen | kai:shock"
+  },
+  {
+   "id": "L044",
+   "scene": "s03_escape",
+   "speaker": "Kai",
+   "text": "What? I went out the gate. I definitely went out the gate.",
+   "emotion": "panic",
+   "sfx": [],
+   "visual": "kitchen | kai:shock"
+  },
+  {
+   "id": "L045",
+   "scene": "s03_escape",
+   "speaker": "System",
+   "text": "Deviation denied. Background characters may not leave the stage.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime"
+   ],
+   "visual": "kitchen | ui:deviation denied red"
+  },
+  {
+   "id": "L046",
+   "scene": "s03_escape",
+   "speaker": "Kai_inner",
+   "text": "So I tried the garden wall.",
+   "emotion": "determined",
+   "sfx": [
+    "footsteps"
+   ],
+   "visual": "garden_night | kai:determined"
+  },
+  {
+   "id": "L047",
+   "scene": "s03_escape",
+   "speaker": "Kai_inner",
+   "text": "Climbed over. Landed in the laundry room.",
+   "emotion": "deadpan",
+   "sfx": [
+    "impact_soft"
+   ],
+   "visual": "laundry | kai:shock"
+  },
+  {
+   "id": "L048",
+   "scene": "s03_escape",
+   "speaker": "Kai_inner",
+   "text": "I tried the stables. The river. A window on the second floor.",
+   "emotion": "deadpan",
+   "sfx": [
+    "whoosh",
+    "whoosh",
+    "whoosh"
+   ],
+   "visual": "montage_triptych"
+  },
+  {
+   "id": "L049",
+   "scene": "s03_escape",
+   "speaker": "Kai_inner",
+   "text": "Every exit led back inside. Like the book was folding itself around me.",
+   "emotion": "dread",
+   "sfx": [
+    "sub_drop"
+   ],
+   "visual": "corridor_loop | kai:tense"
+  },
+  {
+   "id": "L050",
+   "scene": "s03_escape",
+   "speaker": "System",
+   "text": "Deviation denied.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime"
+   ],
+   "visual": "ui:deviation denied"
+  },
+  {
+   "id": "L051",
+   "scene": "s03_escape",
+   "speaker": "System",
+   "text": "Deviation denied.",
+   "emotion": "glitch",
+   "sfx": [
+    "system_chime",
+    "glitch"
+   ],
+   "visual": "ui:deviation denied glitch"
+  },
+  {
+   "id": "L052",
+   "scene": "s03_escape",
+   "speaker": "Kai",
+   "text": "Okay! I get it! You don't have to say it three times!",
+   "emotion": "angry",
+   "sfx": [],
+   "visual": "corridor_night | kai:angry"
+  },
+  {
+   "id": "L053",
+   "scene": "s03_escape",
+   "speaker": "Kai_inner",
+   "text": "Fine. If I can't run, I'll warn people. Somebody here must listen.",
+   "emotion": "determined",
+   "sfx": [],
+   "visual": "manor_gate_day | guard:calm"
+  },
+  {
+   "id": "L054",
+   "scene": "s03_escape",
+   "speaker": "Kai",
+   "text": "Sir, listen. In three days, Duke Varn burns this manor. We have to—",
+   "emotion": "urgent",
+   "sfx": [],
+   "visual": "manor_gate_day | kai:urgent | guard:calm"
+  },
+  {
+   "id": "L055",
+   "scene": "s03_escape",
+   "speaker": "System",
+   "text": "Spoiler blocked.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime",
+    "censor_beep"
+   ],
+   "visual": "ui:spoiler blocked | censor_bar"
+  },
+  {
+   "id": "L056",
+   "scene": "s03_escape",
+   "speaker": "Kai_inner",
+   "text": "What came out of my mouth was not words. It was a sneeze.",
+   "emotion": "deadpan",
+   "sfx": [
+    "comedic_sting"
+   ],
+   "visual": "manor_gate_day | kai:shock"
+  },
+  {
+   "id": "L057",
+   "scene": "s03_escape",
+   "speaker": "Kai_inner",
+   "text": "The guard said bless you. And went back to sleep standing up.",
+   "emotion": "deadpan",
+   "sfx": [],
+   "visual": "manor_gate_day | guard:sleep"
+  },
+  {
+   "id": "L058",
+   "scene": "s03_escape",
+   "speaker": "Kai_inner",
+   "text": "So I wrote a resignation letter. Very polite. Very clear.",
+   "emotion": "smirk",
+   "sfx": [
+    "quill"
+   ],
+   "visual": "servant_room | letter"
+  },
+  {
+   "id": "L059",
+   "scene": "s03_escape",
+   "speaker": "Kai_inner",
+   "text": "By morning, the ink had rearranged itself.",
+   "emotion": "dread",
+   "sfx": [
+    "paper_rustle"
+   ],
+   "visual": "letter closeup | text_shift"
+  },
+  {
+   "id": "L060",
+   "scene": "s03_escape",
+   "speaker": "Kai_inner",
+   "text": "\"Butler two is very happy here and will never leave.\"",
+   "emotion": "deadpan",
+   "sfx": [
+    "comedic_sting"
+   ],
+   "visual": "letter closeup | text:will never leave"
+  },
+  {
+   "id": "L061",
+   "scene": "s03_escape",
+   "speaker": "Kai",
+   "text": "That's not creepy at all. Totally normal workplace.",
+   "emotion": "deadpan",
+   "sfx": [],
+   "visual": "servant_room | kai:smirk"
+  },
+  {
+   "id": "L062",
+   "scene": "s03_escape",
+   "speaker": "Kai_inner",
+   "text": "So, plan B. If I can't leave the story, I'll hide inside it.",
+   "emotion": "determined",
+   "sfx": [],
+   "visual": "east_wing_corridor | kai:determined"
+  },
+  {
+   "id": "L063",
+   "scene": "s03_escape",
+   "speaker": "Kai_inner",
+   "text": "Extras survive by being invisible. Head down. No lines. No attention.",
+   "emotion": "calm",
+   "sfx": [],
+   "visual": "servant_hall | kai:calm"
+  },
+  {
+   "id": "L064",
+   "scene": "s03_escape",
+   "speaker": "Kai_inner",
+   "text": "For one whole day, it worked. I polished forks. Nobody noticed me.",
+   "emotion": "smirk",
+   "sfx": [
+    "cutlery"
+   ],
+   "visual": "pantry | kai:smirk"
+  },
+  {
+   "id": "L065",
+   "scene": "s03_escape",
+   "speaker": "Kai_inner",
+   "text": "Then the chandelier fell.",
+   "emotion": "shock",
+   "sfx": [
+    "crash",
+    "impact"
+   ],
+   "visual": "dining_hall | chandelier_fall"
+  },
+  {
+   "id": "L066",
+   "scene": "s03_escape",
+   "speaker": "Kai_inner",
+   "text": "It wasn't supposed to fall until chapter five. And it was falling on Lucien.",
+   "emotion": "panic",
+   "sfx": [
+    "riser_short"
+   ],
+   "visual": "dining_hall | lucien:shock"
+  },
+  {
+   "id": "L067",
+   "scene": "s03_escape",
+   "speaker": "Kai_inner",
+   "text": "I didn't think. My body just moved.",
+   "emotion": "panic",
+   "sfx": [
+    "whoosh"
+   ],
+   "visual": "dining_hall | speed_lines"
+  },
+  {
+   "id": "L068",
+   "scene": "s03_escape",
+   "speaker": "Kai",
+   "text": "Move!",
+   "emotion": "shout",
+   "sfx": [
+    "impact",
+    "crash"
+   ],
+   "visual": "dining_hall | kai:shout | impact_frame"
+  },
+  {
+   "id": "L069",
+   "scene": "s03_escape",
+   "speaker": "Kai_inner",
+   "text": "Glass everywhere. A broken table. And the future emperor, lying on top of me.",
+   "emotion": "shock",
+   "sfx": [
+    "glass"
+   ],
+   "visual": "dining_hall_floor | lucien:shock | kai:pain"
+  },
+  {
+   "id": "L070",
+   "scene": "s03_escape",
+   "speaker": "Lucien",
+   "text": "You... you saved me. Why would a butler do that?",
+   "emotion": "surprised",
+   "sfx": [],
+   "visual": "dining_hall_floor | lucien:shock closeup"
+  },
+  {
+   "id": "L071",
+   "scene": "s03_escape",
+   "speaker": "Kai",
+   "text": "Honestly? I'm asking myself the same question.",
+   "emotion": "deadpan",
+   "sfx": [],
+   "visual": "dining_hall_floor | kai:smirk"
+  },
+  {
+   "id": "L072",
+   "scene": "s03_escape",
+   "speaker": "System",
+   "text": "Plot deviation detected. Survival chance: four percent.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime",
+    "ui_tick"
+   ],
+   "visual": "ui:survival 0.3 to 4%"
+  },
+  {
+   "id": "L073",
+   "scene": "s03_escape",
+   "speaker": "Kai_inner",
+   "text": "Four percent. It went up.",
+   "emotion": "surprised",
+   "sfx": [],
+   "visual": "kai:shock | ui:4%"
+  },
+  {
+   "id": "L074",
+   "scene": "s03_escape",
+   "speaker": "Kai_inner",
+   "text": "The book couldn't stop me from changing things. It just didn't like it.",
+   "emotion": "thoughtful",
+   "sfx": [],
+   "visual": "dining_hall | kai:smirk"
+  },
+  {
+   "id": "L075",
+   "scene": "s03_escape",
+   "speaker": "Kai_inner",
+   "text": "And somewhere above me, a cold pair of eyes was watching from the stairs.",
+   "emotion": "dread",
+   "sfx": [
+    "sub_drop"
+   ],
+   "visual": "stairs_shadow | elsa:suspicious"
+  },
+  {
+   "id": "L076",
+   "scene": "s04_lucien",
+   "speaker": "Kai_inner",
+   "text": "Plan C. If the main character survives the fire, maybe the people around him do too.",
+   "emotion": "determined",
+   "sfx": [],
+   "visual": "garden_day | kai:determined"
+  },
+  {
+   "id": "L077",
+   "scene": "s04_lucien",
+   "speaker": "Kai_inner",
+   "text": "In the book, Lucien wakes his power only after the fire. After everyone is dead.",
+   "emotion": "neutral",
+   "sfx": [],
+   "visual": "book_page | lucien:sad"
+  },
+  {
+   "id": "L078",
+   "scene": "s04_lucien",
+   "speaker": "Kai_inner",
+   "text": "So what if he woke it up three days early?",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "garden_day | kai:smirk"
+  },
+  {
+   "id": "L079",
+   "scene": "s04_lucien",
+   "speaker": "Kai",
+   "text": "Young master. Want to learn something nobody here will teach you?",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "garden_day | kai:smirk | lucien:calm"
+  },
+  {
+   "id": "L080",
+   "scene": "s04_lucien",
+   "speaker": "Lucien",
+   "text": "Father says I have no talent. My brothers say I have no spine.",
+   "emotion": "sad",
+   "sfx": [],
+   "visual": "garden_day | lucien:sad"
+  },
+  {
+   "id": "L081",
+   "scene": "s04_lucien",
+   "speaker": "Kai",
+   "text": "Your brothers also lose a duel to a chicken in chapter forty. So.",
+   "emotion": "deadpan",
+   "sfx": [
+    "comedic_sting"
+   ],
+   "visual": "garden_day | kai:smirk"
+  },
+  {
+   "id": "L082",
+   "scene": "s04_lucien",
+   "speaker": "Lucien",
+   "text": "A... chicken?",
+   "emotion": "confused",
+   "sfx": [],
+   "visual": "garden_day | lucien:confused"
+  },
+  {
+   "id": "L083",
+   "scene": "s04_lucien",
+   "speaker": "Kai",
+   "text": "Long story. Close your eyes. Breathe. Feel the warmth under your ribs.",
+   "emotion": "calm",
+   "sfx": [],
+   "visual": "garden_day | lucien:calm eyes closed"
+  },
+  {
+   "id": "L084",
+   "scene": "s04_lucien",
+   "speaker": "Kai_inner",
+   "text": "I was quoting chapter ninety-one word for word. The scene where his master teaches him.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "book_page | glow"
+  },
+  {
+   "id": "L085",
+   "scene": "s04_lucien",
+   "speaker": "Kai_inner",
+   "text": "His master who, in the book, doesn't show up for another eight years.",
+   "emotion": "dry",
+   "sfx": [],
+   "visual": "garden_day | kai:smirk"
+  },
+  {
+   "id": "L086",
+   "scene": "s04_lucien",
+   "speaker": "Lucien",
+   "text": "Something's... burning. Inside my hands.",
+   "emotion": "awed",
+   "sfx": [
+    "magic_hum"
+   ],
+   "visual": "garden_day | lucien:awe | blue_flame"
+  },
+  {
+   "id": "L087",
+   "scene": "s04_lucien",
+   "speaker": "Kai",
+   "text": "That's not burning. That's your mana. Don't panic.",
+   "emotion": "calm",
+   "sfx": [],
+   "visual": "garden_day | blue_flame"
+  },
+  {
+   "id": "L088",
+   "scene": "s04_lucien",
+   "speaker": "Lucien",
+   "text": "I'm panicking a little!",
+   "emotion": "panic",
+   "sfx": [
+    "magic_flare"
+   ],
+   "visual": "garden_day | lucien:shock | flame_burst"
+  },
+  {
+   "id": "L089",
+   "scene": "s04_lucien",
+   "speaker": "System",
+   "text": "Main character awakening accelerated. Survival chance: seventeen percent.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime",
+    "ui_tick"
+   ],
+   "visual": "ui:survival 4 to 17%"
+  },
+  {
+   "id": "L090",
+   "scene": "s04_lucien",
+   "speaker": "Kai_inner",
+   "text": "Seventeen percent. I could live with seventeen.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "garden_day | kai:smirk"
+  },
+  {
+   "id": "L091",
+   "scene": "s04_lucien",
+   "speaker": "Lucien",
+   "text": "Nobody has ever taught me anything before. Why are you helping me?",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "garden_day | lucien:calm"
+  },
+  {
+   "id": "L092",
+   "scene": "s04_lucien",
+   "speaker": "Kai",
+   "text": "Because I've read how your story goes. And you deserve a better first chapter.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "garden_day | kai:calm"
+  },
+  {
+   "id": "L093",
+   "scene": "s04_lucien",
+   "speaker": "Lucien",
+   "text": "You talk very strangely for a butler.",
+   "emotion": "smile",
+   "sfx": [],
+   "visual": "garden_day | lucien:smile"
+  },
+  {
+   "id": "L094",
+   "scene": "s04_lucien",
+   "speaker": "Kai",
+   "text": "I get that a lot. Mostly from the voice in my head.",
+   "emotion": "deadpan",
+   "sfx": [],
+   "visual": "garden_day | kai:smirk"
+  },
+  {
+   "id": "L095",
+   "scene": "s04_lucien",
+   "speaker": "Elsa",
+   "text": "Interesting lesson, butler two.",
+   "emotion": "cold",
+   "sfx": [
+    "footsteps",
+    "impact_soft"
+   ],
+   "visual": "garden_day | elsa:suspicious"
+  },
+  {
+   "id": "L096",
+   "scene": "s04_lucien",
+   "speaker": "Kai_inner",
+   "text": "Behind me. Of course she was behind me.",
+   "emotion": "nervous",
+   "sfx": [
+    "heartbeat"
+   ],
+   "visual": "garden_day | kai:nervous"
+  },
+  {
+   "id": "L097",
+   "scene": "s04_lucien",
+   "speaker": "Elsa",
+   "text": "A servant who has never held a sword, teaching mana control from a lost manual.",
+   "emotion": "cold",
+   "sfx": [],
+   "visual": "garden_day | elsa:angry closeup"
+  },
+  {
+   "id": "L098",
+   "scene": "s04_lucien",
+   "speaker": "Elsa",
+   "text": "Tell me who you really work for. Before I tell the Duke.",
+   "emotion": "threat",
+   "sfx": [],
+   "visual": "garden_day | elsa:angry"
+  },
+  {
+   "id": "L099",
+   "scene": "s04_lucien",
+   "speaker": "Kai_inner",
+   "text": "Every answer was a trap. The truth sounded insane. A lie sounded guilty.",
+   "emotion": "tense",
+   "sfx": [
+    "heartbeat"
+   ],
+   "visual": "split_panel | kai:nervous | elsa:suspicious"
+  },
+  {
+   "id": "L100",
+   "scene": "s04_lucien",
+   "speaker": "Kai",
+   "text": "I work for the young master. Only him. If I'm lying, you'll know in three days.",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "garden_day | kai:serious"
+  },
+  {
+   "id": "L101",
+   "scene": "s04_lucien",
+   "speaker": "Elsa",
+   "text": "Three days. That is a strange number to choose.",
+   "emotion": "cold",
+   "sfx": [],
+   "visual": "garden_day | elsa:suspicious closeup"
+  },
+  {
+   "id": "L102",
+   "scene": "s04_lucien",
+   "speaker": "Elsa",
+   "text": "I will be watching you. Every hour of them.",
+   "emotion": "cold",
+   "sfx": [
+    "footsteps"
+   ],
+   "visual": "garden_day | elsa:calm leaving"
+  },
+  {
+   "id": "L103",
+   "scene": "s04_lucien",
+   "speaker": "Kai_inner",
+   "text": "Great. Now I had a fire, a villain, and a head maid on my schedule.",
+   "emotion": "deadpan",
+   "sfx": [],
+   "visual": "garden_day | kai:smirk"
+  },
+  {
+   "id": "L104",
+   "scene": "s05_spy",
+   "speaker": "Kai_inner",
+   "text": "But Elsa's question stuck with me. Who really works for whom?",
+   "emotion": "thoughtful",
+   "sfx": [],
+   "visual": "servant_hall_night | kai:thoughtful"
+  },
+  {
+   "id": "L105",
+   "scene": "s05_spy",
+   "speaker": "Kai_inner",
+   "text": "Because the book never explained one thing. How did Varn's men get inside?",
+   "emotion": "thoughtful",
+   "sfx": [],
+   "visual": "book_page | question_mark"
+  },
+  {
+   "id": "L106",
+   "scene": "s05_spy",
+   "speaker": "Kai_inner",
+   "text": "The gates were locked. The guards were awake. Someone opened the east door.",
+   "emotion": "tense",
+   "sfx": [],
+   "visual": "east_door | lock"
+  },
+  {
+   "id": "L107",
+   "scene": "s05_spy",
+   "speaker": "Kai_inner",
+   "text": "There was a spy in this manor. And I had three clues the author left behind.",
+   "emotion": "determined",
+   "sfx": [
+    "riser_short"
+   ],
+   "visual": "evidence_board"
+  },
+  {
+   "id": "L108",
+   "scene": "s05_spy",
+   "speaker": "Kai_inner",
+   "text": "Clue one. The fire started in the east wing curtains. They were soaked in lamp oil.",
+   "emotion": "neutral",
+   "sfx": [],
+   "visual": "evidence_board | clue curtains"
+  },
+  {
+   "id": "L109",
+   "scene": "s05_spy",
+   "speaker": "Kai_inner",
+   "text": "Clue two. Varn's letters are sealed with grey ash ink. It stains the fingers for days.",
+   "emotion": "neutral",
+   "sfx": [],
+   "visual": "evidence_board | clue ink"
+  },
+  {
+   "id": "L110",
+   "scene": "s05_spy",
+   "speaker": "Kai_inner",
+   "text": "Clue three. The spy hums the same song before the attack. A northern lullaby.",
+   "emotion": "neutral",
+   "sfx": [],
+   "visual": "evidence_board | clue music"
+  },
+  {
+   "id": "L111",
+   "scene": "s05_spy",
+   "speaker": "Kai_inner",
+   "text": "The obvious suspect was standing right in front of me.",
+   "emotion": "tense",
+   "sfx": [],
+   "visual": "corridor_night | elsa:calm"
+  },
+  {
+   "id": "L112",
+   "scene": "s05_spy",
+   "speaker": "Kai_inner",
+   "text": "Elsa. She checks the doors at night. She hates me. She's always exactly where trouble is.",
+   "emotion": "tense",
+   "sfx": [],
+   "visual": "corridor_night | elsa:suspicious"
+  },
+  {
+   "id": "L113",
+   "scene": "s05_spy",
+   "speaker": "Kai_inner",
+   "text": "Too obvious. In a good mystery, the first suspect is bait.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "corridor_night | kai:smirk"
+  },
+  {
+   "id": "L114",
+   "scene": "s05_spy",
+   "speaker": "Tobias",
+   "text": "Long night, Kai? Here. Saved you some bread.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "servant_hall_night | tobias:smile"
+  },
+  {
+   "id": "L115",
+   "scene": "s05_spy",
+   "speaker": "Kai_inner",
+   "text": "Tobias. The friendly footman. The only person here who used my real name.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "servant_hall_night | tobias:smile"
+  },
+  {
+   "id": "L116",
+   "scene": "s05_spy",
+   "speaker": "Kai_inner",
+   "text": "Wait. My real name. How did he know my real name?",
+   "emotion": "dread",
+   "sfx": [
+    "sub_drop",
+    "silence"
+   ],
+   "visual": "servant_hall_night | kai:shock closeup"
+  },
+  {
+   "id": "L117",
+   "scene": "s05_spy",
+   "speaker": "Kai_inner",
+   "text": "Nobody in this book calls me Kai. The uniform says butler two.",
+   "emotion": "dread",
+   "sfx": [
+    "heartbeat"
+   ],
+   "visual": "uniform_tag closeup"
+  },
+  {
+   "id": "L118",
+   "scene": "s05_spy",
+   "speaker": "Kai",
+   "text": "Thanks, Tobias. You're up late too.",
+   "emotion": "careful",
+   "sfx": [],
+   "visual": "servant_hall_night | kai:calm"
+  },
+  {
+   "id": "L119",
+   "scene": "s05_spy",
+   "speaker": "Tobias",
+   "text": "Lamps don't refill themselves. The east wing drinks oil like wine.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "servant_hall_night | tobias:smile | lamp"
+  },
+  {
+   "id": "L120",
+   "scene": "s05_spy",
+   "speaker": "Kai_inner",
+   "text": "Lamp oil. Clue one.",
+   "emotion": "tense",
+   "sfx": [
+    "impact_soft"
+   ],
+   "visual": "tobias_hands closeup | oil"
+  },
+  {
+   "id": "L121",
+   "scene": "s05_spy",
+   "speaker": "Kai_inner",
+   "text": "He reached for the bread, and I saw his fingertips. Grey. Like ash.",
+   "emotion": "dread",
+   "sfx": [
+    "sub_drop"
+   ],
+   "visual": "tobias_hands closeup | grey_ink"
+  },
+  {
+   "id": "L122",
+   "scene": "s05_spy",
+   "speaker": "Kai_inner",
+   "text": "Clue two.",
+   "emotion": "dread",
+   "sfx": [
+    "impact"
+   ],
+   "visual": "evidence_board | clue ink glow"
+  },
+  {
+   "id": "L123",
+   "scene": "s05_spy",
+   "speaker": "Kai_inner",
+   "text": "And as he walked away, he started humming.",
+   "emotion": "dread",
+   "sfx": [
+    "humming"
+   ],
+   "visual": "corridor_night | tobias:back"
+  },
+  {
+   "id": "L124",
+   "scene": "s05_spy",
+   "speaker": "Kai_inner",
+   "text": "A slow, northern lullaby.",
+   "emotion": "dread",
+   "sfx": [
+    "humming",
+    "heartbeat"
+   ],
+   "visual": "corridor_night | tobias:silhouette"
+  },
+  {
+   "id": "L125",
+   "scene": "s05_spy",
+   "speaker": "Kai_inner",
+   "text": "Three for three. The nicest man in the manor would open the door for the Duke.",
+   "emotion": "dread",
+   "sfx": [],
+   "visual": "evidence_board | tobias_card red"
+  },
+  {
+   "id": "L126",
+   "scene": "s05_spy",
+   "speaker": "Kai_inner",
+   "text": "I ran to the only person who could stop him. The person who hated me most.",
+   "emotion": "determined",
+   "sfx": [
+    "footsteps_run"
+   ],
+   "visual": "corridor_night | kai:determined"
+  },
+  {
+   "id": "L127",
+   "scene": "s05_spy",
+   "speaker": "Kai",
+   "text": "Elsa. It's Tobias. He's Varn's spy. Check his room. Check his hands.",
+   "emotion": "urgent",
+   "sfx": [],
+   "visual": "elsa_office | kai:urgent | elsa:calm"
+  },
+  {
+   "id": "L128",
+   "scene": "s05_spy",
+   "speaker": "Elsa",
+   "text": "I know.",
+   "emotion": "cold",
+   "sfx": [
+    "silence"
+   ],
+   "visual": "elsa_office | elsa:calm closeup"
+  },
+  {
+   "id": "L129",
+   "scene": "s05_spy",
+   "speaker": "Kai",
+   "text": "You... know?",
+   "emotion": "shock",
+   "sfx": [],
+   "visual": "elsa_office | kai:shock"
+  },
+  {
+   "id": "L130",
+   "scene": "s05_spy",
+   "speaker": "Elsa",
+   "text": "I have watched Tobias for a month. I watched you because I thought you were his partner.",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "elsa_office | elsa:serious"
+  },
+  {
+   "id": "L131",
+   "scene": "s05_spy",
+   "speaker": "Elsa",
+   "text": "Then you saved Lucien. Twice. Spies don't save their targets.",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "elsa_office | elsa:serious"
+  },
+  {
+   "id": "L132",
+   "scene": "s05_spy",
+   "speaker": "Kai_inner",
+   "text": "Elsa wasn't the villain's spy. She was the main character's shield.",
+   "emotion": "awed",
+   "sfx": [],
+   "visual": "elsa_office | elsa:calm | rim_light gold"
+  },
+  {
+   "id": "L133",
+   "scene": "s05_spy",
+   "speaker": "Kai_inner",
+   "text": "The book never told us. She dies in chapter three too, with no lines at all.",
+   "emotion": "sad",
+   "sfx": [],
+   "visual": "book_page | elsa_name crossed"
+  },
+  {
+   "id": "L134",
+   "scene": "s05_spy",
+   "speaker": "System",
+   "text": "Hidden ally acquired. Survival chance: thirty-one percent.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime",
+    "ui_tick"
+   ],
+   "visual": "ui:survival 17 to 31%"
+  },
+  {
+   "id": "L135",
+   "scene": "s05_spy",
+   "speaker": "Elsa",
+   "text": "The Duke comes tomorrow night. Whatever you know, butler two, tell me now.",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "elsa_office | elsa:serious"
+  },
+  {
+   "id": "L136",
+   "scene": "s05_spy",
+   "speaker": "Kai",
+   "text": "Call me Kai. And get Lucien out of the east wing before midnight.",
+   "emotion": "determined",
+   "sfx": [],
+   "visual": "elsa_office | kai:determined"
+  },
+  {
+   "id": "L137",
+   "scene": "s05_spy",
+   "speaker": "Elsa",
+   "text": "And Tobias?",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "elsa_office | elsa:serious"
+  },
+  {
+   "id": "L138",
+   "scene": "s05_spy",
+   "speaker": "Kai",
+   "text": "Lock him somewhere quiet. No windows. The book can't use a spy it can't reach.",
+   "emotion": "determined",
+   "sfx": [],
+   "visual": "elsa_office | kai:determined"
+  },
+  {
+   "id": "L139",
+   "scene": "s05_spy",
+   "speaker": "Elsa",
+   "text": "You talk about this house like it's a book.",
+   "emotion": "suspicious",
+   "sfx": [],
+   "visual": "elsa_office | elsa:suspicious"
+  },
+  {
+   "id": "L140",
+   "scene": "s05_spy",
+   "speaker": "Kai",
+   "text": "Trust me. You don't want to read the version where we lose.",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "elsa_office | kai:serious closeup"
+  },
+  {
+   "id": "L141",
+   "scene": "s06_attack",
+   "speaker": "Kai_inner",
+   "text": "Chapter three. The night I was written to die.",
+   "emotion": "dread",
+   "sfx": [
+    "heartbeat",
+    "wind"
+   ],
+   "visual": "manor_ext_night | moon"
+  },
+  {
+   "id": "L142",
+   "scene": "s06_attack",
+   "speaker": "Kai_inner",
+   "text": "We locked Tobias in the wine cellar. We moved Lucien to the west tower.",
+   "emotion": "tense",
+   "sfx": [
+    "door_slam"
+   ],
+   "visual": "west_tower | lucien:tense"
+  },
+  {
+   "id": "L143",
+   "scene": "s06_attack",
+   "speaker": "Kai_inner",
+   "text": "For one hour, the night was quiet. Too quiet. The book hates quiet.",
+   "emotion": "tense",
+   "sfx": [
+    "silence"
+   ],
+   "visual": "corridor_night | kai:tense"
+  },
+  {
+   "id": "L144",
+   "scene": "s06_attack",
+   "speaker": "Kai_inner",
+   "text": "Then the east wing caught fire anyway.",
+   "emotion": "shock",
+   "sfx": [
+    "whoosh_fire",
+    "impact"
+   ],
+   "visual": "east_wing_fire | impact_frame"
+  },
+  {
+   "id": "L145",
+   "scene": "s06_attack",
+   "speaker": "System",
+   "text": "Plot correction in progress.",
+   "emotion": "glitch",
+   "sfx": [
+    "system_chime",
+    "glitch"
+   ],
+   "visual": "ui:plot correction red"
+  },
+  {
+   "id": "L146",
+   "scene": "s06_attack",
+   "speaker": "Kai",
+   "text": "You've got to be kidding me. We removed the spy!",
+   "emotion": "angry",
+   "sfx": [
+    "fire_crackle"
+   ],
+   "visual": "east_wing_fire | kai:angry"
+  },
+  {
+   "id": "L147",
+   "scene": "s06_attack",
+   "speaker": "Kai_inner",
+   "text": "The story didn't need a spy. It just needed the fire. It would find a way.",
+   "emotion": "dread",
+   "sfx": [],
+   "visual": "hall_fire | kai:tense"
+  },
+  {
+   "id": "L148",
+   "scene": "s06_attack",
+   "speaker": "Kai_inner",
+   "text": "Smoke. Screaming. Servants running past me in both directions.",
+   "emotion": "panic",
+   "sfx": [
+    "fire_crackle",
+    "crowd_panic"
+   ],
+   "visual": "hall_fire | crowd_silhouettes"
+  },
+  {
+   "id": "L149",
+   "scene": "s06_attack",
+   "speaker": "System",
+   "text": "Survival chance: twelve percent.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime",
+    "ui_tick_down"
+   ],
+   "visual": "ui:survival 31 to 12% red"
+  },
+  {
+   "id": "L150",
+   "scene": "s06_attack",
+   "speaker": "System",
+   "text": "Survival chance: six percent.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime",
+    "ui_tick_down"
+   ],
+   "visual": "ui:survival 6% red"
+  },
+  {
+   "id": "L151",
+   "scene": "s06_attack",
+   "speaker": "Kai_inner",
+   "text": "It was going down. Fast.",
+   "emotion": "panic",
+   "sfx": [
+    "heartbeat_fast"
+   ],
+   "visual": "kai:panic | ui:6%"
+  },
+  {
+   "id": "L152",
+   "scene": "s06_attack",
+   "speaker": "Elsa",
+   "text": "Kai! The west tower stairs are burning! Lucien went back for the servants!",
+   "emotion": "panic",
+   "sfx": [
+    "fire_crackle"
+   ],
+   "visual": "hall_fire | elsa:panic"
+  },
+  {
+   "id": "L153",
+   "scene": "s06_attack",
+   "speaker": "Kai_inner",
+   "text": "Of course he did. That's why he's the main character.",
+   "emotion": "deadpan",
+   "sfx": [],
+   "visual": "hall_fire | kai:smirk"
+  },
+  {
+   "id": "L154",
+   "scene": "s06_attack",
+   "speaker": "Kai_inner",
+   "text": "I ran through the east corridor. And someone was standing in the smoke.",
+   "emotion": "dread",
+   "sfx": [
+    "footsteps_run",
+    "fire_crackle"
+   ],
+   "visual": "east_wing_fire | silhouette"
+  },
+  {
+   "id": "L155",
+   "scene": "s06_attack",
+   "speaker": "Tobias",
+   "text": "Running toward the fire, Kai? That's not in your chapter.",
+   "emotion": "calm",
+   "sfx": [],
+   "visual": "east_wing_fire | tobias:smile"
+  },
+  {
+   "id": "L156",
+   "scene": "s06_attack",
+   "speaker": "Kai",
+   "text": "You were locked in the cellar. I turned the key myself.",
+   "emotion": "shock",
+   "sfx": [],
+   "visual": "east_wing_fire | kai:shock"
+  },
+  {
+   "id": "L157",
+   "scene": "s06_attack",
+   "speaker": "Tobias",
+   "text": "Locks are just sentences. Sentences can be rewritten.",
+   "emotion": "calm",
+   "sfx": [
+    "glitch"
+   ],
+   "visual": "east_wing_fire | tobias:smile glitch"
+  },
+  {
+   "id": "L158",
+   "scene": "s06_attack",
+   "speaker": "Tobias",
+   "text": "The story always finds a way. Go on. Let's see what you change.",
+   "emotion": "calm",
+   "sfx": [
+    "whoosh"
+   ],
+   "visual": "east_wing_fire | tobias:fade in smoke"
+  },
+  {
+   "id": "L159",
+   "scene": "s06_attack",
+   "speaker": "Kai_inner",
+   "text": "When the smoke cleared, he was gone. No footprints. Nothing.",
+   "emotion": "dread",
+   "sfx": [
+    "sub_drop"
+   ],
+   "visual": "east_wing_fire | empty"
+  },
+  {
+   "id": "L160",
+   "scene": "s06_attack",
+   "speaker": "Kai_inner",
+   "text": "I found him in the great hall. Surrounded by fire.",
+   "emotion": "tense",
+   "sfx": [
+    "fire_roar"
+   ],
+   "visual": "great_hall_fire | lucien:tense"
+  },
+  {
+   "id": "L161",
+   "scene": "s06_attack",
+   "speaker": "Kai_inner",
+   "text": "And at the door, walking slowly through the flames, was Duke Varn.",
+   "emotion": "dread",
+   "sfx": [
+    "sub_drop",
+    "footsteps_slow"
+   ],
+   "visual": "great_hall_fire | varn:calm full"
+  },
+  {
+   "id": "L162",
+   "scene": "s06_attack",
+   "speaker": "Varn",
+   "text": "So. The forgotten son. Still alive.",
+   "emotion": "threat",
+   "sfx": [
+    "fire_crackle"
+   ],
+   "visual": "great_hall_fire | varn:closeup red eyes"
+  },
+  {
+   "id": "L163",
+   "scene": "s06_attack",
+   "speaker": "Lucien",
+   "text": "Stay back! I'll... I'll fight you!",
+   "emotion": "fear",
+   "sfx": [
+    "magic_hum"
+   ],
+   "visual": "great_hall_fire | lucien:shock | blue_flame weak"
+  },
+  {
+   "id": "L164",
+   "scene": "s06_attack",
+   "speaker": "Varn",
+   "text": "With a candle flame? Your father taught you nothing.",
+   "emotion": "cold",
+   "sfx": [],
+   "visual": "great_hall_fire | varn:smirk"
+  },
+  {
+   "id": "L165",
+   "scene": "s06_attack",
+   "speaker": "Kai_inner",
+   "text": "In the book, this is where Lucien loses everything.",
+   "emotion": "dread",
+   "sfx": [],
+   "visual": "book_page burning"
+  },
+  {
+   "id": "L166",
+   "scene": "s06_attack",
+   "speaker": "Kai_inner",
+   "text": "Varn kills everyone in this room. Lucien survives by hiding under the bodies.",
+   "emotion": "dread",
+   "sfx": [
+    "heartbeat"
+   ],
+   "visual": "great_hall_fire | varn:silhouette"
+  },
+  {
+   "id": "L167",
+   "scene": "s06_attack",
+   "speaker": "Kai_inner",
+   "text": "Including the butler. Including me.",
+   "emotion": "dread",
+   "sfx": [
+    "heartbeat"
+   ],
+   "visual": "kai:closeup sweat"
+  },
+  {
+   "id": "L168",
+   "scene": "s06_attack",
+   "speaker": "Varn",
+   "text": "Step aside, servant. You are not in this story.",
+   "emotion": "cold",
+   "sfx": [
+    "blade_draw"
+   ],
+   "visual": "great_hall_fire | varn:blade"
+  },
+  {
+   "id": "L169",
+   "scene": "s06_attack",
+   "speaker": "Kai_inner",
+   "text": "He was right. I wasn't. I was an extra with a silverware skill.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "kai:closeup"
+  },
+  {
+   "id": "L170",
+   "scene": "s06_attack",
+   "speaker": "Kai_inner",
+   "text": "But I was also the only person in this world who had read the last chapter.",
+   "emotion": "determined",
+   "sfx": [
+    "riser_long"
+   ],
+   "visual": "kai:determined | rim_light cyan"
+  },
+  {
+   "id": "L171",
+   "scene": "s06_attack",
+   "speaker": "Kai",
+   "text": "No. I'm staying.",
+   "emotion": "determined",
+   "sfx": [
+    "impact"
+   ],
+   "visual": "great_hall_fire | kai:determined | speed_lines"
+  },
+  {
+   "id": "L172",
+   "scene": "s06_attack",
+   "speaker": "Varn",
+   "text": "Then you will burn with him.",
+   "emotion": "threat",
+   "sfx": [
+    "blade_swing"
+   ],
+   "visual": "great_hall_fire | varn:angry | speed_lines"
+  },
+  {
+   "id": "L173",
+   "scene": "s06_attack",
+   "speaker": "Lucien",
+   "text": "No!",
+   "emotion": "shout",
+   "sfx": [
+    "magic_flare",
+    "impact"
+   ],
+   "visual": "great_hall_fire | lucien:shout | blue_flame"
+  },
+  {
+   "id": "L174",
+   "scene": "s06_attack",
+   "speaker": "Kai_inner",
+   "text": "The candle flame from the garden. Lucien threw it at the blade.",
+   "emotion": "awed",
+   "sfx": [
+    "whoosh"
+   ],
+   "visual": "great_hall_fire | blue_flame wall"
+  },
+  {
+   "id": "L175",
+   "scene": "s06_attack",
+   "speaker": "Kai_inner",
+   "text": "Three days of training. It bought me exactly two seconds.",
+   "emotion": "tense",
+   "sfx": [
+    "heartbeat_fast"
+   ],
+   "visual": "great_hall_fire | varn:shock | flame_wall"
+  },
+  {
+   "id": "L176",
+   "scene": "s06_attack",
+   "speaker": "Kai_inner",
+   "text": "Two seconds is enough for one sentence. If it's the right one.",
+   "emotion": "determined",
+   "sfx": [
+    "riser_short"
+   ],
+   "visual": "kai:determined closeup"
+  },
+  {
+   "id": "L177",
+   "scene": "s06_attack",
+   "speaker": "Kai",
+   "text": "Mira is alive.",
+   "emotion": "shout",
+   "sfx": [
+    "silence",
+    "impact_big"
+   ],
+   "visual": "great_hall_fire | kai:shout | impact_frame"
+  },
+  {
+   "id": "L178",
+   "scene": "s06_attack",
+   "speaker": "Kai_inner",
+   "text": "The blade stopped an inch from my throat.",
+   "emotion": "tense",
+   "sfx": [
+    "blade_ring"
+   ],
+   "visual": "blade_closeup | kai:shock"
+  },
+  {
+   "id": "L179",
+   "scene": "s06_attack",
+   "speaker": "Varn",
+   "text": "...What did you say?",
+   "emotion": "shaken",
+   "sfx": [],
+   "visual": "varn:shock closeup"
+  },
+  {
+   "id": "L180",
+   "scene": "s06_attack",
+   "speaker": "Kai",
+   "text": "Your sister. Mira. You think Lucien's father let her die in the winter siege.",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "great_hall_fire | kai:serious"
+  },
+  {
+   "id": "L181",
+   "scene": "s06_attack",
+   "speaker": "Kai",
+   "text": "He didn't. She was taken north. The Emperor hid her to control you.",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "flashback_north | silhouette girl"
+  },
+  {
+   "id": "L182",
+   "scene": "s06_attack",
+   "speaker": "Kai",
+   "text": "You burn this house, and you burn the only people who know where she is.",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "great_hall_fire | kai:serious closeup"
+  },
+  {
+   "id": "L183",
+   "scene": "s06_attack",
+   "speaker": "Kai_inner",
+   "text": "Chapter two hundred ninety-seven. The secret Varn learns after it's too late.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "book_page | glow"
+  },
+  {
+   "id": "L184",
+   "scene": "s06_attack",
+   "speaker": "Kai_inner",
+   "text": "After he's already killed everyone who could have helped him.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "book_page burning"
+  },
+  {
+   "id": "L185",
+   "scene": "s06_attack",
+   "speaker": "Varn",
+   "text": "No servant could know that name.",
+   "emotion": "shaken",
+   "sfx": [
+    "fire_crackle"
+   ],
+   "visual": "varn:shock | flames"
+  },
+  {
+   "id": "L186",
+   "scene": "s06_attack",
+   "speaker": "Kai",
+   "text": "I'm not a servant. I'm a reader.",
+   "emotion": "determined",
+   "sfx": [
+    "impact"
+   ],
+   "visual": "great_hall_fire | kai:smirk | rim_light cyan"
+  },
+  {
+   "id": "L187",
+   "scene": "s06_attack",
+   "speaker": "Kai_inner",
+   "text": "For a long time, the only sound was the fire.",
+   "emotion": "quiet",
+   "sfx": [
+    "fire_crackle"
+   ],
+   "visual": "great_hall_fire | wide"
+  },
+  {
+   "id": "L188",
+   "scene": "s06_attack",
+   "speaker": "Kai_inner",
+   "text": "Then Duke Varn lowered his sword.",
+   "emotion": "awed",
+   "sfx": [
+    "blade_lower"
+   ],
+   "visual": "great_hall_fire | varn:calm sword_down"
+  },
+  {
+   "id": "L189",
+   "scene": "s06_attack",
+   "speaker": "Varn",
+   "text": "If you are lying, butler, I will come back for you myself.",
+   "emotion": "cold",
+   "sfx": [],
+   "visual": "great_hall_fire | varn:closeup"
+  },
+  {
+   "id": "L190",
+   "scene": "s06_attack",
+   "speaker": "Varn",
+   "text": "Put out the fire. All of it.",
+   "emotion": "command",
+   "sfx": [
+    "whoosh"
+   ],
+   "visual": "great_hall_fire | varn:calm turning"
+  },
+  {
+   "id": "L191",
+   "scene": "s06_attack",
+   "speaker": "Varn",
+   "text": "And you, boy. Grow up quickly. The next time we meet, nobody will save you.",
+   "emotion": "cold",
+   "sfx": [
+    "footsteps_slow"
+   ],
+   "visual": "great_hall_fire | varn:closeup | lucien:tense"
+  },
+  {
+   "id": "L192",
+   "scene": "s06_attack",
+   "speaker": "System",
+   "text": "Major plot deviation. Chapter three rewritten.",
+   "emotion": "glitch",
+   "sfx": [
+    "system_chime",
+    "glitch",
+    "impact"
+   ],
+   "visual": "ui:chapter rewritten"
+  },
+  {
+   "id": "L193",
+   "scene": "s07_after",
+   "speaker": "Kai_inner",
+   "text": "By sunrise, the east wing was black and wet. But nobody was dead.",
+   "emotion": "calm",
+   "sfx": [
+    "birds"
+   ],
+   "visual": "manor_dawn | smoke"
+  },
+  {
+   "id": "L194",
+   "scene": "s07_after",
+   "speaker": "Kai_inner",
+   "text": "Not the servants. Not Elsa. Not butler number two.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "manor_dawn | elsa:calm | kai:calm"
+  },
+  {
+   "id": "L195",
+   "scene": "s07_after",
+   "speaker": "Lucien",
+   "text": "Kai. Why did you really do all this?",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "manor_dawn | lucien:calm"
+  },
+  {
+   "id": "L196",
+   "scene": "s07_after",
+   "speaker": "Kai",
+   "text": "Honestly? I hated how this story ended. Somebody had to fix it.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "manor_dawn | kai:smirk"
+  },
+  {
+   "id": "L197",
+   "scene": "s07_after",
+   "speaker": "Elsa",
+   "text": "Then fix it properly. You start lessons with the young master tomorrow. Six sharp.",
+   "emotion": "dry",
+   "sfx": [],
+   "visual": "manor_dawn | elsa:smirk"
+  },
+  {
+   "id": "L198",
+   "scene": "s07_after",
+   "speaker": "Kai",
+   "text": "Six in the morning? I survived a fire for this?",
+   "emotion": "deadpan",
+   "sfx": [
+    "comedic_sting"
+   ],
+   "visual": "manor_dawn | kai:shock"
+  },
+  {
+   "id": "L199",
+   "scene": "s07_after",
+   "speaker": "Lucien",
+   "text": "A raven came at dawn. From Duke Varn. One word. North.",
+   "emotion": "serious",
+   "sfx": [
+    "raven"
+   ],
+   "visual": "manor_dawn | lucien:serious | letter"
+  },
+  {
+   "id": "L200",
+   "scene": "s07_after",
+   "speaker": "Kai_inner",
+   "text": "He was going to find his sister. Two hundred chapters early.",
+   "emotion": "thoughtful",
+   "sfx": [],
+   "visual": "map_north | glow"
+  },
+  {
+   "id": "L201",
+   "scene": "s07_after",
+   "speaker": "Elsa",
+   "text": "Is that good or bad?",
+   "emotion": "dry",
+   "sfx": [],
+   "visual": "manor_dawn | elsa:calm"
+  },
+  {
+   "id": "L202",
+   "scene": "s07_after",
+   "speaker": "Kai",
+   "text": "For the book? A disaster. For us? I honestly have no idea anymore.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "manor_dawn | kai:smirk"
+  },
+  {
+   "id": "L203",
+   "scene": "s07_after",
+   "speaker": "Kai_inner",
+   "text": "And for the first time since I woke up here, that felt amazing.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "manor_dawn | wide sunrise"
+  },
+  {
+   "id": "L204",
+   "scene": "s07_after",
+   "speaker": "System",
+   "text": "Chapter three complete. Survival chance: one hundred percent.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime",
+    "ui_tick"
+   ],
+   "visual": "ui:survival 100% gold"
+  },
+  {
+   "id": "L205",
+   "scene": "s07_after",
+   "speaker": "Kai_inner",
+   "text": "One hundred percent. I actually did it.",
+   "emotion": "relieved",
+   "sfx": [],
+   "visual": "kai:calm | ui:100%"
+  },
+  {
+   "id": "L206",
+   "scene": "s07_after",
+   "speaker": "Kai_inner",
+   "text": "I broke the plot, and the plot didn't break me.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "manor_dawn | wide"
+  },
+  {
+   "id": "L207",
+   "scene": "s07_after",
+   "speaker": "Elsa",
+   "text": "One more thing. We searched the cellar. Tobias was never there.",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "manor_dawn | elsa:serious"
+  },
+  {
+   "id": "L208",
+   "scene": "s07_after",
+   "speaker": "Elsa",
+   "text": "The door was still locked. From the outside.",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "cellar_door | lock"
+  },
+  {
+   "id": "L209",
+   "scene": "s07_after",
+   "speaker": "Kai_inner",
+   "text": "Something about that bothered me. Something I had ignored.",
+   "emotion": "thoughtful",
+   "sfx": [],
+   "visual": "kai:thoughtful"
+  },
+  {
+   "id": "L210",
+   "scene": "s07_after",
+   "speaker": "Kai_inner",
+   "text": "Tobias called me Kai. On the very first night. Nobody in this book knows that name.",
+   "emotion": "dread",
+   "sfx": [
+    "heartbeat"
+   ],
+   "visual": "servant_hall_night | tobias:smile memory"
+  },
+  {
+   "id": "L211",
+   "scene": "s07_after",
+   "speaker": "Kai_inner",
+   "text": "Nobody except the person who put me here.",
+   "emotion": "dread",
+   "sfx": [
+    "sub_drop"
+   ],
+   "visual": "kai:shock closeup"
+  },
+  {
+   "id": "L212",
+   "scene": "s07_after",
+   "speaker": "System",
+   "text": "Warning.",
+   "emotion": "glitch",
+   "sfx": [
+    "glitch",
+    "silence"
+   ],
+   "visual": "ui:glitch red"
+  },
+  {
+   "id": "L213",
+   "scene": "s07_after",
+   "speaker": "System",
+   "text": "Unauthorized edits detected in Crown of Ash.",
+   "emotion": "glitch",
+   "sfx": [
+    "glitch",
+    "sub_drop"
+   ],
+   "visual": "ui:red window glitch"
+  },
+  {
+   "id": "L214",
+   "scene": "s07_after",
+   "speaker": "System",
+   "text": "The Author has noticed you.",
+   "emotion": "glitch",
+   "sfx": [
+    "glitch",
+    "impact_big"
+   ],
+   "visual": "ui:author noticed red | impact_frame"
+  },
+  {
+   "id": "L215",
+   "scene": "s07_after",
+   "speaker": "Kai_inner",
+   "text": "Remember that comment I left? I could write it better?",
+   "emotion": "dread",
+   "sfx": [],
+   "visual": "phone_comment | glitch"
+  },
+  {
+   "id": "L216",
+   "scene": "s07_after",
+   "speaker": "Kai_inner",
+   "text": "I think somebody read it.",
+   "emotion": "dread",
+   "sfx": [
+    "sub_drop",
+    "heartbeat"
+   ],
+   "visual": "kai:shock closeup | red_light"
+  },
+  {
+   "id": "L217",
+   "scene": "s07_after",
+   "speaker": "Kai",
+   "text": "If you want to know what the Author does next... you know what to do.",
+   "emotion": "smirk",
+   "sfx": [
+    "whoosh"
+   ],
+   "visual": "kai:smirk breaking fourth wall"
+  }
+ ],
+ "word_count": 2142
+}
