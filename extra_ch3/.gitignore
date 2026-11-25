@@ -3,3 +3,5 @@ build/
 __pycache__/
 output/long_video.mp4
 output/trailer_short.mp4
+output/long_video_chat.mp4
+output/long_parts/
