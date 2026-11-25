@@ -439,7 +439,12 @@ def fade_black(w, h, t, **kw):
     return room
 
 
+def black(w, h, t, **kw):
+    return Image.new("RGBA", (w, h), (0, 0, 0, 255))
+
+
 INSERTS = {
+    "black": black,
     "book_cover": book_cover, "book_page": book_page, "phone_comment": phone, "uniform_tag": uniform_tag,
     "evidence_board": evidence_board, "tobias_hands": tobias_hands, "drawing": drawing, "letter": letter,
     "blade_closeup": blade_closeup, "flashback_north": flashback_north, "map_north": map_north,
@@ -453,6 +458,6 @@ def render(name, w, h, t, flags=(), text=None):
         return fn(w, h, t, text=text, flags=flags)
     if name in ("phone_comment",):
         return fn(w, h, t, flags=flags, text=text)
-    if name in ("book_cover", "uniform_tag", "fade_black"):
+    if name in ("book_cover", "uniform_tag", "fade_black", "black"):
         return fn(w, h, t)
     return fn(w, h, t, flags=flags)

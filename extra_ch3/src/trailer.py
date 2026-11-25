@@ -105,7 +105,9 @@ TEASER_FUNNY = {
 TEASER_SCARY = {
     "headline": ["HE NEVER SHOUTS.", "HE DOESN'T NEED TO."],
     "items": [
-        ("clip", "The villain. Tall, quiet, red eyes. He never shouts. He doesn't need to.", {"hit": True}),
+        ("clip", "The villain. Tall, quiet, red eyes. He never shouts. He doesn't need to.",
+         {"hit": True, "alts": ["great_hall_fire | varn:closeup red eyes", "varn_portrait",
+                                "manor_ext_night | varn:silhouette"]}),
         ("clip", "So. The forgotten son. Still alive.", {"hit": True}),
         ("clip", "Step aside, servant. You are not in this story.", {"hit": True}),
         ("clip", "Then you will burn with him.", {"riser": True}),
@@ -193,7 +195,7 @@ def plan(spec):
         t = start + dur
         if opts.get("end_black"):
             lines.append({"id": "BLACK", "speaker": "none", "text": "", "emotion": "neutral", "sfx": [],
-                          "visual": "fade_black", "start": t, "end": t + opts["end_black"], "dur": opts["end_black"],
+                          "visual": "black", "start": t, "end": t + opts["end_black"], "dur": opts["end_black"],
                           "chime_at": None, "scene": "tr"})
             t += opts["end_black"]
     total = round(t + 0.05, 3)

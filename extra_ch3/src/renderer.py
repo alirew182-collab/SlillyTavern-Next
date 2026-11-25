@@ -59,7 +59,7 @@ INSERT_MAP = {"book_cover": "book_cover", "book_page": "book_page", "phone_comme
               "tobias_hands": "tobias_hands", "drawing": "drawing", "letter": "letter",
               "blade_closeup": "blade_closeup", "flashback_north": "flashback_north",
               "map_north": "map_north", "cliche_panel": "cliche_panel", "varn_portrait": "varn_portrait",
-              "fade_black": "fade_black"}
+              "fade_black": "fade_black", "black": "black"}
 PARTICLES = {"fire": "embers", "room": "dust", "corridor": "dust", "hall": "dust",
              "garden": None, "manor_ext": None, "modern": "dust"}
 
