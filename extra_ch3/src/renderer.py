@@ -405,8 +405,7 @@ class Renderer:
                 x = (self.W - w) / 2 + cx * 0.3 - sx
                 y = (self.H - h) / 2 - sy
                 fr = fr.transform((self.W, self.H), Image.EXTENT, (x, y, x + w, y + h), Image.BILINEAR)
-            if v["chars"] or self.has_ui(shot):
-                self.draw_chars(fr, shot, t, 1.0, 0, 0, sx, sy)
+            # full-frame inserts carry their own art: no busts layered on top
             return fr
         kind, variant = v["bg"]
         far, mid, fg = BGS.layers(kind, variant)
@@ -492,6 +491,8 @@ class Renderer:
             return
         W, H = self.W, self.H
         t0 = line["chime_at"] if line["chime_at"] is not None else shot["start"] + 0.1
+        if shot["i"] == 0:
+            t0 = min(t0, 0.03)          # hook: the window is on screen from the very first frame
         age = t - t0
         if age < 0:
             return
@@ -525,7 +526,7 @@ class Renderer:
             big = line["scene"] == "s07_after"
         chars = v["chars"]
         if self.portrait:
-            center, width, ts = (W * 0.47, H * 0.47), W * 0.78, 0.92
+            center, width, ts = (W * 0.47, H * 0.5), W * 0.78, 0.92
         elif chars or v["insert"]:
             center, width, ts = (W * 0.7, H * 0.42), 820, 0.95
         else:

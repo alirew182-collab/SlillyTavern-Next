@@ -87,7 +87,8 @@ def book_cover(w, h, t, **kw):
 
 def book_page(w, h, t, text=None, flags=()):
     im = _canvas(w, h, (10, 10, 18), (24, 20, 30))
-    pw, ph = int(min(w * 0.7, h * 0.95)), int(min(h * 0.86, w * 1.3))
+    land = w > h
+    pw, ph = int(min(w * 0.7, h * 0.95)), int(min(h * (0.74 if land else 0.86), w * 1.3))
     page = _parchment(pw, ph, 2, burn="burning" in flags)
     d = ImageDraw.Draw(page)
     d.text((pw / 2, 60), "CHAPTER 3", font=font("anton", 54), fill=(80, 40, 40, 255), anchor="mm")
@@ -105,7 +106,7 @@ def book_page(w, h, t, text=None, flags=()):
         d.text((pw / 2, ph * 0.5), f"“{text[:k]}”", font=f, fill=(40, 30, 30, 255), anchor="mm")
     if "glow" in flags:
         BGS.glow(im, CYAN, (w / 2 - pw * 0.7, h / 2 - ph * 0.7, w / 2 + pw * 0.7, h / 2 + ph * 0.7), 80, 90)
-    im.alpha_composite(page, ((w - pw) // 2, (h - ph) // 2))
+    im.alpha_composite(page, ((w - pw) // 2, (h - ph) // 2 - (int(h * 0.07) if land else 0)))
     if "burning" in flags:
         dd = ImageDraw.Draw(im)
         BGS.flames(dd, (w - pw) // 2, (w + pw) // 2, (h + ph) // 2 + 30, ph * 0.25, 10, int(t * 6))
@@ -417,7 +418,25 @@ def varn_portrait(w, h, t, flags=()):
 
 
 def fade_black(w, h, t, **kw):
-    return Image.new("RGBA", (w, h), (0, 0, 0, 255))
+    """'I closed my eyes': eyelids shut over the dim room, leaving a pulsing cyan slit (never pure black)."""
+    room = BGS.composite("modern")
+    side = min(room.size)
+    if w >= h:
+        room = room.crop((0, (side - side * h // w) // 2, side, (side + side * h // w) // 2))
+    room = room.resize((w, h)).convert("RGBA")
+    room = Image.fromarray((np.asarray(room, np.float32) * 0.5).astype(np.uint8), "RGBA")
+    k = ease_out(min(1.0, t / 1.3))
+    gap = h * (0.5 - 0.47 * k)          # eyelids stop at a thin slit
+    lid = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    d = ImageDraw.Draw(lid)
+    d.ellipse([-w * 0.3, -h * 1.6 + gap + h * 0.5, w * 1.3, h * 0.5 - gap + 2], fill=(4, 5, 10, 255))
+    d.rectangle([0, 0, w, max(0, h * 0.5 - gap - h * 0.6)], fill=(4, 5, 10, 255))
+    d.ellipse([-w * 0.3, h * 0.5 + gap - 2, w * 1.3, h * 2.6 - gap], fill=(4, 5, 10, 255))
+    room.alpha_composite(lid)
+    if k > 0.9:
+        pulse = 0.5 + 0.5 * math.sin(t * 4)
+        BGS.glow(room, CYAN, (w * 0.2, h * 0.5 - 40, w * 0.8, h * 0.5 + 40), 40, int(90 + 110 * pulse))
+    return room
 
 
 INSERTS = {

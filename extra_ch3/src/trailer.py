@@ -56,7 +56,7 @@ TRAILER = {
     "items": [
         ("new", "T001", {"visual": "hall_fire | kai:shock closeup | ui:survival 0.3% red", "hit": True,
                          "chime": True}),
-        ("clip", "When I opened them, there was a ceiling I did not know.", {"alts": ["uniform_tag closeup"]}),
+        ("clip", "When I opened them, there was a ceiling I did not know.", {"alts": ["servant_room | kai:confused"]}),
         ("clip", "Butler number two.", {"visual": "uniform_tag closeup", "hit": True}),
         ("clip", "No. No, no, no. Not even a name?", {}),
         ("clip", "Welcome, reader. You have entered: Crown of Ash.", {"alts": ["book_cover"]}),
@@ -157,8 +157,8 @@ def plan(spec):
         start = snap(t + gap + pending_silence) if t > 0 else 0.15
         chime_at = None
         if src["speaker"] == "System" or opts.get("chime"):
-            chime_at = start
-            start += 0.3
+            chime_at = start if t > 0 else 0.0
+            start += 0.3 if t > 0 else 0.15
         if pending_silence:
             silences.append((start - pending_silence, start - 0.02))
             pending_silence = 0.0
@@ -376,9 +376,7 @@ def draw_headline(img, lines, t, until=3.0):
     d = ImageDraw.Draw(img)
     f = font("anton", 84)
     for j, ln in enumerate(lines):
-        k = ease_out((t - j * 0.12) / 0.2)
-        if k <= 0:
-            continue
+        k = 1.0 if t < 0.05 else ease_out((t + 0.2 - j * 0.05) / 0.2)
         y = 270 + j * 104
         d.text(((70 + SAFE_X1) / 2, y), ln, font=f, fill=(GOLD if j else WHITE) + (int(255 * a),),
                anchor="mm", stroke_width=8, stroke_fill=INK + (int(255 * a),))
@@ -472,7 +470,8 @@ def build(name, spec):
     lst.write_text("".join(f"file '{j[2]}'\n" for j in jobs))
     out = OUT / f"{name}.mp4"
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-i", str(master),
-                    "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "320k", "-shortest",
+                    "-map", "0:v", "-map", "1:a", "-c:v", "libx264", "-preset", "veryfast", "-crf", "18",
+                    "-maxrate", "12M", "-bufsize", "24M", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "320k", "-shortest",
                     "-movflags", "+faststart", str(out)], check=True)
     for j in jobs:
         j[2].unlink()
