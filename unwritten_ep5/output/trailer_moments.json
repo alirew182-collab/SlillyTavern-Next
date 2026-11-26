@@ -1,0 +1,92 @@
+[
+ {
+  "id": "L001",
+  "start": 0.94,
+  "end": 4.318,
+  "timecode": "0:00",
+  "speaker": "System",
+  "text": "Class selection unlocked. Available classes: infinite.",
+  "why": "Cold open: the infinite class list"
+ },
+ {
+  "id": "L013",
+  "start": 64.465,
+  "end": 67.465,
+  "timecode": "1:04",
+  "speaker": "System",
+  "text": "Slime defeated. Experience gained: zero.",
+  "why": "Zero EXP from a slime — core joke"
+ },
+ {
+  "id": "L057",
+  "start": 254.431,
+  "end": 257.513,
+  "timecode": "4:14",
+  "speaker": "Kai",
+  "text": "Level two! From jam! I leveled up from jam!",
+  "why": "Bonds give levels"
+ },
+ {
+  "id": "L084",
+  "start": 366.842,
+  "end": 369.408,
+  "timecode": "6:06",
+  "speaker": "Seren",
+  "text": "Did you just level up from my emotional breakdown?",
+  "why": "Seren's ramen scene payoff"
+ },
+ {
+  "id": "L122",
+  "start": 538.295,
+  "end": 540.426,
+  "timecode": "8:58",
+  "speaker": "Aria",
+  "text": "...Did you just hit me by falling over?",
+  "why": "Aria's spar"
+ },
+ {
+  "id": "L214",
+  "start": 988.216,
+  "end": 988.867,
+  "timecode": "16:28",
+  "speaker": "Varn",
+  "text": "Sit.",
+  "why": "Dinner with Varn"
+ },
+ {
+  "id": "L268",
+  "start": 1249.126,
+  "end": 1252.733,
+  "timecode": "20:49",
+  "speaker": "Kai",
+  "text": "Why did the slime break up with the broom? It felt swept away.",
+  "why": "Class trial comedy"
+ },
+ {
+  "id": "L290",
+  "start": 1357.098,
+  "end": 1358.753,
+  "timecode": "22:37",
+  "speaker": "Kai",
+  "text": "I choose Margin Writer.",
+  "why": "Class reveal"
+ },
+ {
+  "id": "L308",
+  "start": 1439.735,
+  "end": 1443.127,
+  "timecode": "23:59",
+  "speaker": "Rook",
+  "text": "My sister has a doctor now. Paid for by friends. Get lost.",
+  "why": "Rook rejects his betrayal fate"
+ },
+ {
+  "id": "L367",
+  "start": 1698.982,
+  "end": 1703.831,
+  "timecode": "28:18",
+  "speaker": "Kai_inner",
+  "text": "Fate. Dies in chapter four hundred. Cause of death: the Unfinished Ending.",
+  "why": "Cliffhanger"
+ }
+]
