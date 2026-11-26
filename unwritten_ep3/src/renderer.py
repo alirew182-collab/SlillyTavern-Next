@@ -636,7 +636,7 @@ class Renderer:
                 else:
                     fixed.append(l)
             lines = [l for l in fixed if l.strip()]
-            if counter and not any("SURVIVAL" in l for l in lines):
+            if counter and not any(("SURVIVAL" in l) or ("INTEGRITY" in l) for l in lines):
                 lines.append("SURVIVAL CHANCE:")
         timer = None
         if tag.startswith("timer"):
