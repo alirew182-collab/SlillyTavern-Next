@@ -1,0 +1,294 @@
+# UNWRITTEN · Ep. 3 — One Percent Author
+
+Words: 3169 · Lines: 267
+
+## s01_hook — Cold open: the book is cracking
+
+- **System** _(glitch)_: Warning. Plot integrity: twelve percent.
+- **Kai (thinks)** _(tense)_: I had one percent of the Author's power. I used it to fix one small thing.
+- **Kai (thinks)** _(dread)_: And now the whole book is falling apart.
+- _[series_logo — 4.2 s]_
+- **Kai (thinks)** _(dry)_: Let me back up. One week. One pen. Zero instructions.
+
+## s02_pen — The pen that writes reality
+
+- **Kai (thinks)** _(tense)_: The morning after the archive, the quill was still on my desk. Still wet. Still warm.
+- **System** _(cold)_: Author privileges: one percent. Remaining ink: one hundred words.
+- **Kai (thinks)** _(deadpan)_: One hundred words. A web novel chapter is three thousand. I had a tweet's worth of godhood.
+- **Kai (thinks)** _(smirk)_: Every reader dreams of this. Fixing the plot holes. Saving the side characters. Deleting the love triangle.
+- **Kai (thinks)** _(calm)_: So I started small. Outside, it had been raining for three days.
+- **Kai** _(nervous)_: Okay. Here goes nothing.
+- **Kai (thinks)** _(awed)_: I wrote four words on a blank page. It stopped raining.
+- **Kai (thinks)** _(awed)_: And outside my window, every single raindrop froze in the air. Then vanished.
+- **System** _(cold)_: Edit accepted. Ink remaining: ninety-six words.
+- **Kai** _(smirk)_: I just changed the weather. With a pen. I'm basically a weather god now.
+- **Kai (thinks)** _(smirk)_: Naturally, my next idea was the most reasonable one. Fix myself.
+- **Kai (thinks)** _(smirk)_: I wrote: Kai has incredible mana, perfect hair, and abs.
+- **System** _(cold)_: Edit rejected. Authors may not edit themselves.
+- **Kai** _(deadpan)_: Not even the abs?
+- **System** _(cold)_: Especially not the abs.
+- **Kai (thinks)** _(warm)_: For one perfect hour, I was the happiest extra in literary history.
+- **Kai (thinks)** _(shock)_: Then the cook ran out of the kitchen, crying.
+- **Elsa** _(serious)_: She forgot her mother's bread recipe. Thirty years she's baked it. This morning, it was just gone.
+- **Kai (thinks)** _(dread)_: Gone. The way four words can be gone.
+- **Kai (thinks)** _(dread)_: I flipped to the back of the page. In red ink, someone had written a receipt.
+- **Kai (thinks)** _(dread)_: Four words written. Four words erased. Taken from: Martha, the cook.
+- **Kai (thinks)** _(dread)_: Every word I write has to be paid for. With a word somebody else loses.
+- **Kai** _(angry)_: That is the worst terms and conditions I have ever read.
+- **Kai (thinks)** _(quiet)_: I wrote one more sentence that night. The bread recipe came back.
+- **Kai (thinks)** _(sad)_: And somewhere in the manor, a stable boy forgot how to whistle.
+- **Kai (thinks)** _(determined)_: Rule one of the pen. There are no free edits. Only trades.
+- **Kai (thinks)** _(quiet)_: I put the quill in a drawer. I promised myself I wouldn't use it again.
+- **Kai (thinks)** _(warm)_: A raven arrived the same week. A letter from the north, in very careful handwriting.
+- **Kai (thinks)** _(warm)_: Thank you for my brother. He smiles now. It's terrifying. Love, Mira.
+- **Elsa** _(dry)_: A letter from House Varn. For a butler. I am not even going to ask.
+- **Elsa** _(serious)_: But Kai. Whatever that pen is, I've seen your face when you look at it. Be careful.
+- **Kai (thinks)** _(deadpan)_: That promise lasted three days.
+
+## s03_academy — The Royal Academy arc
+
+- **Kai (thinks)** _(neutral)_: In the original book, chapter four is where everything changes. The Academy arc.
+- **Kai (thinks)** _(neutral)_: Lucien leaves the manor for the Royal Academy. He meets his rival. He meets the heroine.
+- **Kai (thinks)** _(deadpan)_: And the butler stays home. Forever. Off-screen.
+- **Lucien** _(sad)_: You're not coming? Who's going to tell me when I'm being stupid?
+- **Kai** _(smirk)_: You'll find someone. Probably a rival with a tragic backstory.
+- **Kai (thinks)** _(deadpan)_: He left at dawn. I lasted until lunch.
+- **Kai (thinks)** _(tense)_: Then I opened the drawer.
+- **Kai (thinks)** _(determined)_: Six words. The butler went with the young master.
+- **System** _(cold)_: Edit accepted. Ink remaining: eighty-seven words.
+- **Kai (thinks)** _(quiet)_: And I never found out who paid for those six words. I didn't want to know.
+- **Lucien** _(shock)_: Kai? How are you on this carriage? You waved goodbye this morning!
+- **Kai** _(smirk)_: I took a shortcut. Through the plot.
+- **Lucien** _(smile)_: I'm not even going to pretend I understood that. I'm just glad you're here.
+- **Kai (thinks)** _(warm)_: The carriage ride took six hours. He talked for five of them. It was the best trip of my life.
+- **Kai (thinks)** _(awed)_: The Royal Academy looked exactly like the illustrations. Towers, banners, and very expensive fog.
+- **Corvin** _(cold)_: Welcome, students. Some of you will become legends. Most of you will become footnotes.
+- **Kai (thinks)** _(dry)_: Headmaster Corvin. In the book, he gets three lines and a nice beard. I didn't trust either.
+- **Corvin** _(cold)_: Remember the oldest law of this kingdom. Everything that happens has already been written.
+- **Corvin** _(threat)_: By the Hand That Writes. Do not try to change your chapter. The Hand does not forgive typos.
+- **Kai (thinks)** _(dread)_: Typos. There it was again. That word.
+- **Corvin** _(cold)_: Your first history lesson. Three hundred years ago, a single typo appeared in the royal chronicle.
+- **Corvin** _(cold)_: One wrong letter. Peace became pierce. And by the next morning, the kingdom was at war.
+- **Dorian** _(smirk)_: That's a children's story, Headmaster.
+- **Corvin** _(threat)_: So is every true story, Mister Hale. Until it happens to you.
+- **Kai (thinks)** _(dread)_: The whole class laughed. I didn't. I had a pen in my sleeve that could do exactly that.
+- **Corvin** _(cold)_: Servants wait outside. Unless, of course, you can pass the entrance trial.
+- **Kai (thinks)** _(tense)_: The entrance trial. A crystal that glows when you touch it. If you have mana.
+- **Kai (thinks)** _(deadpan)_: I had exactly zero mana. And eighty-seven words.
+- **Dorian** _(smirk)_: Look, a butler wants to play wizard. Go on. Touch it. We could use a laugh.
+- **Kai (thinks)** _(dry)_: Dorian of House Hale. Lucien's rival. In the book, he's a jerk for two hundred chapters.
+- **Kai (thinks)** _(determined)_: I wrote under my sleeve. Three words. The crystal glows.
+- **Kai (thinks)** _(deadpan)_: The crystal did not glow.
+- **Kai (thinks)** _(shock)_: It exploded.
+- **Corvin** _(cold)_: Interesting. Very interesting.
+- **Dorian** _(shock)_: That's... that's not possible. Butlers don't have mana!
+- **Kai** _(smirk)_: Modern butlers do. Very competitive industry.
+- **Kai (thinks)** _(warm)_: Everyone was laughing. Lucien was grinning so hard it looked painful.
+- **Corvin** _(dry)_: The butler is admitted. As an attendant-student. Uniform, dormitory, and detention, probably.
+- **Kai (thinks)** _(warm)_: Attendant-student. Not a background extra. Not off-screen. An actual seat in the Academy arc.
+- **Kai (thinks)** _(quiet)_: And then, for no reason, I tried to remember my mother's face.
+- **Kai (thinks)** _(sad)_: I could remember her voice. Her terrible jokes. The smell of her coffee.
+- **Kai (thinks)** _(dread)_: But her face... was just a blank space. Like a page somebody erased.
+- **Kai (thinks)** _(dread)_: Three words. The crystal glows. The price was paid by me.
+
+## s04_seren — The other reader
+
+- **Kai (thinks)** _(quiet)_: That night I couldn't sleep. So I walked the Academy gardens. And I wasn't alone.
+- **Seren** _(cold)_: You're not supposed to be here. The butler stays home in chapter four.
+- **Kai (thinks)** _(tense)_: Princess Seren. The heroine of Crown of Ash. Smart, cold, and always three steps ahead.
+- **Kai (thinks)** _(dread)_: And she had just said the words chapter four.
+- **Kai** _(shock)_: You read it. You've read Crown of Ash.
+- **Seren** _(serious)_: Twice. Then I died on a bus. Then I woke up here, two years ago, as her.
+- **Kai (thinks)** _(awed)_: Another reader. Another transmigrator. And she had been here two years longer than me.
+- **Kai** _(shock)_: Wait. Twice? You read the whole thing twice? Including that ending?
+- **Seren** _(serious)_: The ending was beautiful. Lucien gives up the crown. It's tragic. It's perfect.
+- **Kai** _(angry)_: It was the worst ending in web novel history! I literally left a comment about it!
+- **Seren** _(dry)_: Oh. You're that comment. Worst ending ever, I could write it better. Everyone hated that comment.
+- **Kai** _(deadpan)_: I stand by it.
+- **Seren** _(serious)_: Prove you're a reader. What's the name of Lucien's horse in chapter eighty?
+- **Kai** _(smirk)_: Trick question. He doesn't have a horse. He has a very angry goat named Duke.
+- **Seren** _(dry)_: ...Okay. You're a reader.
+- **Seren** _(serious)_: You want to know how I survived two years? I follow the script. Every line. Every scene.
+- **Seren** _(cold)_: I know where the assassins wait. I know which tea is poisoned. Because I never change anything.
+- **Seren** _(angry)_: And then you came along and burned the script.
+- **Kai** _(angry)_: I saved twelve people from a fire. Sorry it ruined your spoilers.
+- **Seren** _(angry)_: You don't get it. My whole survival is knowing what happens next. Thanks to you, I don't anymore.
+- **Kai (thinks)** _(thoughtful)_: For the first time, I saw it from the other side. My changes weren't just saving people.
+- **Kai (thinks)** _(sad)_: They were taking away the only map she had.
+- **Kai** _(quiet)_: What's your real name? Not the princess. You.
+- **Seren** _(quiet)_: Nobody has asked me that in two years.
+- **Seren** _(quiet)_: Hana. My name was Hana.
+- **Kai (thinks)** _(quiet)_: Hana. I didn't know it yet, but that name would matter more than any spell in this book.
+- **Seren** _(serious)_: One more thing. The Editor came to me last month. He offered me a deal.
+- **Kai** _(serious)_: Let me guess. Go home, if you help him delete me.
+- **Seren** _(quiet)_: I didn't say yes.
+- **Kai (thinks)** _(dread)_: She also didn't say no.
+- **Kai (thinks)** _(calm)_: The next morning, Seren and I made a strange alliance. Not friends. Readers.
+- **Kai (thinks)** _(tense)_: She showed me her notebook. Two years of the plot, written from memory. Every date. Every death.
+- **Seren** _(serious)_: Red marks are deaths. Blue marks are things I can't change. Gold marks are where I almost died.
+- **Kai** _(shock)_: There are a lot of gold marks.
+- **Seren** _(dry)_: The heroine has a very stressful life.
+- **Seren** _(serious)_: Rule of the Academy arc. In chapter forty-one, there's a duel. A student falls from the tower.
+- **Seren** _(serious)_: His name is Finn. He's fifteen. He dies. It's what makes Lucien take the war seriously.
+- **Kai** _(determined)_: Then we stop it.
+- **Seren** _(cold)_: If Finn lives, Lucien never becomes the emperor this kingdom needs. Thousands die later. I've done the math.
+- **Kai (thinks)** _(quiet)_: And that was the worst part. She wasn't evil. She was a reader who'd done the math.
+
+## s05_price — Chapter forty-one
+
+- **Kai (thinks)** _(warm)_: I met Finn the next day. He was trying to polish his boots with a sock.
+- **Finn** _(smile)_: Excuse me! You're the butler who exploded the crystal. Can you teach me to shine boots like a noble?
+- **Kai** _(smirk)_: Polishing. My one true skill. Sit down, kid.
+- **Kai (thinks)** _(warm)_: He was fifteen. He laughed at all my jokes, even the bad ones. Especially the bad ones.
+- **Finn** _(smile)_: When I graduate, I'm going to be a knight. My mom says I talk too much to be a knight.
+- **Kai (thinks)** _(sad)_: And I knew he had nine days left. Because I had read his last line.
+- **Kai (thinks)** _(tense)_: Chapter forty-one arrived on a Tuesday. Windy. Just like the book described.
+- **Kai (thinks)** _(tense)_: The duel was on the tower roof. Lucien against Dorian. And Finn was the second.
+- **Dorian** _(smirk)_: Ready to lose, little lord?
+- **Lucien** _(smirk)_: I've been training with someone very annoying. I'm ready for anything.
+- **Kai (thinks)** _(dread)_: I knew the exact moment. Dorian's fire spell misses. The railing breaks. Finn falls.
+- **Kai (thinks)** _(tense)_: Seren was standing behind me. She whispered just one word.
+- **Seren** _(quiet)_: Don't.
+- **Kai (thinks)** _(panic)_: The spell missed. The railing cracked. Finn's foot slipped over the edge.
+- **Kai** _(shout)_: Hold on!
+- **Kai (thinks)** _(panic)_: I didn't think about the math. I wrote. Five words. Finn caught the broken railing.
+- **Kai (thinks)** _(relieved)_: And he did. He hung there, crying, alive, until Lucien pulled him up.
+- **System** _(glitch)_: Edit accepted. Plot deviation: severe. Ink remaining: seventy-nine words.
+- **Kai (thinks)** _(dread)_: Five words. And this time, I watched who paid.
+- **Lucien** _(fear)_: Kai... something's wrong. I can't feel it. The warmth. It's gone.
+- **Kai (thinks)** _(dread)_: He held out his hands. Nothing. Not even a spark.
+- **Kai (thinks)** _(dread)_: Five words. Taken from: Lucien. His flame.
+- **Lucien** _(angry)_: You did this. Didn't you? I saw your sleeve. The pen.
+- **Kai** _(urgent)_: I saved Finn. I didn't know it would take your power, I swear.
+- **Lucien** _(angry)_: How many times? How many times have you written my life without asking me?
+- **Kai (thinks)** _(sad)_: I didn't have an answer. Because the honest answer was: since the day we met.
+- **Lucien** _(sad)_: Stay away from me, Kai. Just... stay away.
+- **Kai (thinks)** _(quiet)_: He left. And for the first time since I woke up in this book, nobody was watching me.
+- **Finn** _(quiet)_: He'll come back. Thank you for... you know. For not letting go of me.
+- **Kai (thinks)** _(sad)_: Finn was alive. Lucien was powerless. And I couldn't decide if I'd won or lost.
+- **Seren** _(quiet)_: I told you. Every change has a price. You just never had to pay the big ones.
+- **Kai (thinks)** _(dread)_: That night, the cracks appeared. Thin black lines, across the sky.
+- **System** _(glitch)_: Plot integrity: forty percent. Story collapse imminent.
+- **Kai (thinks)** _(dread)_: The book was breaking. Because I kept forcing it into shapes it wasn't written for.
+- **Kai (thinks)** _(sad)_: I stood outside Lucien's door for an hour. I didn't knock. He didn't open it.
+- **Kai (thinks)** _(quiet)_: I could have written: Lucien forgave me. Four words. I had seventy-nine left.
+- **Kai (thinks)** _(quiet)_: I put the pen away. Some things you don't get to write. You have to earn them.
+
+## s06_heist — The Restricted Section
+
+- **Seren** _(serious)_: There's one way to fix it. The Manuscript.
+- **Seren** _(serious)_: The Academy keeps the original draft of this world. In the Restricted Section, under the library.
+- **Seren** _(serious)_: Anything written in the Manuscript is permanent. And it costs nothing. No receipts.
+- **Kai** _(determined)_: Then I can give Lucien his flame back. For free.
+- **Seren** _(quiet)_: Or you could write yourself home. One sentence. You'd wake up in your bed.
+- **Kai (thinks)** _(sad)_: Home. My bed. My phone. My mom's face, if I was lucky.
+- **Kai (thinks)** _(tense)_: Two choices. One sentence. And Headmaster Corvin guarded the door himself.
+- **Kai (thinks)** _(smirk)_: So we did what every Academy arc needs. A heist.
+- **Seren** _(dry)_: Plan. I distract Corvin with a scripted scene. Chapter fifty. The princess faints in the corridor.
+- **Kai** _(smirk)_: You're going to fake a faint?
+- **Seren** _(dry)_: I've fainted in this corridor nine times. I'm very good at it.
+- **Dorian** _(smirk)_: Going somewhere, butler?
+- **Kai (thinks)** _(tense)_: Dorian. The rival. Standing in the corridor like he'd been waiting all night.
+- **Dorian** _(serious)_: I saw what you did on the tower. Finn's alive because of you. I don't know what you are.
+- **Dorian** _(serious)_: But whatever you're about to do, I want to watch. Somebody should.
+- **Kai (thinks)** _(thoughtful)_: Somebody should watch. He had no idea how important that sentence was.
+- **Kai (thinks)** _(tense)_: At midnight, the princess fainted beautifully. Corvin ran. And I went down the stairs.
+- **Kai (thinks)** _(tense)_: The Restricted Section was colder than the archive. Every book was chained shut.
+- **Kai (thinks)** _(tense)_: The inner door had no lock. Just words carved into the stone. Speak true, or stay outside.
+- **Kai** _(nervous)_: I'm a butler. A very normal butler.
+- **Kai (thinks)** _(deadpan)_: Every chain in the room rattled at once. Like the whole library was laughing at me.
+- **Kai** _(quiet)_: Fine. I'm a reader who fell into a book, and I'm scared I'll lose everyone in it.
+- **Kai (thinks)** _(awed)_: Silence. Then the door swung open. Apparently honesty was the password.
+- **Kai (thinks)** _(awed)_: And in the middle, on a stone table, a book made of light. The Manuscript.
+- **Kai (thinks)** _(awed)_: I opened it. And on the very first page, I found a list of every character in this world.
+- **Kai (thinks)** _(awed)_: Above the list, a title. Crown of Ash. And the Author's name, smudged, like someone wiped it with a thumb.
+- **Kai (thinks)** _(awed)_: Lucien. Elsa. Varn. Mira. Seren. Corvin.
+- **Kai (thinks)** _(dread)_: And at the very bottom, in fresh red ink: Kai. Status: to be deleted.
+- **Corvin** _(threat)_: I wondered which page you'd read first.
+- **Kai (thinks)** _(dread)_: Corvin stood in the doorway. But the voice wasn't his. It was colder. Older. Familiar.
+- **Editor** _(threat)_: Hello again, typo.
+- **Kai** _(angry)_: You're wearing the Headmaster like a coat.
+- **Editor** _(calm)_: Characters are just costumes, Kai. I've worn a footman. A headmaster. Even a princess, once.
+- **Kai (thinks)** _(dread)_: Even a princess. My blood went cold.
+- **Seren** _(quiet)_: I'm sorry, Kai.
+- **Kai (thinks)** _(dread)_: Seren walked in behind him. Not fainting. Not distracting anyone.
+- **Seren** _(sad)_: He promised I'd go home. Two years, Kai. I just want to go home.
+- **Kai (thinks)** _(dread)_: The heist was never a heist. It was a trap. And I'd walked in with a pen and a smile.
+
+## s07_manuscript — One sentence
+
+- **Editor** _(calm)_: Give me the quill, and I'll make it painless. A clean deletion. No pain. No memory.
+- **Kai (thinks)** _(panic)_: Red ink rose from the floor like smoke. The chains on the books began to rattle.
+- **System** _(glitch)_: Plot integrity: twelve percent.
+- **Kai (thinks)** _(tense)_: And there it was. The moment from my cold open. The book falling apart around me.
+- **Kai (thinks)** _(tense)_: I had one sentence in the Manuscript. Home, or Lucien's flame.
+- **Kai (thinks)** _(sad)_: Home meant my mom. Her terrible coffee. A face I could finally see again.
+- **Kai (thinks)** _(sad)_: Lucien meant a boy who learned to light a candle because I believed he could.
+- **Editor** _(threat)_: Choose, typo. Every second you wait, the book loses another page.
+- **Kai (thinks)** _(thoughtful)_: And then I realized something. The Editor wanted me to choose. Because either way, I'd be gone.
+- **Kai (thinks)** _(thoughtful)_: If I went home, Kai disappears. If I fixed Lucien, the Editor deletes me with the receipt.
+- **Kai (thinks)** _(determined)_: Every reader knows the rule for traps like this. If both doors are bad, write a third door.
+- **Lucien** _(shout)_: Kai!
+- **Kai (thinks)** _(awed)_: Lucien. He'd followed me. Of course he had.
+- **Lucien** _(determined)_: I'm still angry at you. But nobody deletes my butler except me.
+- **System** _(cold)_: Name spoken by the main character.
+- **Editor** _(cold)_: Touching. Irrelevant.
+- **Kai (thinks)** _(panic)_: A wave of red ink hit Lucien. Without his flame, he had nothing to block it.
+- **Seren** _(shout)_: No!
+- **Kai (thinks)** _(awed)_: Seren stepped in front of him. A shield of white light. The princess's power from chapter one hundred.
+- **Seren** _(shout)_: I'm done following the script. Write it, Kai. Whatever it is. Write it now!
+- **Editor** _(cold)_: Traitor. The princess was always my favorite costume. Let's take her back.
+- **Kai (thinks)** _(panic)_: Seren's outline flickered. The princess's crown blurred. Her face began to fade.
+- **Kai** _(shout)_: Hana! Your name is Hana! Not Seren, not the princess. Hana!
+- **Kai (thinks)** _(awed)_: Her edges snapped back. The Editor could delete a costume. He couldn't delete a reader.
+- **Dorian** _(shout)_: Whatever this is, we're watching! All of us!
+- **Kai (thinks)** _(awed)_: Dorian. And behind him, Finn. And behind Finn, half the first-year class, in pajamas.
+- **System** _(glitch)_: Witness count: forty-three. Editorial power unstable.
+- **Kai (thinks)** _(determined)_: I put the quill to the Manuscript. And I didn't write home. I didn't write Lucien's flame.
+- **Kai (thinks)** _(determined)_: I wrote one sentence.
+- **Kai** _(shout)_: The Editor has no power over a story its readers love.
+- **Kai (thinks)** _(awed)_: The Manuscript blazed gold. And I heard something I didn't expect. Voices.
+- **Kai (thinks)** _(awed)_: Thousands of them. Every reader who ever read Crown of Ash. Every comment. Every theory.
+- **Kai (thinks)** _(awed)_: Lucien deserved better. Elsa is the best character. Please let the butler live. I want a sequel.
+- **Kai (thinks)** _(awed)_: Comments. Real comments, from real people. Every one of them, a word of power.
+- **Editor** _(panic)_: No. No! Readers don't decide canon!
+- **Editor** _(shout)_: I kept this story clean for six years! Without me, it's chaos! Nobody finishes chaos!
+- **Kai** _(determined)_: Then let the readers finish it. That's the whole point of a story.
+- **Kai** _(smirk)_: They do now.
+- **Kai (thinks)** _(awed)_: The red ink tore out of Corvin like a shadow ripped from a wall. Then it shattered into letters.
+- **Kai (thinks)** _(calm)_: Thousands of tiny red letters, falling. Harmless. Just ink.
+- **Corvin** _(confused)_: Where... where am I? Why is my beard wet?
+- **System** _(cold)_: Editorial authority revoked. Plot integrity restored: one hundred percent.
+
+## s08_after — The Author's message
+
+- **Kai (thinks)** _(calm)_: The cracks in the sky closed by morning. Like nothing had ever happened.
+- **Lucien** _(smile)_: My flame came back. Bigger than before. The Manuscript paid me back with interest.
+- **Lucien** _(dry)_: I'm still angry, by the way.
+- **Kai** _(warm)_: I know. You can be angry and stand next to me. That's what friends do.
+- **Lucien** _(serious)_: From now on, you ask before you write my life. Deal?
+- **Kai** _(smirk)_: Deal. Kai's honor.
+- **Finn** _(smile)_: Kai! I polished my boots myself! Look! Okay, they're a little sticky.
+- **Dorian** _(dry)_: Don't get used to me being nice, butler. Tomorrow I'm a jerk again.
+- **Kai** _(smirk)_: Wouldn't have it any other way. Rivals need consistency.
+- **Corvin** _(dry)_: I owe you an apology, young man. And a new beard comb. Mine is full of ink.
+- **Seren** _(dry)_: I gave up my way home, you know. For a butler with bad hair.
+- **Kai** _(warm)_: And I'll find you another one. A better one. That's a reader's promise.
+- **Seren** _(quiet)_: Do you miss it? Home?
+- **Kai** _(warm)_: Every day. But I think home is wherever people say your name.
+- **Seren** _(smile)_: That's the cheesiest thing anyone has said in this entire book. Hana approves.
+- **Kai (thinks)** _(warm)_: Seren didn't follow the script anymore. For the first time in two years, she didn't know what came next.
+- **Kai (thinks)** _(warm)_: She said it was terrifying. She was smiling when she said it.
+- **Elsa** _(dry)_: I leave you alone for one week, and the sky cracks. Of course it was you.
+- **Kai** _(smile)_: Elsa! You came all the way to the Academy?
+- **Elsa** _(dry)_: Someone has to make sure you start lessons at six. Sharp. Even here.
+- **Kai (thinks)** _(warm)_: That night, I tried to remember my mother's face again. And this time, it was there.
+- **Kai (thinks)** _(warm)_: The Manuscript had given back every word the pen had taken. Every single one.
+- **System** _(cold)_: Author privileges increased. Five percent.
+- **Kai (thinks)** _(dread)_: Then something buzzed in my pocket. Something that shouldn't exist in this world.
+- **Kai (thinks)** _(dread)_: My phone. My real phone. From my real life. One new notification.
+- **Kai (thinks)** _(dread)_: A reply to my comment. The one that started all of this.
+- **Kai (thinks)** _(dread)_: From a user called ashfan ninety-nine. The very first commenter on chapter three hundred.
+- **Kai (thinks)** _(awed)_: It said: You're doing great, Kai. Chapter three hundred and one is coming. I wrote you in.
+- **Kai (thinks)** _(awed)_: The Author wasn't a god. The Author was a reader. Just like me.
+- **Kai** _(smirk)_: If you want to meet the Author with me... you know what to do.

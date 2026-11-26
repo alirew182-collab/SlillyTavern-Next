@@ -1,0 +1,2764 @@
+{
+ "series": "UNWRITTEN",
+ "episode": 3,
+ "title": "One Percent Author",
+ "full_title": "UNWRITTEN · Ep. 3 — One Percent Author",
+ "scenes": [
+  {
+   "scene": "s01_hook",
+   "title": "Cold open: the book is cracking",
+   "ambience": "archive",
+   "music": "tension_pulse"
+  },
+  {
+   "scene": "s02_pen",
+   "title": "The pen that writes reality",
+   "ambience": "manor_night",
+   "music": "dark_pad"
+  },
+  {
+   "scene": "s03_academy",
+   "title": "The Royal Academy arc",
+   "ambience": "garden_day",
+   "music": "light_ostinato"
+  },
+  {
+   "scene": "s04_seren",
+   "title": "The other reader",
+   "ambience": "garden_day",
+   "music": "investigation"
+  },
+  {
+   "scene": "s05_price",
+   "title": "Chapter forty-one",
+   "ambience": "manor_day",
+   "music": "tension_pulse"
+  },
+  {
+   "scene": "s06_heist",
+   "title": "The Restricted Section",
+   "ambience": "archive",
+   "music": "investigation"
+  },
+  {
+   "scene": "s07_manuscript",
+   "title": "One sentence",
+   "ambience": "archive",
+   "music": "climax"
+  },
+  {
+   "scene": "s08_after",
+   "title": "The Author's message",
+   "ambience": "manor_dawn",
+   "music": "resolve"
+  }
+ ],
+ "lines": [
+  {
+   "id": "L001",
+   "scene": "s01_hook",
+   "speaker": "System",
+   "text": "Warning. Plot integrity: twelve percent.",
+   "emotion": "glitch",
+   "sfx": [
+    "system_chime",
+    "glitch",
+    "sub_drop"
+   ],
+   "visual": "archive_gold | kai:shock | ui:integrity 12% red | cracks"
+  },
+  {
+   "id": "L002",
+   "scene": "s01_hook",
+   "speaker": "Kai_inner",
+   "text": "I had one percent of the Author's power. I used it to fix one small thing.",
+   "emotion": "tense",
+   "sfx": [
+    "heartbeat"
+   ],
+   "visual": "archive_gold | kai:shock | cracks"
+  },
+  {
+   "id": "L003",
+   "scene": "s01_hook",
+   "speaker": "Kai_inner",
+   "text": "And now the whole book is falling apart.",
+   "emotion": "dread",
+   "sfx": [
+    "silence",
+    "impact_big"
+   ],
+   "visual": "kai:closeup | cracks | impact_frame"
+  },
+  {
+   "id": "L004",
+   "scene": "s01_hook",
+   "speaker": "none",
+   "text": "",
+   "emotion": "neutral",
+   "sfx": [
+    "impact_big",
+    "riser_short"
+   ],
+   "visual": "series_logo",
+   "dur": 4.2
+  },
+  {
+   "id": "L005",
+   "scene": "s01_hook",
+   "speaker": "Kai_inner",
+   "text": "Let me back up. One week. One pen. Zero instructions.",
+   "emotion": "dry",
+   "sfx": [
+    "whoosh",
+    "page_turn"
+   ],
+   "visual": "page_turn | title:ONE WEEK EARLIER"
+  },
+  {
+   "id": "L006",
+   "scene": "s02_pen",
+   "speaker": "Kai_inner",
+   "text": "The morning after the archive, the quill was still on my desk. Still wet. Still warm.",
+   "emotion": "tense",
+   "sfx": [
+    "heartbeat"
+   ],
+   "visual": "quill | glow"
+  },
+  {
+   "id": "L007",
+   "scene": "s02_pen",
+   "speaker": "System",
+   "text": "Author privileges: one percent. Remaining ink: one hundred words.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime"
+   ],
+   "visual": "servant_room | ui:ink 100 gold"
+  },
+  {
+   "id": "L008",
+   "scene": "s02_pen",
+   "speaker": "Kai_inner",
+   "text": "One hundred words. A web novel chapter is three thousand. I had a tweet's worth of godhood.",
+   "emotion": "deadpan",
+   "sfx": [],
+   "visual": "servant_room | kai:deadpan"
+  },
+  {
+   "id": "L009",
+   "scene": "s02_pen",
+   "speaker": "Kai_inner",
+   "text": "Every reader dreams of this. Fixing the plot holes. Saving the side characters. Deleting the love triangle.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "servant_room | kai:smirk"
+  },
+  {
+   "id": "L010",
+   "scene": "s02_pen",
+   "speaker": "Kai_inner",
+   "text": "So I started small. Outside, it had been raining for three days.",
+   "emotion": "calm",
+   "sfx": [
+    "wind"
+   ],
+   "visual": "window_rain"
+  },
+  {
+   "id": "L011",
+   "scene": "s02_pen",
+   "speaker": "Kai",
+   "text": "Okay. Here goes nothing.",
+   "emotion": "nervous",
+   "sfx": [
+    "quill"
+   ],
+   "visual": "servant_room | kai:nervous"
+  },
+  {
+   "id": "L012",
+   "scene": "s02_pen",
+   "speaker": "Kai_inner",
+   "text": "I wrote four words on a blank page. It stopped raining.",
+   "emotion": "awed",
+   "sfx": [
+    "quill"
+   ],
+   "visual": "quill_write | text:It stopped raining."
+  },
+  {
+   "id": "L013",
+   "scene": "s02_pen",
+   "speaker": "Kai_inner",
+   "text": "And outside my window, every single raindrop froze in the air. Then vanished.",
+   "emotion": "awed",
+   "sfx": [
+    "magic_hum",
+    "glass"
+   ],
+   "visual": "window_clear"
+  },
+  {
+   "id": "L014",
+   "scene": "s02_pen",
+   "speaker": "System",
+   "text": "Edit accepted. Ink remaining: ninety-six words.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime",
+    "ui_tick_down"
+   ],
+   "visual": "servant_room | ui:ink 96 gold"
+  },
+  {
+   "id": "L015",
+   "scene": "s02_pen",
+   "speaker": "Kai",
+   "text": "I just changed the weather. With a pen. I'm basically a weather god now.",
+   "emotion": "smirk",
+   "sfx": [
+    "comedic_sting"
+   ],
+   "visual": "servant_room | kai:smirk closeup"
+  },
+  {
+   "id": "L016",
+   "scene": "s02_pen",
+   "speaker": "Kai_inner",
+   "text": "Naturally, my next idea was the most reasonable one. Fix myself.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "servant_room | kai:smirk"
+  },
+  {
+   "id": "L017",
+   "scene": "s02_pen",
+   "speaker": "Kai_inner",
+   "text": "I wrote: Kai has incredible mana, perfect hair, and abs.",
+   "emotion": "smirk",
+   "sfx": [
+    "quill"
+   ],
+   "visual": "quill_write | text:Kai has incredible mana."
+  },
+  {
+   "id": "L018",
+   "scene": "s02_pen",
+   "speaker": "System",
+   "text": "Edit rejected. Authors may not edit themselves.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime",
+    "censor_beep"
+   ],
+   "visual": "servant_room | ui:rejected red"
+  },
+  {
+   "id": "L019",
+   "scene": "s02_pen",
+   "speaker": "Kai",
+   "text": "Not even the abs?",
+   "emotion": "deadpan",
+   "sfx": [
+    "comedic_sting"
+   ],
+   "visual": "servant_room | kai:deadpan"
+  },
+  {
+   "id": "L020",
+   "scene": "s02_pen",
+   "speaker": "System",
+   "text": "Especially not the abs.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime"
+   ],
+   "visual": "servant_room | ui:rejected red"
+  },
+  {
+   "id": "L021",
+   "scene": "s02_pen",
+   "speaker": "Kai_inner",
+   "text": "For one perfect hour, I was the happiest extra in literary history.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "manor_dawn | kai:smirk"
+  },
+  {
+   "id": "L022",
+   "scene": "s02_pen",
+   "speaker": "Kai_inner",
+   "text": "Then the cook ran out of the kitchen, crying.",
+   "emotion": "shock",
+   "sfx": [
+    "footsteps_run"
+   ],
+   "visual": "kitchen | kai:shock"
+  },
+  {
+   "id": "L023",
+   "scene": "s02_pen",
+   "speaker": "Elsa",
+   "text": "She forgot her mother's bread recipe. Thirty years she's baked it. This morning, it was just gone.",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "kitchen | elsa:serious"
+  },
+  {
+   "id": "L024",
+   "scene": "s02_pen",
+   "speaker": "Kai_inner",
+   "text": "Gone. The way four words can be gone.",
+   "emotion": "dread",
+   "sfx": [
+    "sub_drop"
+   ],
+   "visual": "kai:closeup"
+  },
+  {
+   "id": "L025",
+   "scene": "s02_pen",
+   "speaker": "Kai_inner",
+   "text": "I flipped to the back of the page. In red ink, someone had written a receipt.",
+   "emotion": "dread",
+   "sfx": [
+    "paper_rustle"
+   ],
+   "visual": "draft_page | text:RECEIPT"
+  },
+  {
+   "id": "L026",
+   "scene": "s02_pen",
+   "speaker": "Kai_inner",
+   "text": "Four words written. Four words erased. Taken from: Martha, the cook.",
+   "emotion": "dread",
+   "sfx": [
+    "heartbeat"
+   ],
+   "visual": "draft_page | text:RECEIPT crossed"
+  },
+  {
+   "id": "L027",
+   "scene": "s02_pen",
+   "speaker": "Kai_inner",
+   "text": "Every word I write has to be paid for. With a word somebody else loses.",
+   "emotion": "dread",
+   "sfx": [
+    "silence",
+    "impact"
+   ],
+   "visual": "evidence_board | clue cost"
+  },
+  {
+   "id": "L028",
+   "scene": "s02_pen",
+   "speaker": "Kai",
+   "text": "That is the worst terms and conditions I have ever read.",
+   "emotion": "angry",
+   "sfx": [],
+   "visual": "servant_room | kai:angry"
+  },
+  {
+   "id": "L029",
+   "scene": "s02_pen",
+   "speaker": "Kai_inner",
+   "text": "I wrote one more sentence that night. The bread recipe came back.",
+   "emotion": "quiet",
+   "sfx": [
+    "quill"
+   ],
+   "visual": "quill_write | text:Martha remembered."
+  },
+  {
+   "id": "L030",
+   "scene": "s02_pen",
+   "speaker": "Kai_inner",
+   "text": "And somewhere in the manor, a stable boy forgot how to whistle.",
+   "emotion": "sad",
+   "sfx": [],
+   "visual": "garden_night | kai:sad"
+  },
+  {
+   "id": "L031",
+   "scene": "s02_pen",
+   "speaker": "Kai_inner",
+   "text": "Rule one of the pen. There are no free edits. Only trades.",
+   "emotion": "determined",
+   "sfx": [],
+   "visual": "evidence_board | clue cost"
+  },
+  {
+   "id": "L032",
+   "scene": "s02_pen",
+   "speaker": "Kai_inner",
+   "text": "I put the quill in a drawer. I promised myself I wouldn't use it again.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "servant_room | kai:calm"
+  },
+  {
+   "id": "L033",
+   "scene": "s02_pen",
+   "speaker": "Kai_inner",
+   "text": "A raven arrived the same week. A letter from the north, in very careful handwriting.",
+   "emotion": "warm",
+   "sfx": [
+    "raven"
+   ],
+   "visual": "letter | varn_seal"
+  },
+  {
+   "id": "L034",
+   "scene": "s02_pen",
+   "speaker": "Kai_inner",
+   "text": "Thank you for my brother. He smiles now. It's terrifying. Love, Mira.",
+   "emotion": "warm",
+   "sfx": [
+    "paper_rustle"
+   ],
+   "visual": "letter | varn_seal"
+  },
+  {
+   "id": "L035",
+   "scene": "s02_pen",
+   "speaker": "Elsa",
+   "text": "A letter from House Varn. For a butler. I am not even going to ask.",
+   "emotion": "dry",
+   "sfx": [],
+   "visual": "corridor_day | elsa:smirk"
+  },
+  {
+   "id": "L036",
+   "scene": "s02_pen",
+   "speaker": "Elsa",
+   "text": "But Kai. Whatever that pen is, I've seen your face when you look at it. Be careful.",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "corridor_day | elsa:serious closeup"
+  },
+  {
+   "id": "L037",
+   "scene": "s02_pen",
+   "speaker": "Kai_inner",
+   "text": "That promise lasted three days.",
+   "emotion": "deadpan",
+   "sfx": [
+    "comedic_sting"
+   ],
+   "visual": "servant_room | kai:deadpan"
+  },
+  {
+   "id": "L038",
+   "scene": "s03_academy",
+   "speaker": "Kai_inner",
+   "text": "In the original book, chapter four is where everything changes. The Academy arc.",
+   "emotion": "neutral",
+   "sfx": [],
+   "visual": "book_page | glow"
+  },
+  {
+   "id": "L039",
+   "scene": "s03_academy",
+   "speaker": "Kai_inner",
+   "text": "Lucien leaves the manor for the Royal Academy. He meets his rival. He meets the heroine.",
+   "emotion": "neutral",
+   "sfx": [],
+   "visual": "academy | wide"
+  },
+  {
+   "id": "L040",
+   "scene": "s03_academy",
+   "speaker": "Kai_inner",
+   "text": "And the butler stays home. Forever. Off-screen.",
+   "emotion": "deadpan",
+   "sfx": [],
+   "visual": "manor_gate_day | kai:deadpan"
+  },
+  {
+   "id": "L041",
+   "scene": "s03_academy",
+   "speaker": "Lucien",
+   "text": "You're not coming? Who's going to tell me when I'm being stupid?",
+   "emotion": "sad",
+   "sfx": [],
+   "visual": "manor_gate_day | lucien:sad"
+  },
+  {
+   "id": "L042",
+   "scene": "s03_academy",
+   "speaker": "Kai",
+   "text": "You'll find someone. Probably a rival with a tragic backstory.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "manor_gate_day | kai:smirk"
+  },
+  {
+   "id": "L043",
+   "scene": "s03_academy",
+   "speaker": "Kai_inner",
+   "text": "He left at dawn. I lasted until lunch.",
+   "emotion": "deadpan",
+   "sfx": [],
+   "visual": "manor_gate_day | empty"
+  },
+  {
+   "id": "L044",
+   "scene": "s03_academy",
+   "speaker": "Kai_inner",
+   "text": "Then I opened the drawer.",
+   "emotion": "tense",
+   "sfx": [
+    "door_creak",
+    "heartbeat"
+   ],
+   "visual": "quill | glow"
+  },
+  {
+   "id": "L045",
+   "scene": "s03_academy",
+   "speaker": "Kai_inner",
+   "text": "Six words. The butler went with the young master.",
+   "emotion": "determined",
+   "sfx": [
+    "quill"
+   ],
+   "visual": "quill_write | text:The butler went with him."
+  },
+  {
+   "id": "L046",
+   "scene": "s03_academy",
+   "speaker": "System",
+   "text": "Edit accepted. Ink remaining: eighty-seven words.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime",
+    "ui_tick_down"
+   ],
+   "visual": "ui:ink 87 gold"
+  },
+  {
+   "id": "L047",
+   "scene": "s03_academy",
+   "speaker": "Kai_inner",
+   "text": "And I never found out who paid for those six words. I didn't want to know.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "kai:closeup"
+  },
+  {
+   "id": "L048",
+   "scene": "s03_academy",
+   "speaker": "Lucien",
+   "text": "Kai? How are you on this carriage? You waved goodbye this morning!",
+   "emotion": "shock",
+   "sfx": [],
+   "visual": "carriage | lucien:shock"
+  },
+  {
+   "id": "L049",
+   "scene": "s03_academy",
+   "speaker": "Kai",
+   "text": "I took a shortcut. Through the plot.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "carriage | kai:smirk"
+  },
+  {
+   "id": "L050",
+   "scene": "s03_academy",
+   "speaker": "Lucien",
+   "text": "I'm not even going to pretend I understood that. I'm just glad you're here.",
+   "emotion": "smile",
+   "sfx": [],
+   "visual": "carriage | lucien:smile"
+  },
+  {
+   "id": "L051",
+   "scene": "s03_academy",
+   "speaker": "Kai_inner",
+   "text": "The carriage ride took six hours. He talked for five of them. It was the best trip of my life.",
+   "emotion": "warm",
+   "sfx": [
+    "wind"
+   ],
+   "visual": "carriage | wide"
+  },
+  {
+   "id": "L052",
+   "scene": "s03_academy",
+   "speaker": "Kai_inner",
+   "text": "The Royal Academy looked exactly like the illustrations. Towers, banners, and very expensive fog.",
+   "emotion": "awed",
+   "sfx": [
+    "birds",
+    "wind"
+   ],
+   "visual": "academy | banners"
+  },
+  {
+   "id": "L053",
+   "scene": "s03_academy",
+   "speaker": "Corvin",
+   "text": "Welcome, students. Some of you will become legends. Most of you will become footnotes.",
+   "emotion": "cold",
+   "sfx": [],
+   "visual": "academy_hall | corvin:calm"
+  },
+  {
+   "id": "L054",
+   "scene": "s03_academy",
+   "speaker": "Kai_inner",
+   "text": "Headmaster Corvin. In the book, he gets three lines and a nice beard. I didn't trust either.",
+   "emotion": "dry",
+   "sfx": [],
+   "visual": "academy_hall | corvin:smirk"
+  },
+  {
+   "id": "L055",
+   "scene": "s03_academy",
+   "speaker": "Corvin",
+   "text": "Remember the oldest law of this kingdom. Everything that happens has already been written.",
+   "emotion": "cold",
+   "sfx": [],
+   "visual": "academy_hall | corvin:closeup"
+  },
+  {
+   "id": "L056",
+   "scene": "s03_academy",
+   "speaker": "Corvin",
+   "text": "By the Hand That Writes. Do not try to change your chapter. The Hand does not forgive typos.",
+   "emotion": "threat",
+   "sfx": [
+    "sub_drop"
+   ],
+   "visual": "academy_hall | corvin:calm"
+  },
+  {
+   "id": "L057",
+   "scene": "s03_academy",
+   "speaker": "Kai_inner",
+   "text": "Typos. There it was again. That word.",
+   "emotion": "dread",
+   "sfx": [
+    "heartbeat"
+   ],
+   "visual": "kai:closeup"
+  },
+  {
+   "id": "L058",
+   "scene": "s03_academy",
+   "speaker": "Corvin",
+   "text": "Your first history lesson. Three hundred years ago, a single typo appeared in the royal chronicle.",
+   "emotion": "cold",
+   "sfx": [],
+   "visual": "academy_hall | corvin:calm"
+  },
+  {
+   "id": "L059",
+   "scene": "s03_academy",
+   "speaker": "Corvin",
+   "text": "One wrong letter. Peace became pierce. And by the next morning, the kingdom was at war.",
+   "emotion": "cold",
+   "sfx": [
+    "sub_drop"
+   ],
+   "visual": "academy_hall | corvin:closeup"
+  },
+  {
+   "id": "L060",
+   "scene": "s03_academy",
+   "speaker": "Dorian",
+   "text": "That's a children's story, Headmaster.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "academy_hall | dorian:smirk"
+  },
+  {
+   "id": "L061",
+   "scene": "s03_academy",
+   "speaker": "Corvin",
+   "text": "So is every true story, Mister Hale. Until it happens to you.",
+   "emotion": "threat",
+   "sfx": [],
+   "visual": "academy_hall | corvin:closeup"
+  },
+  {
+   "id": "L062",
+   "scene": "s03_academy",
+   "speaker": "Kai_inner",
+   "text": "The whole class laughed. I didn't. I had a pen in my sleeve that could do exactly that.",
+   "emotion": "dread",
+   "sfx": [
+    "heartbeat"
+   ],
+   "visual": "academy_hall | kai:tense"
+  },
+  {
+   "id": "L063",
+   "scene": "s03_academy",
+   "speaker": "Corvin",
+   "text": "Servants wait outside. Unless, of course, you can pass the entrance trial.",
+   "emotion": "cold",
+   "sfx": [],
+   "visual": "academy_hall | corvin:closeup"
+  },
+  {
+   "id": "L064",
+   "scene": "s03_academy",
+   "speaker": "Kai_inner",
+   "text": "The entrance trial. A crystal that glows when you touch it. If you have mana.",
+   "emotion": "tense",
+   "sfx": [],
+   "visual": "academy_hall | crystal"
+  },
+  {
+   "id": "L065",
+   "scene": "s03_academy",
+   "speaker": "Kai_inner",
+   "text": "I had exactly zero mana. And eighty-seven words.",
+   "emotion": "deadpan",
+   "sfx": [],
+   "visual": "academy_hall | kai:nervous"
+  },
+  {
+   "id": "L066",
+   "scene": "s03_academy",
+   "speaker": "Dorian",
+   "text": "Look, a butler wants to play wizard. Go on. Touch it. We could use a laugh.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "academy_hall | dorian:smirk"
+  },
+  {
+   "id": "L067",
+   "scene": "s03_academy",
+   "speaker": "Kai_inner",
+   "text": "Dorian of House Hale. Lucien's rival. In the book, he's a jerk for two hundred chapters.",
+   "emotion": "dry",
+   "sfx": [],
+   "visual": "academy_hall | dorian:smirk"
+  },
+  {
+   "id": "L068",
+   "scene": "s03_academy",
+   "speaker": "Kai_inner",
+   "text": "I wrote under my sleeve. Three words. The crystal glows.",
+   "emotion": "determined",
+   "sfx": [
+    "quill"
+   ],
+   "visual": "quill_write | text:The crystal glows."
+  },
+  {
+   "id": "L069",
+   "scene": "s03_academy",
+   "speaker": "Kai_inner",
+   "text": "The crystal did not glow.",
+   "emotion": "deadpan",
+   "sfx": [
+    "silence"
+   ],
+   "visual": "academy_hall | crystal"
+  },
+  {
+   "id": "L070",
+   "scene": "s03_academy",
+   "speaker": "Kai_inner",
+   "text": "It exploded.",
+   "emotion": "shock",
+   "sfx": [
+    "impact_big",
+    "glass"
+   ],
+   "visual": "academy_hall | crystal explode | impact_frame"
+  },
+  {
+   "id": "L071",
+   "scene": "s03_academy",
+   "speaker": "Corvin",
+   "text": "Interesting. Very interesting.",
+   "emotion": "cold",
+   "sfx": [],
+   "visual": "academy_hall | corvin:closeup"
+  },
+  {
+   "id": "L072",
+   "scene": "s03_academy",
+   "speaker": "Dorian",
+   "text": "That's... that's not possible. Butlers don't have mana!",
+   "emotion": "shock",
+   "sfx": [],
+   "visual": "academy_hall | dorian:shock"
+  },
+  {
+   "id": "L073",
+   "scene": "s03_academy",
+   "speaker": "Kai",
+   "text": "Modern butlers do. Very competitive industry.",
+   "emotion": "smirk",
+   "sfx": [
+    "comedic_sting"
+   ],
+   "visual": "academy_hall | kai:smirk"
+  },
+  {
+   "id": "L074",
+   "scene": "s03_academy",
+   "speaker": "Kai_inner",
+   "text": "Everyone was laughing. Lucien was grinning so hard it looked painful.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "academy_hall | lucien:smile"
+  },
+  {
+   "id": "L075",
+   "scene": "s03_academy",
+   "speaker": "Corvin",
+   "text": "The butler is admitted. As an attendant-student. Uniform, dormitory, and detention, probably.",
+   "emotion": "dry",
+   "sfx": [],
+   "visual": "academy_hall | corvin:calm"
+  },
+  {
+   "id": "L076",
+   "scene": "s03_academy",
+   "speaker": "Kai_inner",
+   "text": "Attendant-student. Not a background extra. Not off-screen. An actual seat in the Academy arc.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "academy_hall | kai:smirk"
+  },
+  {
+   "id": "L077",
+   "scene": "s03_academy",
+   "speaker": "Kai_inner",
+   "text": "And then, for no reason, I tried to remember my mother's face.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "kai:closeup"
+  },
+  {
+   "id": "L078",
+   "scene": "s03_academy",
+   "speaker": "Kai_inner",
+   "text": "I could remember her voice. Her terrible jokes. The smell of her coffee.",
+   "emotion": "sad",
+   "sfx": [],
+   "visual": "memory_photo"
+  },
+  {
+   "id": "L079",
+   "scene": "s03_academy",
+   "speaker": "Kai_inner",
+   "text": "But her face... was just a blank space. Like a page somebody erased.",
+   "emotion": "dread",
+   "sfx": [
+    "sub_drop",
+    "heartbeat"
+   ],
+   "visual": "memory_photo | erasing"
+  },
+  {
+   "id": "L080",
+   "scene": "s03_academy",
+   "speaker": "Kai_inner",
+   "text": "Three words. The crystal glows. The price was paid by me.",
+   "emotion": "dread",
+   "sfx": [
+    "silence"
+   ],
+   "visual": "kai:closeup erasing"
+  },
+  {
+   "id": "L081",
+   "scene": "s04_seren",
+   "speaker": "Kai_inner",
+   "text": "That night I couldn't sleep. So I walked the Academy gardens. And I wasn't alone.",
+   "emotion": "quiet",
+   "sfx": [
+    "footsteps",
+    "wind"
+   ],
+   "visual": "garden_night | kai:calm"
+  },
+  {
+   "id": "L082",
+   "scene": "s04_seren",
+   "speaker": "Seren",
+   "text": "You're not supposed to be here. The butler stays home in chapter four.",
+   "emotion": "cold",
+   "sfx": [],
+   "visual": "garden_night | seren:calm"
+  },
+  {
+   "id": "L083",
+   "scene": "s04_seren",
+   "speaker": "Kai_inner",
+   "text": "Princess Seren. The heroine of Crown of Ash. Smart, cold, and always three steps ahead.",
+   "emotion": "tense",
+   "sfx": [],
+   "visual": "garden_night | seren:smirk"
+  },
+  {
+   "id": "L084",
+   "scene": "s04_seren",
+   "speaker": "Kai_inner",
+   "text": "And she had just said the words chapter four.",
+   "emotion": "dread",
+   "sfx": [
+    "silence",
+    "sub_drop"
+   ],
+   "visual": "garden_night | kai:shock closeup"
+  },
+  {
+   "id": "L085",
+   "scene": "s04_seren",
+   "speaker": "Kai",
+   "text": "You read it. You've read Crown of Ash.",
+   "emotion": "shock",
+   "sfx": [],
+   "visual": "garden_night | kai:shock"
+  },
+  {
+   "id": "L086",
+   "scene": "s04_seren",
+   "speaker": "Seren",
+   "text": "Twice. Then I died on a bus. Then I woke up here, two years ago, as her.",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "garden_night | seren:serious"
+  },
+  {
+   "id": "L087",
+   "scene": "s04_seren",
+   "speaker": "Kai_inner",
+   "text": "Another reader. Another transmigrator. And she had been here two years longer than me.",
+   "emotion": "awed",
+   "sfx": [],
+   "visual": "split_panel | kai:shock | seren:calm"
+  },
+  {
+   "id": "L088",
+   "scene": "s04_seren",
+   "speaker": "Kai",
+   "text": "Wait. Twice? You read the whole thing twice? Including that ending?",
+   "emotion": "shock",
+   "sfx": [],
+   "visual": "garden_night | kai:shock"
+  },
+  {
+   "id": "L089",
+   "scene": "s04_seren",
+   "speaker": "Seren",
+   "text": "The ending was beautiful. Lucien gives up the crown. It's tragic. It's perfect.",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "garden_night | seren:serious"
+  },
+  {
+   "id": "L090",
+   "scene": "s04_seren",
+   "speaker": "Kai",
+   "text": "It was the worst ending in web novel history! I literally left a comment about it!",
+   "emotion": "angry",
+   "sfx": [
+    "comedic_sting"
+   ],
+   "visual": "garden_night | kai:angry"
+  },
+  {
+   "id": "L091",
+   "scene": "s04_seren",
+   "speaker": "Seren",
+   "text": "Oh. You're that comment. Worst ending ever, I could write it better. Everyone hated that comment.",
+   "emotion": "dry",
+   "sfx": [],
+   "visual": "garden_night | seren:smirk"
+  },
+  {
+   "id": "L092",
+   "scene": "s04_seren",
+   "speaker": "Kai",
+   "text": "I stand by it.",
+   "emotion": "deadpan",
+   "sfx": [],
+   "visual": "garden_night | kai:deadpan"
+  },
+  {
+   "id": "L093",
+   "scene": "s04_seren",
+   "speaker": "Seren",
+   "text": "Prove you're a reader. What's the name of Lucien's horse in chapter eighty?",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "garden_night | seren:serious"
+  },
+  {
+   "id": "L094",
+   "scene": "s04_seren",
+   "speaker": "Kai",
+   "text": "Trick question. He doesn't have a horse. He has a very angry goat named Duke.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "garden_night | kai:smirk"
+  },
+  {
+   "id": "L095",
+   "scene": "s04_seren",
+   "speaker": "Seren",
+   "text": "...Okay. You're a reader.",
+   "emotion": "dry",
+   "sfx": [
+    "comedic_sting"
+   ],
+   "visual": "garden_night | seren:smirk"
+  },
+  {
+   "id": "L096",
+   "scene": "s04_seren",
+   "speaker": "Seren",
+   "text": "You want to know how I survived two years? I follow the script. Every line. Every scene.",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "garden_night | seren:serious closeup"
+  },
+  {
+   "id": "L097",
+   "scene": "s04_seren",
+   "speaker": "Seren",
+   "text": "I know where the assassins wait. I know which tea is poisoned. Because I never change anything.",
+   "emotion": "cold",
+   "sfx": [],
+   "visual": "garden_night | seren:calm"
+  },
+  {
+   "id": "L098",
+   "scene": "s04_seren",
+   "speaker": "Seren",
+   "text": "And then you came along and burned the script.",
+   "emotion": "angry",
+   "sfx": [
+    "impact"
+   ],
+   "visual": "garden_night | seren:angry"
+  },
+  {
+   "id": "L099",
+   "scene": "s04_seren",
+   "speaker": "Kai",
+   "text": "I saved twelve people from a fire. Sorry it ruined your spoilers.",
+   "emotion": "angry",
+   "sfx": [],
+   "visual": "garden_night | kai:angry"
+  },
+  {
+   "id": "L100",
+   "scene": "s04_seren",
+   "speaker": "Seren",
+   "text": "You don't get it. My whole survival is knowing what happens next. Thanks to you, I don't anymore.",
+   "emotion": "angry",
+   "sfx": [],
+   "visual": "garden_night | seren:angry closeup"
+  },
+  {
+   "id": "L101",
+   "scene": "s04_seren",
+   "speaker": "Kai_inner",
+   "text": "For the first time, I saw it from the other side. My changes weren't just saving people.",
+   "emotion": "thoughtful",
+   "sfx": [],
+   "visual": "garden_night | kai:thoughtful"
+  },
+  {
+   "id": "L102",
+   "scene": "s04_seren",
+   "speaker": "Kai_inner",
+   "text": "They were taking away the only map she had.",
+   "emotion": "sad",
+   "sfx": [],
+   "visual": "garden_night | seren:sad"
+  },
+  {
+   "id": "L103",
+   "scene": "s04_seren",
+   "speaker": "Kai",
+   "text": "What's your real name? Not the princess. You.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "garden_night | kai:calm"
+  },
+  {
+   "id": "L104",
+   "scene": "s04_seren",
+   "speaker": "Seren",
+   "text": "Nobody has asked me that in two years.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "garden_night | seren:sad closeup"
+  },
+  {
+   "id": "L105",
+   "scene": "s04_seren",
+   "speaker": "Seren",
+   "text": "Hana. My name was Hana.",
+   "emotion": "quiet",
+   "sfx": [
+    "silence"
+   ],
+   "visual": "garden_night | seren:calm"
+  },
+  {
+   "id": "L106",
+   "scene": "s04_seren",
+   "speaker": "Kai_inner",
+   "text": "Hana. I didn't know it yet, but that name would matter more than any spell in this book.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "garden_night | kai:thoughtful"
+  },
+  {
+   "id": "L107",
+   "scene": "s04_seren",
+   "speaker": "Seren",
+   "text": "One more thing. The Editor came to me last month. He offered me a deal.",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "garden_night | seren:serious"
+  },
+  {
+   "id": "L108",
+   "scene": "s04_seren",
+   "speaker": "Kai",
+   "text": "Let me guess. Go home, if you help him delete me.",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "garden_night | kai:serious"
+  },
+  {
+   "id": "L109",
+   "scene": "s04_seren",
+   "speaker": "Seren",
+   "text": "I didn't say yes.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "garden_night | seren:calm closeup"
+  },
+  {
+   "id": "L110",
+   "scene": "s04_seren",
+   "speaker": "Kai_inner",
+   "text": "She also didn't say no.",
+   "emotion": "dread",
+   "sfx": [
+    "heartbeat"
+   ],
+   "visual": "garden_night | kai:tense"
+  },
+  {
+   "id": "L111",
+   "scene": "s04_seren",
+   "speaker": "Kai_inner",
+   "text": "The next morning, Seren and I made a strange alliance. Not friends. Readers.",
+   "emotion": "calm",
+   "sfx": [
+    "birds"
+   ],
+   "visual": "academy | wide"
+  },
+  {
+   "id": "L112",
+   "scene": "s04_seren",
+   "speaker": "Kai_inner",
+   "text": "She showed me her notebook. Two years of the plot, written from memory. Every date. Every death.",
+   "emotion": "tense",
+   "sfx": [
+    "paper_rustle"
+   ],
+   "visual": "calendar"
+  },
+  {
+   "id": "L113",
+   "scene": "s04_seren",
+   "speaker": "Seren",
+   "text": "Red marks are deaths. Blue marks are things I can't change. Gold marks are where I almost died.",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "calendar"
+  },
+  {
+   "id": "L114",
+   "scene": "s04_seren",
+   "speaker": "Kai",
+   "text": "There are a lot of gold marks.",
+   "emotion": "shock",
+   "sfx": [],
+   "visual": "academy_hall | kai:shock"
+  },
+  {
+   "id": "L115",
+   "scene": "s04_seren",
+   "speaker": "Seren",
+   "text": "The heroine has a very stressful life.",
+   "emotion": "dry",
+   "sfx": [
+    "comedic_sting"
+   ],
+   "visual": "academy_hall | seren:smirk"
+  },
+  {
+   "id": "L116",
+   "scene": "s04_seren",
+   "speaker": "Seren",
+   "text": "Rule of the Academy arc. In chapter forty-one, there's a duel. A student falls from the tower.",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "academy_hall | seren:serious"
+  },
+  {
+   "id": "L117",
+   "scene": "s04_seren",
+   "speaker": "Seren",
+   "text": "His name is Finn. He's fifteen. He dies. It's what makes Lucien take the war seriously.",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "academy_hall | seren:closeup"
+  },
+  {
+   "id": "L118",
+   "scene": "s04_seren",
+   "speaker": "Kai",
+   "text": "Then we stop it.",
+   "emotion": "determined",
+   "sfx": [],
+   "visual": "academy_hall | kai:determined"
+  },
+  {
+   "id": "L119",
+   "scene": "s04_seren",
+   "speaker": "Seren",
+   "text": "If Finn lives, Lucien never becomes the emperor this kingdom needs. Thousands die later. I've done the math.",
+   "emotion": "cold",
+   "sfx": [],
+   "visual": "academy_hall | seren:angry"
+  },
+  {
+   "id": "L120",
+   "scene": "s04_seren",
+   "speaker": "Kai_inner",
+   "text": "And that was the worst part. She wasn't evil. She was a reader who'd done the math.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "kai:closeup"
+  },
+  {
+   "id": "L121",
+   "scene": "s05_price",
+   "speaker": "Kai_inner",
+   "text": "I met Finn the next day. He was trying to polish his boots with a sock.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "academy_hall | finn:calm"
+  },
+  {
+   "id": "L122",
+   "scene": "s05_price",
+   "speaker": "Finn",
+   "text": "Excuse me! You're the butler who exploded the crystal. Can you teach me to shine boots like a noble?",
+   "emotion": "smile",
+   "sfx": [],
+   "visual": "academy_hall | finn:smile"
+  },
+  {
+   "id": "L123",
+   "scene": "s05_price",
+   "speaker": "Kai",
+   "text": "Polishing. My one true skill. Sit down, kid.",
+   "emotion": "smirk",
+   "sfx": [
+    "cutlery"
+   ],
+   "visual": "academy_hall | kai:smirk"
+  },
+  {
+   "id": "L124",
+   "scene": "s05_price",
+   "speaker": "Kai_inner",
+   "text": "He was fifteen. He laughed at all my jokes, even the bad ones. Especially the bad ones.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "academy_hall | finn:smile"
+  },
+  {
+   "id": "L125",
+   "scene": "s05_price",
+   "speaker": "Finn",
+   "text": "When I graduate, I'm going to be a knight. My mom says I talk too much to be a knight.",
+   "emotion": "smile",
+   "sfx": [],
+   "visual": "academy_hall | finn:smile closeup"
+  },
+  {
+   "id": "L126",
+   "scene": "s05_price",
+   "speaker": "Kai_inner",
+   "text": "And I knew he had nine days left. Because I had read his last line.",
+   "emotion": "sad",
+   "sfx": [
+    "silence"
+   ],
+   "visual": "kai:closeup"
+  },
+  {
+   "id": "L127",
+   "scene": "s05_price",
+   "speaker": "Kai_inner",
+   "text": "Chapter forty-one arrived on a Tuesday. Windy. Just like the book described.",
+   "emotion": "tense",
+   "sfx": [
+    "wind",
+    "heartbeat"
+   ],
+   "visual": "academy | tower"
+  },
+  {
+   "id": "L128",
+   "scene": "s05_price",
+   "speaker": "Kai_inner",
+   "text": "The duel was on the tower roof. Lucien against Dorian. And Finn was the second.",
+   "emotion": "tense",
+   "sfx": [],
+   "visual": "tower_top | lucien:determined | dorian:angry"
+  },
+  {
+   "id": "L129",
+   "scene": "s05_price",
+   "speaker": "Dorian",
+   "text": "Ready to lose, little lord?",
+   "emotion": "smirk",
+   "sfx": [
+    "blade_draw"
+   ],
+   "visual": "tower_top | dorian:smirk"
+  },
+  {
+   "id": "L130",
+   "scene": "s05_price",
+   "speaker": "Lucien",
+   "text": "I've been training with someone very annoying. I'm ready for anything.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "tower_top | lucien:smirk"
+  },
+  {
+   "id": "L131",
+   "scene": "s05_price",
+   "speaker": "Kai_inner",
+   "text": "I knew the exact moment. Dorian's fire spell misses. The railing breaks. Finn falls.",
+   "emotion": "dread",
+   "sfx": [
+    "riser_short"
+   ],
+   "visual": "tower_top | railing"
+  },
+  {
+   "id": "L132",
+   "scene": "s05_price",
+   "speaker": "Kai_inner",
+   "text": "Seren was standing behind me. She whispered just one word.",
+   "emotion": "tense",
+   "sfx": [],
+   "visual": "tower_top | seren:serious"
+  },
+  {
+   "id": "L133",
+   "scene": "s05_price",
+   "speaker": "Seren",
+   "text": "Don't.",
+   "emotion": "quiet",
+   "sfx": [
+    "silence"
+   ],
+   "visual": "tower_top | seren:closeup"
+  },
+  {
+   "id": "L134",
+   "scene": "s05_price",
+   "speaker": "Kai_inner",
+   "text": "The spell missed. The railing cracked. Finn's foot slipped over the edge.",
+   "emotion": "panic",
+   "sfx": [
+    "magic_flare",
+    "crash"
+   ],
+   "visual": "tower_top | railing break | speed_lines"
+  },
+  {
+   "id": "L135",
+   "scene": "s05_price",
+   "speaker": "Kai",
+   "text": "Hold on!",
+   "emotion": "shout",
+   "sfx": [
+    "impact"
+   ],
+   "visual": "tower_top | kai:shout | speed_lines"
+  },
+  {
+   "id": "L136",
+   "scene": "s05_price",
+   "speaker": "Kai_inner",
+   "text": "I didn't think about the math. I wrote. Five words. Finn caught the broken railing.",
+   "emotion": "panic",
+   "sfx": [
+    "quill"
+   ],
+   "visual": "quill_write | text:Finn caught the railing."
+  },
+  {
+   "id": "L137",
+   "scene": "s05_price",
+   "speaker": "Kai_inner",
+   "text": "And he did. He hung there, crying, alive, until Lucien pulled him up.",
+   "emotion": "relieved",
+   "sfx": [],
+   "visual": "tower_top | lucien:shock"
+  },
+  {
+   "id": "L138",
+   "scene": "s05_price",
+   "speaker": "System",
+   "text": "Edit accepted. Plot deviation: severe. Ink remaining: seventy-nine words.",
+   "emotion": "glitch",
+   "sfx": [
+    "system_chime",
+    "glitch"
+   ],
+   "visual": "tower_top | ui:ink 79 red"
+  },
+  {
+   "id": "L139",
+   "scene": "s05_price",
+   "speaker": "Kai_inner",
+   "text": "Five words. And this time, I watched who paid.",
+   "emotion": "dread",
+   "sfx": [
+    "sub_drop"
+   ],
+   "visual": "kai:closeup"
+  },
+  {
+   "id": "L140",
+   "scene": "s05_price",
+   "speaker": "Lucien",
+   "text": "Kai... something's wrong. I can't feel it. The warmth. It's gone.",
+   "emotion": "fear",
+   "sfx": [
+    "magic_hum"
+   ],
+   "visual": "tower_top | lucien:shock"
+  },
+  {
+   "id": "L141",
+   "scene": "s05_price",
+   "speaker": "Kai_inner",
+   "text": "He held out his hands. Nothing. Not even a spark.",
+   "emotion": "dread",
+   "sfx": [
+    "silence"
+   ],
+   "visual": "lucien_hands"
+  },
+  {
+   "id": "L142",
+   "scene": "s05_price",
+   "speaker": "Kai_inner",
+   "text": "Five words. Taken from: Lucien. His flame.",
+   "emotion": "dread",
+   "sfx": [
+    "heartbeat"
+   ],
+   "visual": "draft_page | text:RECEIPT crossed"
+  },
+  {
+   "id": "L143",
+   "scene": "s05_price",
+   "speaker": "Lucien",
+   "text": "You did this. Didn't you? I saw your sleeve. The pen.",
+   "emotion": "angry",
+   "sfx": [],
+   "visual": "tower_top | lucien:angry closeup"
+  },
+  {
+   "id": "L144",
+   "scene": "s05_price",
+   "speaker": "Kai",
+   "text": "I saved Finn. I didn't know it would take your power, I swear.",
+   "emotion": "urgent",
+   "sfx": [],
+   "visual": "tower_top | kai:urgent"
+  },
+  {
+   "id": "L145",
+   "scene": "s05_price",
+   "speaker": "Lucien",
+   "text": "How many times? How many times have you written my life without asking me?",
+   "emotion": "angry",
+   "sfx": [],
+   "visual": "tower_top | lucien:angry"
+  },
+  {
+   "id": "L146",
+   "scene": "s05_price",
+   "speaker": "Kai_inner",
+   "text": "I didn't have an answer. Because the honest answer was: since the day we met.",
+   "emotion": "sad",
+   "sfx": [],
+   "visual": "kai:closeup"
+  },
+  {
+   "id": "L147",
+   "scene": "s05_price",
+   "speaker": "Lucien",
+   "text": "Stay away from me, Kai. Just... stay away.",
+   "emotion": "sad",
+   "sfx": [
+    "footsteps"
+   ],
+   "visual": "tower_top | lucien:sad leaving"
+  },
+  {
+   "id": "L148",
+   "scene": "s05_price",
+   "speaker": "Kai_inner",
+   "text": "He left. And for the first time since I woke up in this book, nobody was watching me.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "tower_top | empty"
+  },
+  {
+   "id": "L149",
+   "scene": "s05_price",
+   "speaker": "Finn",
+   "text": "He'll come back. Thank you for... you know. For not letting go of me.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "tower_top | finn:sad"
+  },
+  {
+   "id": "L150",
+   "scene": "s05_price",
+   "speaker": "Kai_inner",
+   "text": "Finn was alive. Lucien was powerless. And I couldn't decide if I'd won or lost.",
+   "emotion": "sad",
+   "sfx": [],
+   "visual": "tower_top | kai:sad"
+  },
+  {
+   "id": "L151",
+   "scene": "s05_price",
+   "speaker": "Seren",
+   "text": "I told you. Every change has a price. You just never had to pay the big ones.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "tower_top | seren:sad"
+  },
+  {
+   "id": "L152",
+   "scene": "s05_price",
+   "speaker": "Kai_inner",
+   "text": "That night, the cracks appeared. Thin black lines, across the sky.",
+   "emotion": "dread",
+   "sfx": [
+    "glitch",
+    "sub_drop"
+   ],
+   "visual": "academy | cracks"
+  },
+  {
+   "id": "L153",
+   "scene": "s05_price",
+   "speaker": "System",
+   "text": "Plot integrity: forty percent. Story collapse imminent.",
+   "emotion": "glitch",
+   "sfx": [
+    "system_chime",
+    "glitch"
+   ],
+   "visual": "academy | ui:integrity 40% red | cracks"
+  },
+  {
+   "id": "L154",
+   "scene": "s05_price",
+   "speaker": "Kai_inner",
+   "text": "The book was breaking. Because I kept forcing it into shapes it wasn't written for.",
+   "emotion": "dread",
+   "sfx": [],
+   "visual": "academy | cracks"
+  },
+  {
+   "id": "L155",
+   "scene": "s05_price",
+   "speaker": "Kai_inner",
+   "text": "I stood outside Lucien's door for an hour. I didn't knock. He didn't open it.",
+   "emotion": "sad",
+   "sfx": [
+    "clock"
+   ],
+   "visual": "corridor_night | kai:sad"
+  },
+  {
+   "id": "L156",
+   "scene": "s05_price",
+   "speaker": "Kai_inner",
+   "text": "I could have written: Lucien forgave me. Four words. I had seventy-nine left.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "quill | glow"
+  },
+  {
+   "id": "L157",
+   "scene": "s05_price",
+   "speaker": "Kai_inner",
+   "text": "I put the pen away. Some things you don't get to write. You have to earn them.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "corridor_night | kai:calm"
+  },
+  {
+   "id": "L158",
+   "scene": "s06_heist",
+   "speaker": "Seren",
+   "text": "There's one way to fix it. The Manuscript.",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "garden_night | seren:serious"
+  },
+  {
+   "id": "L159",
+   "scene": "s06_heist",
+   "speaker": "Seren",
+   "text": "The Academy keeps the original draft of this world. In the Restricted Section, under the library.",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "restricted | wide"
+  },
+  {
+   "id": "L160",
+   "scene": "s06_heist",
+   "speaker": "Seren",
+   "text": "Anything written in the Manuscript is permanent. And it costs nothing. No receipts.",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "manuscript | glow"
+  },
+  {
+   "id": "L161",
+   "scene": "s06_heist",
+   "speaker": "Kai",
+   "text": "Then I can give Lucien his flame back. For free.",
+   "emotion": "determined",
+   "sfx": [],
+   "visual": "garden_night | kai:determined"
+  },
+  {
+   "id": "L162",
+   "scene": "s06_heist",
+   "speaker": "Seren",
+   "text": "Or you could write yourself home. One sentence. You'd wake up in your bed.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "garden_night | seren:closeup"
+  },
+  {
+   "id": "L163",
+   "scene": "s06_heist",
+   "speaker": "Kai_inner",
+   "text": "Home. My bed. My phone. My mom's face, if I was lucky.",
+   "emotion": "sad",
+   "sfx": [],
+   "visual": "bedroom | kai:calm"
+  },
+  {
+   "id": "L164",
+   "scene": "s06_heist",
+   "speaker": "Kai_inner",
+   "text": "Two choices. One sentence. And Headmaster Corvin guarded the door himself.",
+   "emotion": "tense",
+   "sfx": [
+    "heartbeat"
+   ],
+   "visual": "restricted | corvin:silhouette"
+  },
+  {
+   "id": "L165",
+   "scene": "s06_heist",
+   "speaker": "Kai_inner",
+   "text": "So we did what every Academy arc needs. A heist.",
+   "emotion": "smirk",
+   "sfx": [
+    "riser_short"
+   ],
+   "visual": "restricted | kai:smirk"
+  },
+  {
+   "id": "L166",
+   "scene": "s06_heist",
+   "speaker": "Seren",
+   "text": "Plan. I distract Corvin with a scripted scene. Chapter fifty. The princess faints in the corridor.",
+   "emotion": "dry",
+   "sfx": [],
+   "visual": "academy_hall | seren:smirk"
+  },
+  {
+   "id": "L167",
+   "scene": "s06_heist",
+   "speaker": "Kai",
+   "text": "You're going to fake a faint?",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "academy_hall | kai:smirk"
+  },
+  {
+   "id": "L168",
+   "scene": "s06_heist",
+   "speaker": "Seren",
+   "text": "I've fainted in this corridor nine times. I'm very good at it.",
+   "emotion": "dry",
+   "sfx": [
+    "comedic_sting"
+   ],
+   "visual": "academy_hall | seren:smirk closeup"
+  },
+  {
+   "id": "L169",
+   "scene": "s06_heist",
+   "speaker": "Dorian",
+   "text": "Going somewhere, butler?",
+   "emotion": "smirk",
+   "sfx": [
+    "footsteps"
+   ],
+   "visual": "academy_hall | dorian:smirk"
+  },
+  {
+   "id": "L170",
+   "scene": "s06_heist",
+   "speaker": "Kai_inner",
+   "text": "Dorian. The rival. Standing in the corridor like he'd been waiting all night.",
+   "emotion": "tense",
+   "sfx": [],
+   "visual": "academy_hall | dorian:calm"
+  },
+  {
+   "id": "L171",
+   "scene": "s06_heist",
+   "speaker": "Dorian",
+   "text": "I saw what you did on the tower. Finn's alive because of you. I don't know what you are.",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "academy_hall | dorian:serious"
+  },
+  {
+   "id": "L172",
+   "scene": "s06_heist",
+   "speaker": "Dorian",
+   "text": "But whatever you're about to do, I want to watch. Somebody should.",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "academy_hall | dorian:closeup"
+  },
+  {
+   "id": "L173",
+   "scene": "s06_heist",
+   "speaker": "Kai_inner",
+   "text": "Somebody should watch. He had no idea how important that sentence was.",
+   "emotion": "thoughtful",
+   "sfx": [],
+   "visual": "kai:closeup"
+  },
+  {
+   "id": "L174",
+   "scene": "s06_heist",
+   "speaker": "Kai_inner",
+   "text": "At midnight, the princess fainted beautifully. Corvin ran. And I went down the stairs.",
+   "emotion": "tense",
+   "sfx": [
+    "footsteps",
+    "impact_soft"
+   ],
+   "visual": "restricted | kai:tense"
+  },
+  {
+   "id": "L175",
+   "scene": "s06_heist",
+   "speaker": "Kai_inner",
+   "text": "The Restricted Section was colder than the archive. Every book was chained shut.",
+   "emotion": "tense",
+   "sfx": [
+    "door_creak",
+    "wind"
+   ],
+   "visual": "restricted | chains"
+  },
+  {
+   "id": "L176",
+   "scene": "s06_heist",
+   "speaker": "Kai_inner",
+   "text": "The inner door had no lock. Just words carved into the stone. Speak true, or stay outside.",
+   "emotion": "tense",
+   "sfx": [],
+   "visual": "restricted | door_text"
+  },
+  {
+   "id": "L177",
+   "scene": "s06_heist",
+   "speaker": "Kai",
+   "text": "I'm a butler. A very normal butler.",
+   "emotion": "nervous",
+   "sfx": [],
+   "visual": "restricted | kai:nervous"
+  },
+  {
+   "id": "L178",
+   "scene": "s06_heist",
+   "speaker": "Kai_inner",
+   "text": "Every chain in the room rattled at once. Like the whole library was laughing at me.",
+   "emotion": "deadpan",
+   "sfx": [
+    "glitch",
+    "comedic_sting"
+   ],
+   "visual": "restricted | chains"
+  },
+  {
+   "id": "L179",
+   "scene": "s06_heist",
+   "speaker": "Kai",
+   "text": "Fine. I'm a reader who fell into a book, and I'm scared I'll lose everyone in it.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "restricted | kai:calm closeup"
+  },
+  {
+   "id": "L180",
+   "scene": "s06_heist",
+   "speaker": "Kai_inner",
+   "text": "Silence. Then the door swung open. Apparently honesty was the password.",
+   "emotion": "awed",
+   "sfx": [
+    "door_creak",
+    "magic_hum"
+   ],
+   "visual": "restricted | light_beam"
+  },
+  {
+   "id": "L181",
+   "scene": "s06_heist",
+   "speaker": "Kai_inner",
+   "text": "And in the middle, on a stone table, a book made of light. The Manuscript.",
+   "emotion": "awed",
+   "sfx": [
+    "magic_hum"
+   ],
+   "visual": "manuscript | glow"
+  },
+  {
+   "id": "L182",
+   "scene": "s06_heist",
+   "speaker": "Kai_inner",
+   "text": "I opened it. And on the very first page, I found a list of every character in this world.",
+   "emotion": "awed",
+   "sfx": [
+    "paper_rustle"
+   ],
+   "visual": "manuscript | list"
+  },
+  {
+   "id": "L183",
+   "scene": "s06_heist",
+   "speaker": "Kai_inner",
+   "text": "Above the list, a title. Crown of Ash. And the Author's name, smudged, like someone wiped it with a thumb.",
+   "emotion": "awed",
+   "sfx": [],
+   "visual": "manuscript | glow"
+  },
+  {
+   "id": "L184",
+   "scene": "s06_heist",
+   "speaker": "Kai_inner",
+   "text": "Lucien. Elsa. Varn. Mira. Seren. Corvin.",
+   "emotion": "awed",
+   "sfx": [],
+   "visual": "manuscript | list"
+  },
+  {
+   "id": "L185",
+   "scene": "s06_heist",
+   "speaker": "Kai_inner",
+   "text": "And at the very bottom, in fresh red ink: Kai. Status: to be deleted.",
+   "emotion": "dread",
+   "sfx": [
+    "sub_drop",
+    "silence"
+   ],
+   "visual": "manuscript | red_line"
+  },
+  {
+   "id": "L186",
+   "scene": "s06_heist",
+   "speaker": "Corvin",
+   "text": "I wondered which page you'd read first.",
+   "emotion": "threat",
+   "sfx": [
+    "footsteps_slow"
+   ],
+   "visual": "restricted | corvin:smirk"
+  },
+  {
+   "id": "L187",
+   "scene": "s06_heist",
+   "speaker": "Kai_inner",
+   "text": "Corvin stood in the doorway. But the voice wasn't his. It was colder. Older. Familiar.",
+   "emotion": "dread",
+   "sfx": [
+    "heartbeat"
+   ],
+   "visual": "restricted | corvin:closeup red eyes"
+  },
+  {
+   "id": "L188",
+   "scene": "s06_heist",
+   "speaker": "Editor",
+   "text": "Hello again, typo.",
+   "emotion": "threat",
+   "sfx": [
+    "glitch",
+    "sub_drop"
+   ],
+   "visual": "restricted | corvin:closeup editor_eyes"
+  },
+  {
+   "id": "L189",
+   "scene": "s06_heist",
+   "speaker": "Kai",
+   "text": "You're wearing the Headmaster like a coat.",
+   "emotion": "angry",
+   "sfx": [],
+   "visual": "restricted | kai:angry"
+  },
+  {
+   "id": "L190",
+   "scene": "s06_heist",
+   "speaker": "Editor",
+   "text": "Characters are just costumes, Kai. I've worn a footman. A headmaster. Even a princess, once.",
+   "emotion": "calm",
+   "sfx": [],
+   "visual": "restricted | corvin:smirk editor_eyes"
+  },
+  {
+   "id": "L191",
+   "scene": "s06_heist",
+   "speaker": "Kai_inner",
+   "text": "Even a princess. My blood went cold.",
+   "emotion": "dread",
+   "sfx": [
+    "silence"
+   ],
+   "visual": "kai:closeup"
+  },
+  {
+   "id": "L192",
+   "scene": "s06_heist",
+   "speaker": "Seren",
+   "text": "I'm sorry, Kai.",
+   "emotion": "quiet",
+   "sfx": [
+    "footsteps"
+   ],
+   "visual": "restricted | seren:sad"
+  },
+  {
+   "id": "L193",
+   "scene": "s06_heist",
+   "speaker": "Kai_inner",
+   "text": "Seren walked in behind him. Not fainting. Not distracting anyone.",
+   "emotion": "dread",
+   "sfx": [],
+   "visual": "restricted | seren:calm"
+  },
+  {
+   "id": "L194",
+   "scene": "s06_heist",
+   "speaker": "Seren",
+   "text": "He promised I'd go home. Two years, Kai. I just want to go home.",
+   "emotion": "sad",
+   "sfx": [],
+   "visual": "restricted | seren:sad closeup"
+  },
+  {
+   "id": "L195",
+   "scene": "s06_heist",
+   "speaker": "Kai_inner",
+   "text": "The heist was never a heist. It was a trap. And I'd walked in with a pen and a smile.",
+   "emotion": "dread",
+   "sfx": [
+    "sub_drop"
+   ],
+   "visual": "restricted | kai:shock"
+  },
+  {
+   "id": "L196",
+   "scene": "s07_manuscript",
+   "speaker": "Editor",
+   "text": "Give me the quill, and I'll make it painless. A clean deletion. No pain. No memory.",
+   "emotion": "calm",
+   "sfx": [],
+   "visual": "restricted | corvin:closeup editor_eyes"
+  },
+  {
+   "id": "L197",
+   "scene": "s07_manuscript",
+   "speaker": "Kai_inner",
+   "text": "Red ink rose from the floor like smoke. The chains on the books began to rattle.",
+   "emotion": "panic",
+   "sfx": [
+    "glitch",
+    "fire_crackle"
+   ],
+   "visual": "restricted_red | red_rain"
+  },
+  {
+   "id": "L198",
+   "scene": "s07_manuscript",
+   "speaker": "System",
+   "text": "Plot integrity: twelve percent.",
+   "emotion": "glitch",
+   "sfx": [
+    "system_chime",
+    "glitch",
+    "impact"
+   ],
+   "visual": "restricted_red | ui:integrity 12% red | cracks"
+  },
+  {
+   "id": "L199",
+   "scene": "s07_manuscript",
+   "speaker": "Kai_inner",
+   "text": "And there it was. The moment from my cold open. The book falling apart around me.",
+   "emotion": "tense",
+   "sfx": [],
+   "visual": "restricted_red | cracks"
+  },
+  {
+   "id": "L200",
+   "scene": "s07_manuscript",
+   "speaker": "Kai_inner",
+   "text": "I had one sentence in the Manuscript. Home, or Lucien's flame.",
+   "emotion": "tense",
+   "sfx": [
+    "heartbeat_fast"
+   ],
+   "visual": "manuscript | glow"
+  },
+  {
+   "id": "L201",
+   "scene": "s07_manuscript",
+   "speaker": "Kai_inner",
+   "text": "Home meant my mom. Her terrible coffee. A face I could finally see again.",
+   "emotion": "sad",
+   "sfx": [],
+   "visual": "memory_photo"
+  },
+  {
+   "id": "L202",
+   "scene": "s07_manuscript",
+   "speaker": "Kai_inner",
+   "text": "Lucien meant a boy who learned to light a candle because I believed he could.",
+   "emotion": "sad",
+   "sfx": [],
+   "visual": "garden_day | lucien:smile"
+  },
+  {
+   "id": "L203",
+   "scene": "s07_manuscript",
+   "speaker": "Editor",
+   "text": "Choose, typo. Every second you wait, the book loses another page.",
+   "emotion": "threat",
+   "sfx": [
+    "glitch"
+   ],
+   "visual": "restricted_red | corvin:closeup editor_eyes"
+  },
+  {
+   "id": "L204",
+   "scene": "s07_manuscript",
+   "speaker": "Kai_inner",
+   "text": "And then I realized something. The Editor wanted me to choose. Because either way, I'd be gone.",
+   "emotion": "thoughtful",
+   "sfx": [],
+   "visual": "kai:closeup"
+  },
+  {
+   "id": "L205",
+   "scene": "s07_manuscript",
+   "speaker": "Kai_inner",
+   "text": "If I went home, Kai disappears. If I fixed Lucien, the Editor deletes me with the receipt.",
+   "emotion": "thoughtful",
+   "sfx": [],
+   "visual": "evidence_board | clue choice"
+  },
+  {
+   "id": "L206",
+   "scene": "s07_manuscript",
+   "speaker": "Kai_inner",
+   "text": "Every reader knows the rule for traps like this. If both doors are bad, write a third door.",
+   "emotion": "determined",
+   "sfx": [
+    "riser_long"
+   ],
+   "visual": "kai:determined | rim_light cyan"
+  },
+  {
+   "id": "L207",
+   "scene": "s07_manuscript",
+   "speaker": "Lucien",
+   "text": "Kai!",
+   "emotion": "shout",
+   "sfx": [
+    "impact",
+    "footsteps_run"
+   ],
+   "visual": "restricted_red | lucien:shout"
+  },
+  {
+   "id": "L208",
+   "scene": "s07_manuscript",
+   "speaker": "Kai_inner",
+   "text": "Lucien. He'd followed me. Of course he had.",
+   "emotion": "awed",
+   "sfx": [],
+   "visual": "restricted_red | lucien:determined"
+  },
+  {
+   "id": "L209",
+   "scene": "s07_manuscript",
+   "speaker": "Lucien",
+   "text": "I'm still angry at you. But nobody deletes my butler except me.",
+   "emotion": "determined",
+   "sfx": [],
+   "visual": "restricted_red | lucien:angry closeup"
+  },
+  {
+   "id": "L210",
+   "scene": "s07_manuscript",
+   "speaker": "System",
+   "text": "Name spoken by the main character.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime",
+    "ui_tick"
+   ],
+   "visual": "restricted_red | ui:anchor cyan"
+  },
+  {
+   "id": "L211",
+   "scene": "s07_manuscript",
+   "speaker": "Editor",
+   "text": "Touching. Irrelevant.",
+   "emotion": "cold",
+   "sfx": [
+    "blade_swing",
+    "glitch"
+   ],
+   "visual": "restricted_red | corvin:angry editor_eyes"
+  },
+  {
+   "id": "L212",
+   "scene": "s07_manuscript",
+   "speaker": "Kai_inner",
+   "text": "A wave of red ink hit Lucien. Without his flame, he had nothing to block it.",
+   "emotion": "panic",
+   "sfx": [
+    "whoosh",
+    "impact"
+   ],
+   "visual": "restricted_red | red_rain"
+  },
+  {
+   "id": "L213",
+   "scene": "s07_manuscript",
+   "speaker": "Seren",
+   "text": "No!",
+   "emotion": "shout",
+   "sfx": [
+    "magic_flare",
+    "impact_big"
+   ],
+   "visual": "restricted_red | seren:shout | flame_wall"
+  },
+  {
+   "id": "L214",
+   "scene": "s07_manuscript",
+   "speaker": "Kai_inner",
+   "text": "Seren stepped in front of him. A shield of white light. The princess's power from chapter one hundred.",
+   "emotion": "awed",
+   "sfx": [
+    "magic_hum"
+   ],
+   "visual": "restricted_red | seren:determined | light_beam"
+  },
+  {
+   "id": "L215",
+   "scene": "s07_manuscript",
+   "speaker": "Seren",
+   "text": "I'm done following the script. Write it, Kai. Whatever it is. Write it now!",
+   "emotion": "shout",
+   "sfx": [],
+   "visual": "restricted_red | seren:shout closeup"
+  },
+  {
+   "id": "L216",
+   "scene": "s07_manuscript",
+   "speaker": "Editor",
+   "text": "Traitor. The princess was always my favorite costume. Let's take her back.",
+   "emotion": "cold",
+   "sfx": [
+    "glitch"
+   ],
+   "visual": "restricted_red | corvin:angry editor_eyes"
+  },
+  {
+   "id": "L217",
+   "scene": "s07_manuscript",
+   "speaker": "Kai_inner",
+   "text": "Seren's outline flickered. The princess's crown blurred. Her face began to fade.",
+   "emotion": "panic",
+   "sfx": [
+    "glitch",
+    "heartbeat_fast"
+   ],
+   "visual": "restricted_red | seren:shock erasing"
+  },
+  {
+   "id": "L218",
+   "scene": "s07_manuscript",
+   "speaker": "Kai",
+   "text": "Hana! Your name is Hana! Not Seren, not the princess. Hana!",
+   "emotion": "shout",
+   "sfx": [
+    "impact"
+   ],
+   "visual": "restricted_red | kai:shout | speed_lines"
+  },
+  {
+   "id": "L219",
+   "scene": "s07_manuscript",
+   "speaker": "Kai_inner",
+   "text": "Her edges snapped back. The Editor could delete a costume. He couldn't delete a reader.",
+   "emotion": "awed",
+   "sfx": [],
+   "visual": "restricted_red | seren:determined"
+  },
+  {
+   "id": "L220",
+   "scene": "s07_manuscript",
+   "speaker": "Dorian",
+   "text": "Whatever this is, we're watching! All of us!",
+   "emotion": "shout",
+   "sfx": [
+    "footsteps_run"
+   ],
+   "visual": "restricted_red | dorian:determined"
+  },
+  {
+   "id": "L221",
+   "scene": "s07_manuscript",
+   "speaker": "Kai_inner",
+   "text": "Dorian. And behind him, Finn. And behind Finn, half the first-year class, in pajamas.",
+   "emotion": "awed",
+   "sfx": [
+    "crowd_panic"
+   ],
+   "visual": "restricted_red | crowd_silhouettes"
+  },
+  {
+   "id": "L222",
+   "scene": "s07_manuscript",
+   "speaker": "System",
+   "text": "Witness count: forty-three. Editorial power unstable.",
+   "emotion": "glitch",
+   "sfx": [
+    "system_chime",
+    "ui_tick"
+   ],
+   "visual": "restricted_red | ui:witness cyan"
+  },
+  {
+   "id": "L223",
+   "scene": "s07_manuscript",
+   "speaker": "Kai_inner",
+   "text": "I put the quill to the Manuscript. And I didn't write home. I didn't write Lucien's flame.",
+   "emotion": "determined",
+   "sfx": [
+    "quill",
+    "silence"
+   ],
+   "visual": "manuscript | glow"
+  },
+  {
+   "id": "L224",
+   "scene": "s07_manuscript",
+   "speaker": "Kai_inner",
+   "text": "I wrote one sentence.",
+   "emotion": "determined",
+   "sfx": [
+    "riser_short"
+   ],
+   "visual": "manuscript | glow"
+  },
+  {
+   "id": "L225",
+   "scene": "s07_manuscript",
+   "speaker": "Kai",
+   "text": "The Editor has no power over a story its readers love.",
+   "emotion": "shout",
+   "sfx": [
+    "impact_big",
+    "magic_flare"
+   ],
+   "visual": "quill_write | text:The Editor has no power over a story its readers love. | impact_frame"
+  },
+  {
+   "id": "L226",
+   "scene": "s07_manuscript",
+   "speaker": "Kai_inner",
+   "text": "The Manuscript blazed gold. And I heard something I didn't expect. Voices.",
+   "emotion": "awed",
+   "sfx": [
+    "magic_hum"
+   ],
+   "visual": "archive_gold | light_beam"
+  },
+  {
+   "id": "L227",
+   "scene": "s07_manuscript",
+   "speaker": "Kai_inner",
+   "text": "Thousands of them. Every reader who ever read Crown of Ash. Every comment. Every theory.",
+   "emotion": "awed",
+   "sfx": [
+    "crowd_panic"
+   ],
+   "visual": "archive_gold | pages"
+  },
+  {
+   "id": "L228",
+   "scene": "s07_manuscript",
+   "speaker": "Kai_inner",
+   "text": "Lucien deserved better. Elsa is the best character. Please let the butler live. I want a sequel.",
+   "emotion": "awed",
+   "sfx": [
+    "magic_hum"
+   ],
+   "visual": "archive_gold | pages"
+  },
+  {
+   "id": "L229",
+   "scene": "s07_manuscript",
+   "speaker": "Kai_inner",
+   "text": "Comments. Real comments, from real people. Every one of them, a word of power.",
+   "emotion": "awed",
+   "sfx": [],
+   "visual": "archive_gold | light_beam"
+  },
+  {
+   "id": "L230",
+   "scene": "s07_manuscript",
+   "speaker": "Editor",
+   "text": "No. No! Readers don't decide canon!",
+   "emotion": "panic",
+   "sfx": [
+    "glitch",
+    "impact"
+   ],
+   "visual": "archive_gold | corvin:shock editor_eyes"
+  },
+  {
+   "id": "L231",
+   "scene": "s07_manuscript",
+   "speaker": "Editor",
+   "text": "I kept this story clean for six years! Without me, it's chaos! Nobody finishes chaos!",
+   "emotion": "shout",
+   "sfx": [
+    "glitch"
+   ],
+   "visual": "archive_gold | corvin:angry editor_eyes"
+  },
+  {
+   "id": "L232",
+   "scene": "s07_manuscript",
+   "speaker": "Kai",
+   "text": "Then let the readers finish it. That's the whole point of a story.",
+   "emotion": "determined",
+   "sfx": [],
+   "visual": "archive_gold | kai:determined closeup"
+  },
+  {
+   "id": "L233",
+   "scene": "s07_manuscript",
+   "speaker": "Kai",
+   "text": "They do now.",
+   "emotion": "smirk",
+   "sfx": [
+    "impact_big"
+   ],
+   "visual": "archive_gold | kai:smirk | speed_lines"
+  },
+  {
+   "id": "L234",
+   "scene": "s07_manuscript",
+   "speaker": "Kai_inner",
+   "text": "The red ink tore out of Corvin like a shadow ripped from a wall. Then it shattered into letters.",
+   "emotion": "awed",
+   "sfx": [
+    "glass",
+    "sub_drop"
+   ],
+   "visual": "archive_gold | red_letters"
+  },
+  {
+   "id": "L235",
+   "scene": "s07_manuscript",
+   "speaker": "Kai_inner",
+   "text": "Thousands of tiny red letters, falling. Harmless. Just ink.",
+   "emotion": "calm",
+   "sfx": [
+    "paper_rustle"
+   ],
+   "visual": "archive_gold | red_letters"
+  },
+  {
+   "id": "L236",
+   "scene": "s07_manuscript",
+   "speaker": "Corvin",
+   "text": "Where... where am I? Why is my beard wet?",
+   "emotion": "confused",
+   "sfx": [
+    "comedic_sting"
+   ],
+   "visual": "archive_gold | corvin:shock"
+  },
+  {
+   "id": "L237",
+   "scene": "s07_manuscript",
+   "speaker": "System",
+   "text": "Editorial authority revoked. Plot integrity restored: one hundred percent.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime",
+    "ui_tick"
+   ],
+   "visual": "archive_gold | ui:integrity 100% gold"
+  },
+  {
+   "id": "L238",
+   "scene": "s08_after",
+   "speaker": "Kai_inner",
+   "text": "The cracks in the sky closed by morning. Like nothing had ever happened.",
+   "emotion": "calm",
+   "sfx": [
+    "birds"
+   ],
+   "visual": "academy | wide"
+  },
+  {
+   "id": "L239",
+   "scene": "s08_after",
+   "speaker": "Lucien",
+   "text": "My flame came back. Bigger than before. The Manuscript paid me back with interest.",
+   "emotion": "smile",
+   "sfx": [
+    "magic_flare"
+   ],
+   "visual": "garden_day | lucien:smile | blue_flame"
+  },
+  {
+   "id": "L240",
+   "scene": "s08_after",
+   "speaker": "Lucien",
+   "text": "I'm still angry, by the way.",
+   "emotion": "dry",
+   "sfx": [],
+   "visual": "garden_day | lucien:smirk"
+  },
+  {
+   "id": "L241",
+   "scene": "s08_after",
+   "speaker": "Kai",
+   "text": "I know. You can be angry and stand next to me. That's what friends do.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "garden_day | kai:calm"
+  },
+  {
+   "id": "L242",
+   "scene": "s08_after",
+   "speaker": "Lucien",
+   "text": "From now on, you ask before you write my life. Deal?",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "garden_day | lucien:serious"
+  },
+  {
+   "id": "L243",
+   "scene": "s08_after",
+   "speaker": "Kai",
+   "text": "Deal. Kai's honor.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "garden_day | kai:smirk"
+  },
+  {
+   "id": "L244",
+   "scene": "s08_after",
+   "speaker": "Finn",
+   "text": "Kai! I polished my boots myself! Look! Okay, they're a little sticky.",
+   "emotion": "smile",
+   "sfx": [],
+   "visual": "garden_day | finn:smile"
+  },
+  {
+   "id": "L245",
+   "scene": "s08_after",
+   "speaker": "Dorian",
+   "text": "Don't get used to me being nice, butler. Tomorrow I'm a jerk again.",
+   "emotion": "dry",
+   "sfx": [],
+   "visual": "garden_day | dorian:smirk"
+  },
+  {
+   "id": "L246",
+   "scene": "s08_after",
+   "speaker": "Kai",
+   "text": "Wouldn't have it any other way. Rivals need consistency.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "garden_day | kai:smirk"
+  },
+  {
+   "id": "L247",
+   "scene": "s08_after",
+   "speaker": "Corvin",
+   "text": "I owe you an apology, young man. And a new beard comb. Mine is full of ink.",
+   "emotion": "dry",
+   "sfx": [
+    "comedic_sting"
+   ],
+   "visual": "academy_hall | corvin:calm"
+  },
+  {
+   "id": "L248",
+   "scene": "s08_after",
+   "speaker": "Seren",
+   "text": "I gave up my way home, you know. For a butler with bad hair.",
+   "emotion": "dry",
+   "sfx": [],
+   "visual": "garden_day | seren:smirk"
+  },
+  {
+   "id": "L249",
+   "scene": "s08_after",
+   "speaker": "Kai",
+   "text": "And I'll find you another one. A better one. That's a reader's promise.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "garden_day | kai:calm"
+  },
+  {
+   "id": "L250",
+   "scene": "s08_after",
+   "speaker": "Seren",
+   "text": "Do you miss it? Home?",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "garden_day | seren:calm"
+  },
+  {
+   "id": "L251",
+   "scene": "s08_after",
+   "speaker": "Kai",
+   "text": "Every day. But I think home is wherever people say your name.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "garden_day | kai:calm closeup"
+  },
+  {
+   "id": "L252",
+   "scene": "s08_after",
+   "speaker": "Seren",
+   "text": "That's the cheesiest thing anyone has said in this entire book. Hana approves.",
+   "emotion": "smile",
+   "sfx": [
+    "comedic_sting"
+   ],
+   "visual": "garden_day | seren:smile"
+  },
+  {
+   "id": "L253",
+   "scene": "s08_after",
+   "speaker": "Kai_inner",
+   "text": "Seren didn't follow the script anymore. For the first time in two years, she didn't know what came next.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "garden_day | seren:smile"
+  },
+  {
+   "id": "L254",
+   "scene": "s08_after",
+   "speaker": "Kai_inner",
+   "text": "She said it was terrifying. She was smiling when she said it.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "garden_day | wide"
+  },
+  {
+   "id": "L255",
+   "scene": "s08_after",
+   "speaker": "Elsa",
+   "text": "I leave you alone for one week, and the sky cracks. Of course it was you.",
+   "emotion": "dry",
+   "sfx": [
+    "footsteps"
+   ],
+   "visual": "academy | elsa:smirk"
+  },
+  {
+   "id": "L256",
+   "scene": "s08_after",
+   "speaker": "Kai",
+   "text": "Elsa! You came all the way to the Academy?",
+   "emotion": "smile",
+   "sfx": [],
+   "visual": "academy | kai:smirk"
+  },
+  {
+   "id": "L257",
+   "scene": "s08_after",
+   "speaker": "Elsa",
+   "text": "Someone has to make sure you start lessons at six. Sharp. Even here.",
+   "emotion": "dry",
+   "sfx": [],
+   "visual": "academy | elsa:smirk closeup"
+  },
+  {
+   "id": "L258",
+   "scene": "s08_after",
+   "speaker": "Kai_inner",
+   "text": "That night, I tried to remember my mother's face again. And this time, it was there.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "memory_photo | glow"
+  },
+  {
+   "id": "L259",
+   "scene": "s08_after",
+   "speaker": "Kai_inner",
+   "text": "The Manuscript had given back every word the pen had taken. Every single one.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "manuscript | glow"
+  },
+  {
+   "id": "L260",
+   "scene": "s08_after",
+   "speaker": "System",
+   "text": "Author privileges increased. Five percent.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime",
+    "ui_tick"
+   ],
+   "visual": "servant_room | ui:privileges gold"
+  },
+  {
+   "id": "L261",
+   "scene": "s08_after",
+   "speaker": "Kai_inner",
+   "text": "Then something buzzed in my pocket. Something that shouldn't exist in this world.",
+   "emotion": "dread",
+   "sfx": [
+    "sub_drop",
+    "heartbeat"
+   ],
+   "visual": "servant_room | kai:shock"
+  },
+  {
+   "id": "L262",
+   "scene": "s08_after",
+   "speaker": "Kai_inner",
+   "text": "My phone. My real phone. From my real life. One new notification.",
+   "emotion": "dread",
+   "sfx": [
+    "keyboard"
+   ],
+   "visual": "phone_comment | author_msg"
+  },
+  {
+   "id": "L263",
+   "scene": "s08_after",
+   "speaker": "Kai_inner",
+   "text": "A reply to my comment. The one that started all of this.",
+   "emotion": "dread",
+   "sfx": [],
+   "visual": "phone_comment | author_msg"
+  },
+  {
+   "id": "L264",
+   "scene": "s08_after",
+   "speaker": "Kai_inner",
+   "text": "From a user called ashfan ninety-nine. The very first commenter on chapter three hundred.",
+   "emotion": "dread",
+   "sfx": [
+    "silence"
+   ],
+   "visual": "phone_comment | author_msg"
+  },
+  {
+   "id": "L265",
+   "scene": "s08_after",
+   "speaker": "Kai_inner",
+   "text": "It said: You're doing great, Kai. Chapter three hundred and one is coming. I wrote you in.",
+   "emotion": "awed",
+   "sfx": [
+    "impact_big",
+    "glitch"
+   ],
+   "visual": "phone_comment | author_msg | impact_frame"
+  },
+  {
+   "id": "L266",
+   "scene": "s08_after",
+   "speaker": "Kai_inner",
+   "text": "The Author wasn't a god. The Author was a reader. Just like me.",
+   "emotion": "awed",
+   "sfx": [
+    "magic_hum"
+   ],
+   "visual": "kai:closeup | rim_light gold"
+  },
+  {
+   "id": "L267",
+   "scene": "s08_after",
+   "speaker": "Kai",
+   "text": "If you want to meet the Author with me... you know what to do.",
+   "emotion": "smirk",
+   "sfx": [
+    "whoosh"
+   ],
+   "visual": "kai:smirk breaking fourth wall"
+  }
+ ],
+ "word_count": 3169
+}

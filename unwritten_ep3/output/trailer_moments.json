@@ -1,0 +1,92 @@
+[
+ {
+  "id": "L001",
+  "start": 0.94,
+  "end": 3.668,
+  "timecode": "0:00",
+  "speaker": "System",
+  "text": "Warning. Plot integrity: twelve percent.",
+  "why": "Cold open: the book cracking around Kai"
+ },
+ {
+  "id": "L012",
+  "start": 52.805,
+  "end": 56.269,
+  "timecode": "0:52",
+  "speaker": "Kai_inner",
+  "text": "I wrote four words on a blank page. It stopped raining.",
+  "why": "First use of the pen — wonder moment"
+ },
+ {
+  "id": "L020",
+  "start": 85.322,
+  "end": 87.016,
+  "timecode": "1:25",
+  "speaker": "System",
+  "text": "Especially not the abs.",
+  "why": "Best joke of the episode"
+ },
+ {
+  "id": "L027",
+  "start": 113.862,
+  "end": 118.603,
+  "timecode": "1:53",
+  "speaker": "Kai_inner",
+  "text": "Every word I write has to be paid for. With a word somebody else loses.",
+  "why": "The rule that drives the episode"
+ },
+ {
+  "id": "L070",
+  "start": 313.24,
+  "end": 314.186,
+  "timecode": "5:13",
+  "speaker": "Kai_inner",
+  "text": "It exploded.",
+  "why": "Crystal explosion at the entrance trial"
+ },
+ {
+  "id": "L079",
+  "start": 351.371,
+  "end": 356.133,
+  "timecode": "5:51",
+  "speaker": "Kai_inner",
+  "text": "But her face... was just a blank space. Like a page somebody erased.",
+  "why": "Emotional gut punch: his mother's face"
+ },
+ {
+  "id": "L082",
+  "start": 367.67,
+  "end": 371.435,
+  "timecode": "6:07",
+  "speaker": "Seren",
+  "text": "You're not supposed to be here. The butler stays home in chapter four.",
+  "why": "Seren's reveal: another reader"
+ },
+ {
+  "id": "L140",
+  "start": 619.592,
+  "end": 622.643,
+  "timecode": "10:19",
+  "speaker": "Lucien",
+  "text": "Kai... something's wrong. I can't feel it. The warmth. It's gone.",
+  "why": "Lucien loses his flame — the price"
+ },
+ {
+  "id": "L192",
+  "start": 854.483,
+  "end": 855.644,
+  "timecode": "14:14",
+  "speaker": "Seren",
+  "text": "I'm sorry, Kai.",
+  "why": "Seren's betrayal"
+ },
+ {
+  "id": "L225",
+  "start": 998.06,
+  "end": 1001.45,
+  "timecode": "16:38",
+  "speaker": "Kai",
+  "text": "The Editor has no power over a story its readers love.",
+  "why": "Climax sentence"
+ }
+]
