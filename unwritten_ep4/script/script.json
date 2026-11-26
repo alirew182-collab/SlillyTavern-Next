@@ -1,0 +1,2616 @@
+{
+ "series": "UNWRITTEN",
+ "episode": 4,
+ "title": "I Refuse to Die Meaningfully",
+ "full_title": "UNWRITTEN · Ep. 4 — I Refuse to Die Meaningfully",
+ "scenes": [
+  {
+   "scene": "s01_hook",
+   "title": "Cold open: sunset",
+   "ambience": "fire",
+   "music": "tension_pulse"
+  },
+  {
+   "scene": "s02_chapter",
+   "title": "Chapter 301 arrives",
+   "ambience": "manor_dawn",
+   "music": "dark_pad"
+  },
+  {
+   "scene": "s03_run",
+   "title": "Attempt one: just leave",
+   "ambience": "garden_day",
+   "music": "light_ostinato"
+  },
+  {
+   "scene": "s04_tower",
+   "title": "Attempt two: no tower, no bell",
+   "ambience": "garden_day",
+   "music": "investigation"
+  },
+  {
+   "scene": "s05_hollow",
+   "title": "Attempt three: make him not need saving",
+   "ambience": "manor_night",
+   "music": "tension_pulse"
+  },
+  {
+   "scene": "s06_author",
+   "title": "Attempt four: talk to the Author",
+   "ambience": "manor_night",
+   "music": "investigation"
+  },
+  {
+   "scene": "s07_sunset",
+   "title": "Sunset",
+   "ambience": "fire",
+   "music": "climax"
+  },
+  {
+   "scene": "s08_system",
+   "title": "The real System",
+   "ambience": "manor_dawn",
+   "music": "resolve"
+  }
+ ],
+ "lines": [
+  {
+   "id": "L001",
+   "scene": "s01_hook",
+   "speaker": "System",
+   "text": "Chapter three hundred one. Event: the bell tower falls. Casualties: one.",
+   "emotion": "glitch",
+   "sfx": [
+    "system_chime",
+    "glitch",
+    "sub_drop"
+   ],
+   "visual": "bell_tower_sunset | ui:timer 0.02 red"
+  },
+  {
+   "id": "L002",
+   "scene": "s01_hook",
+   "speaker": "Kai_inner",
+   "text": "The Author finally wrote me into the story. As a corpse.",
+   "emotion": "tense",
+   "sfx": [
+    "heartbeat_fast"
+   ],
+   "visual": "bell_tower_sunset | kai:shock"
+  },
+  {
+   "id": "L003",
+   "scene": "s01_hook",
+   "speaker": "Kai_inner",
+   "text": "A beautiful, meaningful death. And I want none of it.",
+   "emotion": "determined",
+   "sfx": [
+    "silence",
+    "impact_big"
+   ],
+   "visual": "bell_tower_sunset | kai:angry closeup | impact_frame"
+  },
+  {
+   "id": "L004",
+   "scene": "s01_hook",
+   "speaker": "none",
+   "text": "",
+   "emotion": "neutral",
+   "sfx": [
+    "impact_big",
+    "riser_short"
+   ],
+   "visual": "series_logo",
+   "dur": 4.2
+  },
+  {
+   "id": "L005",
+   "scene": "s01_hook",
+   "speaker": "Kai_inner",
+   "text": "Three days. One chapter. Let me show you how I tried to cheat death.",
+   "emotion": "dry",
+   "sfx": [
+    "whoosh",
+    "page_turn"
+   ],
+   "visual": "page_turn | title:THREE DAYS EARLIER"
+  },
+  {
+   "id": "L006",
+   "scene": "s02_chapter",
+   "speaker": "Kai_inner",
+   "text": "The morning after the Manuscript, the Academy woke up to snow. Except it wasn't snow.",
+   "emotion": "awed",
+   "sfx": [
+    "wind",
+    "paper_rustle"
+   ],
+   "visual": "academy | pages"
+  },
+  {
+   "id": "L007",
+   "scene": "s02_chapter",
+   "speaker": "Kai_inner",
+   "text": "It was paper. Thousands of pages, falling from a clear blue sky.",
+   "emotion": "awed",
+   "sfx": [
+    "paper_rustle"
+   ],
+   "visual": "academy | pages wide"
+  },
+  {
+   "id": "L008",
+   "scene": "s02_chapter",
+   "speaker": "Finn",
+   "text": "Kai! It's raining homework! Is this normal? This feels like it shouldn't be normal!",
+   "emotion": "panic",
+   "sfx": [
+    "comedic_sting"
+   ],
+   "visual": "academy | finn:shock"
+  },
+  {
+   "id": "L009",
+   "scene": "s02_chapter",
+   "speaker": "Kai_inner",
+   "text": "I caught one page. At the top, in handwriting I'd seen once before. Chapter three hundred one.",
+   "emotion": "tense",
+   "sfx": [
+    "sub_drop"
+   ],
+   "visual": "draft_page | text:CHAPTER 301"
+  },
+  {
+   "id": "L010",
+   "scene": "s02_chapter",
+   "speaker": "Kai_inner",
+   "text": "The Author was writing the next chapter. Live. And the pages were falling into the world as they were written.",
+   "emotion": "awed",
+   "sfx": [],
+   "visual": "academy | pages"
+  },
+  {
+   "id": "L011",
+   "scene": "s02_chapter",
+   "speaker": "Kai_inner",
+   "text": "Students were grabbing pages, reading them out loud. Most of them were about Lucien.",
+   "emotion": "tense",
+   "sfx": [
+    "crowd_panic"
+   ],
+   "visual": "academy | crowd_silhouettes"
+  },
+  {
+   "id": "L012",
+   "scene": "s02_chapter",
+   "speaker": "Dorian",
+   "text": "Listen to this. The young lord's flame will one day light the whole kingdom. Disgusting. Very flattering.",
+   "emotion": "dry",
+   "sfx": [],
+   "visual": "academy | dorian:smirk"
+  },
+  {
+   "id": "L013",
+   "scene": "s02_chapter",
+   "speaker": "Lucien",
+   "text": "Kai, why is the sky writing nice things about me? Is this your fault again?",
+   "emotion": "confused",
+   "sfx": [],
+   "visual": "academy | lucien:confused"
+  },
+  {
+   "id": "L014",
+   "scene": "s02_chapter",
+   "speaker": "Kai",
+   "text": "For once, no. This one is above my pay grade. Literally above.",
+   "emotion": "deadpan",
+   "sfx": [],
+   "visual": "academy | kai:deadpan"
+  },
+  {
+   "id": "L015",
+   "scene": "s02_chapter",
+   "speaker": "Seren",
+   "text": "Kai. You need to read page nine. Now. Before anyone else does.",
+   "emotion": "serious",
+   "sfx": [
+    "footsteps_run"
+   ],
+   "visual": "academy | seren:serious"
+  },
+  {
+   "id": "L016",
+   "scene": "s02_chapter",
+   "speaker": "Kai_inner",
+   "text": "Seren had already read every page. Her face told me how it ended before the paper did.",
+   "emotion": "dread",
+   "sfx": [],
+   "visual": "academy | seren:sad closeup"
+  },
+  {
+   "id": "L017",
+   "scene": "s02_chapter",
+   "speaker": "Kai_inner",
+   "text": "On the third evening, at sunset, the old bell tower collapses.",
+   "emotion": "dread",
+   "sfx": [
+    "heartbeat"
+   ],
+   "visual": "draft_page | text:PAGE 9"
+  },
+  {
+   "id": "L018",
+   "scene": "s02_chapter",
+   "speaker": "Kai_inner",
+   "text": "Lucien is standing beneath it. And the butler, Kai, pushes him clear. And is buried under the bell.",
+   "emotion": "dread",
+   "sfx": [
+    "silence",
+    "sub_drop"
+   ],
+   "visual": "draft_page | text:PAGE 9 crossed"
+  },
+  {
+   "id": "L019",
+   "scene": "s02_chapter",
+   "speaker": "Kai_inner",
+   "text": "His sacrifice awakens the emperor inside Lucien. The kingdom is saved. Readers weep.",
+   "emotion": "deadpan",
+   "sfx": [],
+   "visual": "draft_page | glow"
+  },
+  {
+   "id": "L020",
+   "scene": "s02_chapter",
+   "speaker": "Kai",
+   "text": "Readers weep. Wonderful. I'd also weep. From under a bell.",
+   "emotion": "deadpan",
+   "sfx": [
+    "comedic_sting"
+   ],
+   "visual": "academy | kai:deadpan"
+  },
+  {
+   "id": "L021",
+   "scene": "s02_chapter",
+   "speaker": "Seren",
+   "text": "I've seen this before, in other books. When an author loves a side character, they give him a beautiful death.",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "academy | seren:serious"
+  },
+  {
+   "id": "L022",
+   "scene": "s02_chapter",
+   "speaker": "Kai",
+   "text": "Then I want the Author to love me a lot less.",
+   "emotion": "angry",
+   "sfx": [],
+   "visual": "academy | kai:angry"
+  },
+  {
+   "id": "L023",
+   "scene": "s02_chapter",
+   "speaker": "Seren",
+   "text": "Then you need to stop raising death flags.",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "academy | seren:serious"
+  },
+  {
+   "id": "L024",
+   "scene": "s02_chapter",
+   "speaker": "Kai_inner",
+   "text": "Death flags. Every reader knows them. The little clichés that mean a character is about to die.",
+   "emotion": "thoughtful",
+   "sfx": [],
+   "visual": "evidence_board | rule flags"
+  },
+  {
+   "id": "L025",
+   "scene": "s02_chapter",
+   "speaker": "Kai_inner",
+   "text": "Never say I'll be right back. Never show a family photo. Never talk about life after the war.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "evidence_board | rule flags"
+  },
+  {
+   "id": "L026",
+   "scene": "s02_chapter",
+   "speaker": "Kai",
+   "text": "Easy. I'll just be the most boring character in this book for three days.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "academy | kai:smirk"
+  },
+  {
+   "id": "L027",
+   "scene": "s02_chapter",
+   "speaker": "Finn",
+   "text": "Kai! After the exams, let's go fishing! Just you and me, when all this is over!",
+   "emotion": "smile",
+   "sfx": [
+    "footsteps_run"
+   ],
+   "visual": "academy | finn:smile"
+  },
+  {
+   "id": "L028",
+   "scene": "s02_chapter",
+   "speaker": "System",
+   "text": "Death flag raised. Total death flags: one.",
+   "emotion": "glitch",
+   "sfx": [
+    "system_chime",
+    "glitch"
+   ],
+   "visual": "academy | ui:flags 1 red"
+  },
+  {
+   "id": "L029",
+   "scene": "s02_chapter",
+   "speaker": "Kai",
+   "text": "Finn. Buddy. I love you. Please never say when all this is over near me again.",
+   "emotion": "panic",
+   "sfx": [
+    "comedic_sting"
+   ],
+   "visual": "academy | kai:shock"
+  },
+  {
+   "id": "L030",
+   "scene": "s02_chapter",
+   "speaker": "System",
+   "text": "Chapter three hundred one is being written. Live chapters cannot be edited.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime",
+    "censor_beep"
+   ],
+   "visual": "academy | ui:locked red"
+  },
+  {
+   "id": "L031",
+   "scene": "s02_chapter",
+   "speaker": "Kai_inner",
+   "text": "I tried the pen anyway. The ink just slid off the page like water off glass.",
+   "emotion": "tense",
+   "sfx": [
+    "quill",
+    "glitch"
+   ],
+   "visual": "quill_write | text:Kai does not"
+  },
+  {
+   "id": "L032",
+   "scene": "s02_chapter",
+   "speaker": "System",
+   "text": "Time until sunset of day three: seventy-one hours.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime",
+    "ui_tick_down"
+   ],
+   "visual": "academy | ui:timer 71 red"
+  },
+  {
+   "id": "L033",
+   "scene": "s02_chapter",
+   "speaker": "Kai_inner",
+   "text": "I checked my own status. Above my name, there was a new icon. A tiny red flag.",
+   "emotion": "dread",
+   "sfx": [
+    "ui_tick"
+   ],
+   "visual": "academy | ui:flag icon red"
+  },
+  {
+   "id": "L034",
+   "scene": "s02_chapter",
+   "speaker": "System",
+   "text": "Status: marked for a meaningful death. This marker is visible to readers only.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime"
+   ],
+   "visual": "academy | ui:marked red"
+  },
+  {
+   "id": "L035",
+   "scene": "s02_chapter",
+   "speaker": "Kai",
+   "text": "Visible to readers only. So right now, somebody out there knows I'm doomed. Great. Hi.",
+   "emotion": "deadpan",
+   "sfx": [
+    "comedic_sting"
+   ],
+   "visual": "kai:closeup"
+  },
+  {
+   "id": "L036",
+   "scene": "s02_chapter",
+   "speaker": "Kai_inner",
+   "text": "Seventy-one hours. A tower. A bell. And a plot that thinks my death is the best thing about me.",
+   "emotion": "determined",
+   "sfx": [],
+   "visual": "academy | kai:determined"
+  },
+  {
+   "id": "L037",
+   "scene": "s02_chapter",
+   "speaker": "Kai_inner",
+   "text": "Fine. I've survived the plot three times. Let's make it four.",
+   "emotion": "smirk",
+   "sfx": [
+    "riser_short"
+   ],
+   "visual": "academy | kai:smirk"
+  },
+  {
+   "id": "L038",
+   "scene": "s03_run",
+   "speaker": "Kai_inner",
+   "text": "Plan A. The simplest plan in the history of survival. Don't be under the tower.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "evidence_board | rule leave"
+  },
+  {
+   "id": "L039",
+   "scene": "s03_run",
+   "speaker": "Kai_inner",
+   "text": "If I'm not in the Academy at sunset, the bell can't land on me. Physics. Even books respect physics.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "academy | kai:smirk"
+  },
+  {
+   "id": "L040",
+   "scene": "s03_run",
+   "speaker": "Seren",
+   "text": "Books do not respect physics. Chapter twelve has a horse that flies because it's sad.",
+   "emotion": "dry",
+   "sfx": [],
+   "visual": "academy | seren:smirk"
+  },
+  {
+   "id": "L041",
+   "scene": "s03_run",
+   "speaker": "Kai",
+   "text": "That horse was emotionally valid and I won't hear otherwise.",
+   "emotion": "deadpan",
+   "sfx": [
+    "comedic_sting"
+   ],
+   "visual": "academy | kai:deadpan"
+  },
+  {
+   "id": "L042",
+   "scene": "s03_run",
+   "speaker": "Kai_inner",
+   "text": "I packed a bag, borrowed Dorian's horse, and rode out of the Academy gates at noon.",
+   "emotion": "determined",
+   "sfx": [
+    "footsteps_run",
+    "wind"
+   ],
+   "visual": "manor_gate_day | kai:determined"
+  },
+  {
+   "id": "L043",
+   "scene": "s03_run",
+   "speaker": "Kai_inner",
+   "text": "Three hours of riding. Fields. A river. A village with very suspicious chickens.",
+   "emotion": "calm",
+   "sfx": [
+    "birds"
+   ],
+   "visual": "garden_day | wide"
+  },
+  {
+   "id": "L044",
+   "scene": "s03_run",
+   "speaker": "Kai_inner",
+   "text": "Then I saw the towers. The Academy towers. In front of me.",
+   "emotion": "shock",
+   "sfx": [
+    "sub_drop"
+   ],
+   "visual": "academy | wide"
+  },
+  {
+   "id": "L045",
+   "scene": "s03_run",
+   "speaker": "Kai",
+   "text": "No. No, no. I rode the other way. I definitely rode the other way!",
+   "emotion": "panic",
+   "sfx": [],
+   "visual": "academy | kai:shock"
+  },
+  {
+   "id": "L046",
+   "scene": "s03_run",
+   "speaker": "System",
+   "text": "Deviation denied. Kai is required in chapter three hundred one.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime",
+    "glitch"
+   ],
+   "visual": "academy | ui:deviation denied red"
+  },
+  {
+   "id": "L047",
+   "scene": "s03_run",
+   "speaker": "Kai_inner",
+   "text": "Deviation denied. Same three words from my very first week in this book. I hated them even more now.",
+   "emotion": "angry",
+   "sfx": [],
+   "visual": "academy | kai:angry"
+  },
+  {
+   "id": "L048",
+   "scene": "s03_run",
+   "speaker": "Kai_inner",
+   "text": "I tried a boat. The river curved back to the Academy.",
+   "emotion": "deadpan",
+   "sfx": [
+    "whoosh"
+   ],
+   "visual": "montage_triptych"
+  },
+  {
+   "id": "L049",
+   "scene": "s03_run",
+   "speaker": "Kai_inner",
+   "text": "I tried a tunnel. It came up in the Academy kitchen.",
+   "emotion": "deadpan",
+   "sfx": [
+    "whoosh"
+   ],
+   "visual": "kitchen | kai:shock"
+  },
+  {
+   "id": "L050",
+   "scene": "s03_run",
+   "speaker": "Dorian",
+   "text": "You stole my horse and came back covered in kitchen flour. I'm almost impressed.",
+   "emotion": "dry",
+   "sfx": [],
+   "visual": "academy_hall | dorian:smirk"
+  },
+  {
+   "id": "L051",
+   "scene": "s03_run",
+   "speaker": "Kai",
+   "text": "The story won't let me leave. It's like a very clingy ex.",
+   "emotion": "deadpan",
+   "sfx": [],
+   "visual": "academy_hall | kai:deadpan"
+  },
+  {
+   "id": "L052",
+   "scene": "s03_run",
+   "speaker": "Dorian",
+   "text": "I don't know what that means. But I respect the sadness in it.",
+   "emotion": "dry",
+   "sfx": [
+    "comedic_sting"
+   ],
+   "visual": "academy_hall | dorian:calm"
+  },
+  {
+   "id": "L053",
+   "scene": "s03_run",
+   "speaker": "System",
+   "text": "Time until sunset of day three: sixty hours.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime",
+    "ui_tick_down"
+   ],
+   "visual": "academy_hall | ui:timer 60 red"
+  },
+  {
+   "id": "L054",
+   "scene": "s03_run",
+   "speaker": "Kai_inner",
+   "text": "Attempt one: failed. But the book had told me something important. It needed me there.",
+   "emotion": "thoughtful",
+   "sfx": [],
+   "visual": "academy_hall | kai:thoughtful"
+  },
+  {
+   "id": "L055",
+   "scene": "s03_run",
+   "speaker": "Corvin",
+   "text": "You asked about the old tower, young man. There is a legend. Students tell it to scare first-years.",
+   "emotion": "calm",
+   "sfx": [],
+   "visual": "academy_hall | corvin:calm"
+  },
+  {
+   "id": "L056",
+   "scene": "s03_run",
+   "speaker": "Corvin",
+   "text": "The bell only rings once for each person. It rings for the one who was written to fall.",
+   "emotion": "threat",
+   "sfx": [
+    "bell_distant",
+    "sub_drop"
+   ],
+   "visual": "academy_hall | corvin:closeup"
+  },
+  {
+   "id": "L057",
+   "scene": "s03_run",
+   "speaker": "Kai",
+   "text": "That's a great legend. I hate it. Thank you.",
+   "emotion": "deadpan",
+   "sfx": [
+    "comedic_sting"
+   ],
+   "visual": "academy_hall | kai:deadpan"
+  },
+  {
+   "id": "L058",
+   "scene": "s03_run",
+   "speaker": "Kai_inner",
+   "text": "Not Kai the person. Kai the body under the bell.",
+   "emotion": "dread",
+   "sfx": [],
+   "visual": "kai:closeup"
+  },
+  {
+   "id": "L059",
+   "scene": "s03_run",
+   "speaker": "Kai_inner",
+   "text": "So I tried something new. A death only means something if people love you.",
+   "emotion": "thoughtful",
+   "sfx": [],
+   "visual": "academy_hall | kai:thoughtful"
+  },
+  {
+   "id": "L060",
+   "scene": "s03_run",
+   "speaker": "Kai_inner",
+   "text": "So for one whole day, I would be unbearable. Rude. Cold. Completely unlovable.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "academy_hall | kai:smirk"
+  },
+  {
+   "id": "L061",
+   "scene": "s03_run",
+   "speaker": "Kai",
+   "text": "Finn. Your boots are ugly. Dorian. Your hair looks like a sad carrot.",
+   "emotion": "angry",
+   "sfx": [],
+   "visual": "academy_hall | kai:angry"
+  },
+  {
+   "id": "L062",
+   "scene": "s03_run",
+   "speaker": "Finn",
+   "text": "Kai is stressed. Everyone, Kai is stressed! Group hug!",
+   "emotion": "smile",
+   "sfx": [
+    "comedic_sting"
+   ],
+   "visual": "academy_hall | finn:smile"
+  },
+  {
+   "id": "L063",
+   "scene": "s03_run",
+   "speaker": "Dorian",
+   "text": "He insulted my hair. That means he cares. Butlers only insult people they like.",
+   "emotion": "dry",
+   "sfx": [],
+   "visual": "academy_hall | dorian:calm"
+  },
+  {
+   "id": "L064",
+   "scene": "s03_run",
+   "speaker": "System",
+   "text": "Character relationships increased. Death flags: three.",
+   "emotion": "glitch",
+   "sfx": [
+    "system_chime",
+    "glitch"
+   ],
+   "visual": "academy_hall | ui:flags 3 red"
+  },
+  {
+   "id": "L065",
+   "scene": "s03_run",
+   "speaker": "Kai_inner",
+   "text": "Three. My plan to be unlovable had made me more lovable. This book had no respect for strategy.",
+   "emotion": "deadpan",
+   "sfx": [],
+   "visual": "academy_hall | kai:deadpan"
+  },
+  {
+   "id": "L066",
+   "scene": "s04_tower",
+   "speaker": "Kai_inner",
+   "text": "Plan B. If I can't leave the scene, I'll delete the scene. No tower, no bell, no tragic death.",
+   "emotion": "determined",
+   "sfx": [],
+   "visual": "evidence_board | rule tower"
+  },
+  {
+   "id": "L067",
+   "scene": "s04_tower",
+   "speaker": "Kai_inner",
+   "text": "The old bell tower stood at the Academy's edge. Four hundred years old. Held together by vines and pride.",
+   "emotion": "calm",
+   "sfx": [
+    "wind"
+   ],
+   "visual": "bell_tower | wide"
+  },
+  {
+   "id": "L068",
+   "scene": "s04_tower",
+   "speaker": "Finn",
+   "text": "You want to knock down a tower? I'm in. I've always wanted to knock down a tower.",
+   "emotion": "smile",
+   "sfx": [],
+   "visual": "bell_tower | finn:smile"
+  },
+  {
+   "id": "L069",
+   "scene": "s04_tower",
+   "speaker": "Dorian",
+   "text": "For the record, I'm only here to watch the butler fail.",
+   "emotion": "dry",
+   "sfx": [],
+   "visual": "bell_tower | dorian:smirk"
+  },
+  {
+   "id": "L070",
+   "scene": "s04_tower",
+   "speaker": "Seren",
+   "text": "For the record, Dorian brought three hammers.",
+   "emotion": "dry",
+   "sfx": [
+    "comedic_sting"
+   ],
+   "visual": "bell_tower | seren:smirk"
+  },
+  {
+   "id": "L071",
+   "scene": "s04_tower",
+   "speaker": "Kai_inner",
+   "text": "We worked all night. Hammers, ropes, and one very confused janitor.",
+   "emotion": "smirk",
+   "sfx": [
+    "impact_soft",
+    "impact_soft",
+    "crash"
+   ],
+   "visual": "bell_tower | kai:smirk"
+  },
+  {
+   "id": "L072",
+   "scene": "s04_tower",
+   "speaker": "Dorian",
+   "text": "Why do you care so much about this tower, butler? Honestly.",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "bell_tower | dorian:serious"
+  },
+  {
+   "id": "L073",
+   "scene": "s04_tower",
+   "speaker": "Kai",
+   "text": "Because I read a story where it falls on someone I care about.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "bell_tower | kai:calm"
+  },
+  {
+   "id": "L074",
+   "scene": "s04_tower",
+   "speaker": "Dorian",
+   "text": "Then I'll hit it harder.",
+   "emotion": "determined",
+   "sfx": [
+    "impact"
+   ],
+   "visual": "bell_tower | dorian:determined"
+  },
+  {
+   "id": "L075",
+   "scene": "s04_tower",
+   "speaker": "Kai_inner",
+   "text": "Dorian of House Hale. Rival. Jerk for two hundred chapters. Swinging a hammer at a tower for me.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "bell_tower | dorian:determined"
+  },
+  {
+   "id": "L076",
+   "scene": "s04_tower",
+   "speaker": "Kai_inner",
+   "text": "By dawn, the top of the tower was rubble. The bell was in the grass, on its side. Harmless.",
+   "emotion": "relieved",
+   "sfx": [
+    "impact"
+   ],
+   "visual": "bell_tower | broken"
+  },
+  {
+   "id": "L077",
+   "scene": "s04_tower",
+   "speaker": "Kai",
+   "text": "No tower. No bell. No meaningful death. Goodnight, everyone.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "bell_tower | kai:smirk"
+  },
+  {
+   "id": "L078",
+   "scene": "s04_tower",
+   "speaker": "Kai_inner",
+   "text": "I slept for three hours. When I woke up, Finn was shaking my shoulder.",
+   "emotion": "calm",
+   "sfx": [],
+   "visual": "servant_room | finn:shock"
+  },
+  {
+   "id": "L079",
+   "scene": "s04_tower",
+   "speaker": "Finn",
+   "text": "Kai. You need to see this. The tower. It's... it's back.",
+   "emotion": "fear",
+   "sfx": [],
+   "visual": "servant_room | finn:shock closeup"
+  },
+  {
+   "id": "L080",
+   "scene": "s04_tower",
+   "speaker": "Kai_inner",
+   "text": "The tower stood exactly where it always had. Every stone. Every vine. The bell, hanging at the top.",
+   "emotion": "dread",
+   "sfx": [
+    "sub_drop",
+    "bell_distant"
+   ],
+   "visual": "bell_tower | wide"
+  },
+  {
+   "id": "L081",
+   "scene": "s04_tower",
+   "speaker": "Kai_inner",
+   "text": "Taller than yesterday. Like the story had rebuilt it overnight, and made it a little bigger out of spite.",
+   "emotion": "dread",
+   "sfx": [],
+   "visual": "bell_tower | kai:shock"
+  },
+  {
+   "id": "L082",
+   "scene": "s04_tower",
+   "speaker": "Kai_inner",
+   "text": "Okay. If the butler has to stand under the bell, I'd just stop being the butler.",
+   "emotion": "thoughtful",
+   "sfx": [],
+   "visual": "academy_hall | kai:thoughtful"
+  },
+  {
+   "id": "L083",
+   "scene": "s04_tower",
+   "speaker": "Kai",
+   "text": "Headmaster, I resign as Lucien's attendant. Effective immediately. Please assign someone stronger.",
+   "emotion": "nervous",
+   "sfx": [
+    "quill"
+   ],
+   "visual": "academy_hall | kai:nervous | corvin:calm"
+  },
+  {
+   "id": "L084",
+   "scene": "s04_tower",
+   "speaker": "System",
+   "text": "Role transfer rejected. Kai is the butler of chapter three hundred one.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime",
+    "censor_beep"
+   ],
+   "visual": "ui:rejected red"
+  },
+  {
+   "id": "L085",
+   "scene": "s04_tower",
+   "speaker": "Kai_inner",
+   "text": "The resignation letter turned into a blank page in Corvin's hands. Again. This book loves blank pages.",
+   "emotion": "deadpan",
+   "sfx": [
+    "paper_rustle"
+   ],
+   "visual": "letter | text_fade"
+  },
+  {
+   "id": "L086",
+   "scene": "s04_tower",
+   "speaker": "Corvin",
+   "text": "The tower is a protected landmark. And apparently, it has strong feelings about being destroyed.",
+   "emotion": "dry",
+   "sfx": [],
+   "visual": "academy_hall | corvin:calm"
+  },
+  {
+   "id": "L087",
+   "scene": "s04_tower",
+   "speaker": "Corvin",
+   "text": "Whoever did this has detention. Forever. Starting yesterday.",
+   "emotion": "dry",
+   "sfx": [
+    "comedic_sting"
+   ],
+   "visual": "academy_hall | corvin:closeup"
+  },
+  {
+   "id": "L088",
+   "scene": "s04_tower",
+   "speaker": "Elsa",
+   "text": "So this is where you've been hiding. Breaking architecture.",
+   "emotion": "dry",
+   "sfx": [
+    "footsteps"
+   ],
+   "visual": "academy_hall | elsa:smirk"
+  },
+  {
+   "id": "L089",
+   "scene": "s04_tower",
+   "speaker": "Kai",
+   "text": "Elsa! What are you doing here?",
+   "emotion": "shock",
+   "sfx": [],
+   "visual": "academy_hall | kai:shock"
+  },
+  {
+   "id": "L090",
+   "scene": "s04_tower",
+   "speaker": "Elsa",
+   "text": "Lucien sent a letter. It said, Kai is acting strange, please come. Underlined three times.",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "academy_hall | elsa:serious"
+  },
+  {
+   "id": "L091",
+   "scene": "s04_tower",
+   "speaker": "Elsa",
+   "text": "Now. Tell me what's going to happen at sunset. And don't you dare say nothing.",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "academy_hall | elsa:serious closeup"
+  },
+  {
+   "id": "L092",
+   "scene": "s04_tower",
+   "speaker": "Kai_inner",
+   "text": "I couldn't say it. Spoiler blocked. So I showed her the page instead.",
+   "emotion": "quiet",
+   "sfx": [
+    "paper_rustle"
+   ],
+   "visual": "draft_page | text:PAGE 9 crossed"
+  },
+  {
+   "id": "L093",
+   "scene": "s04_tower",
+   "speaker": "Kai_inner",
+   "text": "Elsa read it twice. Then she folded it into a very small square. And said nothing for a long time.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "academy_hall | elsa:sad"
+  },
+  {
+   "id": "L094",
+   "scene": "s04_tower",
+   "speaker": "Elsa",
+   "text": "When I was young, I served a lady who died saving her children. Everyone called it beautiful.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "academy_hall | elsa:sad closeup"
+  },
+  {
+   "id": "L095",
+   "scene": "s04_tower",
+   "speaker": "Elsa",
+   "text": "The children grew up without her. Nobody calls that beautiful.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "academy_hall | elsa:sad"
+  },
+  {
+   "id": "L096",
+   "scene": "s04_tower",
+   "speaker": "Kai_inner",
+   "text": "I had never heard Elsa talk about her past. Not in this world. Not in the book.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "kai:closeup"
+  },
+  {
+   "id": "L097",
+   "scene": "s04_tower",
+   "speaker": "Elsa",
+   "text": "Then we make sure the page is wrong. That's all.",
+   "emotion": "determined",
+   "sfx": [],
+   "visual": "academy_hall | elsa:determined"
+  },
+  {
+   "id": "L098",
+   "scene": "s04_tower",
+   "speaker": "System",
+   "text": "Time until sunset of day three: forty-two hours.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime",
+    "ui_tick_down"
+   ],
+   "visual": "academy_hall | ui:timer 42 red"
+  },
+  {
+   "id": "L099",
+   "scene": "s04_tower",
+   "speaker": "Kai_inner",
+   "text": "That night I climbed the tower alone. I wanted to look my killer in the eye.",
+   "emotion": "tense",
+   "sfx": [
+    "footsteps_slow",
+    "wind"
+   ],
+   "visual": "bell_tower | kai:tense"
+  },
+  {
+   "id": "L100",
+   "scene": "s04_tower",
+   "speaker": "Kai_inner",
+   "text": "Up close, the bell was covered in tiny engraved names. Hundreds of them.",
+   "emotion": "dread",
+   "sfx": [
+    "bell_distant"
+   ],
+   "visual": "bell_closeup"
+  },
+  {
+   "id": "L101",
+   "scene": "s04_tower",
+   "speaker": "Kai_inner",
+   "text": "Every name was crossed out. Every character who had ever been written to fall.",
+   "emotion": "dread",
+   "sfx": [
+    "heartbeat"
+   ],
+   "visual": "bell_closeup"
+  },
+  {
+   "id": "L102",
+   "scene": "s04_tower",
+   "speaker": "Kai_inner",
+   "text": "And at the very bottom, one empty space. As I watched, a scratch appeared in the bronze. The letter K.",
+   "emotion": "dread",
+   "sfx": [
+    "silence",
+    "sub_drop"
+   ],
+   "visual": "bell_closeup | letter_k"
+  },
+  {
+   "id": "L103",
+   "scene": "s04_tower",
+   "speaker": "Kai",
+   "text": "Absolutely not. You don't get to engrave me.",
+   "emotion": "angry",
+   "sfx": [],
+   "visual": "bell_tower | kai:angry closeup"
+  },
+  {
+   "id": "L104",
+   "scene": "s04_tower",
+   "speaker": "Kai_inner",
+   "text": "I spent an hour polishing the K off the bell. Level three silverware skill. It came back by morning.",
+   "emotion": "deadpan",
+   "sfx": [
+    "cutlery",
+    "comedic_sting"
+   ],
+   "visual": "bell_closeup | letter_k"
+  },
+  {
+   "id": "L105",
+   "scene": "s05_hollow",
+   "speaker": "Kai_inner",
+   "text": "Plan C. The page says I die saving Lucien. So what if Lucien doesn't need saving?",
+   "emotion": "thoughtful",
+   "sfx": [],
+   "visual": "evidence_board | rule strong"
+  },
+  {
+   "id": "L106",
+   "scene": "s05_hollow",
+   "speaker": "Kai_inner",
+   "text": "If he's strong enough to dodge a falling bell by himself, my heroic death has no job to do.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "garden_day | kai:smirk"
+  },
+  {
+   "id": "L107",
+   "scene": "s05_hollow",
+   "speaker": "Kai",
+   "text": "Young master. Speed training. Starting now. Dodge this.",
+   "emotion": "smirk",
+   "sfx": [
+    "whoosh"
+   ],
+   "visual": "garden_day | kai:smirk | lucien:calm"
+  },
+  {
+   "id": "L108",
+   "scene": "s05_hollow",
+   "speaker": "Lucien",
+   "text": "Was that a pillow? Did you just throw a pillow at the future emperor?",
+   "emotion": "angry",
+   "sfx": [
+    "impact_soft"
+   ],
+   "visual": "garden_day | lucien:angry"
+  },
+  {
+   "id": "L109",
+   "scene": "s05_hollow",
+   "speaker": "Kai",
+   "text": "A falling bell will not be as polite as a pillow. Again.",
+   "emotion": "serious",
+   "sfx": [
+    "whoosh"
+   ],
+   "visual": "garden_day | kai:serious"
+  },
+  {
+   "id": "L110",
+   "scene": "s05_hollow",
+   "speaker": "Kai_inner",
+   "text": "We trained for a whole day. Pillows. Then buckets. Then Dorian, who volunteered with suspicious enthusiasm.",
+   "emotion": "smirk",
+   "sfx": [
+    "impact_soft",
+    "comedic_sting"
+   ],
+   "visual": "montage_triptych"
+  },
+  {
+   "id": "L111",
+   "scene": "s05_hollow",
+   "speaker": "Elsa",
+   "text": "Your footwork is sloppy, young master. And Kai, you throw like a decorative vase.",
+   "emotion": "dry",
+   "sfx": [
+    "footsteps"
+   ],
+   "visual": "garden_day | elsa:smirk"
+  },
+  {
+   "id": "L112",
+   "scene": "s05_hollow",
+   "speaker": "Kai_inner",
+   "text": "By evening, Elsa was running the training. She was terrifying. Lucien dodged everything.",
+   "emotion": "warm",
+   "sfx": [
+    "whoosh",
+    "whoosh"
+   ],
+   "visual": "garden_day | lucien:determined"
+  },
+  {
+   "id": "L113",
+   "scene": "s05_hollow",
+   "speaker": "Lucien",
+   "text": "Kai. Why are you doing this? You've been strange since the paper started falling.",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "garden_night | lucien:serious"
+  },
+  {
+   "id": "L114",
+   "scene": "s05_hollow",
+   "speaker": "Kai",
+   "text": "I just want you to be able to survive anything. Even if I'm not there.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "garden_night | kai:calm"
+  },
+  {
+   "id": "L115",
+   "scene": "s05_hollow",
+   "speaker": "Lucien",
+   "text": "You'll be there. You're always there. That's the annoying part.",
+   "emotion": "smile",
+   "sfx": [],
+   "visual": "garden_night | lucien:smile"
+  },
+  {
+   "id": "L116",
+   "scene": "s05_hollow",
+   "speaker": "Kai_inner",
+   "text": "I didn't answer. I didn't trust my voice.",
+   "emotion": "sad",
+   "sfx": [],
+   "visual": "kai:closeup"
+  },
+  {
+   "id": "L117",
+   "scene": "s05_hollow",
+   "speaker": "Kai_inner",
+   "text": "That night, the story answered for me.",
+   "emotion": "dread",
+   "sfx": [
+    "sub_drop",
+    "wind"
+   ],
+   "visual": "garden_night | wide"
+  },
+  {
+   "id": "L118",
+   "scene": "s05_hollow",
+   "speaker": "Kai_inner",
+   "text": "Something walked out of the falling paper. A shape made of crossed-out sentences.",
+   "emotion": "dread",
+   "sfx": [
+    "glitch",
+    "paper_rustle"
+   ],
+   "visual": "garden_night | hollow:silhouette"
+  },
+  {
+   "id": "L119",
+   "scene": "s05_hollow",
+   "speaker": "Hollow",
+   "text": "The chapter. Requires. A sacrifice.",
+   "emotion": "threat",
+   "sfx": [
+    "glitch",
+    "sub_drop"
+   ],
+   "visual": "garden_night | hollow:closeup"
+  },
+  {
+   "id": "L120",
+   "scene": "s05_hollow",
+   "speaker": "Kai_inner",
+   "text": "It had no face. Just words, scribbled over and over, until they became black.",
+   "emotion": "dread",
+   "sfx": [
+    "heartbeat"
+   ],
+   "visual": "garden_night | hollow:closeup"
+  },
+  {
+   "id": "L121",
+   "scene": "s05_hollow",
+   "speaker": "Seren",
+   "text": "That's a Hollow. Every deleted draft leaves one behind. They try to force the story back on track.",
+   "emotion": "fear",
+   "sfx": [],
+   "visual": "garden_night | seren:shock"
+  },
+  {
+   "id": "L122",
+   "scene": "s05_hollow",
+   "speaker": "Hollow",
+   "text": "The emperor must break. The butler must fall.",
+   "emotion": "threat",
+   "sfx": [
+    "blade_swing",
+    "impact"
+   ],
+   "visual": "garden_night | hollow:angry | speed_lines"
+  },
+  {
+   "id": "L123",
+   "scene": "s05_hollow",
+   "speaker": "Kai_inner",
+   "text": "It went straight for Lucien. Not to kill him. To hurt him. To make him need saving.",
+   "emotion": "panic",
+   "sfx": [
+    "impact"
+   ],
+   "visual": "garden_night | lucien:shock"
+  },
+  {
+   "id": "L124",
+   "scene": "s05_hollow",
+   "speaker": "Kai_inner",
+   "text": "I had no mana. No sword. Just one skill that had saved me once before.",
+   "emotion": "determined",
+   "sfx": [],
+   "visual": "kai:determined"
+  },
+  {
+   "id": "L125",
+   "scene": "s05_hollow",
+   "speaker": "System",
+   "text": "Skill activated: Polishing silverware. Level three.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime",
+    "ui_tick"
+   ],
+   "visual": "garden_night | ui:skill silverware lvl3"
+  },
+  {
+   "id": "L126",
+   "scene": "s05_hollow",
+   "speaker": "Kai_inner",
+   "text": "I grabbed Dorian's sword and polished the blade until it was a mirror. Then I held it up.",
+   "emotion": "determined",
+   "sfx": [
+    "cutlery",
+    "magic_flare"
+   ],
+   "visual": "garden_night | silver_tray glint"
+  },
+  {
+   "id": "L127",
+   "scene": "s05_hollow",
+   "speaker": "Kai_inner",
+   "text": "The Hollow saw itself. All those crossed-out words. And it flinched, like it hated what it was.",
+   "emotion": "awed",
+   "sfx": [
+    "glitch"
+   ],
+   "visual": "garden_night | hollow:shock"
+  },
+  {
+   "id": "L128",
+   "scene": "s05_hollow",
+   "speaker": "Dorian",
+   "text": "Did you just weaponize polishing?",
+   "emotion": "shock",
+   "sfx": [],
+   "visual": "garden_night | dorian:shock"
+  },
+  {
+   "id": "L129",
+   "scene": "s05_hollow",
+   "speaker": "Kai",
+   "text": "Every skill is a combat skill if you're desperate enough.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "garden_night | kai:smirk"
+  },
+  {
+   "id": "L130",
+   "scene": "s05_hollow",
+   "speaker": "Lucien",
+   "text": "Get back!",
+   "emotion": "shout",
+   "sfx": [
+    "magic_flare",
+    "impact_big"
+   ],
+   "visual": "garden_night | lucien:shout | flame_wall"
+  },
+  {
+   "id": "L131",
+   "scene": "s05_hollow",
+   "speaker": "Kai_inner",
+   "text": "Lucien's flame lit the whole garden. The Hollow screamed like tearing paper and dissolved.",
+   "emotion": "awed",
+   "sfx": [
+    "fire_roar",
+    "glass"
+   ],
+   "visual": "garden_night | blue_flame flame_wall"
+  },
+  {
+   "id": "L132",
+   "scene": "s05_hollow",
+   "speaker": "Kai_inner",
+   "text": "But Lucien's arm was bleeding. And somewhere above us, another page fell from the sky.",
+   "emotion": "dread",
+   "sfx": [
+    "paper_rustle"
+   ],
+   "visual": "garden_night | lucien:pain"
+  },
+  {
+   "id": "L133",
+   "scene": "s05_hollow",
+   "speaker": "Lucien",
+   "text": "It's fine. It's just a scratch. Stop looking at me like that.",
+   "emotion": "pain",
+   "sfx": [],
+   "visual": "garden_night | lucien:pain"
+  },
+  {
+   "id": "L134",
+   "scene": "s05_hollow",
+   "speaker": "Kai_inner",
+   "text": "I wrapped his arm with my own sleeve. My hands were shaking. He noticed.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "kai_hands"
+  },
+  {
+   "id": "L135",
+   "scene": "s05_hollow",
+   "speaker": "Lucien",
+   "text": "Kai. You know how this chapter ends. Don't you?",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "garden_night | lucien:serious closeup"
+  },
+  {
+   "id": "L136",
+   "scene": "s05_hollow",
+   "speaker": "Kai",
+   "text": "No. I have no idea. I'm just a butler.",
+   "emotion": "nervous",
+   "sfx": [],
+   "visual": "garden_night | kai:nervous"
+  },
+  {
+   "id": "L137",
+   "scene": "s05_hollow",
+   "speaker": "Lucien",
+   "text": "You're a terrible liar. You always were.",
+   "emotion": "sad",
+   "sfx": [
+    "silence"
+   ],
+   "visual": "garden_night | lucien:sad"
+  },
+  {
+   "id": "L138",
+   "scene": "s05_hollow",
+   "speaker": "Kai_inner",
+   "text": "I caught it. The ink was still wet.",
+   "emotion": "dread",
+   "sfx": [],
+   "visual": "draft_page | text:PAGE 9"
+  },
+  {
+   "id": "L139",
+   "scene": "s05_hollow",
+   "speaker": "Kai_inner",
+   "text": "The injured prince cannot run. At sunset, he is trapped. Only the butler can reach him.",
+   "emotion": "dread",
+   "sfx": [
+    "silence",
+    "sub_drop"
+   ],
+   "visual": "draft_page | text:PAGE 9 crossed"
+  },
+  {
+   "id": "L140",
+   "scene": "s05_hollow",
+   "speaker": "Kai_inner",
+   "text": "Every time I made Lucien stronger, the story made the danger bigger. It wasn't trying to kill me.",
+   "emotion": "thoughtful",
+   "sfx": [],
+   "visual": "kai:closeup"
+  },
+  {
+   "id": "L141",
+   "scene": "s05_hollow",
+   "speaker": "Kai_inner",
+   "text": "It was trying to make my death necessary.",
+   "emotion": "dread",
+   "sfx": [
+    "heartbeat"
+   ],
+   "visual": "kai:closeup"
+  },
+  {
+   "id": "L142",
+   "scene": "s05_hollow",
+   "speaker": "System",
+   "text": "Time until sunset of day three: twenty hours.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime",
+    "ui_tick_down"
+   ],
+   "visual": "garden_night | ui:timer 20 red"
+  },
+  {
+   "id": "L143",
+   "scene": "s06_author",
+   "speaker": "Kai_inner",
+   "text": "Plan D. The craziest one. Ask the person writing my death to please not.",
+   "emotion": "deadpan",
+   "sfx": [],
+   "visual": "servant_room | kai:deadpan"
+  },
+  {
+   "id": "L144",
+   "scene": "s06_author",
+   "speaker": "Kai_inner",
+   "text": "My phone still worked. One bar of signal, from a world that wasn't this one.",
+   "emotion": "tense",
+   "sfx": [
+    "keyboard"
+   ],
+   "visual": "phone_comment | author_msg"
+  },
+  {
+   "id": "L145",
+   "scene": "s06_author",
+   "speaker": "Kai_inner",
+   "text": "I replied to ashfan ninety-nine. Under the chapter where I'd started all this.",
+   "emotion": "tense",
+   "sfx": [
+    "keyboard"
+   ],
+   "visual": "phone_comment | typing"
+  },
+  {
+   "id": "L146",
+   "scene": "s06_author",
+   "speaker": "Kai_inner",
+   "text": "Please don't kill me. I know it's a good scene. I'd still rather live.",
+   "emotion": "quiet",
+   "sfx": [
+    "keyboard"
+   ],
+   "visual": "phone_comment | text:Please don't kill me."
+  },
+  {
+   "id": "L147",
+   "scene": "s06_author",
+   "speaker": "Kai_inner",
+   "text": "Ten minutes. Nothing. Then the phone buzzed.",
+   "emotion": "tense",
+   "sfx": [
+    "silence",
+    "heartbeat"
+   ],
+   "visual": "servant_room | kai:tense"
+  },
+  {
+   "id": "L148",
+   "scene": "s06_author",
+   "speaker": "Kai_inner",
+   "text": "Every great story needs a death that means something. Readers cry. Readers remember. Readers stay.",
+   "emotion": "dread",
+   "sfx": [
+    "sub_drop"
+   ],
+   "visual": "phone_comment | author_reply"
+  },
+  {
+   "id": "L149",
+   "scene": "s06_author",
+   "speaker": "Kai_inner",
+   "text": "Then a second message. Longer. Like someone typing at three in the morning.",
+   "emotion": "quiet",
+   "sfx": [
+    "keyboard"
+   ],
+   "visual": "phone_comment | author_reply"
+  },
+  {
+   "id": "L150",
+   "scene": "s06_author",
+   "speaker": "Kai_inner",
+   "text": "I stopped writing this book six years ago. My best friend loved it. Then she was gone.",
+   "emotion": "sad",
+   "sfx": [],
+   "visual": "phone_comment | author_reply"
+  },
+  {
+   "id": "L151",
+   "scene": "s06_author",
+   "speaker": "Kai_inner",
+   "text": "I thought if I wrote a beautiful death, it would mean hers meant something too.",
+   "emotion": "sad",
+   "sfx": [
+    "silence"
+   ],
+   "visual": "phone_comment | author_reply"
+  },
+  {
+   "id": "L152",
+   "scene": "s06_author",
+   "speaker": "Kai_inner",
+   "text": "The Author wasn't a god, or a villain. Just a person who had been sad for a very long time.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "kai:closeup"
+  },
+  {
+   "id": "L153",
+   "scene": "s06_author",
+   "speaker": "Kai",
+   "text": "Readers stay for people who live, too. That's why they kept commenting about the butler.",
+   "emotion": "angry",
+   "sfx": [
+    "keyboard"
+   ],
+   "visual": "servant_room | kai:angry"
+  },
+  {
+   "id": "L154",
+   "scene": "s06_author",
+   "speaker": "Kai_inner",
+   "text": "I sent it. And then something happened that I didn't expect.",
+   "emotion": "awed",
+   "sfx": [
+    "keyboard"
+   ],
+   "visual": "phone_comment | flood"
+  },
+  {
+   "id": "L155",
+   "scene": "s06_author",
+   "speaker": "Kai_inner",
+   "text": "Other readers started replying. One. Then ten. Then hundreds.",
+   "emotion": "awed",
+   "sfx": [
+    "keyboard",
+    "magic_hum"
+   ],
+   "visual": "phone_comment | flood"
+  },
+  {
+   "id": "L156",
+   "scene": "s06_author",
+   "speaker": "Kai_inner",
+   "text": "Let Kai live. Don't you dare kill the butler. I will riot. Hashtag justice for butler number two.",
+   "emotion": "smirk",
+   "sfx": [
+    "comedic_sting"
+   ],
+   "visual": "phone_comment | flood"
+  },
+  {
+   "id": "L157",
+   "scene": "s06_author",
+   "speaker": "Seren",
+   "text": "You started a fan campaign. From inside the book. That's illegal in at least four genres.",
+   "emotion": "dry",
+   "sfx": [],
+   "visual": "servant_room | seren:smirk"
+  },
+  {
+   "id": "L158",
+   "scene": "s06_author",
+   "speaker": "Seren",
+   "text": "Listen to this one. If the butler dies, I'm dropping this novel and moving to a cabin in the woods.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "phone_comment | flood"
+  },
+  {
+   "id": "L159",
+   "scene": "s06_author",
+   "speaker": "Seren",
+   "text": "And this one. Butler number two has done more for this plot than the plot.",
+   "emotion": "smile",
+   "sfx": [],
+   "visual": "phone_comment | flood"
+  },
+  {
+   "id": "L160",
+   "scene": "s06_author",
+   "speaker": "Dorian",
+   "text": "Are there any comments about me? Dorian? Tall, handsome, misunderstood?",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "servant_room | dorian:smirk"
+  },
+  {
+   "id": "L161",
+   "scene": "s06_author",
+   "speaker": "Seren",
+   "text": "One. It says, Dorian's hair looks like a sad carrot.",
+   "emotion": "dry",
+   "sfx": [
+    "comedic_sting"
+   ],
+   "visual": "servant_room | seren:smirk"
+  },
+  {
+   "id": "L162",
+   "scene": "s06_author",
+   "speaker": "Dorian",
+   "text": "That was Kai! Kai said that! Kai is the reader!",
+   "emotion": "angry",
+   "sfx": [],
+   "visual": "servant_room | dorian:angry"
+  },
+  {
+   "id": "L163",
+   "scene": "s06_author",
+   "speaker": "Kai_inner",
+   "text": "Then one last reply. From the Author.",
+   "emotion": "tense",
+   "sfx": [
+    "silence"
+   ],
+   "visual": "phone_comment | author_reply"
+  },
+  {
+   "id": "L164",
+   "scene": "s06_author",
+   "speaker": "Kai_inner",
+   "text": "Okay. Convince me. Show me a better chapter by sunset. If it's better, I'll keep it.",
+   "emotion": "awed",
+   "sfx": [
+    "impact_big",
+    "magic_hum"
+   ],
+   "visual": "phone_comment | author_reply | impact_frame"
+  },
+  {
+   "id": "L165",
+   "scene": "s06_author",
+   "speaker": "Kai_inner",
+   "text": "A better chapter. Not a chapter where I survive. A chapter that's better.",
+   "emotion": "thoughtful",
+   "sfx": [],
+   "visual": "kai:closeup"
+  },
+  {
+   "id": "L166",
+   "scene": "s06_author",
+   "speaker": "Kai_inner",
+   "text": "Every writer knows the difference. Survival is cheap. A good scene is earned.",
+   "emotion": "thoughtful",
+   "sfx": [],
+   "visual": "kai:thoughtful | rim_light gold"
+  },
+  {
+   "id": "L167",
+   "scene": "s06_author",
+   "speaker": "Elsa",
+   "text": "So what is a better chapter, Kai?",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "servant_room | elsa:serious"
+  },
+  {
+   "id": "L168",
+   "scene": "s06_author",
+   "speaker": "Kai",
+   "text": "I don't know yet. But I know who's in it. All of us.",
+   "emotion": "determined",
+   "sfx": [],
+   "visual": "servant_room | kai:determined"
+  },
+  {
+   "id": "L169",
+   "scene": "s06_author",
+   "speaker": "Kai_inner",
+   "text": "Before midnight, I wrote one more message. Not to the Author. To my mom.",
+   "emotion": "quiet",
+   "sfx": [
+    "keyboard"
+   ],
+   "visual": "memory_photo | glow"
+  },
+  {
+   "id": "L170",
+   "scene": "s06_author",
+   "speaker": "Kai_inner",
+   "text": "I'm okay. I made friends. I'm trying very hard not to die. I miss your terrible coffee.",
+   "emotion": "sad",
+   "sfx": [],
+   "visual": "memory_photo | glow"
+  },
+  {
+   "id": "L171",
+   "scene": "s06_author",
+   "speaker": "Kai_inner",
+   "text": "No signal. The message never sent. I knew it wouldn't. I wrote it anyway.",
+   "emotion": "sad",
+   "sfx": [],
+   "visual": "phone_comment"
+  },
+  {
+   "id": "L172",
+   "scene": "s06_author",
+   "speaker": "Kai_inner",
+   "text": "We spent the last night planning. Seren with her calendar. Elsa with her lists. Dorian complaining.",
+   "emotion": "warm",
+   "sfx": [
+    "clock"
+   ],
+   "visual": "calendar"
+  },
+  {
+   "id": "L173",
+   "scene": "s06_author",
+   "speaker": "Kai_inner",
+   "text": "Finn fell asleep on a map. Lucien didn't sleep at all.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "servant_room | lucien:calm"
+  },
+  {
+   "id": "L174",
+   "scene": "s06_author",
+   "speaker": "Lucien",
+   "text": "Kai. Whatever happens at sunset. I'm not letting you play the hero alone.",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "servant_room | lucien:serious closeup"
+  },
+  {
+   "id": "L175",
+   "scene": "s06_author",
+   "speaker": "Kai",
+   "text": "I'm not playing the hero. I'm the butler. Butlers make sure everyone gets home.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "servant_room | kai:calm"
+  },
+  {
+   "id": "L176",
+   "scene": "s06_author",
+   "speaker": "Kai_inner",
+   "text": "After midnight, I found Seren on the roof, watching the pages fall in the moonlight.",
+   "emotion": "quiet",
+   "sfx": [
+    "wind"
+   ],
+   "visual": "garden_night | seren:calm"
+  },
+  {
+   "id": "L177",
+   "scene": "s06_author",
+   "speaker": "Seren",
+   "text": "In my world, I was a nurse. Night shifts. I read web novels on my breaks to stay awake.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "garden_night | seren:calm closeup"
+  },
+  {
+   "id": "L178",
+   "scene": "s06_author",
+   "speaker": "Seren",
+   "text": "I always skipped the death scenes. I'd seen enough of the real ones.",
+   "emotion": "sad",
+   "sfx": [],
+   "visual": "garden_night | seren:sad"
+  },
+  {
+   "id": "L179",
+   "scene": "s06_author",
+   "speaker": "Kai",
+   "text": "Then tomorrow, let's write a chapter you won't want to skip.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "garden_night | kai:calm"
+  },
+  {
+   "id": "L180",
+   "scene": "s06_author",
+   "speaker": "System",
+   "text": "Time until sunset of day three: two hours.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime",
+    "ui_tick_down"
+   ],
+   "visual": "servant_room | ui:timer 2 red"
+  },
+  {
+   "id": "L181",
+   "scene": "s07_sunset",
+   "speaker": "Kai_inner",
+   "text": "Sunset. Day three. The sky was the color of an open wound.",
+   "emotion": "dread",
+   "sfx": [
+    "wind",
+    "bell_distant"
+   ],
+   "visual": "bell_tower_sunset | wide"
+  },
+  {
+   "id": "L182",
+   "scene": "s07_sunset",
+   "speaker": "Kai_inner",
+   "text": "And of course, despite everything, we were all standing at the bell tower. The story always gets its way.",
+   "emotion": "tense",
+   "sfx": [],
+   "visual": "bell_tower_sunset | kai:tense"
+  },
+  {
+   "id": "L183",
+   "scene": "s07_sunset",
+   "speaker": "Kai_inner",
+   "text": "Hollows poured out of the falling pages. Dozens of them. Crossed-out faces. Crossed-out futures.",
+   "emotion": "panic",
+   "sfx": [
+    "glitch",
+    "paper_rustle"
+   ],
+   "visual": "bell_tower_sunset | crowd_silhouettes"
+  },
+  {
+   "id": "L184",
+   "scene": "s07_sunset",
+   "speaker": "Dorian",
+   "text": "Finn, behind me! Seren, left side!",
+   "emotion": "shout",
+   "sfx": [
+    "blade_draw",
+    "impact"
+   ],
+   "visual": "bell_tower_sunset | dorian:determined"
+  },
+  {
+   "id": "L185",
+   "scene": "s07_sunset",
+   "speaker": "Seren",
+   "text": "I've got the left! Elsa, the stairs!",
+   "emotion": "shout",
+   "sfx": [
+    "magic_flare"
+   ],
+   "visual": "bell_tower_sunset | seren:shout"
+  },
+  {
+   "id": "L186",
+   "scene": "s07_sunset",
+   "speaker": "Elsa",
+   "text": "Nobody touches my students!",
+   "emotion": "shout",
+   "sfx": [
+    "impact",
+    "blade_swing"
+   ],
+   "visual": "bell_tower_sunset | elsa:angry"
+  },
+  {
+   "id": "L187",
+   "scene": "s07_sunset",
+   "speaker": "Finn",
+   "text": "Mom said I talk too much to be a knight. Watch me!",
+   "emotion": "shout",
+   "sfx": [
+    "impact",
+    "blade_swing"
+   ],
+   "visual": "bell_tower_sunset | finn:determined | speed_lines"
+  },
+  {
+   "id": "L188",
+   "scene": "s07_sunset",
+   "speaker": "Kai_inner",
+   "text": "Finn. The boy who should have died in chapter forty-one. Swinging a training sword at a living nightmare.",
+   "emotion": "awed",
+   "sfx": [],
+   "visual": "bell_tower_sunset | finn:determined"
+  },
+  {
+   "id": "L189",
+   "scene": "s07_sunset",
+   "speaker": "Seren",
+   "text": "Next wave from the east! I read this part! Twice!",
+   "emotion": "shout",
+   "sfx": [
+    "magic_flare"
+   ],
+   "visual": "bell_tower_sunset | seren:determined"
+  },
+  {
+   "id": "L190",
+   "scene": "s07_sunset",
+   "speaker": "Kai_inner",
+   "text": "Everyone fought. Exactly like the plan. And still, the story found its scene.",
+   "emotion": "dread",
+   "sfx": [
+    "heartbeat_fast"
+   ],
+   "visual": "bell_tower_sunset | kai:tense"
+  },
+  {
+   "id": "L191",
+   "scene": "s07_sunset",
+   "speaker": "Hollow",
+   "text": "A story without a sacrifice is unfinished. Unfinished stories die. We are only helping.",
+   "emotion": "threat",
+   "sfx": [
+    "glitch",
+    "sub_drop"
+   ],
+   "visual": "bell_tower_sunset | hollow:closeup"
+  },
+  {
+   "id": "L192",
+   "scene": "s07_sunset",
+   "speaker": "Kai",
+   "text": "Then this story is going to be very unfinished, and very alive.",
+   "emotion": "angry",
+   "sfx": [],
+   "visual": "bell_tower_sunset | kai:angry"
+  },
+  {
+   "id": "L193",
+   "scene": "s07_sunset",
+   "speaker": "Kai_inner",
+   "text": "A Hollow hit Lucien's injured arm. He went down. Right beneath the tower.",
+   "emotion": "panic",
+   "sfx": [
+    "impact"
+   ],
+   "visual": "bell_tower_sunset | lucien:pain"
+  },
+  {
+   "id": "L194",
+   "scene": "s07_sunset",
+   "speaker": "System",
+   "text": "Chapter three hundred one. Final scene. Sixty seconds.",
+   "emotion": "glitch",
+   "sfx": [
+    "system_chime",
+    "glitch",
+    "riser_long"
+   ],
+   "visual": "bell_tower_sunset | ui:timer 0.017 red"
+  },
+  {
+   "id": "L195",
+   "scene": "s07_sunset",
+   "speaker": "Kai_inner",
+   "text": "Above us, the old bell groaned. The beams cracked. The tower began to lean.",
+   "emotion": "panic",
+   "sfx": [
+    "crash",
+    "sub_drop"
+   ],
+   "visual": "bell_tower_sunset | cracks"
+  },
+  {
+   "id": "L196",
+   "scene": "s07_sunset",
+   "speaker": "Kai_inner",
+   "text": "And my body moved, just like page nine said it would. Toward Lucien.",
+   "emotion": "panic",
+   "sfx": [
+    "footsteps_run"
+   ],
+   "visual": "bell_tower_sunset | kai:determined | speed_lines"
+  },
+  {
+   "id": "L197",
+   "scene": "s07_sunset",
+   "speaker": "Kai_inner",
+   "text": "I pushed him clear. I was standing exactly where the book wanted me.",
+   "emotion": "dread",
+   "sfx": [
+    "impact"
+   ],
+   "visual": "bell_tower_sunset | kai:shock"
+  },
+  {
+   "id": "L198",
+   "scene": "s07_sunset",
+   "speaker": "Kai_inner",
+   "text": "The bell was falling. I had the pen in my hand. Five percent. Maybe twenty words.",
+   "emotion": "tense",
+   "sfx": [
+    "silence"
+   ],
+   "visual": "quill | glow"
+  },
+  {
+   "id": "L199",
+   "scene": "s07_sunset",
+   "speaker": "Kai_inner",
+   "text": "I couldn't write: Kai survives. Authors can't edit themselves. I'd learned that the hard way.",
+   "emotion": "tense",
+   "sfx": [],
+   "visual": "kai:closeup"
+  },
+  {
+   "id": "L200",
+   "scene": "s07_sunset",
+   "speaker": "Kai_inner",
+   "text": "Three death flags. A beloved character. A tragic sunset. Everything the Author wanted.",
+   "emotion": "tense",
+   "sfx": [],
+   "visual": "bell_tower_sunset | ui:flags 3 red"
+  },
+  {
+   "id": "L201",
+   "scene": "s07_sunset",
+   "speaker": "Kai_inner",
+   "text": "And then I remembered what Elsa said. Nobody calls that beautiful.",
+   "emotion": "quiet",
+   "sfx": [
+    "silence"
+   ],
+   "visual": "kai:closeup"
+  },
+  {
+   "id": "L202",
+   "scene": "s07_sunset",
+   "speaker": "Kai_inner",
+   "text": "But I could write about someone else. Someone who had been watching me save him for months.",
+   "emotion": "determined",
+   "sfx": [
+    "riser_short"
+   ],
+   "visual": "kai:determined | rim_light cyan"
+  },
+  {
+   "id": "L203",
+   "scene": "s07_sunset",
+   "speaker": "Kai",
+   "text": "And this time, the prince saved the butler.",
+   "emotion": "shout",
+   "sfx": [
+    "impact_big"
+   ],
+   "visual": "quill_write | text:And this time, the prince saved the butler. | impact_frame"
+  },
+  {
+   "id": "L204",
+   "scene": "s07_sunset",
+   "speaker": "Lucien",
+   "text": "Kai!",
+   "emotion": "shout",
+   "sfx": [
+    "magic_flare",
+    "impact_big"
+   ],
+   "visual": "bell_tower_sunset | lucien:shout | flame_wall"
+  },
+  {
+   "id": "L205",
+   "scene": "s07_sunset",
+   "speaker": "Kai_inner",
+   "text": "Blue fire. Everywhere. Lucien's flame caught the bell in the air. Two tons of bronze, frozen in light.",
+   "emotion": "awed",
+   "sfx": [
+    "fire_roar",
+    "magic_hum"
+   ],
+   "visual": "bell_tower_sunset | blue_flame flame_wall"
+  },
+  {
+   "id": "L206",
+   "scene": "s07_sunset",
+   "speaker": "Kai_inner",
+   "text": "And then he pulled me out of the rubble with his good arm, shouting my name like a curse.",
+   "emotion": "awed",
+   "sfx": [
+    "crash"
+   ],
+   "visual": "bell_tower_sunset | lucien:angry"
+  },
+  {
+   "id": "L207",
+   "scene": "s07_sunset",
+   "speaker": "Lucien",
+   "text": "You idiot! You absolute idiot butler! You were going to let it fall on you!",
+   "emotion": "angry",
+   "sfx": [],
+   "visual": "bell_tower_sunset | lucien:angry closeup"
+  },
+  {
+   "id": "L208",
+   "scene": "s07_sunset",
+   "speaker": "Lucien",
+   "text": "You don't get to be a beautiful page in somebody's book. You're my friend. That's your whole job.",
+   "emotion": "sad",
+   "sfx": [],
+   "visual": "bell_tower_sunset | lucien:sad closeup"
+  },
+  {
+   "id": "L209",
+   "scene": "s07_sunset",
+   "speaker": "Kai",
+   "text": "In my defense, it was a really well-written scene.",
+   "emotion": "smirk",
+   "sfx": [
+    "comedic_sting"
+   ],
+   "visual": "bell_tower_sunset | kai:smirk"
+  },
+  {
+   "id": "L210",
+   "scene": "s07_sunset",
+   "speaker": "Kai_inner",
+   "text": "The bell rang once in the air, held by the flame. Then it dissolved into a thousand burning pages.",
+   "emotion": "awed",
+   "sfx": [
+    "bell_distant",
+    "paper_rustle"
+   ],
+   "visual": "bell_tower_sunset | pages"
+  },
+  {
+   "id": "L211",
+   "scene": "s07_sunset",
+   "speaker": "Kai_inner",
+   "text": "The Hollows froze. Then they fell apart, like drafts no one needed anymore.",
+   "emotion": "awed",
+   "sfx": [
+    "glass"
+   ],
+   "visual": "bell_tower_sunset | red_letters"
+  },
+  {
+   "id": "L212",
+   "scene": "s07_sunset",
+   "speaker": "System",
+   "text": "Chapter three hundred one complete. Casualties: zero.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime",
+    "impact"
+   ],
+   "visual": "bell_tower_sunset | ui:survival 100% gold"
+  },
+  {
+   "id": "L213",
+   "scene": "s07_sunset",
+   "speaker": "Kai_inner",
+   "text": "Zero. I read that line five times. Then I sat down in the rubble and laughed until it hurt.",
+   "emotion": "relieved",
+   "sfx": [],
+   "visual": "bell_tower_sunset | kai:smirk"
+  },
+  {
+   "id": "L214",
+   "scene": "s08_system",
+   "speaker": "Kai_inner",
+   "text": "That night, my phone buzzed one last time.",
+   "emotion": "calm",
+   "sfx": [
+    "keyboard"
+   ],
+   "visual": "phone_comment | author_reply"
+  },
+  {
+   "id": "L215",
+   "scene": "s08_system",
+   "speaker": "Kai_inner",
+   "text": "Okay. That was better. The prince saves the butler. I didn't see it coming. Neither will they.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "phone_comment | author_reply"
+  },
+  {
+   "id": "L216",
+   "scene": "s08_system",
+   "speaker": "Kai_inner",
+   "text": "You live, Kai. But a living character needs a story. So here's yours.",
+   "emotion": "awed",
+   "sfx": [
+    "magic_hum",
+    "sub_drop"
+   ],
+   "visual": "phone_comment | author_reply"
+  },
+  {
+   "id": "L217",
+   "scene": "s08_system",
+   "speaker": "Kai_inner",
+   "text": "And then the world went blue.",
+   "emotion": "awed",
+   "sfx": [
+    "system_chime",
+    "impact_big"
+   ],
+   "visual": "system_world | glow"
+  },
+  {
+   "id": "L218",
+   "scene": "s08_system",
+   "speaker": "System",
+   "text": "Congratulations. Death flag removed. You survived your story.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime",
+    "ui_tick"
+   ],
+   "visual": "system_world | ui:named gold"
+  },
+  {
+   "id": "L219",
+   "scene": "s08_system",
+   "speaker": "System",
+   "text": "Role updated. Background extra, to: Co-Author.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime",
+    "impact"
+   ],
+   "visual": "system_world | ui:role gold"
+  },
+  {
+   "id": "L220",
+   "scene": "s08_system",
+   "speaker": "System",
+   "text": "System fully unlocked. Status, skills, inventory, and quest log now available.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime",
+    "ui_tick"
+   ],
+   "visual": "system_world | ui:status cyan"
+  },
+  {
+   "id": "L221",
+   "scene": "s08_system",
+   "speaker": "Kai_inner",
+   "text": "A real System. Not a countdown. Not a warning. A full status screen, like every manhwa protagonist gets.",
+   "emotion": "awed",
+   "sfx": [],
+   "visual": "kai:closeup | rim_light cyan"
+  },
+  {
+   "id": "L222",
+   "scene": "s08_system",
+   "speaker": "Kai",
+   "text": "Finally. Only took four near-death experiences and a bell.",
+   "emotion": "smirk",
+   "sfx": [
+    "comedic_sting"
+   ],
+   "visual": "kai:smirk"
+  },
+  {
+   "id": "L223",
+   "scene": "s08_system",
+   "speaker": "Kai_inner",
+   "text": "I opened my status. Strength: three. Magic: zero. Luck: ninety-nine. Plot armor: one.",
+   "emotion": "deadpan",
+   "sfx": [
+    "ui_tick"
+   ],
+   "visual": "system_world | ui:stats cyan"
+  },
+  {
+   "id": "L224",
+   "scene": "s08_system",
+   "speaker": "Kai",
+   "text": "Plot armor one. Out of what? Does it go up? Please tell me it goes up.",
+   "emotion": "panic",
+   "sfx": [
+    "comedic_sting"
+   ],
+   "visual": "kai:shock"
+  },
+  {
+   "id": "L225",
+   "scene": "s08_system",
+   "speaker": "Kai_inner",
+   "text": "Skills: Polishing silverware, level three. Reader's insight. Co-author's pen, five percent.",
+   "emotion": "smirk",
+   "sfx": [
+    "ui_tick"
+   ],
+   "visual": "system_world | ui:skills cyan"
+  },
+  {
+   "id": "L226",
+   "scene": "s08_system",
+   "speaker": "Kai_inner",
+   "text": "Inventory: one quill. One phone, two percent battery. One extremely tired butler.",
+   "emotion": "deadpan",
+   "sfx": [
+    "ui_tick"
+   ],
+   "visual": "system_world | ui:inventory cyan"
+  },
+  {
+   "id": "L227",
+   "scene": "s08_system",
+   "speaker": "System",
+   "text": "Death flags removed. Remaining death flags: zero.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime",
+    "ui_tick"
+   ],
+   "visual": "system_world | ui:flags 0 gold"
+  },
+  {
+   "id": "L228",
+   "scene": "s08_system",
+   "speaker": "Seren",
+   "text": "Wait. You have a real System now? I've been here two years and I got a calendar and anxiety.",
+   "emotion": "angry",
+   "sfx": [],
+   "visual": "garden_day | seren:angry"
+  },
+  {
+   "id": "L229",
+   "scene": "s08_system",
+   "speaker": "Kai",
+   "text": "Maybe you just need to almost die more.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "garden_day | kai:smirk"
+  },
+  {
+   "id": "L230",
+   "scene": "s08_system",
+   "speaker": "Seren",
+   "text": "Absolutely not. Hana is retired from almost dying.",
+   "emotion": "dry",
+   "sfx": [
+    "comedic_sting"
+   ],
+   "visual": "garden_day | seren:smirk"
+  },
+  {
+   "id": "L231",
+   "scene": "s08_system",
+   "speaker": "Kai",
+   "text": "Zero. Finn, we can go fishing. Any time. Say whatever you want.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "garden_day | kai:smirk | finn:smile"
+  },
+  {
+   "id": "L232",
+   "scene": "s08_system",
+   "speaker": "Finn",
+   "text": "When all this is over, let's go fishing!",
+   "emotion": "smile",
+   "sfx": [],
+   "visual": "garden_day | finn:smile"
+  },
+  {
+   "id": "L233",
+   "scene": "s08_system",
+   "speaker": "Kai",
+   "text": "Beautiful. No notes.",
+   "emotion": "smirk",
+   "sfx": [
+    "comedic_sting"
+   ],
+   "visual": "garden_day | kai:smirk"
+  },
+  {
+   "id": "L234",
+   "scene": "s08_system",
+   "speaker": "Elsa",
+   "text": "Whatever that blue window is telling you, Kai, it will have to wait until after lessons.",
+   "emotion": "dry",
+   "sfx": [],
+   "visual": "garden_day | elsa:smirk"
+  },
+  {
+   "id": "L235",
+   "scene": "s08_system",
+   "speaker": "Kai_inner",
+   "text": "Even the System couldn't beat Elsa's schedule.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "garden_day | wide"
+  },
+  {
+   "id": "L236",
+   "scene": "s08_system",
+   "speaker": "Kai_inner",
+   "text": "The next morning, the old bell tower was still standing. Without a bell. Just a quiet stone tower in the sun.",
+   "emotion": "warm",
+   "sfx": [
+    "birds"
+   ],
+   "visual": "bell_tower | broken"
+  },
+  {
+   "id": "L237",
+   "scene": "s08_system",
+   "speaker": "Kai_inner",
+   "text": "Someone had carved a new name into the doorway. Not crossed out. Kai. In Lucien's terrible handwriting.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "bell_tower | lucien:smile"
+  },
+  {
+   "id": "L238",
+   "scene": "s08_system",
+   "speaker": "System",
+   "text": "New main quest.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime",
+    "riser_short"
+   ],
+   "visual": "system_world | ui:quest gold"
+  },
+  {
+   "id": "L239",
+   "scene": "s08_system",
+   "speaker": "System",
+   "text": "The Unfinished Ending. This world will collapse if its story is never finished.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime",
+    "sub_drop"
+   ],
+   "visual": "system_world | ui:quest red"
+  },
+  {
+   "id": "L240",
+   "scene": "s08_system",
+   "speaker": "System",
+   "text": "Objective: help the protagonist, Lucien, save the world. Time limit: unknown.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime",
+    "impact_big"
+   ],
+   "visual": "system_world | ui:quest gold | impact_frame"
+  },
+  {
+   "id": "L241",
+   "scene": "s08_system",
+   "speaker": "Kai_inner",
+   "text": "Help the protagonist save the world. Me. The butler. Butler number two.",
+   "emotion": "awed",
+   "sfx": [],
+   "visual": "kai:closeup"
+  },
+  {
+   "id": "L242",
+   "scene": "s08_system",
+   "speaker": "Lucien",
+   "text": "Kai? You're staring at nothing again. Is it the blue window?",
+   "emotion": "smile",
+   "sfx": [],
+   "visual": "garden_day | lucien:smile"
+  },
+  {
+   "id": "L243",
+   "scene": "s08_system",
+   "speaker": "Kai",
+   "text": "Young master. How do you feel about saving the world?",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "garden_day | kai:smirk"
+  },
+  {
+   "id": "L244",
+   "scene": "s08_system",
+   "speaker": "Lucien",
+   "text": "Do I get to throw pillows at you?",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "garden_day | lucien:smirk"
+  },
+  {
+   "id": "L245",
+   "scene": "s08_system",
+   "speaker": "Kai",
+   "text": "Deal.",
+   "emotion": "smirk",
+   "sfx": [
+    "comedic_sting"
+   ],
+   "visual": "garden_day | kai:smirk closeup"
+  },
+  {
+   "id": "L246",
+   "scene": "s08_system",
+   "speaker": "Kai",
+   "text": "Season two starts now. If you want to save the world with us... you know what to do.",
+   "emotion": "smirk",
+   "sfx": [
+    "whoosh"
+   ],
+   "visual": "kai:smirk breaking fourth wall"
+  }
+ ],
+ "word_count": 3161
+}

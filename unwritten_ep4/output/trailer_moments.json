@@ -1,0 +1,92 @@
+[
+ {
+  "id": "L001",
+  "start": 0.94,
+  "end": 5.719,
+  "timecode": "0:00",
+  "speaker": "System",
+  "text": "Chapter three hundred one. Event: the bell tower falls. Casualties: one.",
+  "why": "Cold open: Kai's death is scheduled"
+ },
+ {
+  "id": "L007",
+  "start": 30.648,
+  "end": 34.898,
+  "timecode": "0:30",
+  "speaker": "Kai_inner",
+  "text": "It was paper. Thousands of pages, falling from a clear blue sky.",
+  "why": "The Author writing live — wonder shot"
+ },
+ {
+  "id": "L028",
+  "start": 140.301,
+  "end": 143.021,
+  "timecode": "2:20",
+  "speaker": "System",
+  "text": "Death flag raised. Total death flags: one.",
+  "why": "Death flag comedy begins"
+ },
+ {
+  "id": "L046",
+  "start": 234.237,
+  "end": 238.582,
+  "timecode": "3:54",
+  "speaker": "System",
+  "text": "Deviation denied. Kai is required in chapter three hundred one.",
+  "why": "Escape fails — callback to Ep. 1"
+ },
+ {
+  "id": "L079",
+  "start": 390.112,
+  "end": 392.96,
+  "timecode": "6:30",
+  "speaker": "Finn",
+  "text": "Kai. You need to see this. The tower. It's... it's back.",
+  "why": "The tower rebuilds itself"
+ },
+ {
+  "id": "L102",
+  "start": 508.607,
+  "end": 515.212,
+  "timecode": "8:28",
+  "speaker": "Kai_inner",
+  "text": "And at the very bottom, one empty space. As I watched, a scratch appeared in the bronze. The letter K.",
+  "why": "Creepy bell engraving"
+ },
+ {
+  "id": "L119",
+  "start": 592.718,
+  "end": 595.874,
+  "timecode": "9:52",
+  "speaker": "Hollow",
+  "text": "The chapter. Requires. A sacrifice.",
+  "why": "The Hollow appears"
+ },
+ {
+  "id": "L156",
+  "start": 762.785,
+  "end": 769.122,
+  "timecode": "12:42",
+  "speaker": "Kai_inner",
+  "text": "Let Kai live. Don't you dare kill the butler. I will riot. Hashtag justice for butler number two.",
+  "why": "Readers' campaign"
+ },
+ {
+  "id": "L203",
+  "start": 986.211,
+  "end": 988.316,
+  "timecode": "16:26",
+  "speaker": "Kai",
+  "text": "And this time, the prince saved the butler.",
+  "why": "Climax sentence"
+ },
+ {
+  "id": "L240",
+  "start": 1155.48,
+  "end": 1160.297,
+  "timecode": "19:15",
+  "speaker": "System",
+  "text": "Objective: help the protagonist, Lucien, save the world. Time limit: unknown.",
+  "why": "The real System + main quest"
+ }
+]
