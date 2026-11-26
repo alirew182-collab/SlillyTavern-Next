@@ -3,13 +3,13 @@
 ## Title options (≤ 60 chars)
 1. Choose Your Class (From Infinity) — UNWRITTEN Ep. 5 (51)
 2. I Level Up by Making Friends, Not Killing Monsters (50)
-3. A Hidden Class Nobody Chose in 300 Years (40)
+3. Out of Infinite Classes, Only One Fits Him (42)
 
 ## Description
 
 UNWRITTEN · Episode 5 — Choose Your Class (From Infinity). Season 2 begins.
 
-Kai survived. He has a real System now. But Co-Authors get zero EXP from monsters: they level up through bonds with main characters. So the butler sets out to befriend the heroes and heroines of Crown of Ash: breakfast with the prince, midnight ramen with Seren, broom lessons with Elsa, a very strange spar with Aria, card games with Rook, and dinner with Duke Varn. At level five, he must choose one class from an infinite list.
+Kai survived. He has a real System now. But Co-Authors get zero EXP from monsters: they level up through bonds with main characters. So the butler sets out to befriend the heroes and heroines of Crown of Ash: breakfast with the prince, midnight ramen with Seren, broom lessons with Elsa, a very strange spar with Aria, card games with Rook, and dinner with Duke Varn. At level five, he must choose one class from an infinite list: not the strongest one, but the one that truly fits him.
 
 ▶ Episode 4 (Season 1 finale): https://youtu.be/XXXXXXXXXXX
 ▶ Full series playlist: https://youtube.com/playlist?list=XXXX
@@ -29,10 +29,10 @@ An original animated manhwa-style series. All characters and the world of Crown 
 15:19 Sworn brothers
 16:17 Dinner with the villain
 18:49 The Library of Roles
-19:40 Infinity
-23:15 The first party battle
-26:16 The infirmary
-27:23 Footnote
+19:50 Infinity
+24:31 The first party battle
+26:44 The infirmary
+27:35 Footnote
 
 Next: the party hunts for the missing chapter 400. Subscribe so you don't miss it.
 
