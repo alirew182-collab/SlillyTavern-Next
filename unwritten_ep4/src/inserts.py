@@ -266,7 +266,47 @@ def rules_board(w, h, t, flags=()):
     return im
 
 
+PLANS_EP4 = [("leave", "PLAN A", "DON'T BE UNDER THE TOWER"), ("tower", "PLAN B", "NO TOWER, NO BELL"),
+             ("strong", "PLAN C", "LUCIEN DOESN'T NEED SAVING"), ("author", "PLAN D", "ASK THE AUTHOR")]
+FLAGS_EP4 = ["\"I'LL BE RIGHT BACK\"", "SHOWING A FAMILY PHOTO", "\"WHEN THIS IS ALL OVER...\"", "BEING TOO LOVABLE"]
+
+
+def plans_board(w, h, t, flags=()):
+    im = _canvas(w, h, (60, 40, 30), (40, 28, 22))
+    d = ImageDraw.Draw(im)
+    fl = " ".join(flags)
+    if "flags" in fl:
+        title, rows, active = "DEATH FLAGS TO AVOID", [("x", r) for r in FLAGS_EP4], None
+    else:
+        title = "HOW TO SURVIVE CHAPTER 301"
+        active = next((i for i, (k, _, _) in enumerate(PLANS_EP4) if k in fl), 0)
+        rows = [(f"{p}", v) for _, p, v in PLANS_EP4]
+    d.text((w / 2, h * 0.1), title, font=font("anton", int(min(w, h) * 0.07)), fill=(245, 235, 210, 255),
+           anchor="mm", stroke_width=4, stroke_fill=INK)
+    cw, ch = w * 0.72, h * 0.13
+    for i, (k, v) in enumerate(rows):
+        y = h * (0.26 + i * 0.15)
+        a = ease_out((t - i * 0.15) / 0.3)
+        if a <= 0:
+            continue
+        on = active == i
+        failed = active is not None and i < active
+        fill = (240, 232, 210, int(255 * a)) if not on else (255, 250, 225, int(255 * a))
+        d.rectangle([w / 2 - cw / 2, y - ch / 2, w / 2 + cw / 2, y + ch / 2], fill=fill, outline=INK, width=4)
+        label = k if k != "x" else "[!]"
+        d.text((w / 2 - cw / 2 + 30, y), label, font=font("anton", int(ch * 0.4)), fill=(120, 30, 30, int(255 * a)), anchor="lm")
+        d.text((w / 2 - cw / 2 + cw * 0.22, y), v, font=font("sans", int(ch * 0.3)), fill=(30, 30, 40, int(255 * a)), anchor="lm")
+        if failed:
+            d.line([(w / 2 - cw / 2 + 20, y), (w / 2 + cw / 2 - 20, y)], fill=FIRE + (230,), width=8)
+        if on:
+            BGS.glow(im, CYAN, (w / 2 - cw * 0.6, y - ch, w / 2 + cw * 0.6, y + ch), 50, 70)
+            d = ImageDraw.Draw(im)
+    return im
+
+
 def evidence_board(w, h, t, flags=()):
+    if any(f in ("rule", "flags", "leave", "tower", "strong", "author") for f in flags):
+        return plans_board(w, h, t, flags)
     if any(f in ("watch", "watched") for f in flags):
         return rules_board(w, h, t, flags)
     im = _canvas(w, h, (60, 40, 30), (40, 28, 22))
