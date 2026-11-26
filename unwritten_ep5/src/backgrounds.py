@@ -707,7 +707,9 @@ def layers(kind, variant=""):
     fn = BUILDERS[kind]
     res = fn(variant) if variant else fn()
     for im, p in zip(res, names):
-        im.save(p)
+        _tmp = str(p) + f'.{__import__("os").getpid()}.tmp.png'
+        im.save(_tmp)
+        __import__('os').replace(_tmp, p)
     return res
 
 

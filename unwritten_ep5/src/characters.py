@@ -412,7 +412,9 @@ def _cached(key, name, expr, m, blink, silhouette):
     if path.exists():
         return Image.open(path).convert("RGBA")
     img = _render(name, expr, m, blink, silhouette)
-    img.save(path)
+    _tmp = str(path) + f'.{__import__("os").getpid()}.tmp.png'
+    img.save(_tmp)
+    __import__('os').replace(_tmp, path)
     return img
 
 
