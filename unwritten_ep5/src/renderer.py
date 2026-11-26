@@ -657,6 +657,8 @@ class Renderer:
             lines = ["INVENTORY", "1 x QUILL", "1 x PHONE  (2% BATTERY)", "1 x VERY TIRED BUTLER"]
         elif tag.startswith("flag icon"):
             lines = ["STATUS: KAI", "[!] DEATH FLAG"]
+        elif tag.startswith("search"):
+            lines = ["SEARCH: INFINITE CLASSES", "SORT BY: NOT POWER", "FILTER: WHO I AM_"]
         else:
             lines = ["SURVIVAL CHANCE:"]
         counter = None

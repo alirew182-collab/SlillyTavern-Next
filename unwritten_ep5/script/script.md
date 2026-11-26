@@ -1,6 +1,6 @@
 # UNWRITTEN · Ep. 5 — Choose Your Class (From Infinity)
 
-Words: 4782 · Lines: 382
+Words: 4772 · Lines: 381
 
 ## s01_hook — Cold open: infinite classes
 
@@ -284,10 +284,11 @@ Words: 4782 · Lines: 382
 - **Corvin** _(calm)_: Young man. Do you know where classes come from?
 - **Corvin** _(calm)_: Every role in this world was written once, in the Library of Roles. Knights, mages, healers.
 - **Corvin** _(calm)_: Most people choose from the first hundred pages. The rest are legends. Jokes. Accidents of the pen.
-- **Corvin** _(serious)_: And some roles are hidden. Written in the margins. Nobody has chosen a hidden class in three hundred years.
-- **Kai** _(curious)_: Why not?
-- **Corvin** _(serious)_: Because hidden classes don't choose the strong. They choose the connected.
-- **Kai (thinks)** _(thoughtful)_: The connected. I thought of a slime, a jam sandwich, a terrible bowl of ramen, and a broom.
+- **Corvin** _(serious)_: Here is the secret. Somewhere in that infinite list, there is exactly one class written for you. Only you.
+- **Kai** _(curious)_: Then why does everyone pick from the first hundred pages?
+- **Corvin** _(serious)_: Because the first hundred pages are easy. Finding your page means knowing who you are. Few people do.
+- **Corvin** _(serious)_: Do not choose the strongest class, young man. Choose the truest one.
+- **Kai (thinks)** _(thoughtful)_: Who I am. I thought of a slime, a jam sandwich, bad ramen, and a broom. Very helpful.
 - **Corvin** _(dry)_: Also, you are now officially enrolled as a student. Your detention continues, of course.
 
 ## s09_classes — Infinity
@@ -295,42 +296,57 @@ Words: 4782 · Lines: 382
 - **Kai (thinks)** _(tense)_: That night, back at the Academy, I opened the class menu. Everyone insisted on watching.
 - **Kai (thinks)** _(warm)_: Lucien. Seren. Elsa. Aria. Rook. Dorian, there for the snacks. Finn, who brought them.
 - **System** _(cold)_: Select one class. Selection is permanent. Available classes: infinite.
+- **Kai (thinks)** _(determined)_: Infinite classes meant one thing. Somewhere in there was the one that fit me best.
 - **Kai (thinks)** _(calm)_: The list started normally. Swordsman. Mage. Archer. Healer. Knight.
 - **Kai (thinks)** _(smirk)_: Then it got weirder. Dragon Knight. Sword Saint. Shadow Monarch. Professional Napper.
 - **Finn** _(smile)_: Professional Napper! Take that one! You'd be so good at it!
 - **Kai (thinks)** _(deadpan)_: Then: Sentient Spoon. Necromancer, vegan. Bard of Bad Puns. Tax Wizard. Haunted Teapot.
 - **System** _(cold)_: Trial mode available. Each class may be tested for ten seconds.
+- **Kai (thinks)** _(smirk)_: Perfect. I'd test them like a reader tests a theory. Try it. See if it fits. Cross it out.
 - **Kai** _(smirk)_: Ten seconds? Okay. Dragon Knight. Let's go big.
 - **Kai (thinks)** _(deadpan)_: Wings burst out of my back. Huge, red, glorious. I flapped them once. I hit the ceiling.
 - **Kai (thinks)** _(deadpan)_: Ten seconds later, the wings vanished. I did not. I fell on Dorian.
 - **Dorian** _(angry)_: Why is it always me?
+- **Kai (thinks)** _(thoughtful)_: Crossed out. Strong, yes. But I've never wanted to fly. I've wanted to understand.
 - **Kai** _(smirk)_: Professional Napper. Just to see.
 - **Kai (thinks)** _(deadpan)_: I fell asleep standing up. Elsa had to catch me. I'm told I snored like a dying trumpet.
+- **Kai (thinks)** _(deadpan)_: Crossed out. Honestly, a little tempting. But napping doesn't save friends.
 - **Kai** _(smirk)_: Bard of Bad Puns. For science.
 - **Kai** _(smirk)_: Why did the slime break up with the broom? It felt swept away.
 - **Aria** _(angry)_: End the trial. End it now. Please.
 - **Kai** _(panic)_: I can't! Seven more seconds! Lucien, you're looking crowned today!
 - **Kai (thinks)** _(deadpan)_: Those were the longest seven seconds of my second life. Rook laughed so hard he fell off a chair.
+- **Kai (thinks)** _(deadpan)_: Crossed out. For the safety of everyone in the room.
 - **Rook** _(smirk)_: Tax Wizard. Imagine the power. Imagine the fear in people's eyes.
 - **Aria** _(smirk)_: Take Sword Saint. Then I'd have someone decent to spar with.
+- **Kai (thinks)** _(thoughtful)_: I tried Sword Saint. For ten seconds I was perfect. And I hated it. It wasn't me.
 - **Elsa** _(dry)_: Healer. Somebody in this group has to be responsible.
 - **Seren** _(serious)_: In the original book, the best class for a support character is Strategist. Trust me.
+- **Kai (thinks)** _(thoughtful)_: Strategist was close. Really close. I could see the whole room as a map.
+- **Kai (thinks)** _(quiet)_: But on the map, my friends were pieces. Lucien was a king. Finn was a pawn.
+- **Kai** _(quiet)_: Close. But no. My friends aren't pieces.
 - **Lucien** _(warm)_: Kai. Take whatever makes you happy. You've spent enough time surviving.
 - **Kai (thinks)** _(tense)_: I scrolled for an hour. Ten thousand classes. A hundred thousand. They never ended.
 - **Kai (thinks)** _(quiet)_: And none of them felt right. They were all classes for heroes. I wasn't a hero.
-- **Kai (thinks)** _(quiet)_: I was a reader who got lucky. Who survived by talking. By listening. By making friends.
-- **Kai (thinks)** _(tense)_: What if I chose wrong? One choice, forever. A Dragon Knight who can't fight. A Healer who faints at blood.
 - **Lucien** _(warm)_: Kai. Remember what you told me on the roof? About the new version of my story?
 - **Lucien** _(warm)_: You don't have to pick the strongest class. Pick the one that's you.
-- **Kai (thinks)** _(warm)_: The future emperor, giving me advice. The bond window flickered. Quietly. Like it was taking notes.
-- **System** _(cold)_: Bond count threshold reached. Hidden class revealed.
-- **Kai (thinks)** _(awed)_: The list stopped scrolling. One card glowed gold. A class that wasn't there before.
+- **Kai (thinks)** _(determined)_: The one that's me. Corvin said the same thing. So I stopped scrolling. And I did what readers do.
+- **Kai** _(determined)_: System. Search. Not by power. By who I am.
+- **System** _(cold)_: Describe yourself.
+- **Kai** _(quiet)_: I can't really fight. I know how this story goes. I survive by talking to people. By listening.
+- **Kai** _(quiet)_: And I want my friends to live past the last chapter. That's it. That's me.
+- **System** _(cold)_: Searching infinite classes. Matches found: forty-one million.
+- **Rook** _(smirk)_: Forty-one million! You're very average, mate.
+- **Kai** _(determined)_: Narrow it. Someone who can't rewrite the story. But refuses to let it end badly.
+- **System** _(cold)_: Matches found: one.
+- **Kai (thinks)** _(awed)_: The list stopped scrolling. One card glowed gold. Far past the first hundred pages. Written in the margins.
 - **Kai (thinks)** _(awed)_: Margin Writer. A Co-Author who cannot change the story. But can write in the margins.
-- **Kai (thinks)** _(awed)_: Requirement: five bonds with main characters. Description: the notes readers leave are part of the book too.
+- **Kai (thinks)** _(awed)_: Description: the notes readers leave are part of the book too. Strength: other people.
 - **Seren** _(shock)_: Kai. That's... the margin note. Kai, keep? That was a margin note.
 - **Kai (thinks)** _(awed)_: She was right. The Author had saved me with a note in the margin. Now I could write them too.
+- **Kai (thinks)** _(warm)_: It wasn't the strongest class on the list. Not even close. But every word on that card was me.
 - **Kai** _(determined)_: I choose Margin Writer.
-- **System** _(cold)_: Class selected: Margin Writer. Skills unlocked.
+- **System** _(cold)_: Class selected: Margin Writer. Compatibility: one hundred percent. Skills unlocked.
 - **System** _(cold)_: Skill one. Margin Note. Add one small truth to a scene.
 - **System** _(cold)_: Skill two. Bookmark. Remember a moment perfectly, and return a friend to it.
 - **System** _(cold)_: Skill three. Footnote. Read a character's hidden page.
@@ -344,9 +360,7 @@ Words: 4782 · Lines: 382
 
 - **Kai (thinks)** _(panic)_: Hollows. Not one. Not a dozen. Fifty of them, climbing over the Academy walls.
 - **System** _(glitch)_: Emergency event. The story is testing your new class.
-- **Kai (thinks)** _(tense)_: In the original, this attack never happened. The story was nervous. It was checking what I could do.
 - **Aria** _(shout)_: Positions! Rook, left wall! Dorian, gate! Finn, stay behind me and swing at anything with no face!
-- **Kai (thinks)** _(awed)_: Aria took command like she'd been born for it. Because, in the book, she had.
 - **Rook** _(shout)_: Fire bolts, fire bolts, fire bolts! Somebody count them for me, I lose track!
 - **Kai (thinks)** _(dread)_: A Hollow whispered something to Rook. I saw his face change. I knew that face. Chapter three hundred.
 - **Kai (thinks)** _(dread)_: Gold for your sister, it said. Just open the gate. Just like the book.
@@ -354,19 +368,15 @@ Words: 4782 · Lines: 382
 - **Kai (thinks)** _(awed)_: And just like that, the betrayal of chapter three hundred quietly stopped existing.
 - **Kai (thinks)** _(panic)_: A Hollow broke through and went straight for Finn. He froze.
 - **Kai (thinks)** _(determined)_: My first margin note. One small truth. I wrote it in the air with the quill.
-- **Kai (thinks)** _(awed)_: Margin notes don't change the plot. They just remind the story of something true. And Finn had practiced.
 - **Kai (thinks)** _(awed)_: And Finn moved exactly like Elsa had taught him. Feet apart. Elbow up. The Hollow missed.
 - **Elsa** _(shout)_: Good! Again!
 - **Elsa** _(shout)_: Kai! Broom formation three!
 - **Kai (thinks)** _(smirk)_: We'd only practiced it once. Elsa swept low. I swept high. Two Hollows fell over like confused furniture.
-- **Seren** _(shout)_: Three more from the library side! They're aiming for the gate! Aria, they always aim for the gate!
-- **Aria** _(shout)_: Then the gate is where I'll be!
 - **Kai (thinks)** _(panic)_: A Hollow's claw caught Lucien's side. He fell. And for one terrible second, I saw the bell tower again.
 - **Kai** _(shout)_: Bookmark!
 - **Kai (thinks)** _(awed)_: I'd saved a moment that morning. Lucien on the roof, eating bread, laughing at jam.
 - **Kai (thinks)** _(awed)_: I sent him back to it. Just for a heartbeat. Just long enough to remember why he was fighting.
 - **Lucien** _(determined)_: Kai. I remember. Front row at the coronation.
-- **Kai (thinks)** _(awed)_: Blue fire rolled across the courtyard. Then Rook's red. Then Aria's sword, cutting through both.
 - **System** _(cold)_: Passive activated. Shared Plot Armor. Party damage reduced.
 - **Kai (thinks)** _(awed)_: Every friend I'd made glowed faintly gold. Like a sentence underlined. Like something the story wanted to keep.
 - **Kai (thinks)** _(calm)_: The last Hollow fell apart into a pile of crossed-out paper. The courtyard went quiet.
@@ -378,10 +388,6 @@ Words: 4782 · Lines: 382
 - **Rook** _(smile)_: The Unwritten. Because none of us were supposed to be here.
 - **Kai (thinks)** _(warm)_: Nobody argued. Not even Aria.
 - **System** _(cold)_: Party name registered: The Unwritten. Level up. Kai is now level six.
-- **Kai (thinks)** _(tense)_: Hoofbeats at the gate. Twenty black-armored soldiers. And a very tall man with red eyes.
-- **Varn** _(cold)_: Mira said the sky was reading out loud tonight. I came to check.
-- **Kai** _(smirk)_: You're late. We already won.
-- **Varn** _(cold)_: Good. Then I'm early for the next one.
 
 ## s10b_infirmary — The infirmary
 
@@ -392,13 +398,9 @@ Words: 4782 · Lines: 382
 - **Aria** _(quiet)_: Butler. When that Hollow went for Lucien, I froze. Just for a second. I've never frozen before.
 - **Kai** _(warm)_: You froze because you have something to lose now. That's not weakness. That's a party.
 - **Aria** _(smirk)_: That's the most annoying wise thing anyone's ever said to me.
-- **Finn** _(smile)_: Kai! Did you see? Feet apart, elbow up! I'm practically a knight!
-- **Kai** _(smirk)_: You were incredible. Elsa is going to make you do it a thousand more times.
 - **Dorian** _(smile)_: Look. My father wrote again. Do not embarrass House Hale. Unless it is for a friend.
 - **Dorian** _(smile)_: Eleven words this year. That's a family record.
 - **Rook** _(smile)_: Brother! You took a claw for the party! Very heroic. Very stupid. I'm proud.
-- **Lucien** _(smirk)_: You threw fire bolts at a wall for five minutes. The wall is fine. The Hollows are fine.
-- **Rook** _(smirk)_: The wall had it coming.
 - **Seren** _(warm)_: Kai. Look at them. In the original, none of these people were ever in the same room.
 - **Kai** _(warm)_: Then this is already the better version.
 
@@ -422,9 +424,6 @@ Words: 4782 · Lines: 382
 - **Kai (thinks)** _(dread)_: Every single one. The same line. Chapter four hundred. Because chapter four hundred doesn't exist.
 - **Kai (thinks)** _(awed)_: Only one page was different. Mine. Under fate, it just said: to be written.
 - **Seren** _(determined)_: Then we find the Author. And we make sure chapter four hundred gets written.
-- **Kai** _(deadpan)_: A web novel nobody finished in six years. Easy. Totally normal season goal.
-- **Seren** _(smirk)_: You're the one who keeps saying unfinished books are the best kind.
-- **Kai** _(deadpan)_: I did say that. I regret saying that. I stand by saying that.
 - **Seren** _(warm)_: Then we write it together. You in the margins. Me with the calendar. Everyone else with swords.
 - **Kai (thinks)** _(warm)_: Below us, the Academy slept. Seven friends. One party. And one chapter that didn't exist yet.
 - **System** _(cold)_: Main quest updated. Save the protagonist before chapter four hundred.

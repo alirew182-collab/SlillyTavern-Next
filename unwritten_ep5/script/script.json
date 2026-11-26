@@ -2553,7 +2553,7 @@
    "id": "L248",
    "scene": "s08b_corvin",
    "speaker": "Corvin",
-   "text": "And some roles are hidden. Written in the margins. Nobody has chosen a hidden class in three hundred years.",
+   "text": "Here is the secret. Somewhere in that infinite list, there is exactly one class written for you. Only you.",
    "emotion": "serious",
    "sfx": [],
    "visual": "academy_hall | corvin:closeup"
@@ -2562,7 +2562,7 @@
    "id": "L249",
    "scene": "s08b_corvin",
    "speaker": "Kai",
-   "text": "Why not?",
+   "text": "Then why does everyone pick from the first hundred pages?",
    "emotion": "curious",
    "sfx": [],
    "visual": "academy_hall | kai:calm"
@@ -2571,7 +2571,7 @@
    "id": "L250",
    "scene": "s08b_corvin",
    "speaker": "Corvin",
-   "text": "Because hidden classes don't choose the strong. They choose the connected.",
+   "text": "Because the first hundred pages are easy. Finding your page means knowing who you are. Few people do.",
    "emotion": "serious",
    "sfx": [
     "magic_hum"
@@ -2581,14 +2581,23 @@
   {
    "id": "L251",
    "scene": "s08b_corvin",
+   "speaker": "Corvin",
+   "text": "Do not choose the strongest class, young man. Choose the truest one.",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "academy_hall | corvin:closeup"
+  },
+  {
+   "id": "L252",
+   "scene": "s08b_corvin",
    "speaker": "Kai_inner",
-   "text": "The connected. I thought of a slime, a jam sandwich, a terrible bowl of ramen, and a broom.",
+   "text": "Who I am. I thought of a slime, a jam sandwich, bad ramen, and a broom. Very helpful.",
    "emotion": "thoughtful",
    "sfx": [],
    "visual": "kai:closeup"
   },
   {
-   "id": "L252",
+   "id": "L253",
    "scene": "s08b_corvin",
    "speaker": "Corvin",
    "text": "Also, you are now officially enrolled as a student. Your detention continues, of course.",
@@ -2599,7 +2608,7 @@
    "visual": "academy_hall | corvin:smirk"
   },
   {
-   "id": "L253",
+   "id": "L254",
    "scene": "s09_classes",
    "speaker": "Kai_inner",
    "text": "That night, back at the Academy, I opened the class menu. Everyone insisted on watching.",
@@ -2610,7 +2619,7 @@
    "visual": "servant_room | crowd_silhouettes"
   },
   {
-   "id": "L254",
+   "id": "L255",
    "scene": "s09_classes",
    "speaker": "Kai_inner",
    "text": "Lucien. Seren. Elsa. Aria. Rook. Dorian, there for the snacks. Finn, who brought them.",
@@ -2619,7 +2628,7 @@
    "visual": "split_panel | lucien:smile | seren:smirk"
   },
   {
-   "id": "L255",
+   "id": "L256",
    "scene": "s09_classes",
    "speaker": "System",
    "text": "Select one class. Selection is permanent. Available classes: infinite.",
@@ -2631,7 +2640,16 @@
    "visual": "class_select | scroll"
   },
   {
-   "id": "L256",
+   "id": "L257",
+   "scene": "s09_classes",
+   "speaker": "Kai_inner",
+   "text": "Infinite classes meant one thing. Somewhere in there was the one that fit me best.",
+   "emotion": "determined",
+   "sfx": [],
+   "visual": "kai:closeup | rim_light cyan"
+  },
+  {
+   "id": "L258",
    "scene": "s09_classes",
    "speaker": "Kai_inner",
    "text": "The list started normally. Swordsman. Mage. Archer. Healer. Knight.",
@@ -2642,7 +2660,7 @@
    "visual": "class_select | scroll"
   },
   {
-   "id": "L257",
+   "id": "L259",
    "scene": "s09_classes",
    "speaker": "Kai_inner",
    "text": "Then it got weirder. Dragon Knight. Sword Saint. Shadow Monarch. Professional Napper.",
@@ -2653,7 +2671,7 @@
    "visual": "class_select | scroll fast"
   },
   {
-   "id": "L258",
+   "id": "L260",
    "scene": "s09_classes",
    "speaker": "Finn",
    "text": "Professional Napper! Take that one! You'd be so good at it!",
@@ -2662,7 +2680,7 @@
    "visual": "servant_room | finn:smile"
   },
   {
-   "id": "L259",
+   "id": "L261",
    "scene": "s09_classes",
    "speaker": "Kai_inner",
    "text": "Then: Sentient Spoon. Necromancer, vegan. Bard of Bad Puns. Tax Wizard. Haunted Teapot.",
@@ -2674,7 +2692,7 @@
    "visual": "class_select | scroll fast"
   },
   {
-   "id": "L260",
+   "id": "L262",
    "scene": "s09_classes",
    "speaker": "System",
    "text": "Trial mode available. Each class may be tested for ten seconds.",
@@ -2685,7 +2703,16 @@
    "visual": "class_select | ui:trial cyan"
   },
   {
-   "id": "L261",
+   "id": "L263",
+   "scene": "s09_classes",
+   "speaker": "Kai_inner",
+   "text": "Perfect. I'd test them like a reader tests a theory. Try it. See if it fits. Cross it out.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "kai:smirk"
+  },
+  {
+   "id": "L264",
    "scene": "s09_classes",
    "speaker": "Kai",
    "text": "Ten seconds? Okay. Dragon Knight. Let's go big.",
@@ -2697,7 +2724,7 @@
    "visual": "class_select | trial"
   },
   {
-   "id": "L262",
+   "id": "L265",
    "scene": "s09_classes",
    "speaker": "Kai_inner",
    "text": "Wings burst out of my back. Huge, red, glorious. I flapped them once. I hit the ceiling.",
@@ -2710,7 +2737,7 @@
    "visual": "servant_room | kai:pain"
   },
   {
-   "id": "L263",
+   "id": "L266",
    "scene": "s09_classes",
    "speaker": "Kai_inner",
    "text": "Ten seconds later, the wings vanished. I did not. I fell on Dorian.",
@@ -2721,7 +2748,7 @@
    "visual": "servant_room | dorian:angry"
   },
   {
-   "id": "L264",
+   "id": "L267",
    "scene": "s09_classes",
    "speaker": "Dorian",
    "text": "Why is it always me?",
@@ -2730,7 +2757,16 @@
    "visual": "servant_room | dorian:angry closeup"
   },
   {
-   "id": "L265",
+   "id": "L268",
+   "scene": "s09_classes",
+   "speaker": "Kai_inner",
+   "text": "Crossed out. Strong, yes. But I've never wanted to fly. I've wanted to understand.",
+   "emotion": "thoughtful",
+   "sfx": [],
+   "visual": "kai:closeup"
+  },
+  {
+   "id": "L269",
    "scene": "s09_classes",
    "speaker": "Kai",
    "text": "Professional Napper. Just to see.",
@@ -2741,7 +2777,7 @@
    "visual": "class_select | trial"
   },
   {
-   "id": "L266",
+   "id": "L270",
    "scene": "s09_classes",
    "speaker": "Kai_inner",
    "text": "I fell asleep standing up. Elsa had to catch me. I'm told I snored like a dying trumpet.",
@@ -2752,7 +2788,16 @@
    "visual": "servant_room | elsa:smirk"
   },
   {
-   "id": "L267",
+   "id": "L271",
+   "scene": "s09_classes",
+   "speaker": "Kai_inner",
+   "text": "Crossed out. Honestly, a little tempting. But napping doesn't save friends.",
+   "emotion": "deadpan",
+   "sfx": [],
+   "visual": "kai:deadpan"
+  },
+  {
+   "id": "L272",
    "scene": "s09_classes",
    "speaker": "Kai",
    "text": "Bard of Bad Puns. For science.",
@@ -2763,7 +2808,7 @@
    "visual": "class_select | trial"
   },
   {
-   "id": "L268",
+   "id": "L273",
    "scene": "s09_classes",
    "speaker": "Kai",
    "text": "Why did the slime break up with the broom? It felt swept away.",
@@ -2774,7 +2819,7 @@
    "visual": "servant_room | kai:smirk"
   },
   {
-   "id": "L269",
+   "id": "L274",
    "scene": "s09_classes",
    "speaker": "Aria",
    "text": "End the trial. End it now. Please.",
@@ -2783,7 +2828,7 @@
    "visual": "servant_room | aria:angry"
   },
   {
-   "id": "L270",
+   "id": "L275",
    "scene": "s09_classes",
    "speaker": "Kai",
    "text": "I can't! Seven more seconds! Lucien, you're looking crowned today!",
@@ -2794,7 +2839,7 @@
    "visual": "servant_room | kai:shock"
   },
   {
-   "id": "L271",
+   "id": "L276",
    "scene": "s09_classes",
    "speaker": "Kai_inner",
    "text": "Those were the longest seven seconds of my second life. Rook laughed so hard he fell off a chair.",
@@ -2805,7 +2850,18 @@
    "visual": "servant_room | rook:smile"
   },
   {
-   "id": "L272",
+   "id": "L277",
+   "scene": "s09_classes",
+   "speaker": "Kai_inner",
+   "text": "Crossed out. For the safety of everyone in the room.",
+   "emotion": "deadpan",
+   "sfx": [
+    "comedic_sting"
+   ],
+   "visual": "kai:deadpan"
+  },
+  {
+   "id": "L278",
    "scene": "s09_classes",
    "speaker": "Rook",
    "text": "Tax Wizard. Imagine the power. Imagine the fear in people's eyes.",
@@ -2814,7 +2870,7 @@
    "visual": "servant_room | rook:smirk"
   },
   {
-   "id": "L273",
+   "id": "L279",
    "scene": "s09_classes",
    "speaker": "Aria",
    "text": "Take Sword Saint. Then I'd have someone decent to spar with.",
@@ -2823,7 +2879,19 @@
    "visual": "servant_room | aria:smirk"
   },
   {
-   "id": "L274",
+   "id": "L280",
+   "scene": "s09_classes",
+   "speaker": "Kai_inner",
+   "text": "I tried Sword Saint. For ten seconds I was perfect. And I hated it. It wasn't me.",
+   "emotion": "thoughtful",
+   "sfx": [
+    "blade_swing",
+    "magic_hum"
+   ],
+   "visual": "servant_room | kai:determined | speed_lines"
+  },
+  {
+   "id": "L281",
    "scene": "s09_classes",
    "speaker": "Elsa",
    "text": "Healer. Somebody in this group has to be responsible.",
@@ -2832,7 +2900,7 @@
    "visual": "servant_room | elsa:smirk"
   },
   {
-   "id": "L275",
+   "id": "L282",
    "scene": "s09_classes",
    "speaker": "Seren",
    "text": "In the original book, the best class for a support character is Strategist. Trust me.",
@@ -2841,7 +2909,36 @@
    "visual": "servant_room | seren:serious"
   },
   {
-   "id": "L276",
+   "id": "L283",
+   "scene": "s09_classes",
+   "speaker": "Kai_inner",
+   "text": "Strategist was close. Really close. I could see the whole room as a map.",
+   "emotion": "thoughtful",
+   "sfx": [
+    "magic_hum"
+   ],
+   "visual": "class_select | trial"
+  },
+  {
+   "id": "L284",
+   "scene": "s09_classes",
+   "speaker": "Kai_inner",
+   "text": "But on the map, my friends were pieces. Lucien was a king. Finn was a pawn.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "kai:closeup"
+  },
+  {
+   "id": "L285",
+   "scene": "s09_classes",
+   "speaker": "Kai",
+   "text": "Close. But no. My friends aren't pieces.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "servant_room | kai:calm"
+  },
+  {
+   "id": "L286",
    "scene": "s09_classes",
    "speaker": "Lucien",
    "text": "Kai. Take whatever makes you happy. You've spent enough time surviving.",
@@ -2850,7 +2947,7 @@
    "visual": "servant_room | lucien:smile closeup"
   },
   {
-   "id": "L277",
+   "id": "L287",
    "scene": "s09_classes",
    "speaker": "Kai_inner",
    "text": "I scrolled for an hour. Ten thousand classes. A hundred thousand. They never ended.",
@@ -2862,7 +2959,7 @@
    "visual": "class_select | scroll fast"
   },
   {
-   "id": "L278",
+   "id": "L288",
    "scene": "s09_classes",
    "speaker": "Kai_inner",
    "text": "And none of them felt right. They were all classes for heroes. I wasn't a hero.",
@@ -2871,25 +2968,7 @@
    "visual": "kai:closeup"
   },
   {
-   "id": "L279",
-   "scene": "s09_classes",
-   "speaker": "Kai_inner",
-   "text": "I was a reader who got lucky. Who survived by talking. By listening. By making friends.",
-   "emotion": "quiet",
-   "sfx": [],
-   "visual": "kai:closeup | rim_light cyan"
-  },
-  {
-   "id": "L280",
-   "scene": "s09_classes",
-   "speaker": "Kai_inner",
-   "text": "What if I chose wrong? One choice, forever. A Dragon Knight who can't fight. A Healer who faints at blood.",
-   "emotion": "tense",
-   "sfx": [],
-   "visual": "kai:closeup"
-  },
-  {
-   "id": "L281",
+   "id": "L289",
    "scene": "s09_classes",
    "speaker": "Lucien",
    "text": "Kai. Remember what you told me on the roof? About the new version of my story?",
@@ -2898,7 +2977,7 @@
    "visual": "servant_room | lucien:smile"
   },
   {
-   "id": "L282",
+   "id": "L290",
    "scene": "s09_classes",
    "speaker": "Lucien",
    "text": "You don't have to pick the strongest class. Pick the one that's you.",
@@ -2907,21 +2986,93 @@
    "visual": "servant_room | lucien:smile closeup"
   },
   {
-   "id": "L283",
+   "id": "L291",
    "scene": "s09_classes",
    "speaker": "Kai_inner",
-   "text": "The future emperor, giving me advice. The bond window flickered. Quietly. Like it was taking notes.",
-   "emotion": "warm",
+   "text": "The one that's me. Corvin said the same thing. So I stopped scrolling. And I did what readers do.",
+   "emotion": "determined",
+   "sfx": [],
+   "visual": "kai:closeup | rim_light cyan"
+  },
+  {
+   "id": "L292",
+   "scene": "s09_classes",
+   "speaker": "Kai",
+   "text": "System. Search. Not by power. By who I am.",
+   "emotion": "determined",
+   "sfx": [
+    "system_chime"
+   ],
+   "visual": "class_select | ui:search cyan"
+  },
+  {
+   "id": "L293",
+   "scene": "s09_classes",
+   "speaker": "System",
+   "text": "Describe yourself.",
+   "emotion": "cold",
    "sfx": [
     "ui_tick"
    ],
-   "visual": "servant_room | kai:calm"
+   "visual": "class_select | ui:search cyan"
   },
   {
-   "id": "L284",
+   "id": "L294",
+   "scene": "s09_classes",
+   "speaker": "Kai",
+   "text": "I can't really fight. I know how this story goes. I survive by talking to people. By listening.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "kai:calm closeup"
+  },
+  {
+   "id": "L295",
+   "scene": "s09_classes",
+   "speaker": "Kai",
+   "text": "And I want my friends to live past the last chapter. That's it. That's me.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "kai:calm closeup"
+  },
+  {
+   "id": "L296",
    "scene": "s09_classes",
    "speaker": "System",
-   "text": "Bond count threshold reached. Hidden class revealed.",
+   "text": "Searching infinite classes. Matches found: forty-one million.",
+   "emotion": "cold",
+   "sfx": [
+    "ui_tick",
+    "ui_tick"
+   ],
+   "visual": "class_select | scroll fast"
+  },
+  {
+   "id": "L297",
+   "scene": "s09_classes",
+   "speaker": "Rook",
+   "text": "Forty-one million! You're very average, mate.",
+   "emotion": "smirk",
+   "sfx": [
+    "comedic_sting"
+   ],
+   "visual": "servant_room | rook:smirk"
+  },
+  {
+   "id": "L298",
+   "scene": "s09_classes",
+   "speaker": "Kai",
+   "text": "Narrow it. Someone who can't rewrite the story. But refuses to let it end badly.",
+   "emotion": "determined",
+   "sfx": [
+    "system_chime"
+   ],
+   "visual": "class_select | ui:search cyan"
+  },
+  {
+   "id": "L299",
+   "scene": "s09_classes",
+   "speaker": "System",
+   "text": "Matches found: one.",
    "emotion": "cold",
    "sfx": [
     "system_chime",
@@ -2931,10 +3082,10 @@
    "visual": "class_select | hidden glow | impact_frame"
   },
   {
-   "id": "L285",
+   "id": "L300",
    "scene": "s09_classes",
    "speaker": "Kai_inner",
-   "text": "The list stopped scrolling. One card glowed gold. A class that wasn't there before.",
+   "text": "The list stopped scrolling. One card glowed gold. Far past the first hundred pages. Written in the margins.",
    "emotion": "awed",
    "sfx": [
     "magic_hum"
@@ -2942,7 +3093,7 @@
    "visual": "class_card | text:MARGIN WRITER"
   },
   {
-   "id": "L286",
+   "id": "L301",
    "scene": "s09_classes",
    "speaker": "Kai_inner",
    "text": "Margin Writer. A Co-Author who cannot change the story. But can write in the margins.",
@@ -2951,16 +3102,16 @@
    "visual": "class_card | text:MARGIN WRITER"
   },
   {
-   "id": "L287",
+   "id": "L302",
    "scene": "s09_classes",
    "speaker": "Kai_inner",
-   "text": "Requirement: five bonds with main characters. Description: the notes readers leave are part of the book too.",
+   "text": "Description: the notes readers leave are part of the book too. Strength: other people.",
    "emotion": "awed",
    "sfx": [],
    "visual": "class_card | text:MARGIN WRITER"
   },
   {
-   "id": "L288",
+   "id": "L303",
    "scene": "s09_classes",
    "speaker": "Seren",
    "text": "Kai. That's... the margin note. Kai, keep? That was a margin note.",
@@ -2969,7 +3120,7 @@
    "visual": "servant_room | seren:shock"
   },
   {
-   "id": "L289",
+   "id": "L304",
    "scene": "s09_classes",
    "speaker": "Kai_inner",
    "text": "She was right. The Author had saved me with a note in the margin. Now I could write them too.",
@@ -2978,7 +3129,16 @@
    "visual": "draft_page | text:KAI - KEEP?"
   },
   {
-   "id": "L290",
+   "id": "L305",
+   "scene": "s09_classes",
+   "speaker": "Kai_inner",
+   "text": "It wasn't the strongest class on the list. Not even close. But every word on that card was me.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "kai:closeup | rim_light gold"
+  },
+  {
+   "id": "L306",
    "scene": "s09_classes",
    "speaker": "Kai",
    "text": "I choose Margin Writer.",
@@ -2990,10 +3150,10 @@
    "visual": "class_card | text:MARGIN WRITER | impact_frame"
   },
   {
-   "id": "L291",
+   "id": "L307",
    "scene": "s09_classes",
    "speaker": "System",
-   "text": "Class selected: Margin Writer. Skills unlocked.",
+   "text": "Class selected: Margin Writer. Compatibility: one hundred percent. Skills unlocked.",
    "emotion": "cold",
    "sfx": [
     "system_chime",
@@ -3002,7 +3162,7 @@
    "visual": "system_world | ui:class gold | levelup"
   },
   {
-   "id": "L292",
+   "id": "L308",
    "scene": "s09_classes",
    "speaker": "System",
    "text": "Skill one. Margin Note. Add one small truth to a scene.",
@@ -3014,7 +3174,7 @@
    "visual": "system_world | ui:skill1 cyan"
   },
   {
-   "id": "L293",
+   "id": "L309",
    "scene": "s09_classes",
    "speaker": "System",
    "text": "Skill two. Bookmark. Remember a moment perfectly, and return a friend to it.",
@@ -3026,7 +3186,7 @@
    "visual": "system_world | ui:skill2 cyan"
   },
   {
-   "id": "L294",
+   "id": "L310",
    "scene": "s09_classes",
    "speaker": "System",
    "text": "Skill three. Footnote. Read a character's hidden page.",
@@ -3038,7 +3198,7 @@
    "visual": "system_world | ui:skill3 cyan"
   },
   {
-   "id": "L295",
+   "id": "L311",
    "scene": "s09_classes",
    "speaker": "System",
    "text": "Passive. Shared Plot Armor. Your bonds protect each other.",
@@ -3050,7 +3210,7 @@
    "visual": "system_world | ui:passive gold"
   },
   {
-   "id": "L296",
+   "id": "L312",
    "scene": "s09_classes",
    "speaker": "Rook",
    "text": "Shared plot armor. That's the most butler power I've ever heard.",
@@ -3059,7 +3219,7 @@
    "visual": "servant_room | rook:smirk"
   },
   {
-   "id": "L297",
+   "id": "L313",
    "scene": "s09_classes",
    "speaker": "Aria",
    "text": "It's not a sword. But I'll allow it.",
@@ -3068,7 +3228,7 @@
    "visual": "servant_room | aria:smirk"
   },
   {
-   "id": "L298",
+   "id": "L314",
    "scene": "s09_classes",
    "speaker": "Kai_inner",
    "text": "Everyone was cheering. Finn was throwing snacks. Even Elsa was almost smiling.",
@@ -3080,7 +3240,7 @@
    "visual": "servant_room | wide"
   },
   {
-   "id": "L299",
+   "id": "L315",
    "scene": "s09_classes",
    "speaker": "Kai_inner",
    "text": "And then every window in the Academy shook.",
@@ -3092,7 +3252,7 @@
    "visual": "academy | cracks"
   },
   {
-   "id": "L300",
+   "id": "L316",
    "scene": "s10_battle",
    "speaker": "Kai_inner",
    "text": "Hollows. Not one. Not a dozen. Fifty of them, climbing over the Academy walls.",
@@ -3104,7 +3264,7 @@
    "visual": "academy | crowd_silhouettes"
   },
   {
-   "id": "L301",
+   "id": "L317",
    "scene": "s10_battle",
    "speaker": "System",
    "text": "Emergency event. The story is testing your new class.",
@@ -3116,16 +3276,7 @@
    "visual": "academy | ui:event red"
   },
   {
-   "id": "L302",
-   "scene": "s10_battle",
-   "speaker": "Kai_inner",
-   "text": "In the original, this attack never happened. The story was nervous. It was checking what I could do.",
-   "emotion": "tense",
-   "sfx": [],
-   "visual": "academy | kai:tense"
-  },
-  {
-   "id": "L303",
+   "id": "L318",
    "scene": "s10_battle",
    "speaker": "Aria",
    "text": "Positions! Rook, left wall! Dorian, gate! Finn, stay behind me and swing at anything with no face!",
@@ -3136,16 +3287,7 @@
    "visual": "academy | aria:shout"
   },
   {
-   "id": "L304",
-   "scene": "s10_battle",
-   "speaker": "Kai_inner",
-   "text": "Aria took command like she'd been born for it. Because, in the book, she had.",
-   "emotion": "awed",
-   "sfx": [],
-   "visual": "academy | aria:determined"
-  },
-  {
-   "id": "L305",
+   "id": "L319",
    "scene": "s10_battle",
    "speaker": "Rook",
    "text": "Fire bolts, fire bolts, fire bolts! Somebody count them for me, I lose track!",
@@ -3157,7 +3299,7 @@
    "visual": "academy | rook:shout | flame_wall"
   },
   {
-   "id": "L306",
+   "id": "L320",
    "scene": "s10_battle",
    "speaker": "Kai_inner",
    "text": "A Hollow whispered something to Rook. I saw his face change. I knew that face. Chapter three hundred.",
@@ -3168,7 +3310,7 @@
    "visual": "academy | rook:shock"
   },
   {
-   "id": "L307",
+   "id": "L321",
    "scene": "s10_battle",
    "speaker": "Kai_inner",
    "text": "Gold for your sister, it said. Just open the gate. Just like the book.",
@@ -3179,7 +3321,7 @@
    "visual": "academy | hollow:closeup"
   },
   {
-   "id": "L308",
+   "id": "L322",
    "scene": "s10_battle",
    "speaker": "Rook",
    "text": "My sister has a doctor now. Paid for by friends. Get lost.",
@@ -3191,7 +3333,7 @@
    "visual": "academy | rook:angry | speed_lines"
   },
   {
-   "id": "L309",
+   "id": "L323",
    "scene": "s10_battle",
    "speaker": "Kai_inner",
    "text": "And just like that, the betrayal of chapter three hundred quietly stopped existing.",
@@ -3200,7 +3342,7 @@
    "visual": "academy | rook:determined"
   },
   {
-   "id": "L310",
+   "id": "L324",
    "scene": "s10_battle",
    "speaker": "Kai_inner",
    "text": "A Hollow broke through and went straight for Finn. He froze.",
@@ -3211,7 +3353,7 @@
    "visual": "academy | finn:shock"
   },
   {
-   "id": "L311",
+   "id": "L325",
    "scene": "s10_battle",
    "speaker": "Kai_inner",
    "text": "My first margin note. One small truth. I wrote it in the air with the quill.",
@@ -3222,16 +3364,7 @@
    "visual": "quill_write | text:Finn remembers his footwork."
   },
   {
-   "id": "L312",
-   "scene": "s10_battle",
-   "speaker": "Kai_inner",
-   "text": "Margin notes don't change the plot. They just remind the story of something true. And Finn had practiced.",
-   "emotion": "awed",
-   "sfx": [],
-   "visual": "kai:closeup"
-  },
-  {
-   "id": "L313",
+   "id": "L326",
    "scene": "s10_battle",
    "speaker": "Kai_inner",
    "text": "And Finn moved exactly like Elsa had taught him. Feet apart. Elbow up. The Hollow missed.",
@@ -3243,7 +3376,7 @@
    "visual": "academy | finn:determined | speed_lines"
   },
   {
-   "id": "L314",
+   "id": "L327",
    "scene": "s10_battle",
    "speaker": "Elsa",
    "text": "Good! Again!",
@@ -3255,7 +3388,7 @@
    "visual": "academy | elsa:angry"
   },
   {
-   "id": "L315",
+   "id": "L328",
    "scene": "s10_battle",
    "speaker": "Elsa",
    "text": "Kai! Broom formation three!",
@@ -3266,7 +3399,7 @@
    "visual": "academy | elsa:shout"
   },
   {
-   "id": "L316",
+   "id": "L329",
    "scene": "s10_battle",
    "speaker": "Kai_inner",
    "text": "We'd only practiced it once. Elsa swept low. I swept high. Two Hollows fell over like confused furniture.",
@@ -3279,28 +3412,7 @@
    "visual": "academy | elsa:determined | speed_lines"
   },
   {
-   "id": "L317",
-   "scene": "s10_battle",
-   "speaker": "Seren",
-   "text": "Three more from the library side! They're aiming for the gate! Aria, they always aim for the gate!",
-   "emotion": "shout",
-   "sfx": [],
-   "visual": "academy | seren:shout"
-  },
-  {
-   "id": "L318",
-   "scene": "s10_battle",
-   "speaker": "Aria",
-   "text": "Then the gate is where I'll be!",
-   "emotion": "shout",
-   "sfx": [
-    "blade_swing",
-    "impact"
-   ],
-   "visual": "academy | aria:shout | speed_lines"
-  },
-  {
-   "id": "L319",
+   "id": "L330",
    "scene": "s10_battle",
    "speaker": "Kai_inner",
    "text": "A Hollow's claw caught Lucien's side. He fell. And for one terrible second, I saw the bell tower again.",
@@ -3312,7 +3424,7 @@
    "visual": "academy | lucien:pain"
   },
   {
-   "id": "L320",
+   "id": "L331",
    "scene": "s10_battle",
    "speaker": "Kai",
    "text": "Bookmark!",
@@ -3324,7 +3436,7 @@
    "visual": "academy | kai:shout | speed_lines"
   },
   {
-   "id": "L321",
+   "id": "L332",
    "scene": "s10_battle",
    "speaker": "Kai_inner",
    "text": "I'd saved a moment that morning. Lucien on the roof, eating bread, laughing at jam.",
@@ -3335,7 +3447,7 @@
    "visual": "tower_top | lucien:smile"
   },
   {
-   "id": "L322",
+   "id": "L333",
    "scene": "s10_battle",
    "speaker": "Kai_inner",
    "text": "I sent him back to it. Just for a heartbeat. Just long enough to remember why he was fighting.",
@@ -3344,7 +3456,7 @@
    "visual": "tower_top | lucien:smile closeup"
   },
   {
-   "id": "L323",
+   "id": "L334",
    "scene": "s10_battle",
    "speaker": "Lucien",
    "text": "Kai. I remember. Front row at the coronation.",
@@ -3355,20 +3467,7 @@
    "visual": "academy | lucien:determined | blue_flame"
   },
   {
-   "id": "L324",
-   "scene": "s10_battle",
-   "speaker": "Kai_inner",
-   "text": "Blue fire rolled across the courtyard. Then Rook's red. Then Aria's sword, cutting through both.",
-   "emotion": "awed",
-   "sfx": [
-    "fire_roar",
-    "magic_flare",
-    "blade_swing"
-   ],
-   "visual": "academy | flame_wall speed_lines"
-  },
-  {
-   "id": "L325",
+   "id": "L335",
    "scene": "s10_battle",
    "speaker": "System",
    "text": "Passive activated. Shared Plot Armor. Party damage reduced.",
@@ -3380,7 +3479,7 @@
    "visual": "academy | ui:passive gold"
   },
   {
-   "id": "L326",
+   "id": "L336",
    "scene": "s10_battle",
    "speaker": "Kai_inner",
    "text": "Every friend I'd made glowed faintly gold. Like a sentence underlined. Like something the story wanted to keep.",
@@ -3389,7 +3488,7 @@
    "visual": "academy | wide | rim_light gold"
   },
   {
-   "id": "L327",
+   "id": "L337",
    "scene": "s10_battle",
    "speaker": "Kai_inner",
    "text": "The last Hollow fell apart into a pile of crossed-out paper. The courtyard went quiet.",
@@ -3401,7 +3500,7 @@
    "visual": "academy | red_letters"
   },
   {
-   "id": "L328",
+   "id": "L338",
    "scene": "s10_battle",
    "speaker": "Dorian",
    "text": "For the record, I took out nine. Nine. Someone write that down.",
@@ -3410,7 +3509,7 @@
    "visual": "academy | dorian:smirk"
   },
   {
-   "id": "L329",
+   "id": "L339",
    "scene": "s10_battle",
    "speaker": "Kai",
    "text": "I'll put it in a margin note.",
@@ -3421,7 +3520,7 @@
    "visual": "academy | kai:smirk"
   },
   {
-   "id": "L330",
+   "id": "L340",
    "scene": "s10_battle",
    "speaker": "System",
    "text": "Event cleared. Party formed. Party name required.",
@@ -3433,7 +3532,7 @@
    "visual": "academy | ui:party gold"
   },
   {
-   "id": "L331",
+   "id": "L341",
    "scene": "s10_battle",
    "speaker": "Finn",
    "text": "Team Butler!",
@@ -3442,7 +3541,7 @@
    "visual": "academy | finn:smile"
   },
   {
-   "id": "L332",
+   "id": "L342",
    "scene": "s10_battle",
    "speaker": "Aria",
    "text": "Absolutely not.",
@@ -3451,7 +3550,7 @@
    "visual": "academy | aria:smirk"
   },
   {
-   "id": "L333",
+   "id": "L343",
    "scene": "s10_battle",
    "speaker": "Rook",
    "text": "The Unwritten. Because none of us were supposed to be here.",
@@ -3460,7 +3559,7 @@
    "visual": "academy | rook:smile closeup"
   },
   {
-   "id": "L334",
+   "id": "L344",
    "scene": "s10_battle",
    "speaker": "Kai_inner",
    "text": "Nobody argued. Not even Aria.",
@@ -3469,7 +3568,7 @@
    "visual": "academy | wide"
   },
   {
-   "id": "L335",
+   "id": "L345",
    "scene": "s10_battle",
    "speaker": "System",
    "text": "Party name registered: The Unwritten. Level up. Kai is now level six.",
@@ -3481,45 +3580,7 @@
    "visual": "academy | levelup | ui:level 6 gold"
   },
   {
-   "id": "L336",
-   "scene": "s10_battle",
-   "speaker": "Kai_inner",
-   "text": "Hoofbeats at the gate. Twenty black-armored soldiers. And a very tall man with red eyes.",
-   "emotion": "tense",
-   "sfx": [
-    "footsteps_slow"
-   ],
-   "visual": "manor_gate_night | varn:silhouette"
-  },
-  {
-   "id": "L337",
-   "scene": "s10_battle",
-   "speaker": "Varn",
-   "text": "Mira said the sky was reading out loud tonight. I came to check.",
-   "emotion": "cold",
-   "sfx": [],
-   "visual": "academy | varn:calm"
-  },
-  {
-   "id": "L338",
-   "scene": "s10_battle",
-   "speaker": "Kai",
-   "text": "You're late. We already won.",
-   "emotion": "smirk",
-   "sfx": [],
-   "visual": "academy | kai:smirk"
-  },
-  {
-   "id": "L339",
-   "scene": "s10_battle",
-   "speaker": "Varn",
-   "text": "Good. Then I'm early for the next one.",
-   "emotion": "cold",
-   "sfx": [],
-   "visual": "academy | varn:closeup"
-  },
-  {
-   "id": "L340",
+   "id": "L346",
    "scene": "s10b_infirmary",
    "speaker": "Kai_inner",
    "text": "Afterwards, the Academy infirmary was full. Scratches, bruises, one sprained ego. Dorian's.",
@@ -3528,7 +3589,7 @@
    "visual": "infirmary | wide"
   },
   {
-   "id": "L341",
+   "id": "L347",
    "scene": "s10b_infirmary",
    "speaker": "Elsa",
    "text": "You stood in the middle of a Hollow attack with a broom and a feather pen. Explain yourself.",
@@ -3537,7 +3598,7 @@
    "visual": "infirmary | elsa:angry"
   },
   {
-   "id": "L342",
+   "id": "L348",
    "scene": "s10b_infirmary",
    "speaker": "Kai",
    "text": "The broom was your idea.",
@@ -3546,7 +3607,7 @@
    "visual": "infirmary | kai:nervous"
   },
   {
-   "id": "L343",
+   "id": "L349",
    "scene": "s10b_infirmary",
    "speaker": "Elsa",
    "text": "...It was. Well done.",
@@ -3555,7 +3616,7 @@
    "visual": "infirmary | elsa:smirk closeup"
   },
   {
-   "id": "L344",
+   "id": "L350",
    "scene": "s10b_infirmary",
    "speaker": "Aria",
    "text": "Butler. When that Hollow went for Lucien, I froze. Just for a second. I've never frozen before.",
@@ -3564,7 +3625,7 @@
    "visual": "infirmary | aria:sad"
   },
   {
-   "id": "L345",
+   "id": "L351",
    "scene": "s10b_infirmary",
    "speaker": "Kai",
    "text": "You froze because you have something to lose now. That's not weakness. That's a party.",
@@ -3573,7 +3634,7 @@
    "visual": "infirmary | kai:calm"
   },
   {
-   "id": "L346",
+   "id": "L352",
    "scene": "s10b_infirmary",
    "speaker": "Aria",
    "text": "That's the most annoying wise thing anyone's ever said to me.",
@@ -3582,25 +3643,7 @@
    "visual": "infirmary | aria:smirk"
   },
   {
-   "id": "L347",
-   "scene": "s10b_infirmary",
-   "speaker": "Finn",
-   "text": "Kai! Did you see? Feet apart, elbow up! I'm practically a knight!",
-   "emotion": "smile",
-   "sfx": [],
-   "visual": "infirmary | finn:smile"
-  },
-  {
-   "id": "L348",
-   "scene": "s10b_infirmary",
-   "speaker": "Kai",
-   "text": "You were incredible. Elsa is going to make you do it a thousand more times.",
-   "emotion": "smirk",
-   "sfx": [],
-   "visual": "infirmary | kai:smirk"
-  },
-  {
-   "id": "L349",
+   "id": "L353",
    "scene": "s10b_infirmary",
    "speaker": "Dorian",
    "text": "Look. My father wrote again. Do not embarrass House Hale. Unless it is for a friend.",
@@ -3611,7 +3654,7 @@
    "visual": "infirmary | dorian:smile"
   },
   {
-   "id": "L350",
+   "id": "L354",
    "scene": "s10b_infirmary",
    "speaker": "Dorian",
    "text": "Eleven words this year. That's a family record.",
@@ -3622,7 +3665,7 @@
    "visual": "infirmary | dorian:smile closeup"
   },
   {
-   "id": "L351",
+   "id": "L355",
    "scene": "s10b_infirmary",
    "speaker": "Rook",
    "text": "Brother! You took a claw for the party! Very heroic. Very stupid. I'm proud.",
@@ -3631,27 +3674,7 @@
    "visual": "infirmary | rook:smile"
   },
   {
-   "id": "L352",
-   "scene": "s10b_infirmary",
-   "speaker": "Lucien",
-   "text": "You threw fire bolts at a wall for five minutes. The wall is fine. The Hollows are fine.",
-   "emotion": "smirk",
-   "sfx": [],
-   "visual": "infirmary | lucien:smirk"
-  },
-  {
-   "id": "L353",
-   "scene": "s10b_infirmary",
-   "speaker": "Rook",
-   "text": "The wall had it coming.",
-   "emotion": "smirk",
-   "sfx": [
-    "comedic_sting"
-   ],
-   "visual": "infirmary | rook:smirk closeup"
-  },
-  {
-   "id": "L354",
+   "id": "L356",
    "scene": "s10b_infirmary",
    "speaker": "Seren",
    "text": "Kai. Look at them. In the original, none of these people were ever in the same room.",
@@ -3660,7 +3683,7 @@
    "visual": "infirmary | seren:smile"
   },
   {
-   "id": "L355",
+   "id": "L357",
    "scene": "s10b_infirmary",
    "speaker": "Kai",
    "text": "Then this is already the better version.",
@@ -3669,7 +3692,7 @@
    "visual": "infirmary | kai:calm closeup"
   },
   {
-   "id": "L356",
+   "id": "L358",
    "scene": "s11_footnote",
    "speaker": "Kai_inner",
    "text": "Later, when everyone was asleep, I sat on the roof with my new skills. Just testing.",
@@ -3680,7 +3703,7 @@
    "visual": "tower_top | kai:calm"
   },
   {
-   "id": "L357",
+   "id": "L359",
    "scene": "s11_footnote",
    "speaker": "Seren",
    "text": "Can't sleep either?",
@@ -3691,7 +3714,7 @@
    "visual": "tower_top | seren:calm"
   },
   {
-   "id": "L358",
+   "id": "L360",
    "scene": "s11_footnote",
    "speaker": "Seren",
    "text": "Kai. There's something I never told you about the original book. Something that scares me.",
@@ -3700,7 +3723,7 @@
    "visual": "tower_top | seren:serious"
   },
   {
-   "id": "L359",
+   "id": "L361",
    "scene": "s11_footnote",
    "speaker": "Seren",
    "text": "Crown of Ash was never finished. The last chapter online is three hundred ninety-nine.",
@@ -3709,7 +3732,7 @@
    "visual": "tower_top | seren:serious closeup"
   },
   {
-   "id": "L360",
+   "id": "L362",
    "scene": "s11_footnote",
    "speaker": "Seren",
    "text": "There is no chapter four hundred. Not in any version. The story just... stops.",
@@ -3720,7 +3743,7 @@
    "visual": "tower_top | seren:shock"
   },
   {
-   "id": "L361",
+   "id": "L363",
    "scene": "s11_footnote",
    "speaker": "Kai_inner",
    "text": "The Unfinished Ending. I'd thought it was a metaphor. Seren was telling me it was a cliff.",
@@ -3731,7 +3754,7 @@
    "visual": "kai:closeup"
   },
   {
-   "id": "L362",
+   "id": "L364",
    "scene": "s11_footnote",
    "speaker": "Kai_inner",
    "text": "Footnote. Read a character's hidden page. I tried it on the one person I thought I knew best.",
@@ -3740,7 +3763,7 @@
    "visual": "tower_top | lucien:calm sleep"
   },
   {
-   "id": "L363",
+   "id": "L365",
    "scene": "s11_footnote",
    "speaker": "Kai",
    "text": "Footnote. Lucien.",
@@ -3752,7 +3775,7 @@
    "visual": "draft_page | text:LUCIEN | glow"
   },
   {
-   "id": "L364",
+   "id": "L366",
    "scene": "s11_footnote",
    "speaker": "Kai_inner",
    "text": "A small page unfolded in the air. Lucien's hidden page. Things even the original book never said.",
@@ -3761,7 +3784,7 @@
    "visual": "draft_page | text:LUCIEN | glow"
   },
   {
-   "id": "L365",
+   "id": "L367",
    "scene": "s11_footnote",
    "speaker": "Kai_inner",
    "text": "Favorite food: bad jam. Greatest fear: being alone at the coronation. Best friend: Kai.",
@@ -3770,7 +3793,7 @@
    "visual": "draft_page | text:LUCIEN"
   },
   {
-   "id": "L366",
+   "id": "L368",
    "scene": "s11_footnote",
    "speaker": "Kai_inner",
    "text": "I smiled at that last one. Then I read the bottom line.",
@@ -3781,7 +3804,7 @@
    "visual": "kai:closeup"
   },
   {
-   "id": "L367",
+   "id": "L369",
    "scene": "s11_footnote",
    "speaker": "Kai_inner",
    "text": "Fate. Dies in chapter four hundred. Cause of death: the Unfinished Ending.",
@@ -3793,7 +3816,7 @@
    "visual": "draft_page | text:LUCIEN crossed | impact_frame"
   },
   {
-   "id": "L368",
+   "id": "L370",
    "scene": "s11_footnote",
    "speaker": "Kai_inner",
    "text": "Not the Author's choice. Not a meaningful death. Just a story that stops. And takes him with it.",
@@ -3804,7 +3827,7 @@
    "visual": "kai:closeup"
   },
   {
-   "id": "L369",
+   "id": "L371",
    "scene": "s11_footnote",
    "speaker": "Kai_inner",
    "text": "My hands were shaking. I read the others. I had to know.",
@@ -3815,7 +3838,7 @@
    "visual": "draft_page | glow"
   },
   {
-   "id": "L370",
+   "id": "L372",
    "scene": "s11_footnote",
    "speaker": "Kai_inner",
    "text": "Aria. Fate: chapter four hundred. Rook. Fate: chapter four hundred. Elsa. Varn. Mira. Finn.",
@@ -3826,7 +3849,7 @@
    "visual": "draft_page | text:400 crossed"
   },
   {
-   "id": "L371",
+   "id": "L373",
    "scene": "s11_footnote",
    "speaker": "Kai_inner",
    "text": "Every single one. The same line. Chapter four hundred. Because chapter four hundred doesn't exist.",
@@ -3837,7 +3860,7 @@
    "visual": "draft_page | text:400 crossed"
   },
   {
-   "id": "L372",
+   "id": "L374",
    "scene": "s11_footnote",
    "speaker": "Kai_inner",
    "text": "Only one page was different. Mine. Under fate, it just said: to be written.",
@@ -3849,7 +3872,7 @@
    "visual": "draft_page | text:KAI | glow"
   },
   {
-   "id": "L373",
+   "id": "L375",
    "scene": "s11_footnote",
    "speaker": "Seren",
    "text": "Then we find the Author. And we make sure chapter four hundred gets written.",
@@ -3858,36 +3881,7 @@
    "visual": "tower_top | seren:determined"
   },
   {
-   "id": "L374",
-   "scene": "s11_footnote",
-   "speaker": "Kai",
-   "text": "A web novel nobody finished in six years. Easy. Totally normal season goal.",
-   "emotion": "deadpan",
-   "sfx": [],
-   "visual": "tower_top | kai:deadpan"
-  },
-  {
-   "id": "L375",
-   "scene": "s11_footnote",
-   "speaker": "Seren",
-   "text": "You're the one who keeps saying unfinished books are the best kind.",
-   "emotion": "smirk",
-   "sfx": [],
-   "visual": "tower_top | seren:smirk"
-  },
-  {
    "id": "L376",
-   "scene": "s11_footnote",
-   "speaker": "Kai",
-   "text": "I did say that. I regret saying that. I stand by saying that.",
-   "emotion": "deadpan",
-   "sfx": [
-    "comedic_sting"
-   ],
-   "visual": "tower_top | kai:deadpan"
-  },
-  {
-   "id": "L377",
    "scene": "s11_footnote",
    "speaker": "Seren",
    "text": "Then we write it together. You in the margins. Me with the calendar. Everyone else with swords.",
@@ -3896,7 +3890,7 @@
    "visual": "tower_top | seren:smile closeup"
   },
   {
-   "id": "L378",
+   "id": "L377",
    "scene": "s11_footnote",
    "speaker": "Kai_inner",
    "text": "Below us, the Academy slept. Seven friends. One party. And one chapter that didn't exist yet.",
@@ -3907,7 +3901,7 @@
    "visual": "academy | wide"
   },
   {
-   "id": "L379",
+   "id": "L378",
    "scene": "s11_footnote",
    "speaker": "System",
    "text": "Main quest updated. Save the protagonist before chapter four hundred.",
@@ -3919,7 +3913,7 @@
    "visual": "system_world | ui:quest red"
   },
   {
-   "id": "L380",
+   "id": "L379",
    "scene": "s11_footnote",
    "speaker": "Kai_inner",
    "text": "I looked at Lucien, asleep on the roof, a jam stain on his sleeve. Front row, I'd promised.",
@@ -3928,7 +3922,7 @@
    "visual": "tower_top | lucien:calm sleep"
   },
   {
-   "id": "L381",
+   "id": "L380",
    "scene": "s11_footnote",
    "speaker": "Kai",
    "text": "Chapter four hundred. Okay. You're not invited.",
@@ -3937,7 +3931,7 @@
    "visual": "tower_top | kai:determined closeup"
   },
   {
-   "id": "L382",
+   "id": "L381",
    "scene": "s11_footnote",
    "speaker": "Kai",
    "text": "If you want to see how a butler beats an ending... you know what to do.",
@@ -3948,5 +3942,5 @@
    "visual": "kai:smirk breaking fourth wall"
   }
  ],
- "word_count": 4782
+ "word_count": 4772
 }

@@ -116,7 +116,7 @@ def playlist_cover():
 def youtube_md(tl):
     titles = ["Choose Your Class (From Infinity) — UNWRITTEN Ep. 5",
               "I Level Up by Making Friends, Not Killing Monsters",
-              "A Hidden Class Nobody Chose in 300 Years"]
+              "Out of Infinite Classes, Only One Fits Him"]
     chap = {"s01_hook": "Infinite classes", "s02_level1": "Level one (and a slime)", "s03_lucien": "Breakfast with the prince",
             "s04_seren": "Ramen at midnight", "s05_elsa": "The broom master", "s06_aria": "Aria Valenhart",
             "s06b_festival": "The Founders Festival", "s06c_father": "The knight commander", "s07_rook": "Rook",
@@ -131,7 +131,7 @@ def youtube_md(tl):
            "Kai survived. He has a real System now. But Co-Authors get zero EXP from monsters: they level up through bonds "
            "with main characters. So the butler sets out to befriend the heroes and heroines of Crown of Ash: breakfast with "
            "the prince, midnight ramen with Seren, broom lessons with Elsa, a very strange spar with Aria, card games with Rook, "
-           "and dinner with Duke Varn. At level five, he must choose one class from an infinite list.", "",
+           "and dinner with Duke Varn. At level five, he must choose one class from an infinite list: not the strongest one, but the one that truly fits him.", "",
            "▶ Episode 4 (Season 1 finale): https://youtu.be/XXXXXXXXXXX",
            "▶ Full series playlist: https://youtube.com/playlist?list=XXXX", "",
            "An original animated manhwa-style series. All characters and the world of Crown of Ash are original.", "",

@@ -150,12 +150,14 @@ L("Corvin", "Every role in this world was written once, in the Library of Roles.
   [], "restricted | wide")
 L("Corvin", "Most people choose from the first hundred pages. The rest are legends. Jokes. Accidents of the pen.", "calm",
   [], "restricted | corvin:calm")
-L("Corvin", "And some roles are hidden. Written in the margins. Nobody has chosen a hidden class in three hundred years.", "serious",
+L("Corvin", "Here is the secret. Somewhere in that infinite list, there is exactly one class written for you. Only you.", "serious",
   [], "academy_hall | corvin:closeup")
-L("Kai", "Why not?", "curious", [], "academy_hall | kai:calm")
-L("Corvin", "Because hidden classes don't choose the strong. They choose the connected.", "serious", ["magic_hum"],
-  "academy_hall | corvin:calm")
-L("Kai_inner", "The connected. I thought of a slime, a jam sandwich, a terrible bowl of ramen, and a broom.", "thoughtful",
+L("Kai", "Then why does everyone pick from the first hundred pages?", "curious", [], "academy_hall | kai:calm")
+L("Corvin", "Because the first hundred pages are easy. Finding your page means knowing who you are. Few people do.", "serious",
+  ["magic_hum"], "academy_hall | corvin:calm")
+L("Corvin", "Do not choose the strongest class, young man. Choose the truest one.", "serious", [],
+  "academy_hall | corvin:closeup")
+L("Kai_inner", "Who I am. I thought of a slime, a jam sandwich, bad ramen, and a broom. Very helpful.", "thoughtful",
   [], "kai:closeup")
 L("Corvin", "Also, you are now officially enrolled as a student. Your detention continues, of course.", "dry",
   ["comedic_sting"], "academy_hall | corvin:smirk")
@@ -168,6 +170,8 @@ L("Kai_inner", "Lucien. Seren. Elsa. Aria. Rook. Dorian, there for the snacks. F
   [], "split_panel | lucien:smile | seren:smirk")
 L("System", "Select one class. Selection is permanent. Available classes: infinite.", "cold",
   ["system_chime", "riser_short"], "class_select | scroll")
+L("Kai_inner", "Infinite classes meant one thing. Somewhere in there was the one that fit me best.", "determined",
+  [], "kai:closeup | rim_light cyan")
 L("Kai_inner", "The list started normally. Swordsman. Mage. Archer. Healer. Knight.", "calm", ["ui_tick"],
   "class_select | scroll")
 L("Kai_inner", "Then it got weirder. Dragon Knight. Sword Saint. Shadow Monarch. Professional Napper.", "smirk",
@@ -177,6 +181,8 @@ L("Kai_inner", "Then: Sentient Spoon. Necromancer, vegan. Bard of Bad Puns. Tax 
   ["ui_tick", "comedic_sting"], "class_select | scroll fast")
 L("System", "Trial mode available. Each class may be tested for ten seconds.", "cold", ["system_chime"],
   "class_select | ui:trial cyan")
+L("Kai_inner", "Perfect. I'd test them like a reader tests a theory. Try it. See if it fits. Cross it out.", "smirk",
+  [], "kai:smirk")
 L("Kai", "Ten seconds? Okay. Dragon Knight. Let's go big.", "smirk", ["magic_flare", "impact"],
   "class_select | trial")
 L("Kai_inner", "Wings burst out of my back. Huge, red, glorious. I flapped them once. I hit the ceiling.", "deadpan",
@@ -184,9 +190,13 @@ L("Kai_inner", "Wings burst out of my back. Huge, red, glorious. I flapped them 
 L("Kai_inner", "Ten seconds later, the wings vanished. I did not. I fell on Dorian.", "deadpan", ["impact_soft"],
   "servant_room | dorian:angry")
 L("Dorian", "Why is it always me?", "angry", [], "servant_room | dorian:angry closeup")
+L("Kai_inner", "Crossed out. Strong, yes. But I've never wanted to fly. I've wanted to understand.", "thoughtful",
+  [], "kai:closeup")
 L("Kai", "Professional Napper. Just to see.", "smirk", ["magic_hum"], "class_select | trial")
 L("Kai_inner", "I fell asleep standing up. Elsa had to catch me. I'm told I snored like a dying trumpet.", "deadpan",
   ["comedic_sting"], "servant_room | elsa:smirk")
+L("Kai_inner", "Crossed out. Honestly, a little tempting. But napping doesn't save friends.", "deadpan", [],
+  "kai:deadpan")
 L("Kai", "Bard of Bad Puns. For science.", "smirk", ["magic_hum"], "class_select | trial")
 L("Kai", "Why did the slime break up with the broom? It felt swept away.", "smirk", ["comedic_sting"],
   "servant_room | kai:smirk")
@@ -195,45 +205,63 @@ L("Kai", "I can't! Seven more seconds! Lucien, you're looking crowned today!", "
   "servant_room | kai:shock")
 L("Kai_inner", "Those were the longest seven seconds of my second life. Rook laughed so hard he fell off a chair.", "deadpan",
   ["impact_soft"], "servant_room | rook:smile")
+L("Kai_inner", "Crossed out. For the safety of everyone in the room.", "deadpan", ["comedic_sting"], "kai:deadpan")
 L("Rook", "Tax Wizard. Imagine the power. Imagine the fear in people's eyes.", "smirk", [],
   "servant_room | rook:smirk")
 L("Aria", "Take Sword Saint. Then I'd have someone decent to spar with.", "smirk", [],
   "servant_room | aria:smirk")
+L("Kai_inner", "I tried Sword Saint. For ten seconds I was perfect. And I hated it. It wasn't me.", "thoughtful",
+  ["blade_swing", "magic_hum"], "servant_room | kai:determined | speed_lines")
 L("Elsa", "Healer. Somebody in this group has to be responsible.", "dry", [], "servant_room | elsa:smirk")
 L("Seren", "In the original book, the best class for a support character is Strategist. Trust me.", "serious",
   [], "servant_room | seren:serious")
+L("Kai_inner", "Strategist was close. Really close. I could see the whole room as a map.", "thoughtful",
+  ["magic_hum"], "class_select | trial")
+L("Kai_inner", "But on the map, my friends were pieces. Lucien was a king. Finn was a pawn.", "quiet",
+  [], "kai:closeup")
+L("Kai", "Close. But no. My friends aren't pieces.", "quiet", [], "servant_room | kai:calm")
 L("Lucien", "Kai. Take whatever makes you happy. You've spent enough time surviving.", "warm",
   [], "servant_room | lucien:smile closeup")
 L("Kai_inner", "I scrolled for an hour. Ten thousand classes. A hundred thousand. They never ended.", "tense",
   ["ui_tick", "ui_tick"], "class_select | scroll fast")
 L("Kai_inner", "And none of them felt right. They were all classes for heroes. I wasn't a hero.", "quiet",
   [], "kai:closeup")
-L("Kai_inner", "I was a reader who got lucky. Who survived by talking. By listening. By making friends.", "quiet",
-  [], "kai:closeup | rim_light cyan")
-L("Kai_inner", "What if I chose wrong? One choice, forever. A Dragon Knight who can't fight. A Healer who faints at blood.", "tense",
-  [], "kai:closeup")
 L("Lucien", "Kai. Remember what you told me on the roof? About the new version of my story?", "warm",
   [], "servant_room | lucien:smile")
 L("Lucien", "You don't have to pick the strongest class. Pick the one that's you.", "warm", [],
   "servant_room | lucien:smile closeup")
-L("Kai_inner", "The future emperor, giving me advice. The bond window flickered. Quietly. Like it was taking notes.", "warm",
-  ["ui_tick"], "servant_room | kai:calm")
-L("System", "Bond count threshold reached. Hidden class revealed.", "cold",
-  ["system_chime", "impact_big", "magic_hum"], "class_select | hidden glow | impact_frame")
-L("Kai_inner", "The list stopped scrolling. One card glowed gold. A class that wasn't there before.", "awed",
+L("Kai_inner", "The one that's me. Corvin said the same thing. So I stopped scrolling. And I did what readers do.", "determined",
+  [], "kai:closeup | rim_light cyan")
+L("Kai", "System. Search. Not by power. By who I am.", "determined", ["system_chime"],
+  "class_select | ui:search cyan")
+L("System", "Describe yourself.", "cold", ["ui_tick"], "class_select | ui:search cyan")
+L("Kai", "I can't really fight. I know how this story goes. I survive by talking to people. By listening.", "quiet",
+  [], "kai:calm closeup")
+L("Kai", "And I want my friends to live past the last chapter. That's it. That's me.", "quiet",
+  [], "kai:calm closeup")
+L("System", "Searching infinite classes. Matches found: forty-one million.", "cold",
+  ["ui_tick", "ui_tick"], "class_select | scroll fast")
+L("Rook", "Forty-one million! You're very average, mate.", "smirk", ["comedic_sting"], "servant_room | rook:smirk")
+L("Kai", "Narrow it. Someone who can't rewrite the story. But refuses to let it end badly.", "determined",
+  ["system_chime"], "class_select | ui:search cyan")
+L("System", "Matches found: one.", "cold", ["system_chime", "impact_big", "magic_hum"],
+  "class_select | hidden glow | impact_frame")
+L("Kai_inner", "The list stopped scrolling. One card glowed gold. Far past the first hundred pages. Written in the margins.", "awed",
   ["magic_hum"], "class_card | text:MARGIN WRITER")
 L("Kai_inner", "Margin Writer. A Co-Author who cannot change the story. But can write in the margins.", "awed",
   [], "class_card | text:MARGIN WRITER")
-L("Kai_inner", "Requirement: five bonds with main characters. Description: the notes readers leave are part of the book too.", "awed",
+L("Kai_inner", "Description: the notes readers leave are part of the book too. Strength: other people.", "awed",
   [], "class_card | text:MARGIN WRITER")
 L("Seren", "Kai. That's... the margin note. Kai, keep? That was a margin note.", "shock", [],
   "servant_room | seren:shock")
 L("Kai_inner", "She was right. The Author had saved me with a note in the margin. Now I could write them too.", "awed",
   [], "draft_page | text:KAI - KEEP?")
+L("Kai_inner", "It wasn't the strongest class on the list. Not even close. But every word on that card was me.", "warm",
+  [], "kai:closeup | rim_light gold")
 L("Kai", "I choose Margin Writer.", "determined", ["impact_big", "magic_flare"],
   "class_card | text:MARGIN WRITER | impact_frame")
-L("System", "Class selected: Margin Writer. Skills unlocked.", "cold", ["system_chime", "ui_tick"],
-  "system_world | ui:class gold | levelup")
+L("System", "Class selected: Margin Writer. Compatibility: one hundred percent. Skills unlocked.", "cold",
+  ["system_chime", "ui_tick"], "system_world | ui:class gold | levelup")
 L("System", "Skill one. Margin Note. Add one small truth to a scene.", "cold", ["system_chime", "ui_tick"],
   "system_world | ui:skill1 cyan")
 L("System", "Skill two. Bookmark. Remember a moment perfectly, and return a friend to it.", "cold",
@@ -256,12 +284,8 @@ L("Kai_inner", "Hollows. Not one. Not a dozen. Fifty of them, climbing over the 
   ["glitch", "paper_rustle"], "academy | crowd_silhouettes")
 L("System", "Emergency event. The story is testing your new class.", "glitch", ["system_chime", "glitch"],
   "academy | ui:event red")
-L("Kai_inner", "In the original, this attack never happened. The story was nervous. It was checking what I could do.", "tense",
-  [], "academy | kai:tense")
 L("Aria", "Positions! Rook, left wall! Dorian, gate! Finn, stay behind me and swing at anything with no face!", "shout",
   ["blade_draw"], "academy | aria:shout")
-L("Kai_inner", "Aria took command like she'd been born for it. Because, in the book, she had.", "awed", [],
-  "academy | aria:determined")
 L("Rook", "Fire bolts, fire bolts, fire bolts! Somebody count them for me, I lose track!", "shout",
   ["magic_flare", "impact"], "academy | rook:shout | flame_wall")
 L("Kai_inner", "A Hollow whispered something to Rook. I saw his face change. I knew that face. Chapter three hundred.", "dread",
@@ -276,17 +300,12 @@ L("Kai_inner", "A Hollow broke through and went straight for Finn. He froze.", "
   "academy | finn:shock")
 L("Kai_inner", "My first margin note. One small truth. I wrote it in the air with the quill.", "determined",
   ["quill"], "quill_write | text:Finn remembers his footwork.")
-L("Kai_inner", "Margin notes don't change the plot. They just remind the story of something true. And Finn had practiced.", "awed",
-  [], "kai:closeup")
 L("Kai_inner", "And Finn moved exactly like Elsa had taught him. Feet apart. Elbow up. The Hollow missed.", "awed",
   ["whoosh", "impact"], "academy | finn:determined | speed_lines")
 L("Elsa", "Good! Again!", "shout", ["impact", "blade_swing"], "academy | elsa:angry")
 L("Elsa", "Kai! Broom formation three!", "shout", ["whoosh"], "academy | elsa:shout")
 L("Kai_inner", "We'd only practiced it once. Elsa swept low. I swept high. Two Hollows fell over like confused furniture.", "smirk",
   ["impact", "impact", "comedic_sting"], "academy | elsa:determined | speed_lines")
-L("Seren", "Three more from the library side! They're aiming for the gate! Aria, they always aim for the gate!", "shout",
-  [], "academy | seren:shout")
-L("Aria", "Then the gate is where I'll be!", "shout", ["blade_swing", "impact"], "academy | aria:shout | speed_lines")
 L("Kai_inner", "A Hollow's claw caught Lucien's side. He fell. And for one terrible second, I saw the bell tower again.", "panic",
   ["impact", "heartbeat_fast"], "academy | lucien:pain")
 L("Kai", "Bookmark!", "shout", ["magic_flare", "impact_big"], "academy | kai:shout | speed_lines")
@@ -296,8 +315,6 @@ L("Kai_inner", "I sent him back to it. Just for a heartbeat. Just long enough to
   [], "tower_top | lucien:smile closeup")
 L("Lucien", "Kai. I remember. Front row at the coronation.", "determined", ["magic_flare"],
   "academy | lucien:determined | blue_flame")
-L("Kai_inner", "Blue fire rolled across the courtyard. Then Rook's red. Then Aria's sword, cutting through both.", "awed",
-  ["fire_roar", "magic_flare", "blade_swing"], "academy | flame_wall speed_lines")
 L("System", "Passive activated. Shared Plot Armor. Party damage reduced.", "cold",
   ["system_chime", "magic_hum"], "academy | ui:passive gold")
 L("Kai_inner", "Every friend I'd made glowed faintly gold. Like a sentence underlined. Like something the story wanted to keep.", "awed",
@@ -316,11 +333,6 @@ L("Rook", "The Unwritten. Because none of us were supposed to be here.", "smile"
 L("Kai_inner", "Nobody argued. Not even Aria.", "warm", [], "academy | wide")
 L("System", "Party name registered: The Unwritten. Level up. Kai is now level six.", "cold",
   ["system_chime", "impact_big"], "academy | levelup | ui:level 6 gold")
-L("Kai_inner", "Hoofbeats at the gate. Twenty black-armored soldiers. And a very tall man with red eyes.", "tense",
-  ["footsteps_slow"], "manor_gate_night | varn:silhouette")
-L("Varn", "Mira said the sky was reading out loud tonight. I came to check.", "cold", [], "academy | varn:calm")
-L("Kai", "You're late. We already won.", "smirk", [], "academy | kai:smirk")
-L("Varn", "Good. Then I'm early for the next one.", "cold", [], "academy | varn:closeup")
 
 # ---------------------------------------------------------------------------
 scene("s10b_infirmary", "The infirmary", "manor_night", "resolve")
@@ -335,18 +347,11 @@ L("Aria", "Butler. When that Hollow went for Lucien, I froze. Just for a second.
 L("Kai", "You froze because you have something to lose now. That's not weakness. That's a party.", "warm",
   [], "infirmary | kai:calm")
 L("Aria", "That's the most annoying wise thing anyone's ever said to me.", "smirk", [], "infirmary | aria:smirk")
-L("Finn", "Kai! Did you see? Feet apart, elbow up! I'm practically a knight!", "smile", [],
-  "infirmary | finn:smile")
-L("Kai", "You were incredible. Elsa is going to make you do it a thousand more times.", "smirk", [],
-  "infirmary | kai:smirk")
 L("Dorian", "Look. My father wrote again. Do not embarrass House Hale. Unless it is for a friend.", "smile",
   ["paper_rustle"], "infirmary | dorian:smile")
 L("Dorian", "Eleven words this year. That's a family record.", "smile", ["comedic_sting"], "infirmary | dorian:smile closeup")
 L("Rook", "Brother! You took a claw for the party! Very heroic. Very stupid. I'm proud.", "smile", [],
   "infirmary | rook:smile")
-L("Lucien", "You threw fire bolts at a wall for five minutes. The wall is fine. The Hollows are fine.", "smirk",
-  [], "infirmary | lucien:smirk")
-L("Rook", "The wall had it coming.", "smirk", ["comedic_sting"], "infirmary | rook:smirk closeup")
 L("Seren", "Kai. Look at them. In the original, none of these people were ever in the same room.", "warm",
   [], "infirmary | seren:smile")
 L("Kai", "Then this is already the better version.", "warm", [], "infirmary | kai:calm closeup")
@@ -386,12 +391,6 @@ L("Kai_inner", "Only one page was different. Mine. Under fate, it just said: to 
   ["magic_hum", "silence"], "draft_page | text:KAI | glow")
 L("Seren", "Then we find the Author. And we make sure chapter four hundred gets written.", "determined",
   [], "tower_top | seren:determined")
-L("Kai", "A web novel nobody finished in six years. Easy. Totally normal season goal.", "deadpan", [],
-  "tower_top | kai:deadpan")
-L("Seren", "You're the one who keeps saying unfinished books are the best kind.", "smirk", [],
-  "tower_top | seren:smirk")
-L("Kai", "I did say that. I regret saying that. I stand by saying that.", "deadpan", ["comedic_sting"],
-  "tower_top | kai:deadpan")
 L("Seren", "Then we write it together. You in the margins. Me with the calendar. Everyone else with swords.", "warm",
   [], "tower_top | seren:smile closeup")
 L("Kai_inner", "Below us, the Academy slept. Seven friends. One party. And one chapter that didn't exist yet.", "warm",

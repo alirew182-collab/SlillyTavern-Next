@@ -62,7 +62,6 @@ TRAILER = {
         ("clip", "Then I want one thing in the new version. Promise me you'll be at the coronation.",
          {"alts": ["tower_top | kai:calm closeup"]}),
         ("clip", "Level two! From jam! I leveled up from jam!", {"hit": True}),
-        ("clip", "Did you just level up from my emotional breakdown?", {}),
         ("clip", "...Did you just hit me by falling over?", {"hit": True}),
         ("clip", "Four, actually. You missed one. But I respect the observation skills.", {}),
         ("clip", "Sit.", {"hit": True}),
@@ -71,7 +70,9 @@ TRAILER = {
          {"visual": "class_select | scroll fast", "alts": ["class_select | scroll"]}),
         ("clip", "Why did the slime break up with the broom? It felt swept away.", {}),
         ("clip", "End the trial. End it now. Please.", {"hit": True}),
-        ("clip", "Bond count threshold reached. Hidden class revealed.", {"riser": True, "visual": "class_select | hidden glow"}),
+        ("clip", "You don't have to pick the strongest class. Pick the one that's you.", {}),
+        ("clip", "System. Search. Not by power. By who I am.", {"hit": True}),
+        ("clip", "Matches found: one.", {"riser": True, "visual": "class_select | hidden glow"}),
         ("silence", 0.5),
         ("clip", "I choose Margin Writer.", {"cut": 0.5, "cut_words": ["I", "choose—"],
                                          "visual": "system_world | kai:determined closeup | speed_lines", "end_black": 0.35}),
@@ -491,7 +492,7 @@ def post_md():
 ## Title options
 1. He Had to Choose ONE Class From Infinity
 2. He Levels Up by Making Friends (Not Killing Monsters)
-3. The Butler Got a Hidden Class Nobody Picked in 300 Years
+3. Out of Infinite Classes, Only ONE Fits Him
 
 ## Description
 UNWRITTEN · Episode 5 — Choose Your Class (From Infinity). Season 2 begins.
