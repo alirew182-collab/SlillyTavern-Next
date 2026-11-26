@@ -576,6 +576,9 @@ def draft_page(w, h, t, flags=()):
     page = _parchment(pw, ph, 15)
     d = ImageDraw.Draw(page)
     txt = _flag_text(flags)
+    if txt and txt.endswith(" crossed"):
+        txt = txt[:-len(" crossed")]
+        flags = tuple(flags) + ("crossed",)
     title = txt if txt and txt not in ("KAI - KEEP?",) else ("BUTLER #2" if txt == "KAI - KEEP?" else "DRAFT")
     d.text((pw / 2, 64), title, font=font("anton", int(pw * 0.09)), fill=(70, 40, 40, 255), anchor="mm")
     _faux_text(d, 50, 120, pw - 100, max(4, (ph - 180) // 40), 40, seed=8)

@@ -384,11 +384,13 @@ class Renderer:
                 x0, y0 = W * 0.56, H * 0.14
                 d.rounded_rectangle([x0, y0, x0 + W * 0.22, H * 0.92], 30, fill=(50, 34, 28, 255), outline=INK, width=8)
                 if "door_text" in fl:
-                    k = min(26, int(age * 14))
-                    d.text((x0 + W * 0.11, H * 0.45), "ONLY A READER"[:k], font=font("anton", int(H * 0.04)),
+                    l1, l2 = (("SPEAK TRUE", "OR STAY OUTSIDE") if shot["v"]["bg"] == ("library", "restricted")
+                              else ("ONLY A READER", "MAY ENTER"))
+                    k = min(40, int(age * 14))
+                    d.text((x0 + W * 0.11, H * 0.45), l1[:k], font=font("anton", int(H * 0.04)),
                            fill=CYAN + (255,), anchor="mm")
-                    if k > 13:
-                        d.text((x0 + W * 0.11, H * 0.51), "MAY ENTER"[:k - 13], font=font("anton", int(H * 0.04)),
+                    if k > len(l1):
+                        d.text((x0 + W * 0.11, H * 0.51), l2[:k - len(l1)], font=font("anton", int(H * 0.035)),
                                fill=CYAN + (255,), anchor="mm")
             if "raven" in fl:
                 k = ease_out(min(1, age / 1.2))
@@ -542,7 +544,11 @@ class Renderer:
         if v["insert"] == "montage_triptych":
             specs = [(("manor_ext", "gate_night"), "shock"), (("garden", "night"), "shock"), (("room", "laundry"), "shock")]
         else:
-            specs = [(("garden", "day"), ("Kai", "shock")), (("garden", "day"), ("Elsa", "angry"))]
+            chs = [(n, EXPR.get(next((w_ for w_ in ws if w_ in EXPR), "calm"), "calm")) for n, ws in v["chars"]][:2]
+            if len(chs) < 2:
+                chs = [("Kai", "shock"), ("Elsa", "angry")]
+            pbg = ("garden", "night") if shot["scene"] in ("s04_seren",) else ("garden", "day")
+            specs = [(pbg, chs[0]), (pbg, chs[1])]
         n = len(specs)
         out = Image.new("RGBA", (W, H), (4, 5, 12, 255))
         for j, (bg, ch) in enumerate(specs):
@@ -613,10 +619,13 @@ class Renderer:
         red = ("red" in tag or line["emotion"] == "glitch" or "glitch" in tag) and not gold
         if line["speaker"] == "System":
             lines = UI.ui_text(line["text"])
+        elif "integrity" in tag:
+            lines = ["PLOT INTEGRITY:"]
         else:
             lines = ["SURVIVAL CHANCE:"]
         counter = None
-        if "survival" in line["text"].lower() or "survival" in tag or tag.strip().endswith("%"):
+        if ("survival" in line["text"].lower() or "survival" in tag or tag.strip().endswith("%")
+                or "integrity" in tag):
             counter = UI.parse_counter(tag) or UI.parse_counter(" ".join(lines).lower())
             fixed = []
             for l in lines:
