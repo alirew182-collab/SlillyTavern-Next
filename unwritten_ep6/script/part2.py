@@ -366,12 +366,23 @@ L("Kai_inner", "In episode three, I learned something. A story its readers love 
   [], "kai:closeup")
 L("Kai_inner", "Somewhere, on a phone at two percent, someone was reading this too. I hoped they loved it a little.", "warm",
   [], "servant_room | kai:calm")
+L("Seren", "For the record, my schedule worked. Thirty days. Level fifty. Put that in a margin somewhere.", "smirk",
+  [], "academy | seren:smirk closeup")
+L("Rook", "Ramen's on me if we survive. Ramen's on Aria if we don't.", "smirk", [], "academy | rook:smirk")
+L("Elsa", "Kai. Broom formation one. We've never used it.", "serious", [], "academy | elsa:serious")
+L("Kai", "What's formation one?", "curious", [], "academy | kai:calm")
+L("Elsa", "Everyone comes back.", "warm", [], "academy | elsa:smirk closeup")
+L("Kai_inner", "I didn't need a margin note for that one. For once, the truth was already in the scene.", "warm",
+  [], "kai:closeup | rim_light gold")
 L("Lucien", "Ready, Margin Writer?", "determined", ["blade_draw"], "academy | lucien:determined closeup | blue_flame")
 L("Kai", "Level fifty. Difficulty maximum. One world. No chapter four hundred.", "determined", [],
   "academy | kai:determined closeup")
 L("Kai", "Okay. Let's go write one.", "determined", ["impact_big", "magic_flare"],
   "academy | kai:determined | speed_lines | impact_frame")
-L("Kai_inner", "And the eight of us walked toward the edge of the world.", "determined", ["footsteps_slow", "riser_long"],
+L("Finn", "Can I say the cool line? Please? I've been practicing all night.", "smile", [], "academy | finn:smile")
+L("Kai", "Go ahead, Finn.", "smile", [], "academy | kai:smile")
+L("Finn", "Let's go, Unwritten!", "shout", ["impact"], "academy | finn:shout closeup")
+L("Kai_inner", "And the ten of us walked toward the edge of the world.", "determined", ["footsteps_slow", "riser_long"],
   "academy | wide | rim_light gold")
 
 # ---------------------------------------------------------------------------

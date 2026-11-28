@@ -343,6 +343,8 @@ class Renderer:
             layer.alpha_composite(img, (int(X - size / 2), int(Y - fy)))
 
     def has_ui(self, shot):
+        if shot["v"]["insert"] == "difficulty" and shot["v"]["ui"] is None:
+            return False        # the meter already shows the System's words
         return shot["line"]["speaker"] == "System" or shot["v"]["ui"] is not None
 
     # ------------------------------------------------------------------ extras
@@ -659,6 +661,8 @@ class Renderer:
             lines = ["INVENTORY", "1 x QUILL", "1 x PHONE  (2% BATTERY)", "1 x VERY TIRED BUTLER"]
         elif tag.startswith("flag icon"):
             lines = ["STATUS: KAI", "[!] DEATH FLAG"]
+        elif tag.startswith("exp"):
+            lines = ["EXPERIENCE GAINED:", "  ZERO"]
         elif tag.startswith("collapse"):
             lines = ["WORLD COLLAPSE IN:"]
         elif tag.startswith("search"):
@@ -728,7 +732,7 @@ class Renderer:
             center, width, ts = (W / 2, H * 0.42), 1000, 1.0
         if big and not self.portrait:
             center, width, ts = (W / 2, H * 0.42), 1350, 1.45
-        author_hdr = any(k_ in tag for k_ in ("author", "prove", "privileges")) or "Author" in line["text"]
+        author_hdr = any(k_ in tag for k_ in ("author", "prove", "privileges")) or bool(re.search(r"(?<!Co-)\bAuthor\b", line["text"]))
         UI.draw_window(fr, lines, age, center, width, red, counter, glitch, ts, gold=gold, timer=timer,
                        author=author_hdr)
 

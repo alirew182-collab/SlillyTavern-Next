@@ -560,7 +560,7 @@
    "text": "My phone was still at two percent. It had been at two percent for four episodes. I'd stopped asking why.",
    "emotion": "deadpan",
    "sfx": [],
-   "visual": "bedroom_phone | kai:deadpan"
+   "visual": "servant_room | kai:deadpan"
   },
   {
    "id": "L044",
@@ -571,7 +571,7 @@
    "sfx": [
     "keyboard"
    ],
-   "visual": "phone_comment | text:Please write chapter 400. We're still here."
+   "visual": "phone_comment | ch399"
   },
   {
    "id": "L045",
@@ -582,7 +582,7 @@
    "sfx": [
     "ui_tick"
    ],
-   "visual": "phone_comment | text:Seen."
+   "visual": "phone_comment | ch399 | author_reply | text:Seen."
   },
   {
    "id": "L046",
@@ -602,7 +602,7 @@
    "text": "Then, nothing. No reply. No new chapter. The phone stayed at two percent, like it was holding its breath.",
    "emotion": "quiet",
    "sfx": [],
-   "visual": "bedroom_phone | kai:calm"
+   "visual": "servant_room | kai:calm"
   },
   {
    "id": "L048",
@@ -1943,7 +1943,7 @@
    "sfx": [
     "paper_rustle"
    ],
-   "visual": "letter | text:Heal colder."
+   "visual": "draft_page | text:HEAL COLDER."
   },
   {
    "id": "L180",
@@ -3626,7 +3626,7 @@
    "sfx": [
     "ui_tick"
    ],
-   "visual": "bedroom_phone | kai:shock"
+   "visual": "servant_room | kai:shock"
   },
   {
    "id": "L345",
@@ -3638,7 +3638,7 @@
     "keyboard",
     "ui_tick_down"
    ],
-   "visual": "phone_comment | text:The Author is typing..."
+   "visual": "phone_comment | ch399 | author_reply | text:typing... deleted. typing..."
   },
   {
    "id": "L346",
@@ -3818,10 +3818,64 @@
    "text": "Somewhere, on a phone at two percent, someone was reading this too. I hoped they loved it a little.",
    "emotion": "warm",
    "sfx": [],
-   "visual": "bedroom_phone | kai:calm"
+   "visual": "servant_room | kai:calm"
   },
   {
    "id": "L363",
+   "scene": "s14_collapse",
+   "speaker": "Seren",
+   "text": "For the record, my schedule worked. Thirty days. Level fifty. Put that in a margin somewhere.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "academy | seren:smirk closeup"
+  },
+  {
+   "id": "L364",
+   "scene": "s14_collapse",
+   "speaker": "Rook",
+   "text": "Ramen's on me if we survive. Ramen's on Aria if we don't.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "academy | rook:smirk"
+  },
+  {
+   "id": "L365",
+   "scene": "s14_collapse",
+   "speaker": "Elsa",
+   "text": "Kai. Broom formation one. We've never used it.",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "academy | elsa:serious"
+  },
+  {
+   "id": "L366",
+   "scene": "s14_collapse",
+   "speaker": "Kai",
+   "text": "What's formation one?",
+   "emotion": "curious",
+   "sfx": [],
+   "visual": "academy | kai:calm"
+  },
+  {
+   "id": "L367",
+   "scene": "s14_collapse",
+   "speaker": "Elsa",
+   "text": "Everyone comes back.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "academy | elsa:smirk closeup"
+  },
+  {
+   "id": "L368",
+   "scene": "s14_collapse",
+   "speaker": "Kai_inner",
+   "text": "I didn't need a margin note for that one. For once, the truth was already in the scene.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "kai:closeup | rim_light gold"
+  },
+  {
+   "id": "L369",
    "scene": "s14_collapse",
    "speaker": "Lucien",
    "text": "Ready, Margin Writer?",
@@ -3832,7 +3886,7 @@
    "visual": "academy | lucien:determined closeup | blue_flame"
   },
   {
-   "id": "L364",
+   "id": "L370",
    "scene": "s14_collapse",
    "speaker": "Kai",
    "text": "Level fifty. Difficulty maximum. One world. No chapter four hundred.",
@@ -3841,7 +3895,7 @@
    "visual": "academy | kai:determined closeup"
   },
   {
-   "id": "L365",
+   "id": "L371",
    "scene": "s14_collapse",
    "speaker": "Kai",
    "text": "Okay. Let's go write one.",
@@ -3853,10 +3907,39 @@
    "visual": "academy | kai:determined | speed_lines | impact_frame"
   },
   {
-   "id": "L366",
+   "id": "L372",
+   "scene": "s14_collapse",
+   "speaker": "Finn",
+   "text": "Can I say the cool line? Please? I've been practicing all night.",
+   "emotion": "smile",
+   "sfx": [],
+   "visual": "academy | finn:smile"
+  },
+  {
+   "id": "L373",
+   "scene": "s14_collapse",
+   "speaker": "Kai",
+   "text": "Go ahead, Finn.",
+   "emotion": "smile",
+   "sfx": [],
+   "visual": "academy | kai:smile"
+  },
+  {
+   "id": "L374",
+   "scene": "s14_collapse",
+   "speaker": "Finn",
+   "text": "Let's go, Unwritten!",
+   "emotion": "shout",
+   "sfx": [
+    "impact"
+   ],
+   "visual": "academy | finn:shout closeup"
+  },
+  {
+   "id": "L375",
    "scene": "s14_collapse",
    "speaker": "Kai_inner",
-   "text": "And the eight of us walked toward the edge of the world.",
+   "text": "And the ten of us walked toward the edge of the world.",
    "emotion": "determined",
    "sfx": [
     "footsteps_slow",
@@ -3865,7 +3948,7 @@
    "visual": "academy | wide | rim_light gold"
   },
   {
-   "id": "L367",
+   "id": "L376",
    "scene": "s15_end",
    "speaker": "Kai",
    "text": "The world is breaking. Next episode, we save it. Or we become a very sad footnote.",
@@ -3874,7 +3957,7 @@
    "visual": "system_world | kai:smirk closeup"
   },
   {
-   "id": "L368",
+   "id": "L377",
    "scene": "s15_end",
    "speaker": "Kai",
    "text": "If you want to see a level-fifty butler fight the end of a book... you know what to do.",
@@ -3883,5 +3966,5 @@
    "visual": "system_world | kai:smile"
   }
  ],
- "word_count": 4644
+ "word_count": 4722
 }

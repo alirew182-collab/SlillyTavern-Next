@@ -1,6 +1,6 @@
 # UNWRITTEN · Ep. 6 — Difficulty: Maximum
 
-Words: 4644 · Lines: 368
+Words: 4722 · Lines: 377
 
 ## s01_hook — Cold open: difficulty rising
 
@@ -411,10 +411,19 @@ Words: 4644 · Lines: 368
 - **Kai (thinks)** _(awed)_: Behind us, four hundred people stood at the Academy windows. Watching. Remembering us, as hard as they could.
 - **Kai (thinks)** _(thoughtful)_: In episode three, I learned something. A story its readers love doesn't end easily.
 - **Kai (thinks)** _(warm)_: Somewhere, on a phone at two percent, someone was reading this too. I hoped they loved it a little.
+- **Seren** _(smirk)_: For the record, my schedule worked. Thirty days. Level fifty. Put that in a margin somewhere.
+- **Rook** _(smirk)_: Ramen's on me if we survive. Ramen's on Aria if we don't.
+- **Elsa** _(serious)_: Kai. Broom formation one. We've never used it.
+- **Kai** _(curious)_: What's formation one?
+- **Elsa** _(warm)_: Everyone comes back.
+- **Kai (thinks)** _(warm)_: I didn't need a margin note for that one. For once, the truth was already in the scene.
 - **Lucien** _(determined)_: Ready, Margin Writer?
 - **Kai** _(determined)_: Level fifty. Difficulty maximum. One world. No chapter four hundred.
 - **Kai** _(determined)_: Okay. Let's go write one.
-- **Kai (thinks)** _(determined)_: And the eight of us walked toward the edge of the world.
+- **Finn** _(smile)_: Can I say the cool line? Please? I've been practicing all night.
+- **Kai** _(smile)_: Go ahead, Finn.
+- **Finn** _(shout)_: Let's go, Unwritten!
+- **Kai (thinks)** _(determined)_: And the ten of us walked toward the edge of the world.
 
 ## s15_end — Next time
 
