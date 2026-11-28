@@ -1,0 +1,3887 @@
+{
+ "series": "UNWRITTEN",
+ "episode": 6,
+ "title": "Difficulty: Maximum",
+ "full_title": "UNWRITTEN · Ep. 6 — Difficulty: Maximum",
+ "scenes": [
+  {
+   "scene": "s01_hook",
+   "title": "Cold open: difficulty rising",
+   "ambience": "archive",
+   "music": "tension_pulse"
+  },
+  {
+   "scene": "s02_quiet",
+   "title": "One quiet week",
+   "ambience": "garden_day",
+   "music": "light_ostinato"
+  },
+  {
+   "scene": "s03_difficulty",
+   "title": "The rules change",
+   "ambience": "archive",
+   "music": "tension_pulse"
+  },
+  {
+   "scene": "s03b_author",
+   "title": "A message to the Author",
+   "ambience": "manor_night",
+   "music": "dark_pad"
+  },
+  {
+   "scene": "s04_plan",
+   "title": "The training schedule",
+   "ambience": "manor_day",
+   "music": "investigation"
+  },
+  {
+   "scene": "s05_aria",
+   "title": "Days 1–5: the labyrinth",
+   "ambience": "archive",
+   "music": "climax"
+  },
+  {
+   "scene": "s06_nightmare",
+   "title": "Day 6: nightmare",
+   "ambience": "manor_night",
+   "music": "dark_pad"
+  },
+  {
+   "scene": "s07_north",
+   "title": "Days 6–12: the north",
+   "ambience": "fire",
+   "music": "investigation"
+  },
+  {
+   "scene": "s08_hell",
+   "title": "Day 13: hell",
+   "ambience": "manor_night",
+   "music": "dark_pad"
+  },
+  {
+   "scene": "s09_drafts",
+   "title": "Days 13–20: the Tower of Drafts",
+   "ambience": "archive",
+   "music": "climax"
+  },
+  {
+   "scene": "s10_library",
+   "title": "Days 21–26: learning to write",
+   "ambience": "archive",
+   "music": "investigation"
+  },
+  {
+   "scene": "s11_maximum",
+   "title": "Day 27: maximum",
+   "ambience": "archive",
+   "music": "tension_pulse"
+  },
+  {
+   "scene": "s11b_eve",
+   "title": "The night before the raid",
+   "ambience": "manor_night",
+   "music": "resolve"
+  },
+  {
+   "scene": "s12_raid",
+   "title": "Days 27–29: the final raid",
+   "ambience": "fire",
+   "music": "climax"
+  },
+  {
+   "scene": "s13_last_level",
+   "title": "Night 29: the last level",
+   "ambience": "manor_night",
+   "music": "resolve"
+  },
+  {
+   "scene": "s14_collapse",
+   "title": "Day 30: the world begins to break",
+   "ambience": "fire",
+   "music": "climax"
+  },
+  {
+   "scene": "s15_end",
+   "title": "Next time",
+   "ambience": "manor_night",
+   "music": "resolve"
+  }
+ ],
+ "lines": [
+  {
+   "id": "L001",
+   "scene": "s01_hook",
+   "speaker": "System",
+   "text": "Warning. Difficulty increased.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime",
+    "impact_big"
+   ],
+   "visual": "difficulty | text:HARD"
+  },
+  {
+   "id": "L002",
+   "scene": "s01_hook",
+   "speaker": "System",
+   "text": "Difficulty increased.",
+   "emotion": "cold",
+   "sfx": [
+    "impact_big",
+    "glitch"
+   ],
+   "visual": "difficulty | text:NIGHTMARE"
+  },
+  {
+   "id": "L003",
+   "scene": "s01_hook",
+   "speaker": "System",
+   "text": "Difficulty increased.",
+   "emotion": "glitch",
+   "sfx": [
+    "impact_big",
+    "glitch",
+    "sub_drop"
+   ],
+   "visual": "difficulty | text:HELL"
+  },
+  {
+   "id": "L004",
+   "scene": "s01_hook",
+   "speaker": "System",
+   "text": "Difficulty: maximum.",
+   "emotion": "glitch",
+   "sfx": [
+    "impact_big",
+    "glitch",
+    "riser_short"
+   ],
+   "visual": "difficulty | text:MAXIMUM"
+  },
+  {
+   "id": "L005",
+   "scene": "s01_hook",
+   "speaker": "Kai_inner",
+   "text": "Thirty days ago, I asked the System for one quiet week.",
+   "emotion": "deadpan",
+   "sfx": [],
+   "visual": "system_world | kai:deadpan closeup"
+  },
+  {
+   "id": "L006",
+   "scene": "s01_hook",
+   "speaker": "Kai",
+   "text": "This is the opposite of a quiet week.",
+   "emotion": "panic",
+   "sfx": [
+    "silence",
+    "impact"
+   ],
+   "visual": "system_world | kai:shock closeup | impact_frame"
+  },
+  {
+   "id": "L007",
+   "scene": "s01_hook",
+   "speaker": "none",
+   "text": "",
+   "emotion": "neutral",
+   "sfx": [
+    "impact_big",
+    "riser_short"
+   ],
+   "visual": "series_logo",
+   "dur": 4.2
+  },
+  {
+   "id": "L008",
+   "scene": "s01_hook",
+   "speaker": "Kai_inner",
+   "text": "Let me tell you how a butler at level six ended up racing the end of the world.",
+   "emotion": "dry",
+   "sfx": [
+    "whoosh",
+    "page_turn"
+   ],
+   "visual": "page_turn | title:THIRTY DAYS EARLIER"
+  },
+  {
+   "id": "L009",
+   "scene": "s02_quiet",
+   "speaker": "Kai_inner",
+   "text": "One week after the Hollow attack, the Academy finally felt normal. Almost.",
+   "emotion": "calm",
+   "sfx": [
+    "birds"
+   ],
+   "visual": "academy | wide"
+  },
+  {
+   "id": "L010",
+   "scene": "s02_quiet",
+   "speaker": "Kai_inner",
+   "text": "Aria made the whole party run laps at dawn. Rook bet against himself and lost.",
+   "emotion": "smirk",
+   "sfx": [
+    "footsteps_run"
+   ],
+   "visual": "training_yard | aria:smirk"
+  },
+  {
+   "id": "L011",
+   "scene": "s02_quiet",
+   "speaker": "Rook",
+   "text": "I bet I'd finish last. I finished last. Technically, I won. Pay me.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "training_yard | rook:smirk"
+  },
+  {
+   "id": "L012",
+   "scene": "s02_quiet",
+   "speaker": "Aria",
+   "text": "Technically, you owe me forty laps.",
+   "emotion": "dry",
+   "sfx": [],
+   "visual": "training_yard | aria:smirk closeup"
+  },
+  {
+   "id": "L013",
+   "scene": "s02_quiet",
+   "speaker": "Kai_inner",
+   "text": "Finn brought breakfast. Dorian complained about breakfast. Then ate three breakfasts.",
+   "emotion": "smirk",
+   "sfx": [
+    "cutlery"
+   ],
+   "visual": "training_yard | finn:smile | dorian:smirk"
+  },
+  {
+   "id": "L014",
+   "scene": "s02_quiet",
+   "speaker": "Kai_inner",
+   "text": "Lucien had a jam stain on his sleeve again. I'd stopped pointing it out. It felt like a tradition now.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "training_yard | lucien:smile"
+  },
+  {
+   "id": "L015",
+   "scene": "s02_quiet",
+   "speaker": "Kai_inner",
+   "text": "And me? Margin Writer. Level six. The weakest member of the strongest party in the Academy.",
+   "emotion": "deadpan",
+   "sfx": [
+    "ui_tick"
+   ],
+   "visual": "training_yard | kai:deadpan | ui:level 6 cyan"
+  },
+  {
+   "id": "L016",
+   "scene": "s02_quiet",
+   "speaker": "Seren",
+   "text": "Kai. You look relaxed. It's suspicious. Stop it.",
+   "emotion": "dry",
+   "sfx": [],
+   "visual": "training_yard | seren:smirk"
+  },
+  {
+   "id": "L017",
+   "scene": "s02_quiet",
+   "speaker": "Kai",
+   "text": "I'm allowed to be relaxed. The Hollows are gone. Nobody's tried to kill me in a whole week.",
+   "emotion": "smile",
+   "sfx": [],
+   "visual": "training_yard | kai:smile"
+  },
+  {
+   "id": "L018",
+   "scene": "s02_quiet",
+   "speaker": "Kai_inner",
+   "text": "Which was true. For the first time in my second life, I'd slept eight hours. Twice.",
+   "emotion": "smile",
+   "sfx": [],
+   "visual": "training_yard | kai:smile closeup"
+  },
+  {
+   "id": "L019",
+   "scene": "s02_quiet",
+   "speaker": "Seren",
+   "text": "That's exactly the kind of line that gets a character killed.",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "training_yard | seren:serious closeup"
+  },
+  {
+   "id": "L020",
+   "scene": "s02_quiet",
+   "speaker": "Kai_inner",
+   "text": "She was right. Every reader knows that line. And the story heard it too.",
+   "emotion": "tense",
+   "sfx": [
+    "sub_drop"
+   ],
+   "visual": "kai:closeup"
+  },
+  {
+   "id": "L021",
+   "scene": "s02_quiet",
+   "speaker": "Kai_inner",
+   "text": "The sky went quiet. The birds stopped. Every bell in the city rang at once.",
+   "emotion": "dread",
+   "sfx": [
+    "bell_distant",
+    "silence"
+   ],
+   "visual": "academy | wide | cracks"
+  },
+  {
+   "id": "L022",
+   "scene": "s02_quiet",
+   "speaker": "System",
+   "text": "Attention, all characters. Plot deviation has exceeded safe limits.",
+   "emotion": "glitch",
+   "sfx": [
+    "system_chime",
+    "glitch",
+    "impact_big"
+   ],
+   "visual": "academy | ui:event red"
+  },
+  {
+   "id": "L023",
+   "scene": "s02_quiet",
+   "speaker": "Kai_inner",
+   "text": "All characters. Not just me. For the first time, everyone could see the System.",
+   "emotion": "awed",
+   "sfx": [],
+   "visual": "training_yard | aria:shock | rook:shock"
+  },
+  {
+   "id": "L024",
+   "scene": "s02_quiet",
+   "speaker": "Finn",
+   "text": "Kai? Why is the sky talking? Is that normal? Tell me that's normal.",
+   "emotion": "panic",
+   "sfx": [],
+   "visual": "training_yard | finn:shock"
+  },
+  {
+   "id": "L025",
+   "scene": "s03_difficulty",
+   "speaker": "System",
+   "text": "The story has detected forty-seven unauthorized changes. To restore balance, difficulty will rise.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime",
+    "riser_short"
+   ],
+   "visual": "system_world | ui:event red"
+  },
+  {
+   "id": "L026",
+   "scene": "s03_difficulty",
+   "speaker": "System",
+   "text": "Difficulty increased to: hard.",
+   "emotion": "cold",
+   "sfx": [
+    "impact_big"
+   ],
+   "visual": "difficulty | text:HARD"
+  },
+  {
+   "id": "L027",
+   "scene": "s03_difficulty",
+   "speaker": "System",
+   "text": "Difficulty will increase again every few days. Final difficulty: maximum.",
+   "emotion": "cold",
+   "sfx": [
+    "ui_tick_down"
+   ],
+   "visual": "difficulty | text:HARD"
+  },
+  {
+   "id": "L028",
+   "scene": "s03_difficulty",
+   "speaker": "Kai_inner",
+   "text": "In games, difficulty is a setting. You pick it. Here, the story picked it for us.",
+   "emotion": "tense",
+   "sfx": [],
+   "visual": "kai:tense closeup"
+  },
+  {
+   "id": "L029",
+   "scene": "s03_difficulty",
+   "speaker": "System",
+   "text": "Chapter three hundred ninety-nine ends in thirty days. There is no chapter four hundred.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime",
+    "sub_drop"
+   ],
+   "visual": "system_world | ui:collapse 30"
+  },
+  {
+   "id": "L030",
+   "scene": "s03_difficulty",
+   "speaker": "System",
+   "text": "When the story ends, the world collapses.",
+   "emotion": "glitch",
+   "sfx": [
+    "glitch",
+    "impact_big"
+   ],
+   "visual": "system_world | ui:collapse 30 | cracks"
+  },
+  {
+   "id": "L031",
+   "scene": "s03_difficulty",
+   "speaker": "Kai_inner",
+   "text": "Seren and I had known. The Footnotes told us. But hearing it from the sky made it real.",
+   "emotion": "dread",
+   "sfx": [],
+   "visual": "training_yard | seren:serious"
+  },
+  {
+   "id": "L032",
+   "scene": "s03_difficulty",
+   "speaker": "System",
+   "text": "To survive the collapse, the Co-Author must reach level fifty.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime",
+    "ui_tick"
+   ],
+   "visual": "system_world | ui:level 6 to 50 gold"
+  },
+  {
+   "id": "L033",
+   "scene": "s03_difficulty",
+   "speaker": "Kai",
+   "text": "Level fifty. I'm level six. I got level six from jam!",
+   "emotion": "panic",
+   "sfx": [
+    "comedic_sting"
+   ],
+   "visual": "training_yard | kai:shock closeup"
+  },
+  {
+   "id": "L034",
+   "scene": "s03_difficulty",
+   "speaker": "Rook",
+   "text": "Forty-four levels in thirty days. Those are terrible odds. I love terrible odds.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "training_yard | rook:smirk"
+  },
+  {
+   "id": "L035",
+   "scene": "s03_difficulty",
+   "speaker": "Aria",
+   "text": "And if he doesn't make it?",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "training_yard | aria:serious"
+  },
+  {
+   "id": "L036",
+   "scene": "s03_difficulty",
+   "speaker": "System",
+   "text": "Then no one will be left to write the margins. All characters will end with the story.",
+   "emotion": "cold",
+   "sfx": [
+    "sub_drop"
+   ],
+   "visual": "system_world | ui:collapse 30 | red_letters"
+  },
+  {
+   "id": "L037",
+   "scene": "s03_difficulty",
+   "speaker": "Kai_inner",
+   "text": "Nobody said anything for a long moment. Even Dorian.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "training_yard | wide"
+  },
+  {
+   "id": "L038",
+   "scene": "s03_difficulty",
+   "speaker": "Lucien",
+   "text": "Then it's simple. We get you to level fifty.",
+   "emotion": "determined",
+   "sfx": [
+    "magic_flare"
+   ],
+   "visual": "training_yard | lucien:determined closeup | blue_flame"
+  },
+  {
+   "id": "L039",
+   "scene": "s03_difficulty",
+   "speaker": "Kai_inner",
+   "text": "He said it like it was a breakfast plan. Like the end of the world was a scheduling problem.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "training_yard | kai:calm"
+  },
+  {
+   "id": "L040",
+   "scene": "s03_difficulty",
+   "speaker": "System",
+   "text": "New rule. Co-op quests with main characters grant ten times experience.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime"
+   ],
+   "visual": "system_world | ui:quest gold"
+  },
+  {
+   "id": "L041",
+   "scene": "s03_difficulty",
+   "speaker": "Kai_inner",
+   "text": "Co-op quests. So I couldn't do this alone. I'd have to level up with them. Through them.",
+   "emotion": "thoughtful",
+   "sfx": [],
+   "visual": "kai:closeup | rim_light cyan"
+  },
+  {
+   "id": "L042",
+   "scene": "s03b_author",
+   "speaker": "Kai_inner",
+   "text": "Before anything else, I tried the obvious thing. I asked the Author for help.",
+   "emotion": "calm",
+   "sfx": [
+    "keyboard"
+   ],
+   "visual": "servant_room | kai:calm"
+  },
+  {
+   "id": "L043",
+   "scene": "s03b_author",
+   "speaker": "Kai_inner",
+   "text": "My phone was still at two percent. It had been at two percent for four episodes. I'd stopped asking why.",
+   "emotion": "deadpan",
+   "sfx": [],
+   "visual": "bedroom_phone | kai:deadpan"
+  },
+  {
+   "id": "L044",
+   "scene": "s03b_author",
+   "speaker": "Kai_inner",
+   "text": "I opened Crown of Ash. Chapter three hundred ninety-nine. And I wrote in the margin. A comment.",
+   "emotion": "thoughtful",
+   "sfx": [
+    "keyboard"
+   ],
+   "visual": "phone_comment | text:Please write chapter 400. We're still here."
+  },
+  {
+   "id": "L045",
+   "scene": "s03b_author",
+   "speaker": "Kai_inner",
+   "text": "Seconds later, a tiny word appeared under it.",
+   "emotion": "tense",
+   "sfx": [
+    "ui_tick"
+   ],
+   "visual": "phone_comment | text:Seen."
+  },
+  {
+   "id": "L046",
+   "scene": "s03b_author",
+   "speaker": "Kai",
+   "text": "Seen? Just seen? The end of the world, and the Author left me on read?",
+   "emotion": "panic",
+   "sfx": [
+    "comedic_sting"
+   ],
+   "visual": "servant_room | kai:shock closeup"
+  },
+  {
+   "id": "L047",
+   "scene": "s03b_author",
+   "speaker": "Kai_inner",
+   "text": "Then, nothing. No reply. No new chapter. The phone stayed at two percent, like it was holding its breath.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "bedroom_phone | kai:calm"
+  },
+  {
+   "id": "L048",
+   "scene": "s03b_author",
+   "speaker": "Kai_inner",
+   "text": "In episode four, I learned the Author was just a person. A tired, sad person who stopped writing.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "kai:closeup"
+  },
+  {
+   "id": "L049",
+   "scene": "s03b_author",
+   "speaker": "Kai_inner",
+   "text": "You can't force a tired person to finish a story. But maybe you can show them it's worth finishing.",
+   "emotion": "thoughtful",
+   "sfx": [],
+   "visual": "kai:closeup | rim_light cyan"
+  },
+  {
+   "id": "L050",
+   "scene": "s03b_author",
+   "speaker": "Kai_inner",
+   "text": "So I closed the phone. If the Author wouldn't write chapter four hundred, we'd have to earn it.",
+   "emotion": "determined",
+   "sfx": [],
+   "visual": "servant_room | kai:determined"
+  },
+  {
+   "id": "L051",
+   "scene": "s04_plan",
+   "speaker": "Kai_inner",
+   "text": "That night, the party took over Headmaster Corvin's office. He let us. Mostly.",
+   "emotion": "calm",
+   "sfx": [
+    "door_creak"
+   ],
+   "visual": "academy_hall | corvin:calm"
+  },
+  {
+   "id": "L052",
+   "scene": "s04_plan",
+   "speaker": "Corvin",
+   "text": "Please do not put your boots on the Library of Roles, Mister Rook.",
+   "emotion": "dry",
+   "sfx": [],
+   "visual": "academy_hall | corvin:closeup"
+  },
+  {
+   "id": "L053",
+   "scene": "s04_plan",
+   "speaker": "Seren",
+   "text": "Okay. I made a schedule. Thirty days. Four teachers. One butler.",
+   "emotion": "serious",
+   "sfx": [
+    "paper_rustle"
+   ],
+   "visual": "academy_hall | seren:serious"
+  },
+  {
+   "id": "L054",
+   "scene": "s04_plan",
+   "speaker": "Seren",
+   "text": "Days one to five. Aria. The labyrinth under the Academy. Combat basics.",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "academy_hall | seren:serious closeup"
+  },
+  {
+   "id": "L055",
+   "scene": "s04_plan",
+   "speaker": "Aria",
+   "text": "I'll make him dangerous. Or at least less embarrassing.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "academy_hall | aria:smirk"
+  },
+  {
+   "id": "L056",
+   "scene": "s04_plan",
+   "speaker": "Seren",
+   "text": "Days six to twelve. The north. Duke Varn's war camp.",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "academy_hall | seren:serious"
+  },
+  {
+   "id": "L057",
+   "scene": "s04_plan",
+   "speaker": "Kai",
+   "text": "The villain's boot camp. Of course. Why not.",
+   "emotion": "deadpan",
+   "sfx": [],
+   "visual": "academy_hall | kai:deadpan"
+  },
+  {
+   "id": "L058",
+   "scene": "s04_plan",
+   "speaker": "Seren",
+   "text": "Days thirteen to twenty. Lucien and Rook. The Tower of Drafts.",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "academy_hall | seren:serious"
+  },
+  {
+   "id": "L059",
+   "scene": "s04_plan",
+   "speaker": "Corvin",
+   "text": "The Tower of Drafts is where the Author's deleted pages fall. Nobody who enters comes back the same.",
+   "emotion": "serious",
+   "sfx": [
+    "magic_hum"
+   ],
+   "visual": "academy_hall | corvin:closeup"
+  },
+  {
+   "id": "L060",
+   "scene": "s04_plan",
+   "speaker": "Rook",
+   "text": "So we come back different. Better hair, maybe.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "academy_hall | rook:smirk"
+  },
+  {
+   "id": "L061",
+   "scene": "s04_plan",
+   "speaker": "Seren",
+   "text": "Days twenty-one to twenty-six. Me and the Headmaster. Your skills. Margin Writer is useless if you can't write.",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "academy_hall | seren:serious"
+  },
+  {
+   "id": "L062",
+   "scene": "s04_plan",
+   "speaker": "Seren",
+   "text": "And the last four days, all of us. A full party raid. Whatever the story throws at us.",
+   "emotion": "determined",
+   "sfx": [],
+   "visual": "academy_hall | seren:determined closeup"
+  },
+  {
+   "id": "L063",
+   "scene": "s04_plan",
+   "speaker": "Elsa",
+   "text": "I'm coming to every single one of them.",
+   "emotion": "dry",
+   "sfx": [],
+   "visual": "academy_hall | elsa:serious"
+  },
+  {
+   "id": "L064",
+   "scene": "s04_plan",
+   "speaker": "Kai",
+   "text": "Elsa, you don't have to.",
+   "emotion": "calm",
+   "sfx": [],
+   "visual": "academy_hall | kai:calm"
+  },
+  {
+   "id": "L065",
+   "scene": "s04_plan",
+   "speaker": "Elsa",
+   "text": "Somebody has to make sure you eat. And sleep. And don't die. Those are separate jobs.",
+   "emotion": "dry",
+   "sfx": [],
+   "visual": "academy_hall | elsa:smirk closeup"
+  },
+  {
+   "id": "L066",
+   "scene": "s04_plan",
+   "speaker": "Finn",
+   "text": "I'll carry the snacks! Dorian, you'll carry me when I get tired!",
+   "emotion": "smile",
+   "sfx": [],
+   "visual": "academy_hall | finn:smile"
+  },
+  {
+   "id": "L067",
+   "scene": "s04_plan",
+   "speaker": "Dorian",
+   "text": "Absolutely not. Fine. Once.",
+   "emotion": "dry",
+   "sfx": [],
+   "visual": "academy_hall | dorian:smirk"
+  },
+  {
+   "id": "L068",
+   "scene": "s04_plan",
+   "speaker": "Kai_inner",
+   "text": "I looked at all of them. Six months ago, I was a background butler with no name.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "kai:closeup"
+  },
+  {
+   "id": "L069",
+   "scene": "s04_plan",
+   "speaker": "Kai_inner",
+   "text": "Now I had a schedule written by a princess, signed by a future emperor, and guarded by a maid.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "academy_hall | wide"
+  },
+  {
+   "id": "L070",
+   "scene": "s04_plan",
+   "speaker": "Kai",
+   "text": "Okay. Day one. Let's get me to level fifty before the world ends.",
+   "emotion": "determined",
+   "sfx": [
+    "magic_flare"
+   ],
+   "visual": "academy_hall | kai:determined"
+  },
+  {
+   "id": "L071",
+   "scene": "s05_aria",
+   "speaker": "Kai_inner",
+   "text": "Day one. The labyrinth under the Academy. Built three hundred years ago to train knights.",
+   "emotion": "calm",
+   "sfx": [
+    "footsteps",
+    "wind"
+   ],
+   "visual": "dungeon | aria:serious"
+  },
+  {
+   "id": "L072",
+   "scene": "s05_aria",
+   "speaker": "Aria",
+   "text": "Rule one. Never fight fair. Rule two. Never fight alone. Rule three. Watch my feet, not my sword.",
+   "emotion": "serious",
+   "sfx": [
+    "blade_draw"
+   ],
+   "visual": "dungeon | aria:serious closeup"
+  },
+  {
+   "id": "L073",
+   "scene": "s05_aria",
+   "speaker": "Kai",
+   "text": "Why your feet?",
+   "emotion": "curious",
+   "sfx": [],
+   "visual": "dungeon | kai:calm"
+  },
+  {
+   "id": "L074",
+   "scene": "s05_aria",
+   "speaker": "Aria",
+   "text": "Because swords lie. Feet tell you where people are going.",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "dungeon | aria:smirk"
+  },
+  {
+   "id": "L075",
+   "scene": "s05_aria",
+   "speaker": "Kai_inner",
+   "text": "The first floor had rats. Big ones. Hard mode big. Rats with armor.",
+   "emotion": "deadpan",
+   "sfx": [
+    "impact_soft"
+   ],
+   "visual": "dungeon | kai:shock"
+  },
+  {
+   "id": "L076",
+   "scene": "s05_aria",
+   "speaker": "Kai_inner",
+   "text": "Floor four had a trap every three steps. Arrows. Spikes. A rolling boulder, because of course.",
+   "emotion": "deadpan",
+   "sfx": [
+    "crash",
+    "footsteps_run"
+   ],
+   "visual": "dungeon | kai:shock | speed_lines"
+  },
+  {
+   "id": "L077",
+   "scene": "s05_aria",
+   "speaker": "Aria",
+   "text": "Feet, Kai! Watch the floor, not the boulder!",
+   "emotion": "shout",
+   "sfx": [],
+   "visual": "dungeon | aria:shout"
+  },
+  {
+   "id": "L078",
+   "scene": "s05_aria",
+   "speaker": "Kai_inner",
+   "text": "The stones with traps were a tiny bit cleaner than the others. Somebody had stepped around them for three centuries.",
+   "emotion": "awed",
+   "sfx": [],
+   "visual": "dungeon | kai:calm closeup"
+  },
+  {
+   "id": "L079",
+   "scene": "s05_aria",
+   "speaker": "Kai",
+   "text": "Clean stones are traps! Walk on the dirty ones!",
+   "emotion": "shout",
+   "sfx": [],
+   "visual": "dungeon | kai:shout"
+  },
+  {
+   "id": "L080",
+   "scene": "s05_aria",
+   "speaker": "Aria",
+   "text": "...That's actually smart. Don't let it go to your head.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "dungeon | aria:smirk closeup"
+  },
+  {
+   "id": "L081",
+   "scene": "s05_aria",
+   "speaker": "Kai_inner",
+   "text": "Aria cut through them like reading a sentence. One, two, three. Period.",
+   "emotion": "awed",
+   "sfx": [
+    "blade_swing",
+    "blade_swing",
+    "impact"
+   ],
+   "visual": "dungeon | aria:determined | speed_lines"
+  },
+  {
+   "id": "L082",
+   "scene": "s05_aria",
+   "speaker": "Aria",
+   "text": "Your turn. Margin note. Use it.",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "dungeon | aria:serious"
+  },
+  {
+   "id": "L083",
+   "scene": "s05_aria",
+   "speaker": "Kai_inner",
+   "text": "A margin note adds one small truth to a scene. So I wrote one. The floor here is wet.",
+   "emotion": "thoughtful",
+   "sfx": [
+    "quill"
+   ],
+   "visual": "quill_write | text:The floor here is wet."
+  },
+  {
+   "id": "L084",
+   "scene": "s05_aria",
+   "speaker": "Kai_inner",
+   "text": "Three armored rats charged. All three slipped. They slid past me into a wall like bowling pins.",
+   "emotion": "smirk",
+   "sfx": [
+    "impact",
+    "impact",
+    "comedic_sting"
+   ],
+   "visual": "dungeon | kai:smirk | speed_lines"
+  },
+  {
+   "id": "L085",
+   "scene": "s05_aria",
+   "speaker": "System",
+   "text": "Co-op quest progress. Experience gained. Level up.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime",
+    "impact_big"
+   ],
+   "visual": "dungeon | levelup | ui:level 6 to 8 gold"
+  },
+  {
+   "id": "L086",
+   "scene": "s05_aria",
+   "speaker": "Aria",
+   "text": "...That was not combat. That was cheating.",
+   "emotion": "dry",
+   "sfx": [],
+   "visual": "dungeon | aria:smirk closeup"
+  },
+  {
+   "id": "L087",
+   "scene": "s05_aria",
+   "speaker": "Kai",
+   "text": "Rule one. Never fight fair.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "dungeon | kai:smirk"
+  },
+  {
+   "id": "L088",
+   "scene": "s05_aria",
+   "speaker": "Kai_inner",
+   "text": "Day two. Hard mode didn't stay in the labyrinth. It followed us home.",
+   "emotion": "deadpan",
+   "sfx": [
+    "door_creak"
+   ],
+   "visual": "dining_hall | wide"
+  },
+  {
+   "id": "L089",
+   "scene": "s05_aria",
+   "speaker": "Kai_inner",
+   "text": "The stairs to the dormitory had doubled. Not in a magic way. There were just twice as many stairs.",
+   "emotion": "deadpan",
+   "sfx": [
+    "footsteps",
+    "footsteps"
+   ],
+   "visual": "stairs_shadow | kai:pain"
+  },
+  {
+   "id": "L090",
+   "scene": "s05_aria",
+   "speaker": "Kai_inner",
+   "text": "Breakfast fought back. Finn's egg rolled off the plate, across the table, and out the window.",
+   "emotion": "smirk",
+   "sfx": [
+    "comedic_sting"
+   ],
+   "visual": "dining_hall | finn:shock"
+  },
+  {
+   "id": "L091",
+   "scene": "s05_aria",
+   "speaker": "Finn",
+   "text": "Hard mode eggs! Kai, this is a crisis!",
+   "emotion": "panic",
+   "sfx": [],
+   "visual": "dining_hall | finn:shock closeup"
+  },
+  {
+   "id": "L092",
+   "scene": "s05_aria",
+   "speaker": "Dorian",
+   "text": "My chair has a death flag. A chair. Look at it.",
+   "emotion": "angry",
+   "sfx": [
+    "comedic_sting"
+   ],
+   "visual": "dining_hall | dorian:angry"
+  },
+  {
+   "id": "L093",
+   "scene": "s05_aria",
+   "speaker": "Kai_inner",
+   "text": "It did. One tiny red flag. The chair broke ten seconds later. Dorian took it personally.",
+   "emotion": "deadpan",
+   "sfx": [
+    "crash"
+   ],
+   "visual": "dining_hall | dorian:pain"
+  },
+  {
+   "id": "L094",
+   "scene": "s05_aria",
+   "speaker": "Corvin",
+   "text": "Classes will continue as normal. Exams are now on hard mode. Please do not cry in the hallways.",
+   "emotion": "dry",
+   "sfx": [
+    "bell_distant"
+   ],
+   "visual": "academy_hall | corvin:smirk"
+  },
+  {
+   "id": "L095",
+   "scene": "s05_aria",
+   "speaker": "Kai_inner",
+   "text": "Even the headmaster's jokes felt harder. We laughed anyway. Laughing felt like a co-op quest too.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "dining_hall | wide"
+  },
+  {
+   "id": "L096",
+   "scene": "s05_aria",
+   "speaker": "Kai_inner",
+   "text": "Day three. Floor nine. A stone golem the size of a carriage. Aria went quiet. I'd never seen her quiet.",
+   "emotion": "tense",
+   "sfx": [
+    "footsteps_slow",
+    "impact_big"
+   ],
+   "visual": "dungeon | aria:tense"
+  },
+  {
+   "id": "L097",
+   "scene": "s05_aria",
+   "speaker": "Aria",
+   "text": "In my family, you don't run. My father told me that every morning. Even on my birthday.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "dungeon | aria:serious closeup"
+  },
+  {
+   "id": "L098",
+   "scene": "s05_aria",
+   "speaker": "Kai",
+   "text": "Your father isn't here. I am. And I'm extremely good at running.",
+   "emotion": "smile",
+   "sfx": [],
+   "visual": "dungeon | kai:smile"
+  },
+  {
+   "id": "L099",
+   "scene": "s05_aria",
+   "speaker": "Kai_inner",
+   "text": "So we ran. Up the walls. Around the pillars. Until the golem tied itself in a knot.",
+   "emotion": "smirk",
+   "sfx": [
+    "footsteps_run",
+    "crash"
+   ],
+   "visual": "dungeon | aria:smile | speed_lines"
+  },
+  {
+   "id": "L100",
+   "scene": "s05_aria",
+   "speaker": "Kai_inner",
+   "text": "Then Aria jumped off my shoulders, flipped once, and split it in half.",
+   "emotion": "awed",
+   "sfx": [
+    "whoosh",
+    "blade_swing",
+    "impact_big"
+   ],
+   "visual": "dungeon | aria:shout | impact_frame"
+  },
+  {
+   "id": "L101",
+   "scene": "s05_aria",
+   "speaker": "Aria",
+   "text": "I ran. And then I won. My father would hate that.",
+   "emotion": "smile",
+   "sfx": [],
+   "visual": "dungeon | aria:smile"
+  },
+  {
+   "id": "L102",
+   "scene": "s05_aria",
+   "speaker": "Aria",
+   "text": "I think I love it.",
+   "emotion": "smile",
+   "sfx": [],
+   "visual": "dungeon | aria:smile closeup"
+  },
+  {
+   "id": "L103",
+   "scene": "s05_aria",
+   "speaker": "Kai_inner",
+   "text": "That night we sat at the bottom of the stairs, too tired to climb all twice-as-many of them.",
+   "emotion": "calm",
+   "sfx": [
+    "wind"
+   ],
+   "visual": "dungeon | aria:calm"
+  },
+  {
+   "id": "L104",
+   "scene": "s05_aria",
+   "speaker": "Aria",
+   "text": "Butler. After my father canceled the wedding, he wrote me a letter. Do you want to know what it said?",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "dungeon | aria:calm closeup"
+  },
+  {
+   "id": "L105",
+   "scene": "s05_aria",
+   "speaker": "Kai",
+   "text": "Only if you want to tell me.",
+   "emotion": "calm",
+   "sfx": [],
+   "visual": "dungeon | kai:calm"
+  },
+  {
+   "id": "L106",
+   "scene": "s05_aria",
+   "speaker": "Aria",
+   "text": "Train the butler well. He's the only one who made you laugh this year.",
+   "emotion": "smile",
+   "sfx": [],
+   "visual": "dungeon | aria:smile closeup"
+  },
+  {
+   "id": "L107",
+   "scene": "s05_aria",
+   "speaker": "Kai_inner",
+   "text": "The knight commander. The scariest man in the kingdom. Asking his daughter to keep me alive.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "kai:closeup"
+  },
+  {
+   "id": "L108",
+   "scene": "s05_aria",
+   "speaker": "Aria",
+   "text": "So I will. Don't make my father wrong. He hates being wrong even more than I do.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "dungeon | aria:smirk"
+  },
+  {
+   "id": "L109",
+   "scene": "s05_aria",
+   "speaker": "System",
+   "text": "Bond with Aria deepened. Level up.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime",
+    "magic_flare"
+   ],
+   "visual": "dungeon | levelup | ui:level 8 to 11 gold"
+  },
+  {
+   "id": "L110",
+   "scene": "s05_aria",
+   "speaker": "Kai_inner",
+   "text": "Day five. Floor twenty. The bottom. A door with a sword carved on it. And a message.",
+   "emotion": "awed",
+   "sfx": [
+    "door_creak"
+   ],
+   "visual": "dungeon | wide"
+  },
+  {
+   "id": "L111",
+   "scene": "s05_aria",
+   "speaker": "Aria",
+   "text": "Only those who trust a partner may pass. Fine. Kai. Close your eyes.",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "dungeon | aria:serious"
+  },
+  {
+   "id": "L112",
+   "scene": "s05_aria",
+   "speaker": "Kai_inner",
+   "text": "I closed them. She led me through a room full of blades by my hand. Not one cut.",
+   "emotion": "quiet",
+   "sfx": [
+    "blade_ring"
+   ],
+   "visual": "dungeon | kai:calm closeup"
+  },
+  {
+   "id": "L113",
+   "scene": "s05_aria",
+   "speaker": "System",
+   "text": "Labyrinth cleared. Level up. Kai is now level twelve.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime",
+    "impact_big"
+   ],
+   "visual": "dungeon | levelup | ui:level 11 to 12 gold"
+  },
+  {
+   "id": "L114",
+   "scene": "s05_aria",
+   "speaker": "Kai_inner",
+   "text": "Five days. Six levels. Thirty-eight to go. And then the sky spoke again.",
+   "emotion": "tense",
+   "sfx": [
+    "sub_drop"
+   ],
+   "visual": "kai:tense closeup"
+  },
+  {
+   "id": "L115",
+   "scene": "s06_nightmare",
+   "speaker": "System",
+   "text": "Difficulty increased to: nightmare.",
+   "emotion": "glitch",
+   "sfx": [
+    "impact_big",
+    "glitch"
+   ],
+   "visual": "difficulty | text:NIGHTMARE"
+  },
+  {
+   "id": "L116",
+   "scene": "s06_nightmare",
+   "speaker": "System",
+   "text": "Enemies strengthened tenfold. Death flags are now visible.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime",
+    "sub_drop"
+   ],
+   "visual": "system_world | ui:flags 1 red"
+  },
+  {
+   "id": "L117",
+   "scene": "s06_nightmare",
+   "speaker": "Kai_inner",
+   "text": "Visible. I looked at my friends. Above every head, a small red flag. Fluttering.",
+   "emotion": "dread",
+   "sfx": [
+    "wind"
+   ],
+   "visual": "academy | lucien:tense | aria:tense"
+  },
+  {
+   "id": "L118",
+   "scene": "s06_nightmare",
+   "speaker": "Kai_inner",
+   "text": "Lucien had three. Aria had two. Rook had four. Rook always had more than everyone.",
+   "emotion": "dread",
+   "sfx": [],
+   "visual": "academy | rook:tense"
+  },
+  {
+   "id": "L119",
+   "scene": "s06_nightmare",
+   "speaker": "Rook",
+   "text": "Four? Only four? I'm a little insulted.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "academy | rook:smirk closeup"
+  },
+  {
+   "id": "L120",
+   "scene": "s06_nightmare",
+   "speaker": "Kai_inner",
+   "text": "That evening, a Hollow climbed the Academy wall. Just one. Nightmare mode one.",
+   "emotion": "tense",
+   "sfx": [
+    "paper_rustle",
+    "glitch"
+   ],
+   "visual": "academy | hollow:closeup"
+  },
+  {
+   "id": "L121",
+   "scene": "s06_nightmare",
+   "speaker": "Kai_inner",
+   "text": "It moved faster than Aria. It went straight for Finn.",
+   "emotion": "panic",
+   "sfx": [
+    "whoosh",
+    "impact"
+   ],
+   "visual": "academy | finn:shock"
+  },
+  {
+   "id": "L122",
+   "scene": "s06_nightmare",
+   "speaker": "Kai_inner",
+   "text": "Finn's flag turned from red to black. I'd read enough books to know what black meant.",
+   "emotion": "panic",
+   "sfx": [
+    "heartbeat_fast"
+   ],
+   "visual": "academy | finn:shock closeup"
+  },
+  {
+   "id": "L123",
+   "scene": "s06_nightmare",
+   "speaker": "Kai",
+   "text": "Margin note! Finn ducks!",
+   "emotion": "shout",
+   "sfx": [
+    "quill",
+    "magic_flare"
+   ],
+   "visual": "quill_write | text:Finn ducks."
+  },
+  {
+   "id": "L124",
+   "scene": "s06_nightmare",
+   "speaker": "Kai_inner",
+   "text": "He ducked. The claw missed his head by one finger. Elsa's broom did the rest.",
+   "emotion": "awed",
+   "sfx": [
+    "whoosh",
+    "impact_big"
+   ],
+   "visual": "academy | elsa:angry | speed_lines"
+  },
+  {
+   "id": "L125",
+   "scene": "s06_nightmare",
+   "speaker": "Elsa",
+   "text": "Nobody touches the snack boy.",
+   "emotion": "angry",
+   "sfx": [
+    "impact"
+   ],
+   "visual": "academy | elsa:angry closeup"
+  },
+  {
+   "id": "L126",
+   "scene": "s06_nightmare",
+   "speaker": "Kai_inner",
+   "text": "Finn's flag went back to red. Then it was gone. I sat down on the stone. My hands wouldn't stop.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "academy | kai:tense"
+  },
+  {
+   "id": "L127",
+   "scene": "s06_nightmare",
+   "speaker": "Finn",
+   "text": "Kai. You saved me. With a sentence. That's the coolest thing that's ever happened to me.",
+   "emotion": "smile",
+   "sfx": [],
+   "visual": "academy | finn:smile"
+  },
+  {
+   "id": "L128",
+   "scene": "s06_nightmare",
+   "speaker": "Kai_inner",
+   "text": "It was one margin note. One small truth. And it only worked because I was fast enough.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "kai:closeup"
+  },
+  {
+   "id": "L129",
+   "scene": "s06_nightmare",
+   "speaker": "Kai_inner",
+   "text": "Next time, I might not be. I needed levels. More than I needed sleep.",
+   "emotion": "determined",
+   "sfx": [],
+   "visual": "kai:determined closeup"
+  },
+  {
+   "id": "L130",
+   "scene": "s06_nightmare",
+   "speaker": "Kai_inner",
+   "text": "So I stopped sleeping. Every night, I went to the training yard and swung a sword at a dummy.",
+   "emotion": "tense",
+   "sfx": [
+    "blade_swing",
+    "blade_swing"
+   ],
+   "visual": "training_yard | kai:determined"
+  },
+  {
+   "id": "L131",
+   "scene": "s06_nightmare",
+   "speaker": "Kai_inner",
+   "text": "Experience gained: zero. Every night. The System was very consistent about that.",
+   "emotion": "deadpan",
+   "sfx": [
+    "ui_tick_down"
+   ],
+   "visual": "training_yard | ui:exp zero red"
+  },
+  {
+   "id": "L132",
+   "scene": "s06_nightmare",
+   "speaker": "Kai_inner",
+   "text": "On the third night, Elsa was waiting for me. Sitting on the dummy. Holding a cup of tea.",
+   "emotion": "calm",
+   "sfx": [],
+   "visual": "training_yard | elsa:serious"
+  },
+  {
+   "id": "L133",
+   "scene": "s06_nightmare",
+   "speaker": "Elsa",
+   "text": "You can't level up alone, Kai. The sky said so. Out loud. To everyone.",
+   "emotion": "dry",
+   "sfx": [],
+   "visual": "training_yard | elsa:serious closeup"
+  },
+  {
+   "id": "L134",
+   "scene": "s06_nightmare",
+   "speaker": "Kai",
+   "text": "I know. I just don't know how to stop being scared.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "training_yard | kai:calm"
+  },
+  {
+   "id": "L135",
+   "scene": "s06_nightmare",
+   "speaker": "Elsa",
+   "text": "You don't stop. You drink the tea. And then you go to bed. And then tomorrow, you go north.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "training_yard | elsa:smirk"
+  },
+  {
+   "id": "L136",
+   "scene": "s06_nightmare",
+   "speaker": "Kai_inner",
+   "text": "I drank the tea. It was terrible. Elsa had learned to make tea from Lucien's jam recipe, I think.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "training_yard | kai:smirk"
+  },
+  {
+   "id": "L137",
+   "scene": "s07_north",
+   "speaker": "Kai_inner",
+   "text": "Day six. The north. Snow up to my knees. Duke Varn's war camp at the edge of the map.",
+   "emotion": "calm",
+   "sfx": [
+    "wind",
+    "footsteps"
+   ],
+   "visual": "north_camp | wide"
+  },
+  {
+   "id": "L138",
+   "scene": "s07_north",
+   "speaker": "Varn",
+   "text": "You're late. The snow was waiting for you.",
+   "emotion": "cold",
+   "sfx": [],
+   "visual": "north_camp | varn:calm"
+  },
+  {
+   "id": "L139",
+   "scene": "s07_north",
+   "speaker": "Kai",
+   "text": "We came by carriage. The carriage froze.",
+   "emotion": "deadpan",
+   "sfx": [],
+   "visual": "north_camp | kai:deadpan"
+  },
+  {
+   "id": "L140",
+   "scene": "s07_north",
+   "speaker": "Varn",
+   "text": "Then today's lesson begins with walking back to get it.",
+   "emotion": "cold",
+   "sfx": [],
+   "visual": "north_camp | varn:closeup"
+  },
+  {
+   "id": "L141",
+   "scene": "s07_north",
+   "speaker": "Kai_inner",
+   "text": "Varn's training had no names. No techniques. Just three words. Again. Colder. Again.",
+   "emotion": "deadpan",
+   "sfx": [
+    "wind",
+    "impact_soft"
+   ],
+   "visual": "north_camp | varn:calm"
+  },
+  {
+   "id": "L142",
+   "scene": "s07_north",
+   "speaker": "Kai_inner",
+   "text": "He made me hold a shield in a blizzard until I couldn't feel my arms. Then one more hour.",
+   "emotion": "pain",
+   "sfx": [
+    "wind",
+    "impact"
+   ],
+   "visual": "north_camp | kai:pain"
+  },
+  {
+   "id": "L143",
+   "scene": "s07_north",
+   "speaker": "Varn",
+   "text": "Warmth makes you slow. Cold makes you honest. What do you want, butler? Honestly.",
+   "emotion": "cold",
+   "sfx": [],
+   "visual": "north_camp | varn:closeup"
+  },
+  {
+   "id": "L144",
+   "scene": "s07_north",
+   "speaker": "Kai",
+   "text": "I want everyone to live past chapter four hundred.",
+   "emotion": "determined",
+   "sfx": [],
+   "visual": "north_camp | kai:determined"
+  },
+  {
+   "id": "L145",
+   "scene": "s07_north",
+   "speaker": "Varn",
+   "text": "Good. That's an honest answer. Again.",
+   "emotion": "cold",
+   "sfx": [
+    "impact"
+   ],
+   "visual": "north_camp | varn:calm"
+  },
+  {
+   "id": "L146",
+   "scene": "s07_north",
+   "speaker": "Kai_inner",
+   "text": "Day eight. Elsa trained with the soldiers. She knocked down eleven of them before breakfast.",
+   "emotion": "awed",
+   "sfx": [
+    "impact",
+    "impact",
+    "impact"
+   ],
+   "visual": "north_camp | elsa:determined | speed_lines"
+  },
+  {
+   "id": "L147",
+   "scene": "s07_north",
+   "speaker": "Varn",
+   "text": "The maid fights like the Royal Guard. The old Royal Guard. The one that was disbanded.",
+   "emotion": "cold",
+   "sfx": [],
+   "visual": "north_camp | varn:closeup"
+  },
+  {
+   "id": "L148",
+   "scene": "s07_north",
+   "speaker": "Elsa",
+   "text": "Because I was in it, my Lord. Before I chose a broom.",
+   "emotion": "dry",
+   "sfx": [],
+   "visual": "north_camp | elsa:serious"
+  },
+  {
+   "id": "L149",
+   "scene": "s07_north",
+   "speaker": "Kai_inner",
+   "text": "I knew that from her hidden backstory. But hearing her say it to Varn was different. She said it proudly.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "north_camp | elsa:smirk closeup"
+  },
+  {
+   "id": "L150",
+   "scene": "s07_north",
+   "speaker": "Elsa",
+   "text": "Kai. In hell mode, you'll be scared. That's fine. Scared people still sweep.",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "north_camp | elsa:serious closeup"
+  },
+  {
+   "id": "L151",
+   "scene": "s07_north",
+   "speaker": "Kai",
+   "text": "Is that an old Royal Guard saying?",
+   "emotion": "curious",
+   "sfx": [],
+   "visual": "north_camp | kai:calm"
+  },
+  {
+   "id": "L152",
+   "scene": "s07_north",
+   "speaker": "Elsa",
+   "text": "No. I made it up just now. It's still true.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "north_camp | elsa:smirk"
+  },
+  {
+   "id": "L153",
+   "scene": "s07_north",
+   "speaker": "System",
+   "text": "Bond with Elsa deepened. Level up.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime",
+    "magic_flare"
+   ],
+   "visual": "north_camp | levelup | ui:level 12 to 14 gold"
+  },
+  {
+   "id": "L154",
+   "scene": "s07_north",
+   "speaker": "Kai_inner",
+   "text": "Mira watched from the tent. Sometimes she'd say one word before anything happened.",
+   "emotion": "calm",
+   "sfx": [],
+   "visual": "north_camp | mira:calm"
+  },
+  {
+   "id": "L155",
+   "scene": "s07_north",
+   "speaker": "Mira",
+   "text": "Left.",
+   "emotion": "calm",
+   "sfx": [],
+   "visual": "north_camp | mira:closeup"
+  },
+  {
+   "id": "L156",
+   "scene": "s07_north",
+   "speaker": "Kai_inner",
+   "text": "And a snow wolf would jump from the left. Every single time.",
+   "emotion": "awed",
+   "sfx": [
+    "whoosh",
+    "impact"
+   ],
+   "visual": "north_camp | kai:shock | speed_lines"
+  },
+  {
+   "id": "L157",
+   "scene": "s07_north",
+   "speaker": "Kai_inner",
+   "text": "Day nine. Nightmare-mode wolves. Twenty of them. Elsa, Varn, and me, back to back.",
+   "emotion": "tense",
+   "sfx": [
+    "wind",
+    "heartbeat"
+   ],
+   "visual": "north_camp | elsa:determined | varn:calm"
+  },
+  {
+   "id": "L158",
+   "scene": "s07_north",
+   "speaker": "Elsa",
+   "text": "Broom formation three, Kai!",
+   "emotion": "shout",
+   "sfx": [
+    "whoosh"
+   ],
+   "visual": "north_camp | elsa:shout"
+  },
+  {
+   "id": "L159",
+   "scene": "s07_north",
+   "speaker": "Varn",
+   "text": "You've given formations to brooms?",
+   "emotion": "cold",
+   "sfx": [],
+   "visual": "north_camp | varn:closeup"
+  },
+  {
+   "id": "L160",
+   "scene": "s07_north",
+   "speaker": "Elsa",
+   "text": "My Lord. With respect. Watch.",
+   "emotion": "dry",
+   "sfx": [
+    "blade_swing",
+    "impact",
+    "impact"
+   ],
+   "visual": "north_camp | elsa:smirk | speed_lines"
+  },
+  {
+   "id": "L161",
+   "scene": "s07_north",
+   "speaker": "Kai_inner",
+   "text": "Elsa swept low. I swept high. Varn's sword came down between us like a falling star.",
+   "emotion": "awed",
+   "sfx": [
+    "impact_big",
+    "blade_swing"
+   ],
+   "visual": "north_camp | varn:angry | impact_frame"
+  },
+  {
+   "id": "L162",
+   "scene": "s07_north",
+   "speaker": "System",
+   "text": "Co-op quest cleared. Level up.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime",
+    "impact_big"
+   ],
+   "visual": "north_camp | levelup | ui:level 14 to 17 gold"
+  },
+  {
+   "id": "L163",
+   "scene": "s07_north",
+   "speaker": "Kai_inner",
+   "text": "That night, by the fire, Varn spoke more words than he had in six days combined.",
+   "emotion": "warm",
+   "sfx": [
+    "fire_crackle"
+   ],
+   "visual": "north_camp | varn:calm"
+  },
+  {
+   "id": "L164",
+   "scene": "s07_north",
+   "speaker": "Varn",
+   "text": "In the original book, I die in chapter two hundred. Alone. In this snow.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "north_camp | varn:closeup"
+  },
+  {
+   "id": "L165",
+   "scene": "s07_north",
+   "speaker": "Varn",
+   "text": "Mira told me. She sees pages sometimes. She was afraid to say it for years.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "north_camp | mira:sad"
+  },
+  {
+   "id": "L166",
+   "scene": "s07_north",
+   "speaker": "Mira",
+   "text": "But the page changed. After you came to dinner. Now it just says: snow, fire, friends.",
+   "emotion": "smile",
+   "sfx": [],
+   "visual": "north_camp | mira:smile closeup"
+  },
+  {
+   "id": "L167",
+   "scene": "s07_north",
+   "speaker": "Varn",
+   "text": "So you'll survive this, butler. I'm not dying in the snow just to lose you in a library.",
+   "emotion": "cold",
+   "sfx": [],
+   "visual": "north_camp | varn:closeup"
+  },
+  {
+   "id": "L168",
+   "scene": "s07_north",
+   "speaker": "System",
+   "text": "Bond with Varn and Mira deepened. Level up.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime",
+    "magic_flare"
+   ],
+   "visual": "north_camp | levelup | ui:level 17 to 21 gold"
+  },
+  {
+   "id": "L169",
+   "scene": "s07_north",
+   "speaker": "Kai_inner",
+   "text": "Day twelve. Level twenty-one. And this time, the warning didn't come from the sky.",
+   "emotion": "tense",
+   "sfx": [],
+   "visual": "kai:tense closeup"
+  },
+  {
+   "id": "L170",
+   "scene": "s07_north",
+   "speaker": "Kai_inner",
+   "text": "It came from my own body.",
+   "emotion": "dread",
+   "sfx": [
+    "sub_drop",
+    "heartbeat"
+   ],
+   "visual": "north_camp | kai:pain closeup"
+  },
+  {
+   "id": "L171",
+   "scene": "s08_hell",
+   "speaker": "System",
+   "text": "Difficulty increased to: hell.",
+   "emotion": "glitch",
+   "sfx": [
+    "impact_big",
+    "glitch",
+    "sub_drop"
+   ],
+   "visual": "difficulty | text:HELL"
+  },
+  {
+   "id": "L172",
+   "scene": "s08_hell",
+   "speaker": "System",
+   "text": "Plot armor disabled. Mercy disabled. Injuries are now permanent until healed.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime",
+    "ui_tick_down"
+   ],
+   "visual": "system_world | ui:event red"
+  },
+  {
+   "id": "L173",
+   "scene": "s08_hell",
+   "speaker": "Kai_inner",
+   "text": "On the way back, the carriage hit hell-mode ice. That's not a joke. It's a description.",
+   "emotion": "deadpan",
+   "sfx": [
+    "crash",
+    "impact_big"
+   ],
+   "visual": "carriage | kai:pain"
+  },
+  {
+   "id": "L174",
+   "scene": "s08_hell",
+   "speaker": "Kai_inner",
+   "text": "I broke two ribs. In earlier episodes, the story would have healed them by morning. Not anymore.",
+   "emotion": "pain",
+   "sfx": [],
+   "visual": "infirmary | kai:pain"
+  },
+  {
+   "id": "L175",
+   "scene": "s08_hell",
+   "speaker": "Elsa",
+   "text": "Eight days of rest, the doctor said. You have eighteen days left. Do the math.",
+   "emotion": "dry",
+   "sfx": [],
+   "visual": "infirmary | elsa:serious"
+  },
+  {
+   "id": "L176",
+   "scene": "s08_hell",
+   "speaker": "Kai_inner",
+   "text": "Visitors came all day. Dorian brought flowers and pretended they were for Elsa.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "infirmary | dorian:smirk"
+  },
+  {
+   "id": "L177",
+   "scene": "s08_hell",
+   "speaker": "Dorian",
+   "text": "They're not for you. They were on sale. Stop smiling.",
+   "emotion": "dry",
+   "sfx": [],
+   "visual": "infirmary | dorian:smirk closeup"
+  },
+  {
+   "id": "L178",
+   "scene": "s08_hell",
+   "speaker": "Kai_inner",
+   "text": "Rook brought cards and lost three games in a row on purpose. Badly. On purpose.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "infirmary | rook:smile"
+  },
+  {
+   "id": "L179",
+   "scene": "s08_hell",
+   "speaker": "Kai_inner",
+   "text": "Varn sent a letter from the north. One line. Heal colder.",
+   "emotion": "deadpan",
+   "sfx": [
+    "paper_rustle"
+   ],
+   "visual": "letter | text:Heal colder."
+  },
+  {
+   "id": "L180",
+   "scene": "s08_hell",
+   "speaker": "Kai_inner",
+   "text": "I don't know what that means. I think it's a hug.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "infirmary | kai:smirk"
+  },
+  {
+   "id": "L181",
+   "scene": "s08_hell",
+   "speaker": "Kai",
+   "text": "I can't rest eight days, Elsa. The world doesn't have eight days to spare.",
+   "emotion": "pain",
+   "sfx": [],
+   "visual": "infirmary | kai:pain closeup"
+  },
+  {
+   "id": "L182",
+   "scene": "s08_hell",
+   "speaker": "Kai_inner",
+   "text": "That night I climbed to the roof anyway. With two broken ribs. Very slowly. Very stupidly.",
+   "emotion": "quiet",
+   "sfx": [
+    "wind",
+    "footsteps_slow"
+   ],
+   "visual": "tower_top | kai:pain"
+  },
+  {
+   "id": "L183",
+   "scene": "s08_hell",
+   "speaker": "Lucien",
+   "text": "You know there are stairs. And a door. And a bed you're supposed to be in.",
+   "emotion": "dry",
+   "sfx": [],
+   "visual": "tower_top | lucien:smirk"
+  },
+  {
+   "id": "L184",
+   "scene": "s08_hell",
+   "speaker": "Kai",
+   "text": "What if I don't make it, Lucien? Level twenty-one. Twenty-nine to go. Eighteen days. Broken ribs.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "tower_top | kai:calm closeup"
+  },
+  {
+   "id": "L185",
+   "scene": "s08_hell",
+   "speaker": "Kai_inner",
+   "text": "I'd never said it out loud. In front of the protagonist, of all people.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "kai:closeup"
+  },
+  {
+   "id": "L186",
+   "scene": "s08_hell",
+   "speaker": "Lucien",
+   "text": "On this roof, you told me you'd be at my coronation. Front row.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "tower_top | lucien:smile"
+  },
+  {
+   "id": "L187",
+   "scene": "s08_hell",
+   "speaker": "Lucien",
+   "text": "I'm the protagonist, Kai. Protagonists don't lose their promises. Neither do their best friends.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "tower_top | lucien:smile closeup"
+  },
+  {
+   "id": "L188",
+   "scene": "s08_hell",
+   "speaker": "Kai_inner",
+   "text": "He put a piece of bread in my hand. With jam. Terrible jam. Some things never change.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "tower_top | kai:smile"
+  },
+  {
+   "id": "L189",
+   "scene": "s08_hell",
+   "speaker": "System",
+   "text": "Bond with Lucien deepened. Healing speed increased.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime",
+    "magic_hum"
+   ],
+   "visual": "tower_top | ui:quest gold"
+  },
+  {
+   "id": "L190",
+   "scene": "s08_hell",
+   "speaker": "Kai_inner",
+   "text": "Friendship as medicine. I'd have laughed, if it didn't hurt so much to laugh.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "tower_top | kai:smirk"
+  },
+  {
+   "id": "L191",
+   "scene": "s09_drafts",
+   "speaker": "Kai_inner",
+   "text": "Day fourteen. The Tower of Drafts. Every page the Author ever deleted falls here.",
+   "emotion": "awed",
+   "sfx": [
+    "paper_rustle",
+    "magic_hum"
+   ],
+   "visual": "drafts_tower | pages | wide"
+  },
+  {
+   "id": "L192",
+   "scene": "s09_drafts",
+   "speaker": "Kai_inner",
+   "text": "Floors of crossed-out scenes. Unused names. Endings nobody read.",
+   "emotion": "awed",
+   "sfx": [
+    "paper_rustle"
+   ],
+   "visual": "drafts_tower | pages | rook:shock"
+  },
+  {
+   "id": "L193",
+   "scene": "s09_drafts",
+   "speaker": "Rook",
+   "text": "This place smells like regret and old ink.",
+   "emotion": "dry",
+   "sfx": [],
+   "visual": "drafts_tower | rook:smirk"
+  },
+  {
+   "id": "L194",
+   "scene": "s09_drafts",
+   "speaker": "Lucien",
+   "text": "Every floor is a version of the story that didn't happen. Stay close.",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "drafts_tower | lucien:serious"
+  },
+  {
+   "id": "L195",
+   "scene": "s09_drafts",
+   "speaker": "Kai_inner",
+   "text": "Floor three. A deleted villain. A dragon the Author gave up on halfway. It only had one wing.",
+   "emotion": "smirk",
+   "sfx": [
+    "fire_roar",
+    "impact"
+   ],
+   "visual": "drafts_tower | pages | flame_wall"
+  },
+  {
+   "id": "L196",
+   "scene": "s09_drafts",
+   "speaker": "Rook",
+   "text": "Fire bolt! Fire bolt! Why does it have one wing? Fire bolt!",
+   "emotion": "shout",
+   "sfx": [
+    "magic_flare",
+    "impact"
+   ],
+   "visual": "drafts_tower | rook:shout | flame_wall"
+  },
+  {
+   "id": "L197",
+   "scene": "s09_drafts",
+   "speaker": "Kai",
+   "text": "Margin note. This dragon was never finished.",
+   "emotion": "determined",
+   "sfx": [
+    "quill"
+   ],
+   "visual": "quill_write | text:This dragon was never finished."
+  },
+  {
+   "id": "L198",
+   "scene": "s09_drafts",
+   "speaker": "Kai_inner",
+   "text": "And it wasn't. Its tail vanished mid-swing. Then its head. It fell apart into sketches.",
+   "emotion": "awed",
+   "sfx": [
+    "paper_rustle",
+    "glass"
+   ],
+   "visual": "drafts_tower | pages | red_letters"
+  },
+  {
+   "id": "L199",
+   "scene": "s09_drafts",
+   "speaker": "System",
+   "text": "Co-op quest progress. Level up.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime",
+    "impact_big"
+   ],
+   "visual": "drafts_tower | levelup | ui:level 21 to 25 gold"
+  },
+  {
+   "id": "L200",
+   "scene": "s09_drafts",
+   "speaker": "Kai_inner",
+   "text": "Floor ten. A deleted version of Rook's sister. Healthy. Happy. The Author had written her well, once.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "drafts_tower | rook:sad"
+  },
+  {
+   "id": "L201",
+   "scene": "s09_drafts",
+   "speaker": "Rook",
+   "text": "She looks good. She looks good here.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "drafts_tower | rook:sad closeup"
+  },
+  {
+   "id": "L202",
+   "scene": "s09_drafts",
+   "speaker": "Kai",
+   "text": "She looks good at home too, Rook. The doctor said so. Last week.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "drafts_tower | kai:calm"
+  },
+  {
+   "id": "L203",
+   "scene": "s09_drafts",
+   "speaker": "Rook",
+   "text": "Yeah. Yeah, she does. Let's keep climbing, brother.",
+   "emotion": "smile",
+   "sfx": [],
+   "visual": "drafts_tower | rook:smile"
+  },
+  {
+   "id": "L204",
+   "scene": "s09_drafts",
+   "speaker": "Kai_inner",
+   "text": "Floor fifteen was quiet. Too quiet. It was the Academy. Our Academy. But something was wrong.",
+   "emotion": "tense",
+   "sfx": [
+    "wind"
+   ],
+   "visual": "drafts_tower | pages | wide"
+  },
+  {
+   "id": "L205",
+   "scene": "s09_drafts",
+   "speaker": "Kai_inner",
+   "text": "It was a draft of this world without me. The version where the butler died in the fire.",
+   "emotion": "dread",
+   "sfx": [],
+   "visual": "manor_ext_night | crowd_silhouettes"
+  },
+  {
+   "id": "L206",
+   "scene": "s09_drafts",
+   "speaker": "Kai_inner",
+   "text": "In that draft, Lucien sat alone at breakfast. No jam. Seren never told anyone her name. Rook opened the gate.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "drafts_tower | lucien:sad"
+  },
+  {
+   "id": "L207",
+   "scene": "s09_drafts",
+   "speaker": "Lucien",
+   "text": "I don't like this floor.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "drafts_tower | lucien:sad closeup"
+  },
+  {
+   "id": "L208",
+   "scene": "s09_drafts",
+   "speaker": "Rook",
+   "text": "Me neither. Let's never come back to this one.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "drafts_tower | rook:sad"
+  },
+  {
+   "id": "L209",
+   "scene": "s09_drafts",
+   "speaker": "Kai_inner",
+   "text": "For the first time, I understood what Corvin meant. Nobody leaves the Tower of Drafts the same.",
+   "emotion": "thoughtful",
+   "sfx": [],
+   "visual": "kai:closeup"
+  },
+  {
+   "id": "L210",
+   "scene": "s09_drafts",
+   "speaker": "Kai_inner",
+   "text": "I wasn't a typo in this story anymore. Without me, it was worse. That was strange to learn.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "kai:closeup | rim_light cyan"
+  },
+  {
+   "id": "L211",
+   "scene": "s09_drafts",
+   "speaker": "System",
+   "text": "Bond with Rook deepened. Level up.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime",
+    "magic_flare"
+   ],
+   "visual": "drafts_tower | levelup | ui:level 25 to 29 gold"
+  },
+  {
+   "id": "L212",
+   "scene": "s09_drafts",
+   "speaker": "Kai_inner",
+   "text": "Day nineteen. The top floor. Someone was waiting there. Someone with blue fire.",
+   "emotion": "dread",
+   "sfx": [
+    "footsteps_slow",
+    "sub_drop"
+   ],
+   "visual": "drafts_tower | pages | lucien:silhouette"
+  },
+  {
+   "id": "L213",
+   "scene": "s09_drafts",
+   "speaker": "Kai_inner",
+   "text": "Lucien. But not our Lucien. The first draft. The one the Author threw away.",
+   "emotion": "dread",
+   "sfx": [],
+   "visual": "drafts_tower | lucien:angry closeup | blue_flame"
+  },
+  {
+   "id": "L214",
+   "scene": "s09_drafts",
+   "speaker": "Kai_inner",
+   "text": "In draft one, the protagonist won the throne by burning everyone who stood near it.",
+   "emotion": "dread",
+   "sfx": [],
+   "visual": "drafts_tower | lucien:angry"
+  },
+  {
+   "id": "L215",
+   "scene": "s09_drafts",
+   "speaker": "Lucien",
+   "text": "Is that... me?",
+   "emotion": "shock",
+   "sfx": [],
+   "visual": "drafts_tower | lucien:shock"
+  },
+  {
+   "id": "L216",
+   "scene": "s09_drafts",
+   "speaker": "Kai",
+   "text": "It's who you could have been. If nobody had brought you jam.",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "drafts_tower | kai:serious"
+  },
+  {
+   "id": "L217",
+   "scene": "s09_drafts",
+   "speaker": "Kai_inner",
+   "text": "Draft Lucien attacked. Blue fire, twice as hot. No hesitation. No friends to protect.",
+   "emotion": "panic",
+   "sfx": [
+    "fire_roar",
+    "impact_big"
+   ],
+   "visual": "drafts_tower | flame_wall | speed_lines"
+  },
+  {
+   "id": "L218",
+   "scene": "s09_drafts",
+   "speaker": "Kai_inner",
+   "text": "Rook's fire bolts bounced off. My margin notes burned before I finished writing them.",
+   "emotion": "panic",
+   "sfx": [
+    "magic_flare",
+    "impact"
+   ],
+   "visual": "drafts_tower | rook:pain"
+  },
+  {
+   "id": "L219",
+   "scene": "s09_drafts",
+   "speaker": "Lucien",
+   "text": "Kai. Use the Bookmark. On me.",
+   "emotion": "determined",
+   "sfx": [],
+   "visual": "drafts_tower | lucien:determined closeup"
+  },
+  {
+   "id": "L220",
+   "scene": "s09_drafts",
+   "speaker": "Kai_inner",
+   "text": "I'd saved a hundred moments by then. I chose the oldest one. The roof. The first jam.",
+   "emotion": "awed",
+   "sfx": [
+    "magic_hum"
+   ],
+   "visual": "tower_top | lucien:smile"
+  },
+  {
+   "id": "L221",
+   "scene": "s09_drafts",
+   "speaker": "Lucien",
+   "text": "I remember who I am. You're just the draft. I'm the version with friends.",
+   "emotion": "determined",
+   "sfx": [
+    "magic_flare",
+    "impact_big"
+   ],
+   "visual": "drafts_tower | lucien:shout | blue_flame | impact_frame"
+  },
+  {
+   "id": "L222",
+   "scene": "s09_drafts",
+   "speaker": "Kai_inner",
+   "text": "Two blue fires met. One of them had something to protect. That one won.",
+   "emotion": "awed",
+   "sfx": [
+    "fire_roar",
+    "impact_big"
+   ],
+   "visual": "drafts_tower | flame_wall | light_beam"
+  },
+  {
+   "id": "L223",
+   "scene": "s09_drafts",
+   "speaker": "Kai_inner",
+   "text": "Draft Lucien turned to paper. Before he fell apart, he looked at Lucien and nodded. Like he approved.",
+   "emotion": "quiet",
+   "sfx": [
+    "paper_rustle"
+   ],
+   "visual": "drafts_tower | pages"
+  },
+  {
+   "id": "L224",
+   "scene": "s09_drafts",
+   "speaker": "System",
+   "text": "Tower of Drafts cleared. Level up. Kai is now level thirty-five.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime",
+    "impact_big"
+   ],
+   "visual": "drafts_tower | levelup | ui:level 29 to 35 gold"
+  },
+  {
+   "id": "L225",
+   "scene": "s10_library",
+   "speaker": "Kai_inner",
+   "text": "Day twenty-one. The Library of Roles. Seren had turned it into a classroom. With a chalkboard.",
+   "emotion": "smirk",
+   "sfx": [
+    "paper_rustle"
+   ],
+   "visual": "restricted | seren:serious"
+  },
+  {
+   "id": "L226",
+   "scene": "s10_library",
+   "speaker": "Seren",
+   "text": "Margin Writer has three skills. You've been using them like a kid with a crayon.",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "restricted | seren:serious closeup"
+  },
+  {
+   "id": "L227",
+   "scene": "s10_library",
+   "speaker": "Corvin",
+   "text": "A margin note is one small truth. But a small truth can still hold up a bridge.",
+   "emotion": "calm",
+   "sfx": [],
+   "visual": "restricted | corvin:calm"
+  },
+  {
+   "id": "L228",
+   "scene": "s10_library",
+   "speaker": "Kai_inner",
+   "text": "So they trained my sentences. Like Aria trained my feet.",
+   "emotion": "thoughtful",
+   "sfx": [],
+   "visual": "kai:closeup"
+  },
+  {
+   "id": "L229",
+   "scene": "s10_library",
+   "speaker": "Seren",
+   "text": "Again. Shorter. Truer. Don't write the floor is wet. Write the floor remembers rain.",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "restricted | seren:serious"
+  },
+  {
+   "id": "L230",
+   "scene": "s10_library",
+   "speaker": "Kai_inner",
+   "text": "The difference sounded silly. It wasn't. One note lasted a second. The other lasted a whole minute.",
+   "emotion": "awed",
+   "sfx": [
+    "quill"
+   ],
+   "visual": "quill_write | text:The floor remembers rain."
+  },
+  {
+   "id": "L231",
+   "scene": "s10_library",
+   "speaker": "System",
+   "text": "Skill upgraded. Margin Note, level two. Truths last longer.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime",
+    "magic_flare"
+   ],
+   "visual": "restricted | ui:skill1 cyan"
+  },
+  {
+   "id": "L232",
+   "scene": "s10_library",
+   "speaker": "Kai_inner",
+   "text": "Day twenty-three. Footnote practice. Reading hidden pages without being rude about it.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "restricted | corvin:smirk"
+  },
+  {
+   "id": "L233",
+   "scene": "s10_library",
+   "speaker": "Kai",
+   "text": "Footnote. Dorian.",
+   "emotion": "calm",
+   "sfx": [
+    "magic_hum"
+   ],
+   "visual": "draft_page | text:DORIAN HALE"
+  },
+  {
+   "id": "L234",
+   "scene": "s10_library",
+   "speaker": "Kai_inner",
+   "text": "Greatest fear: my father being right about me. Secret hobby: writing poems about swords.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "draft_page | text:DORIAN HALE"
+  },
+  {
+   "id": "L235",
+   "scene": "s10_library",
+   "speaker": "Dorian",
+   "text": "Close that page right now, or I will end you before the story does.",
+   "emotion": "angry",
+   "sfx": [
+    "comedic_sting"
+   ],
+   "visual": "restricted | dorian:angry closeup"
+  },
+  {
+   "id": "L236",
+   "scene": "s10_library",
+   "speaker": "Kai",
+   "text": "They're good poems, Dorian.",
+   "emotion": "smile",
+   "sfx": [],
+   "visual": "restricted | kai:smile"
+  },
+  {
+   "id": "L237",
+   "scene": "s10_library",
+   "speaker": "Dorian",
+   "text": "...Which one did you read?",
+   "emotion": "dry",
+   "sfx": [],
+   "visual": "restricted | dorian:smirk"
+  },
+  {
+   "id": "L238",
+   "scene": "s10_library",
+   "speaker": "Kai_inner",
+   "text": "Day twenty-four. Late. Seren and I were the last ones in the library.",
+   "emotion": "calm",
+   "sfx": [
+    "clock"
+   ],
+   "visual": "restricted | seren:calm"
+  },
+  {
+   "id": "L239",
+   "scene": "s10_library",
+   "speaker": "Seren",
+   "text": "Kai. If we survive this. If the world doesn't end. Do you think we can go home?",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "restricted | seren:sad closeup"
+  },
+  {
+   "id": "L240",
+   "scene": "s10_library",
+   "speaker": "Kai_inner",
+   "text": "Home. Her real name was Hana. She had a brother named Daichi who still left her ramen on the counter.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "restricted | seren:sad"
+  },
+  {
+   "id": "L241",
+   "scene": "s10_library",
+   "speaker": "Kai",
+   "text": "I don't know. But I know Daichi wouldn't want you to give up on a story halfway.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "restricted | kai:calm"
+  },
+  {
+   "id": "L242",
+   "scene": "s10_library",
+   "speaker": "Seren",
+   "text": "He'd say: finish your ramen, finish your book.",
+   "emotion": "smile",
+   "sfx": [],
+   "visual": "restricted | seren:smile closeup"
+  },
+  {
+   "id": "L243",
+   "scene": "s10_library",
+   "speaker": "Kai",
+   "text": "Then we finish it. Together.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "restricted | kai:smile"
+  },
+  {
+   "id": "L244",
+   "scene": "s10_library",
+   "speaker": "System",
+   "text": "Bond with Seren deepened. Level up.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime",
+    "magic_flare"
+   ],
+   "visual": "restricted | levelup | ui:level 35 to 39 gold"
+  },
+  {
+   "id": "L245",
+   "scene": "s10_library",
+   "speaker": "System",
+   "text": "Skill upgraded. Footnote, level two. You may now read one line of the future.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime",
+    "magic_flare"
+   ],
+   "visual": "restricted | ui:skill3 cyan"
+  },
+  {
+   "id": "L246",
+   "scene": "s10_library",
+   "speaker": "Kai_inner",
+   "text": "Day twenty-five. Bookmark. Finn volunteered to be the test subject. Finn volunteers for everything.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "restricted | finn:smile"
+  },
+  {
+   "id": "L247",
+   "scene": "s10_library",
+   "speaker": "Kai_inner",
+   "text": "I sent him back to his favorite moment. He came back crying. Happy crying.",
+   "emotion": "warm",
+   "sfx": [
+    "magic_hum"
+   ],
+   "visual": "restricted | finn:smile closeup"
+  },
+  {
+   "id": "L248",
+   "scene": "s10_library",
+   "speaker": "Finn",
+   "text": "It was the night you let me sit at the big table. I'd never sat there before.",
+   "emotion": "smile",
+   "sfx": [],
+   "visual": "restricted | finn:smile"
+  },
+  {
+   "id": "L249",
+   "scene": "s10_library",
+   "speaker": "Kai_inner",
+   "text": "Finn's favorite moment in his whole life was dinner with us. I stared at the ceiling for a while.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "kai:calm closeup"
+  },
+  {
+   "id": "L250",
+   "scene": "s10_library",
+   "speaker": "System",
+   "text": "Skill upgraded. Bookmark, level two. Up to three friends at once.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime",
+    "magic_flare"
+   ],
+   "visual": "restricted | ui:skill2 cyan"
+  },
+  {
+   "id": "L251",
+   "scene": "s10_library",
+   "speaker": "System",
+   "text": "Level up. Kai is now level forty-four.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime",
+    "impact_big"
+   ],
+   "visual": "restricted | levelup | ui:level 39 to 44 gold"
+  },
+  {
+   "id": "L252",
+   "scene": "s10_library",
+   "speaker": "Seren",
+   "text": "Forty-four. Six to go. Four days. We can do this, Kai.",
+   "emotion": "determined",
+   "sfx": [],
+   "visual": "restricted | seren:determined closeup"
+  },
+  {
+   "id": "L253",
+   "scene": "s10_library",
+   "speaker": "Kai_inner",
+   "text": "She smiled. And then every book in the Library of Roles fell off its shelf at once.",
+   "emotion": "dread",
+   "sfx": [
+    "crash",
+    "paper_rustle",
+    "sub_drop"
+   ],
+   "visual": "restricted | pages | cracks"
+  },
+  {
+   "id": "L254",
+   "scene": "s11_maximum",
+   "speaker": "System",
+   "text": "Difficulty increased to: maximum.",
+   "emotion": "glitch",
+   "sfx": [
+    "impact_big",
+    "glitch",
+    "riser_short"
+   ],
+   "visual": "difficulty | text:MAXIMUM"
+  },
+  {
+   "id": "L255",
+   "scene": "s11_maximum",
+   "speaker": "System",
+   "text": "The story is now trying to end. All remaining chapters will be compressed.",
+   "emotion": "glitch",
+   "sfx": [
+    "glitch",
+    "sub_drop"
+   ],
+   "visual": "system_world | ui:collapse 3 | red_letters"
+  },
+  {
+   "id": "L256",
+   "scene": "s11_maximum",
+   "speaker": "Kai_inner",
+   "text": "Outside, the sky had seams. Thin white lines, like a page about to tear.",
+   "emotion": "dread",
+   "sfx": [
+    "wind",
+    "glitch"
+   ],
+   "visual": "academy | cracks | wide"
+  },
+  {
+   "id": "L257",
+   "scene": "s11_maximum",
+   "speaker": "Kai_inner",
+   "text": "Whole events from later chapters started happening early. Out of order. All at once.",
+   "emotion": "dread",
+   "sfx": [],
+   "visual": "academy | crowd_silhouettes | cracks"
+  },
+  {
+   "id": "L258",
+   "scene": "s11_maximum",
+   "speaker": "Kai_inner",
+   "text": "A war that should start in chapter three hundred fifty began in the morning. It ended by lunch.",
+   "emotion": "dread",
+   "sfx": [],
+   "visual": "academy | flame_wall | crowd_silhouettes"
+  },
+  {
+   "id": "L259",
+   "scene": "s11_maximum",
+   "speaker": "Kai_inner",
+   "text": "A wedding from chapter three hundred eighty happened in a stranger's kitchen. Nobody knew why.",
+   "emotion": "deadpan",
+   "sfx": [],
+   "visual": "academy | wide"
+  },
+  {
+   "id": "L260",
+   "scene": "s11_maximum",
+   "speaker": "Seren",
+   "text": "The story is skipping to the ending, Kai. It's speed-reading itself.",
+   "emotion": "panic",
+   "sfx": [],
+   "visual": "academy | seren:shock closeup"
+  },
+  {
+   "id": "L261",
+   "scene": "s11_maximum",
+   "speaker": "Kai_inner",
+   "text": "Corvin opened the Academy to everyone in the city. Students carried old people. Old people carried cats.",
+   "emotion": "tense",
+   "sfx": [
+    "crowd_panic",
+    "footsteps_run"
+   ],
+   "visual": "academy | crowd_silhouettes"
+  },
+  {
+   "id": "L262",
+   "scene": "s11_maximum",
+   "speaker": "Finn",
+   "text": "This way! Big table! Everyone gets a seat at the big table!",
+   "emotion": "shout",
+   "sfx": [],
+   "visual": "dining_hall | finn:shout"
+  },
+  {
+   "id": "L263",
+   "scene": "s11_maximum",
+   "speaker": "Kai_inner",
+   "text": "Finn organized four hundred refugees with a spoon and a loud voice. He didn't need a class for that.",
+   "emotion": "awed",
+   "sfx": [],
+   "visual": "dining_hall | finn:determined | crowd_silhouettes"
+  },
+  {
+   "id": "L264",
+   "scene": "s11_maximum",
+   "speaker": "System",
+   "text": "World collapse in three days. Recommended action: final raid.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime"
+   ],
+   "visual": "system_world | ui:collapse 3"
+  },
+  {
+   "id": "L265",
+   "scene": "s11_maximum",
+   "speaker": "Varn",
+   "text": "Then we raid. All of us.",
+   "emotion": "cold",
+   "sfx": [
+    "footsteps_slow"
+   ],
+   "visual": "academy | varn:calm"
+  },
+  {
+   "id": "L266",
+   "scene": "s11_maximum",
+   "speaker": "Kai_inner",
+   "text": "Varn had ridden down from the north overnight. Mira behind him. Twenty soldiers. One very tired horse.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "academy | varn:calm | mira:calm"
+  },
+  {
+   "id": "L267",
+   "scene": "s11_maximum",
+   "speaker": "Mira",
+   "text": "The pages say the Hollow King wakes tomorrow. In the original, he wakes in chapter three hundred ninety-eight.",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "academy | mira:serious closeup"
+  },
+  {
+   "id": "L268",
+   "scene": "s11_maximum",
+   "speaker": "Kai_inner",
+   "text": "The Hollow King. The final boss of Crown of Ash. The one only Lucien could beat. At level ninety.",
+   "emotion": "dread",
+   "sfx": [],
+   "visual": "kai:tense closeup"
+  },
+  {
+   "id": "L269",
+   "scene": "s11b_eve",
+   "speaker": "Kai_inner",
+   "text": "The night before the raid, nobody could sleep. So nobody tried.",
+   "emotion": "calm",
+   "sfx": [
+    "fire_crackle"
+   ],
+   "visual": "garden_night | wide"
+  },
+  {
+   "id": "L270",
+   "scene": "s11b_eve",
+   "speaker": "Kai_inner",
+   "text": "Varn and Lucien sat on the same bench. The villain of chapter three hundred and the hero who kills him.",
+   "emotion": "tense",
+   "sfx": [],
+   "visual": "garden_night | varn:calm | lucien:calm"
+  },
+  {
+   "id": "L271",
+   "scene": "s11b_eve",
+   "speaker": "Varn",
+   "text": "In the book, you kill me, prince.",
+   "emotion": "cold",
+   "sfx": [],
+   "visual": "garden_night | varn:closeup"
+  },
+  {
+   "id": "L272",
+   "scene": "s11b_eve",
+   "speaker": "Lucien",
+   "text": "In the book, I didn't know you made your sister soup when she had nightmares.",
+   "emotion": "calm",
+   "sfx": [],
+   "visual": "garden_night | lucien:calm closeup"
+  },
+  {
+   "id": "L273",
+   "scene": "s11b_eve",
+   "speaker": "Varn",
+   "text": "Who told you that?",
+   "emotion": "cold",
+   "sfx": [],
+   "visual": "garden_night | varn:closeup"
+  },
+  {
+   "id": "L274",
+   "scene": "s11b_eve",
+   "speaker": "Mira",
+   "text": "Me. Obviously.",
+   "emotion": "smile",
+   "sfx": [],
+   "visual": "garden_night | mira:smile"
+  },
+  {
+   "id": "L275",
+   "scene": "s11b_eve",
+   "speaker": "Kai_inner",
+   "text": "Rook and Aria made a bet. Fewest hits on the Hollow King buys ramen for the whole party.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "garden_night | rook:smirk | aria:smirk"
+  },
+  {
+   "id": "L276",
+   "scene": "s11b_eve",
+   "speaker": "Rook",
+   "text": "I'm going to lose on purpose. I'm very rich now. Sister's doctor gave me a discount.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "garden_night | rook:smile"
+  },
+  {
+   "id": "L277",
+   "scene": "s11b_eve",
+   "speaker": "Aria",
+   "text": "You're not losing on purpose. I'll know. I watch feet.",
+   "emotion": "dry",
+   "sfx": [],
+   "visual": "garden_night | aria:smirk closeup"
+  },
+  {
+   "id": "L278",
+   "scene": "s11b_eve",
+   "speaker": "Kai_inner",
+   "text": "Elsa sharpened her broom. I didn't know you could sharpen a broom. Apparently, on maximum difficulty, you can.",
+   "emotion": "deadpan",
+   "sfx": [
+    "blade_ring"
+   ],
+   "visual": "garden_night | elsa:serious"
+  },
+  {
+   "id": "L279",
+   "scene": "s11b_eve",
+   "speaker": "Kai_inner",
+   "text": "And I wrote a margin note for tomorrow. Not a skill. Just for me.",
+   "emotion": "quiet",
+   "sfx": [
+    "quill"
+   ],
+   "visual": "quill_write | text:Everyone comes back."
+  },
+  {
+   "id": "L280",
+   "scene": "s11b_eve",
+   "speaker": "Kai_inner",
+   "text": "It didn't glow. Margin notes only work on scenes, not wishes. I kept it anyway.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "kai:calm closeup"
+  },
+  {
+   "id": "L281",
+   "scene": "s12_raid",
+   "speaker": "Kai_inner",
+   "text": "Day twenty-eight. The Hollow King rose from the old battlefield like a page torn out of the sky.",
+   "emotion": "dread",
+   "sfx": [
+    "impact_big",
+    "sub_drop",
+    "paper_rustle"
+   ],
+   "visual": "academy | hollow:closeup | cracks"
+  },
+  {
+   "id": "L282",
+   "scene": "s12_raid",
+   "speaker": "System",
+   "text": "World boss: The Hollow King. Level: ninety-nine. Difficulty: maximum.",
+   "emotion": "glitch",
+   "sfx": [
+    "glitch",
+    "impact_big"
+   ],
+   "visual": "academy | ui:event red"
+  },
+  {
+   "id": "L283",
+   "scene": "s12_raid",
+   "speaker": "Rook",
+   "text": "Ninety-nine. Great. I always wanted to die to a very round number.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "academy | rook:smirk"
+  },
+  {
+   "id": "L284",
+   "scene": "s12_raid",
+   "speaker": "Aria",
+   "text": "Nobody dies. Positions. Varn, the left. Elsa, cover Kai. Lucien, with me.",
+   "emotion": "shout",
+   "sfx": [
+    "blade_draw"
+   ],
+   "visual": "academy | aria:shout"
+  },
+  {
+   "id": "L285",
+   "scene": "s12_raid",
+   "speaker": "Lucien",
+   "text": "Kai. In the book, I fight him alone. At level ninety. And I barely win.",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "academy | lucien:serious closeup"
+  },
+  {
+   "id": "L286",
+   "scene": "s12_raid",
+   "speaker": "Kai",
+   "text": "Then don't fight him alone. That's the whole plan. That's always been the plan.",
+   "emotion": "determined",
+   "sfx": [],
+   "visual": "academy | kai:determined"
+  },
+  {
+   "id": "L287",
+   "scene": "s12_raid",
+   "speaker": "Kai_inner",
+   "text": "Aria fought the way she taught me. Watching feet, not swords. The Hollow King had a lot of feet.",
+   "emotion": "awed",
+   "sfx": [
+    "blade_swing",
+    "impact"
+   ],
+   "visual": "academy | aria:determined | speed_lines"
+  },
+  {
+   "id": "L288",
+   "scene": "s12_raid",
+   "speaker": "Kai_inner",
+   "text": "Elsa never left my side. Every claw that came for me met a broom first.",
+   "emotion": "awed",
+   "sfx": [
+    "whoosh",
+    "impact",
+    "impact"
+   ],
+   "visual": "academy | elsa:determined | speed_lines"
+  },
+  {
+   "id": "L289",
+   "scene": "s12_raid",
+   "speaker": "Dorian",
+   "text": "Seventeen! I'm at seventeen! Someone write it down!",
+   "emotion": "shout",
+   "sfx": [
+    "blade_swing",
+    "impact"
+   ],
+   "visual": "academy | dorian:shout | speed_lines"
+  },
+  {
+   "id": "L290",
+   "scene": "s12_raid",
+   "speaker": "Mira",
+   "text": "Kai. Behind you. Now.",
+   "emotion": "urgent",
+   "sfx": [],
+   "visual": "academy | mira:serious closeup"
+  },
+  {
+   "id": "L291",
+   "scene": "s12_raid",
+   "speaker": "Kai_inner",
+   "text": "I ducked without looking. A Hollow lance went through the air where my head had been.",
+   "emotion": "panic",
+   "sfx": [
+    "whoosh",
+    "impact"
+   ],
+   "visual": "academy | kai:shock | speed_lines"
+  },
+  {
+   "id": "L292",
+   "scene": "s12_raid",
+   "speaker": "Kai_inner",
+   "text": "Thirty days ago, I would have died right there. Now my feet moved before my brain did. Aria's feet.",
+   "emotion": "awed",
+   "sfx": [],
+   "visual": "academy | kai:determined"
+  },
+  {
+   "id": "L293",
+   "scene": "s12_raid",
+   "speaker": "Kai_inner",
+   "text": "Varn held a wall of Hollows with twenty soldiers and one sentence. Again. Colder. Again.",
+   "emotion": "awed",
+   "sfx": [
+    "impact",
+    "impact",
+    "blade_swing"
+   ],
+   "visual": "academy | varn:angry | speed_lines"
+  },
+  {
+   "id": "L294",
+   "scene": "s12_raid",
+   "speaker": "Kai",
+   "text": "Margin note. The ground remembers the north.",
+   "emotion": "determined",
+   "sfx": [
+    "quill",
+    "magic_flare"
+   ],
+   "visual": "quill_write | text:The ground remembers the north."
+  },
+  {
+   "id": "L295",
+   "scene": "s12_raid",
+   "speaker": "Kai_inner",
+   "text": "Frost spread under the Hollows' feet. For a full minute, they slid like armored rats.",
+   "emotion": "smirk",
+   "sfx": [
+    "glass",
+    "impact",
+    "comedic_sting"
+   ],
+   "visual": "academy | kai:smirk | speed_lines"
+  },
+  {
+   "id": "L296",
+   "scene": "s12_raid",
+   "speaker": "System",
+   "text": "Co-op raid progress. Level up.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime",
+    "impact_big"
+   ],
+   "visual": "academy | levelup | ui:level 44 to 46 gold"
+  },
+  {
+   "id": "L297",
+   "scene": "s12_raid",
+   "speaker": "Kai_inner",
+   "text": "Then the Hollow King opened its mouth. And every death flag in the courtyard turned black.",
+   "emotion": "panic",
+   "sfx": [
+    "sub_drop",
+    "heartbeat_fast"
+   ],
+   "visual": "academy | hollow:closeup | red_light"
+  },
+  {
+   "id": "L298",
+   "scene": "s12_raid",
+   "speaker": "Kai",
+   "text": "Footnote. The Hollow King.",
+   "emotion": "shout",
+   "sfx": [
+    "magic_hum"
+   ],
+   "visual": "draft_page | text:THE HOLLOW KING"
+  },
+  {
+   "id": "L299",
+   "scene": "s12_raid",
+   "speaker": "Kai_inner",
+   "text": "One line of the future. That's what level two gave me. One line. I read it.",
+   "emotion": "tense",
+   "sfx": [],
+   "visual": "draft_page | text:THE HOLLOW KING"
+  },
+  {
+   "id": "L300",
+   "scene": "s12_raid",
+   "speaker": "Kai_inner",
+   "text": "Weakness: he was written to be beaten by one hero. He has never been fought by a party.",
+   "emotion": "awed",
+   "sfx": [],
+   "visual": "draft_page | text:THE HOLLOW KING"
+  },
+  {
+   "id": "L301",
+   "scene": "s12_raid",
+   "speaker": "Kai",
+   "text": "Bookmark! Lucien, Aria, Rook!",
+   "emotion": "shout",
+   "sfx": [
+    "magic_flare",
+    "impact_big"
+   ],
+   "visual": "academy | kai:shout | speed_lines"
+  },
+  {
+   "id": "L302",
+   "scene": "s12_raid",
+   "speaker": "Kai_inner",
+   "text": "Three friends at once. I sent them back to the same moment. Laps at dawn. Rook losing. Everyone laughing.",
+   "emotion": "awed",
+   "sfx": [
+    "magic_hum"
+   ],
+   "visual": "training_yard | aria:smile | rook:smile"
+  },
+  {
+   "id": "L303",
+   "scene": "s12_raid",
+   "speaker": "Kai_inner",
+   "text": "They came back in perfect sync. Blue fire. Red fire. One sword between them.",
+   "emotion": "awed",
+   "sfx": [
+    "fire_roar",
+    "blade_swing",
+    "impact_big"
+   ],
+   "visual": "academy | flame_wall | blue_flame | impact_frame"
+  },
+  {
+   "id": "L304",
+   "scene": "s12_raid",
+   "speaker": "Kai_inner",
+   "text": "The Hollow King cracked. Then broke. Then fell into ten thousand pieces of blank paper.",
+   "emotion": "awed",
+   "sfx": [
+    "paper_rustle",
+    "glass",
+    "impact_big"
+   ],
+   "visual": "academy | pages | red_letters"
+  },
+  {
+   "id": "L305",
+   "scene": "s12_raid",
+   "speaker": "System",
+   "text": "World boss defeated. Raid cleared. Level up.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime",
+    "impact_big"
+   ],
+   "visual": "academy | levelup | ui:level 46 to 49 gold"
+  },
+  {
+   "id": "L306",
+   "scene": "s12_raid",
+   "speaker": "Kai_inner",
+   "text": "Level forty-nine. One level away. We cheered until our voices broke.",
+   "emotion": "smile",
+   "sfx": [
+    "crowd_panic"
+   ],
+   "visual": "academy | wide"
+  },
+  {
+   "id": "L307",
+   "scene": "s12_raid",
+   "speaker": "Kai_inner",
+   "text": "Day twenty-nine came. I fought every Hollow left in the city. Twelve hours. Every co-op quest the System had.",
+   "emotion": "tense",
+   "sfx": [
+    "impact",
+    "blade_swing",
+    "impact"
+   ],
+   "visual": "academy | kai:determined | speed_lines"
+  },
+  {
+   "id": "L308",
+   "scene": "s12_raid",
+   "speaker": "System",
+   "text": "Experience gained: zero.",
+   "emotion": "cold",
+   "sfx": [
+    "ui_tick_down"
+   ],
+   "visual": "academy | ui:exp zero red"
+  },
+  {
+   "id": "L309",
+   "scene": "s12_raid",
+   "speaker": "Kai",
+   "text": "Zero? Why zero?",
+   "emotion": "panic",
+   "sfx": [],
+   "visual": "academy | kai:shock closeup"
+  },
+  {
+   "id": "L310",
+   "scene": "s12_raid",
+   "speaker": "System",
+   "text": "The final level cannot be earned through battle.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime"
+   ],
+   "visual": "system_world | ui:quest gold"
+  },
+  {
+   "id": "L311",
+   "scene": "s12_raid",
+   "speaker": "Kai",
+   "text": "Then how? Bonds? I've bonded with everyone! I bonded with a chair!",
+   "emotion": "panic",
+   "sfx": [
+    "comedic_sting"
+   ],
+   "visual": "academy | kai:shock"
+  },
+  {
+   "id": "L312",
+   "scene": "s12_raid",
+   "speaker": "System",
+   "text": "Not every bond is complete.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime"
+   ],
+   "visual": "system_world | ui:quest gold"
+  },
+  {
+   "id": "L313",
+   "scene": "s12_raid",
+   "speaker": "Kai_inner",
+   "text": "Not complete. I'd shared meals, fights, jokes, and broken ribs with all of them.",
+   "emotion": "thoughtful",
+   "sfx": [],
+   "visual": "kai:closeup"
+  },
+  {
+   "id": "L314",
+   "scene": "s12_raid",
+   "speaker": "Kai_inner",
+   "text": "But there was one thing I'd been carrying alone since the very first day.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "kai:closeup | rim_light cyan"
+  },
+  {
+   "id": "L315",
+   "scene": "s13_last_level",
+   "speaker": "Kai_inner",
+   "text": "That night, the sky's seams glowed. One night left. One level. And no idea how.",
+   "emotion": "quiet",
+   "sfx": [
+    "wind"
+   ],
+   "visual": "tower_top | kai:calm | cracks"
+  },
+  {
+   "id": "L316",
+   "scene": "s13_last_level",
+   "speaker": "Kai_inner",
+   "text": "I sat on the roof and read my own status screen. Over and over. Like a test I was failing.",
+   "emotion": "quiet",
+   "sfx": [
+    "ui_tick"
+   ],
+   "visual": "tower_top | kai:calm closeup | ui:level 49 cyan"
+  },
+  {
+   "id": "L317",
+   "scene": "s13_last_level",
+   "speaker": "Kai_inner",
+   "text": "Then I heard the stairs. All of them came up. Even Corvin. Even the very tired horse, almost.",
+   "emotion": "warm",
+   "sfx": [
+    "footsteps",
+    "footsteps"
+   ],
+   "visual": "tower_top | lucien:smile | seren:smile"
+  },
+  {
+   "id": "L318",
+   "scene": "s13_last_level",
+   "speaker": "Elsa",
+   "text": "You're not in bed. I'm not even surprised anymore.",
+   "emotion": "dry",
+   "sfx": [],
+   "visual": "tower_top | elsa:smirk"
+  },
+  {
+   "id": "L319",
+   "scene": "s13_last_level",
+   "speaker": "Seren",
+   "text": "Kai. I think I know what the last level is. And I think you know too.",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "tower_top | seren:serious closeup"
+  },
+  {
+   "id": "L320",
+   "scene": "s13_last_level",
+   "speaker": "Kai_inner",
+   "text": "I did. There was one thing I'd never given them. The truth. All of it.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "kai:closeup"
+  },
+  {
+   "id": "L321",
+   "scene": "s13_last_level",
+   "speaker": "Kai",
+   "text": "I'm not from this world. I read it. Crown of Ash was a web novel. On my phone.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "tower_top | kai:calm closeup"
+  },
+  {
+   "id": "L322",
+   "scene": "s13_last_level",
+   "speaker": "Kai",
+   "text": "I know how all of you were supposed to end. I've known since the first day.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "tower_top | kai:calm"
+  },
+  {
+   "id": "L323",
+   "scene": "s13_last_level",
+   "speaker": "Kai_inner",
+   "text": "I told them everything. Chapter four hundred. The Footnotes. The death flags I'd hidden.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "tower_top | wide"
+  },
+  {
+   "id": "L324",
+   "scene": "s13_last_level",
+   "speaker": "Kai_inner",
+   "text": "Nobody spoke. I waited for someone to leave.",
+   "emotion": "tense",
+   "sfx": [
+    "wind",
+    "heartbeat"
+   ],
+   "visual": "tower_top | kai:tense closeup"
+  },
+  {
+   "id": "L325",
+   "scene": "s13_last_level",
+   "speaker": "Corvin",
+   "text": "Young man. I have been headmaster for forty years. I have always suspected the world was a book.",
+   "emotion": "calm",
+   "sfx": [],
+   "visual": "tower_top | corvin:calm"
+  },
+  {
+   "id": "L326",
+   "scene": "s13_last_level",
+   "speaker": "Corvin",
+   "text": "I am simply relieved it was a good one.",
+   "emotion": "smile",
+   "sfx": [],
+   "visual": "tower_top | corvin:smirk"
+  },
+  {
+   "id": "L327",
+   "scene": "s13_last_level",
+   "speaker": "Mira",
+   "text": "I saw your page once, Kai. Before. It was blank. I thought it meant you'd die.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "tower_top | mira:calm closeup"
+  },
+  {
+   "id": "L328",
+   "scene": "s13_last_level",
+   "speaker": "Mira",
+   "text": "Now I think it meant nobody had written you yet.",
+   "emotion": "smile",
+   "sfx": [],
+   "visual": "tower_top | mira:smile"
+  },
+  {
+   "id": "L329",
+   "scene": "s13_last_level",
+   "speaker": "Aria",
+   "text": "So you knew my father would make me marry a stranger. And you helped me anyway.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "tower_top | aria:serious"
+  },
+  {
+   "id": "L330",
+   "scene": "s13_last_level",
+   "speaker": "Rook",
+   "text": "You knew I'd betray everyone. And you made me your brother instead.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "tower_top | rook:serious"
+  },
+  {
+   "id": "L331",
+   "scene": "s13_last_level",
+   "speaker": "Varn",
+   "text": "You knew I was the villain. And you came to dinner.",
+   "emotion": "cold",
+   "sfx": [],
+   "visual": "tower_top | varn:calm"
+  },
+  {
+   "id": "L332",
+   "scene": "s13_last_level",
+   "speaker": "Elsa",
+   "text": "You knew. And you still let me hit you with a broom.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "tower_top | elsa:smirk"
+  },
+  {
+   "id": "L333",
+   "scene": "s13_last_level",
+   "speaker": "Finn",
+   "text": "Was I in the book? Was I cool in the book?",
+   "emotion": "smile",
+   "sfx": [],
+   "visual": "tower_top | finn:smile"
+  },
+  {
+   "id": "L334",
+   "scene": "s13_last_level",
+   "speaker": "Kai",
+   "text": "You weren't in the book, Finn.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "tower_top | kai:smile"
+  },
+  {
+   "id": "L335",
+   "scene": "s13_last_level",
+   "speaker": "Finn",
+   "text": "Then I'm in this one. That's better.",
+   "emotion": "smile",
+   "sfx": [],
+   "visual": "tower_top | finn:smile closeup"
+  },
+  {
+   "id": "L336",
+   "scene": "s13_last_level",
+   "speaker": "Dorian",
+   "text": "For the record, I'm still angry you read my poems. But I'm not leaving.",
+   "emotion": "dry",
+   "sfx": [],
+   "visual": "tower_top | dorian:smirk"
+  },
+  {
+   "id": "L337",
+   "scene": "s13_last_level",
+   "speaker": "Seren",
+   "text": "None of us are. That's the point, Kai.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "tower_top | seren:smile closeup"
+  },
+  {
+   "id": "L338",
+   "scene": "s13_last_level",
+   "speaker": "Lucien",
+   "text": "Kai. You didn't just read our story. You stayed in it. That's the difference between a reader and a friend.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "tower_top | lucien:smile closeup"
+  },
+  {
+   "id": "L339",
+   "scene": "s13_last_level",
+   "speaker": "System",
+   "text": "Full truth shared with all main characters.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime",
+    "riser_long"
+   ],
+   "visual": "tower_top | wide | rim_light gold"
+  },
+  {
+   "id": "L340",
+   "scene": "s13_last_level",
+   "speaker": "System",
+   "text": "Party bond complete. The Unwritten. Final level unlocked.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime",
+    "magic_flare"
+   ],
+   "visual": "system_world | ui:passive gold"
+  },
+  {
+   "id": "L341",
+   "scene": "s13_last_level",
+   "speaker": "System",
+   "text": "Level up. Kai is now level fifty.",
+   "emotion": "cold",
+   "sfx": [
+    "impact_big",
+    "magic_flare"
+   ],
+   "visual": "tower_top | levelup | ui:level 49 to 50 gold | impact_frame"
+  },
+  {
+   "id": "L342",
+   "scene": "s13_last_level",
+   "speaker": "Kai_inner",
+   "text": "Level fifty. Not from a monster. Not from a raid. From telling my friends who I really am.",
+   "emotion": "awed",
+   "sfx": [],
+   "visual": "kai:closeup | rim_light gold"
+  },
+  {
+   "id": "L343",
+   "scene": "s13_last_level",
+   "speaker": "Kai_inner",
+   "text": "We sat on that roof until dawn. Nobody said much. Nobody needed to.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "tower_top | wide"
+  },
+  {
+   "id": "L344",
+   "scene": "s13_last_level",
+   "speaker": "Kai_inner",
+   "text": "Just before sunrise, my phone buzzed. Two percent. One new notification. Under my comment.",
+   "emotion": "tense",
+   "sfx": [
+    "ui_tick"
+   ],
+   "visual": "bedroom_phone | kai:shock"
+  },
+  {
+   "id": "L345",
+   "scene": "s13_last_level",
+   "speaker": "Kai_inner",
+   "text": "The Author had typed something. And then deleted it. Typing. Deleted. Typing.",
+   "emotion": "tense",
+   "sfx": [
+    "keyboard",
+    "ui_tick_down"
+   ],
+   "visual": "phone_comment | text:The Author is typing..."
+  },
+  {
+   "id": "L346",
+   "scene": "s13_last_level",
+   "speaker": "Kai_inner",
+   "text": "Nothing came. But somebody, somewhere, had almost said something. That was more than yesterday.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "kai:calm closeup"
+  },
+  {
+   "id": "L347",
+   "scene": "s14_collapse",
+   "speaker": "System",
+   "text": "Day thirty. Chapter three hundred ninety-nine has ended.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime",
+    "sub_drop"
+   ],
+   "visual": "system_world | ui:collapse 0"
+  },
+  {
+   "id": "L348",
+   "scene": "s14_collapse",
+   "speaker": "Kai_inner",
+   "text": "The sunrise stopped halfway. Like someone had stopped writing the sun.",
+   "emotion": "dread",
+   "sfx": [
+    "silence",
+    "sub_drop"
+   ],
+   "visual": "academy | cracks | wide"
+  },
+  {
+   "id": "L349",
+   "scene": "s14_collapse",
+   "speaker": "Kai_inner",
+   "text": "Then the sky tore. Not like glass. Like paper. Slowly. Loudly. From one end of the world to the other.",
+   "emotion": "dread",
+   "sfx": [
+    "paper_rustle",
+    "impact_big",
+    "glitch"
+   ],
+   "visual": "academy | cracks | pages | red_letters"
+  },
+  {
+   "id": "L350",
+   "scene": "s14_collapse",
+   "speaker": "Kai_inner",
+   "text": "The far mountains went white. Blank. Erased. The edge of the map was coming closer.",
+   "emotion": "panic",
+   "sfx": [
+    "wind",
+    "glitch"
+   ],
+   "visual": "academy | crowd_silhouettes | cracks"
+  },
+  {
+   "id": "L351",
+   "scene": "s14_collapse",
+   "speaker": "Kai_inner",
+   "text": "People in the city started forgetting small things. Street names. Their neighbors' faces. Then bigger things.",
+   "emotion": "dread",
+   "sfx": [
+    "glitch"
+   ],
+   "visual": "academy | crowd_silhouettes"
+  },
+  {
+   "id": "L352",
+   "scene": "s14_collapse",
+   "speaker": "Seren",
+   "text": "It's not just erasing places. It's erasing what we remember about them.",
+   "emotion": "panic",
+   "sfx": [],
+   "visual": "academy | seren:shock closeup"
+  },
+  {
+   "id": "L353",
+   "scene": "s14_collapse",
+   "speaker": "Kai_inner",
+   "text": "If the world forgot itself, there'd be nothing left to save. We didn't have days anymore. We had hours.",
+   "emotion": "dread",
+   "sfx": [
+    "heartbeat_fast"
+   ],
+   "visual": "kai:tense closeup"
+  },
+  {
+   "id": "L354",
+   "scene": "s14_collapse",
+   "speaker": "System",
+   "text": "World collapse has begun.",
+   "emotion": "glitch",
+   "sfx": [
+    "glitch",
+    "impact_big"
+   ],
+   "visual": "system_world | ui:event red"
+  },
+  {
+   "id": "L355",
+   "scene": "s14_collapse",
+   "speaker": "System",
+   "text": "Main quest updated. Save the world.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime",
+    "riser_short"
+   ],
+   "visual": "system_world | ui:quest gold"
+  },
+  {
+   "id": "L356",
+   "scene": "s14_collapse",
+   "speaker": "Kai_inner",
+   "text": "Thirty days ago, I was level six. I got level two from jam.",
+   "emotion": "calm",
+   "sfx": [],
+   "visual": "kai:calm closeup"
+  },
+  {
+   "id": "L357",
+   "scene": "s14_collapse",
+   "speaker": "Kai_inner",
+   "text": "Now I stood at the Academy gate with the strongest party this story had ever seen.",
+   "emotion": "determined",
+   "sfx": [
+    "footsteps_slow"
+   ],
+   "visual": "academy | lucien:determined | aria:determined"
+  },
+  {
+   "id": "L358",
+   "scene": "s14_collapse",
+   "speaker": "Kai_inner",
+   "text": "A protagonist. A knight. A gambling mage. A villain and his sister. A maid. A princess with a calendar.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "academy | rook:smirk | varn:calm"
+  },
+  {
+   "id": "L359",
+   "scene": "s14_collapse",
+   "speaker": "Kai_inner",
+   "text": "And two first-years who refused to stay behind.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "academy | finn:determined | dorian:determined"
+  },
+  {
+   "id": "L360",
+   "scene": "s14_collapse",
+   "speaker": "Kai_inner",
+   "text": "Behind us, four hundred people stood at the Academy windows. Watching. Remembering us, as hard as they could.",
+   "emotion": "awed",
+   "sfx": [
+    "crowd_panic"
+   ],
+   "visual": "academy | crowd_silhouettes | rim_light gold"
+  },
+  {
+   "id": "L361",
+   "scene": "s14_collapse",
+   "speaker": "Kai_inner",
+   "text": "In episode three, I learned something. A story its readers love doesn't end easily.",
+   "emotion": "thoughtful",
+   "sfx": [],
+   "visual": "kai:closeup"
+  },
+  {
+   "id": "L362",
+   "scene": "s14_collapse",
+   "speaker": "Kai_inner",
+   "text": "Somewhere, on a phone at two percent, someone was reading this too. I hoped they loved it a little.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "bedroom_phone | kai:calm"
+  },
+  {
+   "id": "L363",
+   "scene": "s14_collapse",
+   "speaker": "Lucien",
+   "text": "Ready, Margin Writer?",
+   "emotion": "determined",
+   "sfx": [
+    "blade_draw"
+   ],
+   "visual": "academy | lucien:determined closeup | blue_flame"
+  },
+  {
+   "id": "L364",
+   "scene": "s14_collapse",
+   "speaker": "Kai",
+   "text": "Level fifty. Difficulty maximum. One world. No chapter four hundred.",
+   "emotion": "determined",
+   "sfx": [],
+   "visual": "academy | kai:determined closeup"
+  },
+  {
+   "id": "L365",
+   "scene": "s14_collapse",
+   "speaker": "Kai",
+   "text": "Okay. Let's go write one.",
+   "emotion": "determined",
+   "sfx": [
+    "impact_big",
+    "magic_flare"
+   ],
+   "visual": "academy | kai:determined | speed_lines | impact_frame"
+  },
+  {
+   "id": "L366",
+   "scene": "s14_collapse",
+   "speaker": "Kai_inner",
+   "text": "And the eight of us walked toward the edge of the world.",
+   "emotion": "determined",
+   "sfx": [
+    "footsteps_slow",
+    "riser_long"
+   ],
+   "visual": "academy | wide | rim_light gold"
+  },
+  {
+   "id": "L367",
+   "scene": "s15_end",
+   "speaker": "Kai",
+   "text": "The world is breaking. Next episode, we save it. Or we become a very sad footnote.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "system_world | kai:smirk closeup"
+  },
+  {
+   "id": "L368",
+   "scene": "s15_end",
+   "speaker": "Kai",
+   "text": "If you want to see a level-fifty butler fight the end of a book... you know what to do.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "system_world | kai:smile"
+  }
+ ],
+ "word_count": 4644
+}
