@@ -1,0 +1,83 @@
+[
+ {
+  "id": "L002",
+  "start": 6.948,
+  "end": 11.082,
+  "timecode": "0:06",
+  "speaker": "Celia",
+  "text": "Co-Author. The First Page will now decide. Miracle. Or heresy.",
+  "why": "Cold open"
+ },
+ {
+  "id": "L012",
+  "start": 48.554,
+  "end": 49.914,
+  "timecode": "0:48",
+  "speaker": "Kai_inner",
+  "text": "They wrote down the egg.",
+  "why": "Knights for breakfast"
+ },
+ {
+  "id": "L065",
+  "start": 296.016,
+  "end": 300.316,
+  "timecode": "4:56",
+  "speaker": "Kai",
+  "text": "You also said I'd write my heresy down. This is it. Your well is sick.",
+  "why": "First co-op quest with Celia"
+ },
+ {
+  "id": "L105",
+  "start": 482.527,
+  "end": 484.047,
+  "timecode": "8:02",
+  "speaker": "Celia",
+  "text": "This jam. Is a sin.",
+  "why": "The first cake"
+ },
+ {
+  "id": "L137",
+  "start": 619.387,
+  "end": 621.458,
+  "timecode": "10:19",
+  "speaker": "Celia",
+  "text": "...Can I get detention every day?",
+  "why": "Celia goes to class"
+ },
+ {
+  "id": "L155",
+  "start": 705.11,
+  "end": 709.97,
+  "timecode": "11:45",
+  "speaker": "Celia",
+  "text": "You knew. From the first day. You looked at me and you knew how I die.",
+  "why": "The notebook"
+ },
+ {
+  "id": "L212",
+  "start": 978.013,
+  "end": 981.097,
+  "timecode": "16:18",
+  "speaker": "Kai",
+  "text": "Margin note. The Saintess is allowed to rest.",
+  "why": "The Grey Fever"
+ },
+ {
+  "id": "L347",
+  "start": 1610.147,
+  "end": 1612.549,
+  "timecode": "26:50",
+  "speaker": "Celia",
+  "text": "He is a footnote. And footnotes are allowed.",
+  "why": "Verdict"
+ },
+ {
+  "id": "L367",
+  "start": 1693.631,
+  "end": 1697.591,
+  "timecode": "28:13",
+  "speaker": "Kai_inner",
+  "text": "And over Celia, who had just been saved, who had just laughed... seven.",
+  "why": "Nightmare cliffhanger"
+ }
+]
