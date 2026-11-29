@@ -1,6 +1,6 @@
-"""UNWRITTEN — Episode 6 (Season 2, Ep. 2): "Difficulty: Maximum".
+"""UNWRITTEN — Episode 6 (Season 2, Ep. 2): "Difficulty: Hard" (arc "Level Up", 1/10).
 
-speakers: Kai, Kai_inner, Lucien, Elsa, Seren, Dorian, Finn, Aria, Rook, Varn, Mira, Corvin, System, none
+speakers: Kai, Kai_inner, Lucien, Elsa, Seren, Dorian, Finn, Aria, Rook, Corvin, Celia, System, none
 """
 import json
 import re
@@ -9,7 +9,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 SERIES = "UNWRITTEN"
 EPISODE = 6
-TITLE = "Difficulty: Maximum"
+TITLE = "Difficulty: Hard"
 SCENES = []
 
 
@@ -17,9 +17,22 @@ def scene(sid, title, ambience, music):
     SCENES.append({"scene": sid, "title": title, "ambience": ambience, "music": music, "lines": []})
 
 
+def _split(text):
+    sents = re.findall(r"[^.!?]+[.!?]+(?:\s+|$)", text)
+    if len(text.split()) <= 20 or len(sents) < 2:
+        return [text]
+    best, cut = None, 1
+    for k in range(1, len(sents)):
+        d = abs(len(" ".join(sents[:k]).split()) - len(text.split()) / 2)
+        if best is None or d < best:
+            best, cut = d, k
+    return ["".join(sents[:cut]).strip(), "".join(sents[cut:]).strip()]
+
+
 def L(speaker, text, emotion="neutral", sfx=None, visual="", **kw):
-    SCENES[-1]["lines"].append({"speaker": speaker, "text": text, "emotion": emotion,
-                                "sfx": sfx or [], "visual": visual, **kw})
+    for j, part in enumerate(_split(text)):
+        SCENES[-1]["lines"].append({"speaker": speaker, "text": part, "emotion": emotion,
+                                    "sfx": (sfx or []) if j == 0 else [], "visual": visual, **kw})
 
 
 exec(open(HERE / "part1.py").read())

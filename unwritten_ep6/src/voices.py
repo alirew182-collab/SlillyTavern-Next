@@ -33,6 +33,7 @@ CAST = {
     "Hollow": ("am_onyx", 0.86, "en-us"),
     "Aria": ("af_kore", 0.98, "en-us"),
     "Rook": ("am_fenrir", 1.05, "en-us"),
+    "Celia": ("bf_isabella", 0.97, "en-gb"),
 }
 
 # emotion -> speed multiplier (fear faster, threat slower)

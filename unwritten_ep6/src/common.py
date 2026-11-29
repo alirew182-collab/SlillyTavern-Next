@@ -35,12 +35,12 @@ SPEAKER_COLOR = {
     "Varn": FIRE, "Elsa": (230, 230, 240), "Tobias": GOLD, "System": CYAN,
     "Guard": (180, 180, 190), "Editor": FIRE, "Mira": (200, 220, 255),
     "Seren": (255, 214, 120), "Corvin": (190, 140, 255), "Dorian": (255, 140, 80), "Finn": (140, 230, 150),
-    "Hollow": (160, 160, 170), "Aria": (200, 215, 235), "Rook": (200, 140, 255),
+    "Hollow": (160, 160, 170), "Aria": (200, 215, 235), "Rook": (200, 140, 255), "Celia": (255, 225, 150),
 }
 SPEAKER_NAME = {"Kai_inner": "KAI (thinking)", "Kai": "KAI", "Lucien": "LUCIEN",
                 "Varn": "DUKE VARN", "Elsa": "ELSA", "Tobias": "TOBIAS", "System": "SYSTEM",
                 "Guard": "GUARD", "Editor": "THE EDITOR", "Mira": "MIRA",
-                "Seren": "SEREN", "Corvin": "HEADMASTER CORVIN", "Dorian": "DORIAN", "Finn": "FINN", "Hollow": "HOLLOW", "Aria": "ARIA", "Rook": "ROOK"}
+                "Seren": "SEREN", "Corvin": "HEADMASTER CORVIN", "Dorian": "DORIAN", "Finn": "FINN", "Hollow": "HOLLOW", "Aria": "ARIA", "Rook": "ROOK", "Celia": "SAINTESS CELIA"}
 
 
 @lru_cache(maxsize=64)

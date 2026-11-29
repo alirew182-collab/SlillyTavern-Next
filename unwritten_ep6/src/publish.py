@@ -65,31 +65,25 @@ def thumbnail(variant):
     W, H = 1280, 720
     import inserts as INS
     if variant == "A":
-        im = INS.difficulty(W, H, 5.0, ("text:MAXIMUM",)).convert("RGBA")
+        im = INS.difficulty(W, H, 5.0, ("text:HARD",)).convert("RGBA")
         im = Image.fromarray((np.asarray(im, np.float32) * np.array([0.8, 0.8, 0.8, 1.0])).astype(np.uint8), "RGBA")
         k_ = CH.get("Kai", "shock", 2).resize((640, 783))
-        BGS.glow(im, (170, 40, 255), (-80, 60, 600, 760), 70, 160)
+        BGS.glow(im, (255, 200, 90), (-80, 60, 600, 760), 70, 140)
         im.alpha_composite(k_, (-90, 0))
         d = ImageDraw.Draw(im)
-        d.text((880, 640), "30 DAYS TO LEVEL 50", font=font("anton", 70), fill=WHITE, anchor="mm",
+        d.text((880, 640), "100 DAYS TO LEVEL 50", font=font("anton", 70), fill=WHITE, anchor="mm",
                stroke_width=7, stroke_fill=INK)
     else:
         im = bg("manor_ext", "academy")
+        BGS.glow(im, (255, 230, 150), (700, 40, 1300, 720), 90, 150)
+        c = CH.get("Celia", "angry").resize((560, 685))
+        im.alpha_composite(c, (700, 60))
+        k_ = CH.get("Kai", "shock").resize((560, 685))
+        BGS.glow(im, CYAN, (-60, 60, 560, 720), 70, 110)
+        im.alpha_composite(k_, (20, 60))
         d = ImageDraw.Draw(im)
-        for k in range(9):          # torn sky
-            x = 80 + k * 140
-            d.line([(x, 0), (x + 60, 120), (x + 10, 230), (x + 70, 330)], fill=(255, 255, 255, 255), width=6)
-        BGS.glow(im, (255, 255, 255), (0, -100, 1280, 300), 80, 120)
-        party = [("Aria", "angry", 900), ("Varn", "calm", 660), ("Rook", "smirk", 400), ("Lucien", "angry", 140)]
-        for n, ex, x in party:
-            c = CH.get(n, ex).resize((400, 489))
-            im.alpha_composite(c, (x, 250))
-        k_ = CH.get("Kai", "angry").resize((520, 636))
-        BGS.glow(im, GOLD, (400, 120, 900, 720), 70, 110)
-        im.alpha_composite(k_, (380, 110))
-        d = ImageDraw.Draw(im)
-        d.text((640, 650), "LV 6 → 50", font=font("anton", 110), fill=GOLD, anchor="mm",
-               stroke_width=9, stroke_fill=INK)
+        d.text((640, 650), "MIRACLE OR HERESY?", font=font("anton", 92), fill=GOLD, anchor="mm",
+               stroke_width=8, stroke_fill=INK)
     d = ImageDraw.Draw(im)
     logo(d, 28, 52, 64)
     badge(d, 1280 - 170, 22, "EP 6")
@@ -114,54 +108,53 @@ def playlist_cover():
 
 
 def youtube_md(tl):
-    titles = ["Difficulty: Maximum — UNWRITTEN Ep. 6",
-              "30 Days to Reach Level 50 Before the World Ends",
-              "The Story Keeps Raising the Difficulty"]
-    chap = {"s01_hook": "Difficulty rising", "s02_quiet": "One quiet week", "s03_difficulty": "The rules change",
-            "s03b_author": "A message to the Author", "s04_plan": "The training schedule",
-            "s05_aria": "Days 1–5: the labyrinth (Hard)", "s06_nightmare": "Day 6: Nightmare",
-            "s07_north": "Days 6–12: Varn's war camp", "s08_hell": "Day 13: Hell",
-            "s09_drafts": "Days 13–20: the Tower of Drafts", "s10_library": "Days 21–26: learning to write",
-            "s11_maximum": "Day 27: Maximum", "s11b_eve": "The night before the raid",
-            "s12_raid": "The Hollow King", "s13_last_level": "The last level", "s14_collapse": "The world begins to break",
-            "s15_end": "Next time"}
+    titles = ["Difficulty: Hard — UNWRITTEN Ep. 6",
+              "100 Days to Level 50 Before the World Ends",
+              "Hard Mode Ruined Breakfast. Then the Saintess Came"]
+    chap = {"s01_hook": "One hundred days", "s02_quiet": "One quiet week", "s03_difficulty": "The rules change",
+            "s03b_author": "A message to the Author", "s03c_roof": "The protagonist on the roof",
+            "s04_plan": "The plan", "s04b_seren": "The main characters we haven't met",
+            "s05_hardlife": "Days 1–3: hard mode, everywhere", "s06_labyrinth": "Days 4–6: the labyrinth",
+            "s07_golem": "Day 7: the golem", "s08_night": "Aria's father", "s09_floor20": "Days 8–10: the trust door",
+            "s10_saintess": "The Saintess", "s10c_tea": "Judgment with tea", "s10b_chapel": "The chapel",
+            "s11_end": "Next time"}
     chapters = [f"{mmss(0 if i == 0 else s['start'])} {chap.get(s['scene'], s['title'])}" for i, s in enumerate(tl["scenes"])]
     md = ["# YouTube upload kit — UNWRITTEN · Episode 6", "", "## Title options (≤ 60 chars)"]
     md += [f"{i}. {t} ({len(t)})" for i, t in enumerate(titles, 1)]
     md += ["", "## Description", "",
-           "UNWRITTEN · Episode 6 — Difficulty: Maximum.", "",
-           "The story has noticed Kai's changes. To restore balance, it raises the difficulty every few days: "
-           "Hard, Nightmare, Hell, Maximum. In thirty days, chapter 399 ends, and there is no chapter 400. "
-           "When the story ends, the world collapses. To survive, Kai must climb from level 6 to level 50, "
-           "and he can only do it together with the main characters: Aria's labyrinth, Duke Varn's war camp in the north, "
-           "the Tower of Drafts with Lucien and Rook, and skill training with Seren and Headmaster Corvin.", "",
+           "UNWRITTEN · Episode 6 — Difficulty: Hard. Arc 'Level Up' begins (1 of 10).", "",
+           "The story has noticed Kai's changes. It raises the difficulty every twenty days. "
+           "In one hundred days, chapter 399 ends, and there is no chapter 400. To survive, Kai must climb from "
+           "level 6 to level 50, and he can only level up together with the main characters. Days 1–10: hard-mode "
+           "breakfast, a stew that fights back, Aria's labyrinth, and the arrival of the Saintess Celia, "
+           "who has come to decide whether Kai is a miracle or a heresy.", "",
            "▶ Episode 5: https://youtu.be/XXXXXXXXXXX",
            "▶ Full series playlist: https://youtube.com/playlist?list=XXXX", "",
            "An original animated manhwa-style series. All characters and the world of Crown of Ash are original.", "",
            "⏱ Chapters", *chapters, "",
-           "Next: the world is breaking. The Unwritten go to save it. Subscribe so you don't miss it.", "",
+           "Next: the Saintess's trial, and difficulty: nightmare. Subscribe so you don't miss it.", "",
            "#manhwa #animatedstory #unwritten #isekai #system", "",
            "## Tags",
-           "unwritten, unwritten series, manhwa, motion manhwa, animated story, difficulty maximum, level up, "
-           "system manhwa, training arc, found family, world ending, web novel, crown of ash, episode 6, season 2", "",
+           "unwritten, unwritten series, manhwa, motion manhwa, animated story, hard mode, level up, "
+           "system manhwa, training arc, saintess, found family, web novel, crown of ash, episode 6, season 2", "",
            "## Pinned comment",
-           "Which training arc was your favorite: the labyrinth, the north, or the Tower of Drafts? 👇",
+           "Strength 3, Magic 0, Luck 99. How would YOU level up Kai? 👇",
            "", "## Playlist", "Title: UNWRITTEN | The Extra Who Broke the Plot (Full Series)",
            "Cover: playlist_cover.png"]
     (OUT / "youtube.md").write_text("\n".join(md) + "\n")
 
 
 MOMENTS = [
-    ("Difficulty: maximum.", "Cold open: difficulty climbs"),
-    ("Level fifty. I'm level six. I got level six from jam!", "Stakes + core joke"),
+    ("World collapse in one hundred days.", "Cold open"),
+    ("Level fifty. I'm level six. I got level two from jam!", "Stakes + core joke"),
     ("Hard mode eggs! Kai, this is a crisis!", "Hard-mode daily life"),
-    ("Margin note! Finn ducks!", "Nightmare mode: Finn saved"),
-    ("Warmth makes you slow. Cold makes you honest. What do you want, butler? Honestly.", "Varn's training"),
-    ("I remember who I am. You're just the draft. I'm the version with friends.", "Lucien vs draft Lucien"),
-    ("World boss: The Hollow King. Level: ninety-nine. Difficulty: maximum.", "World boss"),
-    ("I'm not from this world. I read it. Crown of Ash was a web novel. On my phone.", "Kai tells the truth"),
-    ("Level up. Kai is now level fifty.", "Level 50"),
-    ("World collapse has begun.", "Cliffhanger"),
+    ("Margin note. This stew has been made with love.", "First co-op quest"),
+    ("Margin note. Its left knee is cracked.", "Golem fight"),
+    ("I think I love it.", "Aria's bond"),
+    ("Main characters aren't born. They're the ones who keep showing up. You keep showing up.", "Finn"),
+    ("Are you a miracle sent to save this world? Or a heresy that broke it?", "The Saintess"),
+    ("Margin note. The Saintess is tired.", "Chapel"),
+    ("You have ten days to show me which one you are.", "Cliffhanger"),
 ]
 
 

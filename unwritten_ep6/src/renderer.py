@@ -31,7 +31,7 @@ def _np_layer(key, img):
     return _NP[key]
 CHARS = {"kai": "Kai", "lucien": "Lucien", "varn": "Varn", "elsa": "Elsa", "tobias": "Tobias",
          "guard": "Guard", "editor": "Editor", "mira": "Mira", "seren": "Seren", "corvin": "Corvin",
-         "dorian": "Dorian", "finn": "Finn", "hollow": "Hollow", "aria": "Aria", "rook": "Rook"}
+         "dorian": "Dorian", "finn": "Finn", "hollow": "Hollow", "aria": "Aria", "rook": "Rook", "celia": "Celia"}
 EXPR = {"shock": "shock", "panic": "shock", "confused": "shock", "nervous": "shock",
         "surprised": "shock", "awe": "shock", "pain": "angry", "shout": "angry", "angry": "angry",
         "determined": "angry", "urgent": "angry", "suspicious": "angry", "tense": "calm",

@@ -28,7 +28,7 @@ TR.mkdir(parents=True, exist_ok=True)
 SAFE_X1 = W - 140          # right UI column
 SAFE_Y0, SAFE_Y1 = 200, H - 400
 
-NEW_LINES = {"T001": ("Kai", "Thirty days. Forty-four levels. And the difficulty keeps going up.", "tense")}
+NEW_LINES = {"T001": ("Kai", "One hundred days. Level fifty. And the story keeps making it harder.", "tense")}
 
 
 def lines_by_text():
@@ -51,28 +51,26 @@ def new_line_wav(lid):
 # opts: visual=override, alts=[visuals for extra cuts], cut=seconds to keep, hit=True (BRAAM),
 #       sfx=[...], flags
 # ---------------------------------------------------------------------------
-HOOK = "difficulty | text:MAXIMUM"
+HOOK = "difficulty | text:HARD"
 TRAILER = {
-    "headline": ["UNWRITTEN · EPISODE 6", "DIFFICULTY: MAXIMUM"],
+    "headline": ["UNWRITTEN · EPISODE 6", "DIFFICULTY: HARD"],
     "items": [
         ("new", "T001", {"visual": HOOK, "hit": True}),
-        ("clip", "Chapter three hundred ninety-nine ends in thirty days. There is no chapter four hundred.", {"hit": True}),
+        ("clip", "Chapter three hundred ninety-nine ends in one hundred days. There is no chapter four hundred.", {"hit": True}),
         ("clip", "To survive the collapse, the Co-Author must reach level fifty.", {}),
-        ("clip", "Level fifty. I'm level six. I got level six from jam!", {"hit": True}),
-        ("clip", "Rule one. Never fight fair. Rule two. Never fight alone. Rule three. Watch my feet, not my sword.", {}),
-        ("clip", "Difficulty increased to: nightmare.", {"hit": True, "visual": "difficulty | text:NIGHTMARE"}),
-        ("clip", "Margin note! Finn ducks!", {"hit": True}),
-        ("clip", "Warmth makes you slow. Cold makes you honest. What do you want, butler? Honestly.", {}),
-        ("clip", "Difficulty increased to: hell.", {"hit": True, "visual": "difficulty | text:HELL"}),
-        ("clip", "Is that... me?", {"hit": True}),
-        ("clip", "I remember who I am. You're just the draft. I'm the version with friends.", {"hit": True}),
-        ("clip", "Difficulty increased to: maximum.", {"riser": True, "visual": "difficulty | text:MAXIMUM"}),
-        ("clip", "World boss: The Hollow King. Level: ninety-nine. Difficulty: maximum.", {"hit": True}),
-        ("clip", "Experience gained: zero.", {"hit": True}),
+        ("clip", "Level fifty. I'm level six. I got level two from jam!", {"hit": True}),
+        ("clip", "Luck ninety-nine? Brother. Marry me. I mean, gamble with me. Same thing.", {}),
+        ("clip", "Hard mode eggs! Kai, this is a crisis!", {"hit": True}),
+        ("clip", "My chair has a death flag. A chair. Look at it.", {}),
+        ("clip", "Rule one. Never fight fair. Rule two. Never fight alone. Rule three. Watch my feet, not my sword.", {"hit": True}),
+        ("clip", "Margin note. Its left knee is cracked.", {"hit": True}),
+        ("clip", "We ran. And then we won. My father would hate that.", {}),
+        ("clip", "I am Celia, Saintess of the Church of the First Page.", {"riser": True}),
+        ("clip", "Are you a miracle sent to save this world? Or a heresy that broke it?", {"hit": True}),
         ("silence", 0.5),
-        ("clip", "World collapse has begun.", {"cut": 0.5, "cut_words": ["World", "collapse—"],
-                                           "visual": "academy | cracks | pages | red_letters", "end_black": 0.35}),
-        ("clip", "Okay. Let's go write one.", {"chime": True}),
+        ("clip", "You have ten days to show me which one you are.", {"cut": 0.5, "cut_words": ["You", "have", "ten", "days—"],
+                                                                 "end_black": 0.35}),
+        ("clip", "Okay. Day one. Level six. Let's go.", {"chime": True}),
         ("tail", 2.4, {"text": ["FULL EPISODE", "ON THE CHANNEL"]}),
         ("loop", 0.9, {"visual": HOOK}),
     ],
@@ -90,12 +88,12 @@ TEASER_FUNNY = {
 }
 
 TEASER_SCARY = {
-    "headline": ["THE LAST LEVEL", "WASN'T EXP"],
+    "headline": ["THE SAINTESS", "CAME TO JUDGE HIM"],
     "items": [
-        ("clip", "I'm not from this world. I read it. Crown of Ash was a web novel. On my phone.", {"hit": True}),
-        ("clip", "You knew I'd betray everyone. And you made me your brother instead.", {}),
-        ("clip", "Then I'm in this one. That's better.", {}),
-        ("clip", "Level up. Kai is now level fifty.", {"hit": True, "riser": True}),
+        ("clip", "Secret: she can heal anyone. Except herself.", {"hit": True}),
+        ("clip", "Then write something true about me.", {}),
+        ("clip", "Margin note. The Saintess is tired.", {"hit": True}),
+        ("clip", "Nobody has said that to me in eleven years.", {"riser": True}),
         ("silence", 0.4),
         ("tail", 1.8, {"text": ["FULL EPISODE", "ON THE CHANNEL"]}),
     ],
@@ -487,13 +485,13 @@ def post_md():
     md = """# Trailer post kit — UNWRITTEN · Episode 6
 
 ## Title options
-1. Difficulty: MAXIMUM. 30 Days to Reach Level 50
-2. The World Ends in 30 Days and He's Level 6
-3. Every Few Days, the Story Gets Harder
+1. 100 Days to Level 50 (Difficulty: Hard)
+2. Hard Mode Ruined Breakfast, Then the Saintess Arrived
+3. He Has the Arms of a Kitten and 100 Days to Save the World
 
 ## Description
-UNWRITTEN · Episode 6 — Difficulty: Maximum.
-The story raises its difficulty every few days. In 30 days, the world collapses. Kai must reach level 50 with his friends before it does. 📈
+UNWRITTEN · Episode 6 — Difficulty: Hard. A new arc begins.
+The world collapses in 100 days. Kai is level 6 and must reach level 50, one friend at a time. Then the Saintess arrives to judge him. 📈
 Full episode (30 min): https://youtu.be/XXXXXXXXXXX  ← replace with the long video link
 Full series: https://youtube.com/playlist?list=XXXX
 
@@ -501,7 +499,7 @@ Full series: https://youtube.com/playlist?list=XXXX
 #manhwa #animation #isekai #unwritten #shorts
 
 ## Pinned comment
-Hard, Nightmare, Hell, Maximum. Which training arc would YOU survive? (Hard-mode breakfast counts.) 👇
+Strength 3, Luck 99. Which stat would YOU max first? 👇
 """
     (OUT / "trailer_post.md").write_text(md)
 
