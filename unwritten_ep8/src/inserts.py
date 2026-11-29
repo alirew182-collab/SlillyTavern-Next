@@ -92,6 +92,7 @@ def book_page(w, h, t, text=None, flags=()):
     page = _parchment(pw, ph, 2, burn="burning" in flags)
     d = ImageDraw.Draw(page)
     head = "CHAPTER 297" if "red_ink" in flags else ("DRAFT" if "crossed" in flags else "CHAPTER 3")
+    head = next((f[5:].replace("_", " ") for f in flags if str(f).startswith("head:")), head)
     d.text((pw / 2, 60), head, font=font("anton", 54), fill=(80, 40, 40, 255), anchor="mm")
     _faux_text(d, 60, 120, pw - 120, max(4, (ph - 200) // 40), 40)
     if "red_ink" in flags:
@@ -133,7 +134,7 @@ def phone(w, h, t, flags=(), text=None):
     f = font("sans", int(pw * 0.05), "SemiBold")
     fb = font("sans", int(pw * 0.055), "ExtraBold")
     ch399 = "ch399" in flags
-    d.text((x0 + 30, y0 + 40), f"Crown of Ash · Ch. {399 if ch399 else 300} · Comments", font=f, fill=(170, 180, 200, 255))
+    d.text((x0 + 30, y0 + 40), f"Crown of Ash · Ch. {399 if ch399 else (358 if 'reader' in flags else 300)} · Comments", font=f, fill=(170, 180, 200, 255))
     cy = y0 + ph * 0.25
     for i, (u, c) in enumerate((("ashfan99", "best novel ever!!"), ("lucienstan", "my king deserved better"))):
         d.ellipse([x0 + 30, cy, x0 + 90, cy + 60], fill=(80, 90, 130, 255))
@@ -141,9 +142,12 @@ def phone(w, h, t, flags=(), text=None):
         d.text((x0 + 105, cy + 40), c, font=f, fill=(200, 205, 220, 255))
         cy += 120
     msg = "Please write chapter 400. We're still here." if ch399 else "Worst ending ever. I could write it better."
+    reader = "reader" in flags and bool(text)
+    if reader:
+        msg = text
     k = min(len(msg), int(t * 26)) if not ("ch399" in flags and "author_reply" in flags) else len(msg)
     d.rounded_rectangle([x0 + 20, cy, x0 + pw - 20, cy + 150], 18, fill=(40, 60, 100, 255), outline=CYAN + (255,), width=3)
-    d.text((x0 + 40, cy + 14), "you", font=fb, fill=CYAN + (255,))
+    d.text((x0 + 40, cy + 14), "night_reader_17" if reader else "you", font=fb, fill=CYAN + (255,))
     # wrap
     words, line, lines = msg[:k].split(" "), "", []
     for wd in words:
@@ -154,7 +158,7 @@ def phone(w, h, t, flags=(), text=None):
             line = (line + " " + wd).strip()
     lines.append(line)
     for j, ln in enumerate(lines[:2]):
-        col = (255, 240, 120, 255) if (text and "write it better" in ln) else (235, 240, 250, 255)
+        col = (255, 240, 120, 255) if ((text and "write it better" in ln) or reader) else (235, 240, 250, 255)
         d.text((x0 + 40, cy + 56 + j * 42), ln, font=f, fill=col)
     if "author_reply" in flags and text:
         ny = y0 + ph * 0.5 if not ch399 else cy + 175

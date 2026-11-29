@@ -1284,7 +1284,7 @@
     "sub_drop",
     "heartbeat"
    ],
-   "visual": "book_page | text:NAME NOT RECORDED"
+   "visual": "book_page | head:CHAPTER_358 | text:NAME NOT RECORDED"
   },
   {
    "id": "L118",
@@ -3092,7 +3092,7 @@
    "text": "In the book, the boy reaches the prince and takes the bolt. His name is not recorded.",
    "emotion": "dread",
    "sfx": [],
-   "visual": "book_page | text:NAME NOT RECORDED"
+   "visual": "book_page | head:CHAPTER_358 | text:NAME NOT RECORDED"
   },
   {
    "id": "L298",
@@ -3553,7 +3553,7 @@
    "sfx": [
     "chime"
    ],
-   "visual": "book_page | text:FINN"
+   "visual": "book_page | head:BOOK_OF_HONORS | text:FINN"
   },
   {
    "id": "L342",
@@ -3580,7 +3580,7 @@
    "text": "Somewhere far away, on a phone in another world, someone left a comment on chapter three hundred and fifty-eight.",
    "emotion": "curious",
    "sfx": [],
-   "visual": "phone_comment | text:wait who is FINN?? why is he my favourite now"
+   "visual": "phone_comment | reader | text:wait who is FINN?? why is he my favourite now"
   },
   {
    "id": "L345",

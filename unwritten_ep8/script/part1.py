@@ -186,7 +186,7 @@ L("Kai_inner", "That night I couldn't sleep. So I read. Chapter three hundred an
 L("Kai_inner", "Lucien kneels to Cassius in front of two kingdoms. The Concord is signed on Valdren's terms. And one more sentence. At the very bottom.", "quiet",
   [], "book_page")
 L("Kai_inner", "A servant boy died in the crowd. His name was not recorded.", "dread", ["sub_drop", "heartbeat"],
-  "book_page | text:NAME NOT RECORDED")
+  "book_page | head:CHAPTER_358 | text:NAME NOT RECORDED")
 L("Kai_inner", "I'd read it four times. I'd never once wondered who he was.", "sad", [], "kai:sad closeup")
 L("Kai_inner", "In the morning, Finn's single flag had a crack in it. Like a page about to turn.", "dread", ["glitch"],
   "kitchen | finn:smile flags2")

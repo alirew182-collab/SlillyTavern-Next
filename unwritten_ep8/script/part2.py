@@ -166,7 +166,7 @@ L("Kai_inner", "Finn was already running. Six flags over his head. Through the c
 L("Finn", "Excuse me, Greta! Sorry, Tomas! Hi, Martin, move, please!", "shout", ["crowd_panic"],
   "arena | finn:shout flags6 | speed_lines")
 L("Kai_inner", "In the book, the boy reaches the prince and takes the bolt. His name is not recorded.", "dread",
-  [], "book_page | text:NAME NOT RECORDED")
+  [], "book_page | head:CHAPTER_358 | text:NAME NOT RECORDED")
 L("Kai_inner", "I took out my quill. My hand was shaking. I wrote in the margin of the world.", "determined",
   ["quill"], "kai:determined closeup | rim_light")
 L("Kai_inner", "Margin note. The boy in the background has a name. His name is Finn.", "determined", ["quill", "magic_flare"],
@@ -242,12 +242,12 @@ scene("s11_roof", "Night 30: the count", "manor_night", "resolve")
 L("Kai_inner", "That night, Headmaster Corvin did something unusual. He wrote a name into the Academy's book of honors.", "warm",
   ["quill", "page_turn"], "library | corvin:smile")
 L("Corvin", "Finn of the lower kitchen. For seeing what no one else saw. Knight candidate, first class.", "warm",
-  ["chime"], "book_page | text:FINN")
+  ["chime"], "book_page | head:BOOK_OF_HONORS | text:FINN")
 L("Finn", "...I'm in a book. Kai. I'm in a book. Is this how you feel all the time?", "awed", [],
   "library | finn:shock closeup flags0")
 L("Kai", "Mostly I feel tired. But yes. A little.", "smile", [], "library | kai:smile closeup")
 L("Kai_inner", "Somewhere far away, on a phone in another world, someone left a comment on chapter three hundred and fifty-eight.", "curious",
-  [], "phone_comment | text:wait who is FINN?? why is he my favourite now")
+  [], "phone_comment | reader | text:wait who is FINN?? why is he my favourite now")
 L("Kai_inner", "Then the party went up to the roof. Elsa returned the jam. It was a special occasion.", "warm",
   ["wind", "cutlery"], "tower_night | elsa:smile flags3")
 L("Kai_inner", "And I counted. Finn, zero. Aria, one. Lucien, three. Elsa, three. Celia, five.", "warm", [],
