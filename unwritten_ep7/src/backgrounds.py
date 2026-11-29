@@ -658,9 +658,10 @@ def bg_library(variant="night"):
 
 def bg_tower(variant="day"):
     """Windy tower roof: sky, distant academy spires, stone parapet in the foreground."""
-    far = sky("day")
+    night = variant == "night"
+    far = sky("night" if night else "day")
     d0 = ImageDraw.Draw(far)
-    for i in range(7):     # clouds
+    for i in range(0 if night else 7):     # clouds
         x, y = RNG.uniform(0, SQ), RNG.uniform(150, 900)
         for k in range(5):
             r = RNG.uniform(80, 160)
@@ -673,8 +674,12 @@ def bg_tower(variant="day"):
     d.rectangle([0, 1500, SQ, SQ], fill=rgba((120, 118, 130)))          # roof floor
     for i in range(0, SQ, 160):
         d.line([(i, 1500), (SQ / 2 + (i - SQ / 2) * 2.4, SQ)], fill=rgba((96, 94, 106)), width=5)
-    mid = light_map(mid, [(SQ * 0.3, SQ * 0.2, 1800, (255, 240, 220), 0.9)], ambient=0.75)
-    fog(mid, (220, 228, 245), 1000, 1550, 120)
+    if night:
+        mid = light_map(mid, [(SQ * 0.72, SQ * 0.22, 1600, (120, 150, 240), 0.8)], ambient=0.4)
+        fog(mid, (20, 26, 60), 1000, 1550, 110)
+    else:
+        mid = light_map(mid, [(SQ * 0.3, SQ * 0.2, 1800, (255, 240, 220), 0.9)], ambient=0.75)
+        fog(mid, (220, 228, 245), 1000, 1550, 120)
     fg = Image.new("RGBA", (SQ, SQ), (0, 0, 0, 0))
     fd = ImageDraw.Draw(fg)
     fd.rectangle([0, 1440, SQ, 1510], fill=rgba((150, 146, 156)), outline=rgba(INK), width=8)    # parapet

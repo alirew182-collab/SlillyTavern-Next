@@ -63,7 +63,7 @@ BG_MAP = {
     "forest": ("garden", "forest"), "training_yard": ("garden", "yard"), "festival": ("garden", "festival"),
     "tavern": ("room", "tavern"), "infirmary": ("room", "infirmary"),
     "north_camp": ("garden", "snow"), "dungeon": ("corridor", "dungeon"), "drafts_tower": ("library", "archive"),
-    "cathedral": ("hall", "cathedral"), "chapel": ("hall", "night"), "lower_town": ("garden", "town"),
+    "cathedral": ("hall", "cathedral"), "tower_night": ("tower", "night"), "chapel": ("hall", "night"), "lower_town": ("garden", "town"),
     "lower_town_night": ("garden", "town_night"), "lower_town_snow": ("garden", "town_snow"),
 }
 INSERT_MAP = {"book_cover": "book_cover", "book_page": "book_page", "phone_comment": "phone_comment",

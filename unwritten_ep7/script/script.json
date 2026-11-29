@@ -3666,7 +3666,7 @@
     "wind",
     "cutlery"
    ],
-   "visual": "tower_top | lucien:smile"
+   "visual": "tower_night | lucien:smile"
   },
   {
    "id": "L360",
@@ -3675,7 +3675,7 @@
    "text": "Finn fell asleep first. Dorian read a poem. Nobody stopped him. That's how happy we were.",
    "emotion": "warm",
    "sfx": [],
-   "visual": "tower_top | dorian:smile"
+   "visual": "tower_night | dorian:smile"
   },
   {
    "id": "L361",
@@ -3722,7 +3722,7 @@
    "sfx": [
     "ui_tick"
    ],
-   "visual": "tower_top | red_light | wide"
+   "visual": "tower_night | celia:calm | red_light"
   },
   {
    "id": "L365",
@@ -3733,7 +3733,7 @@
    "sfx": [
     "system_chime"
    ],
-   "visual": "tower_top | ui:flags 9 red"
+   "visual": "tower_night | ui:flags 9 red"
   },
   {
    "id": "L366",
@@ -3744,7 +3744,7 @@
    "sfx": [
     "heartbeat"
    ],
-   "visual": "tower_top | elsa:tense"
+   "visual": "tower_night | elsa:tense"
   },
   {
    "id": "L367",
@@ -3756,7 +3756,7 @@
     "sub_drop",
     "heartbeat_fast"
    ],
-   "visual": "tower_top | celia:shock | red_light"
+   "visual": "tower_night | celia:shock | red_light"
   },
   {
    "id": "L368",
@@ -3765,7 +3765,7 @@
    "text": "Kai. Why is everyone looking at me like that?",
    "emotion": "confused",
    "sfx": [],
-   "visual": "tower_top | celia:shock closeup"
+   "visual": "tower_night | celia:shock closeup"
   },
   {
    "id": "L369",
@@ -3783,7 +3783,7 @@
    "text": "You're lying. Your left eye does a thing when you lie. Elsa taught me to look for it.",
    "emotion": "serious",
    "sfx": [],
-   "visual": "tower_top | lucien:serious closeup"
+   "visual": "tower_night | lucien:serious closeup"
   },
   {
    "id": "L371",
@@ -3792,7 +3792,7 @@
    "text": "Tomorrow, Lucien. I'll tell you tomorrow. Let everyone have tonight.",
    "emotion": "quiet",
    "sfx": [],
-   "visual": "tower_top | kai:sad"
+   "visual": "tower_night | kai:sad"
   },
   {
    "id": "L372",
@@ -3801,7 +3801,7 @@
    "text": "He looked at me for a long time. Then he nodded.",
    "emotion": "quiet",
    "sfx": [],
-   "visual": "tower_top | lucien:sad"
+   "visual": "tower_night | lucien:sad"
   },
   {
    "id": "L373",
@@ -3810,7 +3810,7 @@
    "text": "And he gave me the last spoon of jam. That's how I knew he was scared.",
    "emotion": "quiet",
    "sfx": [],
-   "visual": "tower_top | lucien:sad"
+   "visual": "tower_night | lucien:sad"
   },
   {
    "id": "L374",
@@ -3821,7 +3821,7 @@
    "sfx": [
     "system_chime"
    ],
-   "visual": "tower_top | ui:collapse 80"
+   "visual": "tower_night | ui:collapse 80"
   },
   {
    "id": "L375",
@@ -3839,7 +3839,7 @@
    "text": "Nobody. It's nothing. Have more jam.",
    "emotion": "smile",
    "sfx": [],
-   "visual": "tower_top | kai:smile"
+   "visual": "tower_night | kai:smile"
   },
   {
    "id": "L377",

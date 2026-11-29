@@ -318,9 +318,9 @@ L("Lucien", "See? Tradition.", "smile", [], "cathedral | lucien:smile")
 # ---------------------------------------------------------------------------
 scene("s11_nightmare", "Midnight, day 21: nightmare", "fire", "tension_pulse")
 L("Kai_inner", "That night, the whole party ate the sinful jam on the Academy roof. Nine people. One jar. It wasn't enough.", "warm",
-  ["wind", "cutlery"], "tower_top | lucien:smile")
+  ["wind", "cutlery"], "tower_night | lucien:smile")
 L("Kai_inner", "Finn fell asleep first. Dorian read a poem. Nobody stopped him. That's how happy we were.", "warm",
-  [], "tower_top | dorian:smile")
+  [], "tower_night | dorian:smile")
 L("Kai_inner", "Then the clock tower struck midnight. Day twenty-one.", "tense", ["clock", "bell_distant"],
   "bell_tower | red_light")
 L("System", "Difficulty increased.", "glitch", ["glitch", "sub_drop", "impact_big"],
@@ -328,26 +328,26 @@ L("System", "Difficulty increased.", "glitch", ["glitch", "sub_drop", "impact_bi
 L("Kai_inner", "Nightmare. And this time, the System showed me what nightmare means.", "dread", ["riser_short"],
   "kai:shock closeup")
 L("Kai_inner", "Above every head on the roof, a small red flag appeared. Floating. Like a bookmark.", "dread",
-  ["ui_tick"], "tower_top | red_light | wide")
+  ["ui_tick"], "tower_night | celia:calm | red_light")
 L("System", "Nightmare rule. Death flags are now visible.", "cold", ["system_chime"],
-  "tower_top | ui:flags 9 red")
+  "tower_night | ui:flags 9 red")
 L("Kai_inner", "Over Finn's head, one flag. Over Aria, two. Over Lucien, three. Over Elsa, four.", "dread",
-  ["heartbeat"], "tower_top | elsa:tense")
+  ["heartbeat"], "tower_night | elsa:tense")
 L("Kai_inner", "And over Celia, who had just been saved, who had just laughed... seven.", "dread",
-  ["sub_drop", "heartbeat_fast"], "tower_top | celia:shock | red_light")
-L("Celia", "Kai. Why is everyone looking at me like that?", "confused", [], "tower_top | celia:shock closeup")
+  ["sub_drop", "heartbeat_fast"], "tower_night | celia:shock | red_light")
+L("Celia", "Kai. Why is everyone looking at me like that?", "confused", [], "tower_night | celia:shock closeup")
 L("Kai_inner", "The others couldn't see the flags. Only I could. Only the Co-Author.", "dread", [],
   "kai:tense closeup")
 L("Lucien", "You're lying. Your left eye does a thing when you lie. Elsa taught me to look for it.", "serious",
-  [], "tower_top | lucien:serious closeup")
+  [], "tower_night | lucien:serious closeup")
 L("Kai", "Tomorrow, Lucien. I'll tell you tomorrow. Let everyone have tonight.", "quiet", [],
-  "tower_top | kai:sad")
+  "tower_night | kai:sad")
 L("Kai_inner", "He looked at me for a long time. Then he nodded. And he gave me the last spoon of jam. That's how I knew he was scared.", "quiet",
-  [], "tower_top | lucien:sad")
-L("System", "World collapse in eighty days.", "cold", ["system_chime"], "tower_top | ui:collapse 80")
+  [], "tower_night | lucien:sad")
+L("System", "World collapse in eighty days.", "cold", ["system_chime"], "tower_night | ui:collapse 80")
 L("Kai_inner", "Eighty days. Level fifteen. Thirty-five to go. Nightmare mode. And seven flags over a girl who just learned to rest.", "tense",
   [], "kai:determined closeup")
-L("Kai", "Nobody. It's nothing. Have more jam.", "smile", [], "tower_top | kai:smile")
+L("Kai", "Nobody. It's nothing. Have more jam.", "smile", [], "tower_night | kai:smile")
 L("Kai_inner", "I lied. For the first time in this world. And no margin note would ever fix that.", "quiet",
   ["sub_drop"], "kai:sad closeup")
 
