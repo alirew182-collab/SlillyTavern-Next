@@ -1,0 +1,3815 @@
+{
+ "series": "UNWRITTEN",
+ "episode": 8,
+ "title": "Nightmare",
+ "full_title": "UNWRITTEN · Ep. 8 — Nightmare",
+ "scenes": [
+  {
+   "scene": "s01_hook",
+   "title": "Hook: the tournament",
+   "ambience": "fire",
+   "music": "tension_pulse"
+  },
+  {
+   "scene": "s02_truth",
+   "title": "Day 21: the promise",
+   "ambience": "manor_day",
+   "music": "investigation"
+  },
+  {
+   "scene": "s03_dayoff",
+   "title": "Days 21–22: the first flag",
+   "ambience": "garden_day",
+   "music": "light_ostinato"
+  },
+  {
+   "scene": "s03b_seren",
+   "title": "Night 22: the reader's flags",
+   "ambience": "manor_night",
+   "music": "dark_pad"
+  },
+  {
+   "scene": "s04_arrival",
+   "title": "Day 23: the prince of Valdren",
+   "ambience": "manor_day",
+   "music": "tension_pulse"
+  },
+  {
+   "scene": "s04b_aria",
+   "title": "Night 23: two of anything",
+   "ambience": "manor_night",
+   "music": "dark_pad"
+  },
+  {
+   "scene": "s05_finn",
+   "title": "Day 24: the background boy",
+   "ambience": "garden_day",
+   "music": "light_ostinato"
+  },
+  {
+   "scene": "s05b_knife",
+   "title": "Day 24, evening: one dishonest trick",
+   "ambience": "manor_day",
+   "music": "light_ostinato"
+  },
+  {
+   "scene": "s06_banquet",
+   "title": "Day 25: the banquet",
+   "ambience": "manor_night",
+   "music": "investigation"
+  },
+  {
+   "scene": "s06b_walk",
+   "title": "Night 25: the Saintess's plans",
+   "ambience": "manor_night",
+   "music": "resolve"
+  },
+  {
+   "scene": "s07_training",
+   "title": "Days 26–28: how to lose differently",
+   "ambience": "garden_day",
+   "music": "light_ostinato"
+  },
+  {
+   "scene": "s07b_eve",
+   "title": "Day 29: the eve",
+   "ambience": "manor_day",
+   "music": "investigation"
+  },
+  {
+   "scene": "s08_fortyone",
+   "title": "Day 29: the forty-first",
+   "ambience": "manor_night",
+   "music": "dark_pad"
+  },
+  {
+   "scene": "s09_tournament",
+   "title": "Day 30: the Tournament of Crowns",
+   "ambience": "fire",
+   "music": "climax"
+  },
+  {
+   "scene": "s10_draw",
+   "title": "The prince who stood",
+   "ambience": "garden_day",
+   "music": "resolve"
+  },
+  {
+   "scene": "s11_roof",
+   "title": "Night 30: the count",
+   "ambience": "manor_night",
+   "music": "resolve"
+  },
+  {
+   "scene": "s12_end",
+   "title": "Next time",
+   "ambience": "manor_night",
+   "music": "resolve"
+  }
+ ],
+ "lines": [
+  {
+   "id": "L001",
+   "scene": "s01_hook",
+   "speaker": "Kai_inner",
+   "text": "Day thirty. The Tournament of Crowns. Two kingdoms in one arena. Ten thousand people holding their breath.",
+   "emotion": "tense",
+   "sfx": [
+    "crowd_panic",
+    "heartbeat"
+   ],
+   "visual": "arena | crowd_silhouettes | light_beam"
+  },
+  {
+   "id": "L002",
+   "scene": "s01_hook",
+   "speaker": "Kai_inner",
+   "text": "Lucien was on one knee. A blade at his throat. A prince from another kingdom smiling down at him.",
+   "emotion": "dread",
+   "sfx": [
+    "blade_ring",
+    "sub_drop"
+   ],
+   "visual": "arena | lucien:pain flags5 | cassius:smirk flags0"
+  },
+  {
+   "id": "L003",
+   "scene": "s01_hook",
+   "speaker": "Cassius",
+   "text": "Kneel properly, Lucien. The whole world is reading.",
+   "emotion": "cold",
+   "sfx": [
+    "riser_short"
+   ],
+   "visual": "arena | cassius:smirk closeup flags0 | rim_light"
+  },
+  {
+   "id": "L004",
+   "scene": "s01_hook",
+   "speaker": "Kai_inner",
+   "text": "Chapter three hundred and fifty-eight. The prince who knelt. I'd read it four times. It always ends the same way.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "draft_page | text:CHAPTER 358"
+  },
+  {
+   "id": "L005",
+   "scene": "s01_hook",
+   "speaker": "Kai_inner",
+   "text": "But I wasn't looking at Lucien. I was looking at Finn. Two weeks ago, Finn had one death flag.",
+   "emotion": "dread",
+   "sfx": [
+    "heartbeat_fast"
+   ],
+   "visual": "arena | finn:determined flags6 | red_light"
+  },
+  {
+   "id": "L006",
+   "scene": "s01_hook",
+   "speaker": "Kai_inner",
+   "text": "Now he had six. And he was running.",
+   "emotion": "dread",
+   "sfx": [
+    "footsteps_run",
+    "impact"
+   ],
+   "visual": "arena | finn:shout closeup flags6 | speed_lines"
+  },
+  {
+   "id": "L007",
+   "scene": "s01_hook",
+   "speaker": "System",
+   "text": "Difficulty: Nightmare. World collapse in seventy-one days.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime"
+   ],
+   "visual": "arena | ui:collapse 71"
+  },
+  {
+   "id": "L008",
+   "scene": "s01_hook",
+   "speaker": "none",
+   "text": "",
+   "emotion": "neutral",
+   "sfx": [
+    "impact_big",
+    "whoosh"
+   ],
+   "visual": "series_logo",
+   "dur": 3.2
+  },
+  {
+   "id": "L009",
+   "scene": "s01_hook",
+   "speaker": "Kai_inner",
+   "text": "Nine days earlier.",
+   "emotion": "calm",
+   "sfx": [
+    "page_turn"
+   ],
+   "visual": "page_turn | title:NINE DAYS EARLIER"
+  },
+  {
+   "id": "L010",
+   "scene": "s02_truth",
+   "speaker": "Kai_inner",
+   "text": "Day twenty-one. I had promised Lucien the truth tomorrow. It was tomorrow.",
+   "emotion": "calm",
+   "sfx": [
+    "clock",
+    "footsteps_slow"
+   ],
+   "visual": "library | kai:serious"
+  },
+  {
+   "id": "L011",
+   "scene": "s02_truth",
+   "speaker": "Kai_inner",
+   "text": "So at seven in the morning, the whole party sat in the library.",
+   "emotion": "deadpan",
+   "sfx": [
+    "cutlery",
+    "paper_rustle"
+   ],
+   "visual": "library | elsa:calm"
+  },
+  {
+   "id": "L012",
+   "scene": "s02_truth",
+   "speaker": "Kai_inner",
+   "text": "Seren with tea. Finn with toast. Elsa with a very sharp knife, for the toast.",
+   "emotion": "deadpan",
+   "sfx": [],
+   "visual": "library | elsa:calm"
+  },
+  {
+   "id": "L013",
+   "scene": "s02_truth",
+   "speaker": "Kai",
+   "text": "Okay. Since midnight, I can see death flags. Over everyone. Little red flags. Like bookmarks.",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "library | kai:serious closeup"
+  },
+  {
+   "id": "L014",
+   "scene": "s02_truth",
+   "speaker": "Kai",
+   "text": "Each flag is one way the story plans to kill you. One chapter. One bad night.",
+   "emotion": "serious",
+   "sfx": [
+    "sub_drop"
+   ],
+   "visual": "library | ui:flags 9 red"
+  },
+  {
+   "id": "L015",
+   "scene": "s02_truth",
+   "speaker": "Finn",
+   "text": "...Okay, I'm not eating this toast anymore either. That's two meals this week.",
+   "emotion": "sad",
+   "sfx": [
+    "comedic_sting"
+   ],
+   "visual": "library | finn:sad flags1"
+  },
+  {
+   "id": "L016",
+   "scene": "s02_truth",
+   "speaker": "Lucien",
+   "text": "How many over me?",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "library | lucien:serious closeup flags3"
+  },
+  {
+   "id": "L017",
+   "scene": "s02_truth",
+   "speaker": "Kai",
+   "text": "Three.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "library | kai:sad"
+  },
+  {
+   "id": "L018",
+   "scene": "s02_truth",
+   "speaker": "Lucien",
+   "text": "Only three? I'm offended. I'm the main character.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "library | lucien:smirk flags3"
+  },
+  {
+   "id": "L019",
+   "scene": "s02_truth",
+   "speaker": "Kai_inner",
+   "text": "He was joking. His hands were shaking under the table.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "library | elsa:sad closeup flags4"
+  },
+  {
+   "id": "L020",
+   "scene": "s02_truth",
+   "speaker": "Kai_inner",
+   "text": "Elsa poured him more tea without looking. That's her way of holding hands.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "library | elsa:sad closeup flags4"
+  },
+  {
+   "id": "L021",
+   "scene": "s02_truth",
+   "speaker": "Celia",
+   "text": "And me? You looked at me last night like I was already in the snow.",
+   "emotion": "calm",
+   "sfx": [],
+   "visual": "library | celia:calm flags7"
+  },
+  {
+   "id": "L022",
+   "scene": "s02_truth",
+   "speaker": "Kai",
+   "text": "...Seven.",
+   "emotion": "quiet",
+   "sfx": [
+    "heartbeat"
+   ],
+   "visual": "library | kai:sad closeup"
+  },
+  {
+   "id": "L023",
+   "scene": "s02_truth",
+   "speaker": "Kai_inner",
+   "text": "Nobody said anything. Then Celia put down her cup. And smiled.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "library | celia:smile closeup flags7"
+  },
+  {
+   "id": "L024",
+   "scene": "s02_truth",
+   "speaker": "Kai_inner",
+   "text": "The calm, terrible smile of a woman who has never been afraid of work.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "library | celia:smile closeup flags7"
+  },
+  {
+   "id": "L025",
+   "scene": "s02_truth",
+   "speaker": "Celia",
+   "text": "Then we have work. Seven is not a sentence. Seven is a list.",
+   "emotion": "determined",
+   "sfx": [
+    "magic_hum"
+   ],
+   "visual": "library | celia:determined flags7 | rim_light gold"
+  },
+  {
+   "id": "L026",
+   "scene": "s02_truth",
+   "speaker": "Aria",
+   "text": "How many do I have?",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "library | aria:serious flags2"
+  },
+  {
+   "id": "L027",
+   "scene": "s02_truth",
+   "speaker": "Kai",
+   "text": "Two.",
+   "emotion": "calm",
+   "sfx": [],
+   "visual": "library | kai:calm"
+  },
+  {
+   "id": "L028",
+   "scene": "s02_truth",
+   "speaker": "Aria",
+   "text": "Good. I can fight two of anything.",
+   "emotion": "smirk",
+   "sfx": [
+    "blade_draw"
+   ],
+   "visual": "library | aria:smirk closeup flags2"
+  },
+  {
+   "id": "L029",
+   "scene": "s02_truth",
+   "speaker": "Finn",
+   "text": "And me? You said one. Is one good? One sounds good. One sounds like a rounding error.",
+   "emotion": "nervous",
+   "sfx": [],
+   "visual": "library | finn:shock flags1"
+  },
+  {
+   "id": "L030",
+   "scene": "s02_truth",
+   "speaker": "Kai_inner",
+   "text": "One flag. The lowest in the room. Finn was relieved.",
+   "emotion": "dread",
+   "sfx": [
+    "sub_drop"
+   ],
+   "visual": "kai:tense closeup"
+  },
+  {
+   "id": "L031",
+   "scene": "s02_truth",
+   "speaker": "Kai_inner",
+   "text": "Everyone was relieved. That was the first mistake of the Nightmare.",
+   "emotion": "dread",
+   "sfx": [],
+   "visual": "kai:tense closeup"
+  },
+  {
+   "id": "L032",
+   "scene": "s02_truth",
+   "speaker": "Seren",
+   "text": "And you, Kai? How many over you?",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "library | seren:serious closeup"
+  },
+  {
+   "id": "L033",
+   "scene": "s02_truth",
+   "speaker": "Kai",
+   "text": "I can't see mine. Like your own back. Or your own spelling mistakes.",
+   "emotion": "deadpan",
+   "sfx": [],
+   "visual": "library | kai:deadpan"
+  },
+  {
+   "id": "L034",
+   "scene": "s02_truth",
+   "speaker": "System",
+   "text": "Nightmare rules. Monsters are stronger. Chapters arrive early.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime",
+    "glitch"
+   ],
+   "visual": "library | ui:event red"
+  },
+  {
+   "id": "L035",
+   "scene": "s02_truth",
+   "speaker": "System",
+   "text": "Experience is only gained by taking down death flags. Together.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime"
+   ],
+   "visual": "library | ui:quest gold"
+  },
+  {
+   "id": "L036",
+   "scene": "s02_truth",
+   "speaker": "Kai_inner",
+   "text": "Level fifteen. Thirty-five to go. And the only way up was to save people.",
+   "emotion": "determined",
+   "sfx": [],
+   "visual": "kai:determined closeup"
+  },
+  {
+   "id": "L037",
+   "scene": "s02_truth",
+   "speaker": "Kai_inner",
+   "text": "Faster than the book could kill them.",
+   "emotion": "determined",
+   "sfx": [],
+   "visual": "kai:determined closeup"
+  },
+  {
+   "id": "L038",
+   "scene": "s02_truth",
+   "speaker": "Seren",
+   "text": "So. A to-do list of everyone's deaths. With breakfast.",
+   "emotion": "deadpan",
+   "sfx": [],
+   "visual": "library | seren:deadpan"
+  },
+  {
+   "id": "L039",
+   "scene": "s02_truth",
+   "speaker": "Kai",
+   "text": "A normal Tuesday.",
+   "emotion": "deadpan",
+   "sfx": [
+    "comedic_sting"
+   ],
+   "visual": "library | kai:smirk closeup"
+  },
+  {
+   "id": "L040",
+   "scene": "s03_dayoff",
+   "speaker": "Kai_inner",
+   "text": "Celia's first flag was easy to read. Chapter three hundred and twelve. She works until her heart stops. Literally.",
+   "emotion": "calm",
+   "sfx": [
+    "page_turn"
+   ],
+   "visual": "draft_page | text:CHAPTER 312"
+  },
+  {
+   "id": "L041",
+   "scene": "s03_dayoff",
+   "speaker": "Kai_inner",
+   "text": "So the party gave the Saintess a quest. One full day off.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "garden_day | celia:shock flags7"
+  },
+  {
+   "id": "L042",
+   "scene": "s03_dayoff",
+   "speaker": "Celia",
+   "text": "A day off. What do I do with it? Is it a ritual? Do I fast?",
+   "emotion": "confused",
+   "sfx": [],
+   "visual": "garden_day | celia:shock closeup flags7"
+  },
+  {
+   "id": "L043",
+   "scene": "s03_dayoff",
+   "speaker": "Elsa",
+   "text": "You lie down on the grass. You close your eyes. You do nothing. I'll show you. I am an expert.",
+   "emotion": "dry",
+   "sfx": [],
+   "visual": "garden_day | elsa:calm flags4"
+  },
+  {
+   "id": "L044",
+   "scene": "s03_dayoff",
+   "speaker": "Kai_inner",
+   "text": "Elsa had never taken a day off in her life.",
+   "emotion": "deadpan",
+   "sfx": [
+    "birds"
+   ],
+   "visual": "garden_day | elsa:serious closeup flags4"
+  },
+  {
+   "id": "L045",
+   "scene": "s03_dayoff",
+   "speaker": "Kai_inner",
+   "text": "She lay down on the grass with the face of a soldier waiting for an ambush.",
+   "emotion": "deadpan",
+   "sfx": [],
+   "visual": "garden_day | elsa:serious closeup flags4"
+  },
+  {
+   "id": "L046",
+   "scene": "s03_dayoff",
+   "speaker": "Kai_inner",
+   "text": "Celia lay down next to her. Stiff as a candle. Lucien brought blankets.",
+   "emotion": "smirk",
+   "sfx": [
+    "paper_rustle",
+    "comedic_sting"
+   ],
+   "visual": "garden_day | dorian:sad"
+  },
+  {
+   "id": "L047",
+   "scene": "s03_dayoff",
+   "speaker": "Kai_inner",
+   "text": "Finn brought pillows. Dorian brought a poem, and was asked to take it back.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "garden_day | dorian:sad"
+  },
+  {
+   "id": "L048",
+   "scene": "s03_dayoff",
+   "speaker": "Celia",
+   "text": "Kai. My hands are itching. Somewhere, someone has a cough. I can feel it.",
+   "emotion": "nervous",
+   "sfx": [],
+   "visual": "garden_day | celia:tense closeup flags7"
+  },
+  {
+   "id": "L049",
+   "scene": "s03_dayoff",
+   "speaker": "Kai",
+   "text": "Somewhere, someone always has a cough. Today, it isn't your job. Today you're a person.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "garden_day | kai:smile"
+  },
+  {
+   "id": "L050",
+   "scene": "s03_dayoff",
+   "speaker": "Kai_inner",
+   "text": "Twenty minutes later, the Saintess of the First Page was asleep. Snoring. Very small snores.",
+   "emotion": "warm",
+   "sfx": [
+    "birds"
+   ],
+   "visual": "garden_day | celia:sleep closeup flags7"
+  },
+  {
+   "id": "L051",
+   "scene": "s03_dayoff",
+   "speaker": "Kai_inner",
+   "text": "Twenty-five minutes later, so was Elsa. With the knife still in her hand.",
+   "emotion": "deadpan",
+   "sfx": [
+    "comedic_sting"
+   ],
+   "visual": "garden_day | elsa:sleep flags4"
+  },
+  {
+   "id": "L052",
+   "scene": "s03_dayoff",
+   "speaker": "Kai_inner",
+   "text": "Nobody took it away. Nobody was brave enough.",
+   "emotion": "deadpan",
+   "sfx": [],
+   "visual": "garden_day | elsa:sleep flags4"
+  },
+  {
+   "id": "L053",
+   "scene": "s03_dayoff",
+   "speaker": "Kai_inner",
+   "text": "And at sunset, I saw it.",
+   "emotion": "awed",
+   "sfx": [
+    "chime",
+    "magic_flare"
+   ],
+   "visual": "garden_day | celia:sleep flags6 | gold_light"
+  },
+  {
+   "id": "L054",
+   "scene": "s03_dayoff",
+   "speaker": "Kai_inner",
+   "text": "Over Celia's head, one of the seven flags shivered. Then it fell. Like a leaf.",
+   "emotion": "awed",
+   "sfx": [],
+   "visual": "garden_day | celia:sleep flags6 | gold_light"
+  },
+  {
+   "id": "L055",
+   "scene": "s03_dayoff",
+   "speaker": "System",
+   "text": "Death flag removed. Saintess Celia. Seven to six.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime"
+   ],
+   "visual": "garden_day | ui:flags 6 gold"
+  },
+  {
+   "id": "L056",
+   "scene": "s03_dayoff",
+   "speaker": "System",
+   "text": "Level up.",
+   "emotion": "cold",
+   "sfx": [
+    "magic_flare",
+    "riser_short"
+   ],
+   "visual": "garden_day | ui:level 15 to 16 gold | levelup"
+  },
+  {
+   "id": "L057",
+   "scene": "s03_dayoff",
+   "speaker": "Kai_inner",
+   "text": "Level sixteen. For a nap. The most powerful nap in the history of Crown of Ash.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "kai:smirk closeup"
+  },
+  {
+   "id": "L058",
+   "scene": "s03_dayoff",
+   "speaker": "Kai_inner",
+   "text": "The next morning, Aria tried to apply the same strategy to her flags.",
+   "emotion": "deadpan",
+   "sfx": [
+    "impact_soft",
+    "comedic_sting"
+   ],
+   "visual": "training_yard | aria:deadpan flags2"
+  },
+  {
+   "id": "L059",
+   "scene": "s03_dayoff",
+   "speaker": "Kai_inner",
+   "text": "She took a nap in full armor. It didn't count.",
+   "emotion": "deadpan",
+   "sfx": [],
+   "visual": "training_yard | aria:deadpan flags2"
+  },
+  {
+   "id": "L060",
+   "scene": "s03_dayoff",
+   "speaker": "Aria",
+   "text": "This system is unfair.",
+   "emotion": "angry",
+   "sfx": [],
+   "visual": "training_yard | aria:angry closeup flags2"
+  },
+  {
+   "id": "L061",
+   "scene": "s03_dayoff",
+   "speaker": "Kai",
+   "text": "Welcome to the club. We have jackets.",
+   "emotion": "deadpan",
+   "sfx": [],
+   "visual": "training_yard | kai:deadpan"
+  },
+  {
+   "id": "L062",
+   "scene": "s03b_seren",
+   "speaker": "Kai_inner",
+   "text": "That night, Seren found me in the library.",
+   "emotion": "quiet",
+   "sfx": [
+    "clock",
+    "door_creak"
+   ],
+   "visual": "library | seren:serious"
+  },
+  {
+   "id": "L063",
+   "scene": "s03b_seren",
+   "speaker": "Kai_inner",
+   "text": "She sat down across from me and waited. Like a nurse waiting for bad news.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "library | seren:serious"
+  },
+  {
+   "id": "L064",
+   "scene": "s03b_seren",
+   "speaker": "Seren",
+   "text": "You didn't say how many over me. This morning. You counted everyone except me.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "library | seren:serious closeup"
+  },
+  {
+   "id": "L065",
+   "scene": "s03b_seren",
+   "speaker": "Kai",
+   "text": "Because there aren't any. No flags. Just... a grey question mark.",
+   "emotion": "quiet",
+   "sfx": [
+    "glitch"
+   ],
+   "visual": "library | kai:sad closeup"
+  },
+  {
+   "id": "L066",
+   "scene": "s03b_seren",
+   "speaker": "Kai",
+   "text": "Very faint. Like a pencil mark someone forgot to erase.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "library | kai:sad closeup"
+  },
+  {
+   "id": "L067",
+   "scene": "s03b_seren",
+   "speaker": "Seren",
+   "text": "So I'm like you. Not in the book. A footnote with feelings.",
+   "emotion": "sad",
+   "sfx": [],
+   "visual": "library | seren:sad closeup"
+  },
+  {
+   "id": "L068",
+   "scene": "s03b_seren",
+   "speaker": "Kai",
+   "text": "A footnote with tea. That's the best kind.",
+   "emotion": "smile",
+   "sfx": [],
+   "visual": "library | kai:smile"
+  },
+  {
+   "id": "L069",
+   "scene": "s03b_seren",
+   "speaker": "Kai_inner",
+   "text": "She laughed. Then she opened her notebook. Pages and pages of chapters, written from memory, in two languages.",
+   "emotion": "warm",
+   "sfx": [
+    "paper_rustle"
+   ],
+   "visual": "library | seren:calm"
+  },
+  {
+   "id": "L070",
+   "scene": "s03b_seren",
+   "speaker": "Seren",
+   "text": "Chapter three hundred and fifty. Valdren comes for the Concord. The Tournament of Crowns. A prince called Cassius.",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "draft_page | text:CHAPTER 350"
+  },
+  {
+   "id": "L071",
+   "scene": "s03b_seren",
+   "speaker": "Seren",
+   "text": "That's still weeks away. We have time. If the Nightmare plays fair.",
+   "emotion": "calm",
+   "sfx": [],
+   "visual": "library | seren:calm closeup"
+  },
+  {
+   "id": "L072",
+   "scene": "s03b_seren",
+   "speaker": "Kai_inner",
+   "text": "The Nightmare did not play fair. But we didn't know that yet.",
+   "emotion": "quiet",
+   "sfx": [
+    "clock",
+    "sub_drop"
+   ],
+   "visual": "kai:sad closeup"
+  },
+  {
+   "id": "L073",
+   "scene": "s03b_seren",
+   "speaker": "Kai_inner",
+   "text": "We had tea. We had a list. We had one more quiet night.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "kai:sad closeup"
+  },
+  {
+   "id": "L074",
+   "scene": "s04_arrival",
+   "speaker": "Kai_inner",
+   "text": "Day twenty-three. A golden carriage came up the Academy road, with forty riders in crimson.",
+   "emotion": "tense",
+   "sfx": [
+    "footsteps",
+    "wind"
+   ],
+   "visual": "academy | crowd_silhouettes"
+  },
+  {
+   "id": "L075",
+   "scene": "s04_arrival",
+   "speaker": "Kai_inner",
+   "text": "The delegation of Valdren. The kingdom next door. Here for the Concord, a peace treaty. And the Tournament of Crowns.",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "academy | crowd_silhouettes | red_light"
+  },
+  {
+   "id": "L076",
+   "scene": "s04_arrival",
+   "speaker": "Seren",
+   "text": "Oh no. It's chapter three hundred and fifty. It's early. Kai, it's ten chapters early.",
+   "emotion": "urgent",
+   "sfx": [],
+   "visual": "academy | seren:tense closeup"
+  },
+  {
+   "id": "L077",
+   "scene": "s04_arrival",
+   "speaker": "Kai_inner",
+   "text": "Nightmare rule. Chapters arrive early. And this one had a name.",
+   "emotion": "dread",
+   "sfx": [
+    "door_creak",
+    "sub_drop"
+   ],
+   "visual": "carriage | red_light"
+  },
+  {
+   "id": "L078",
+   "scene": "s04_arrival",
+   "speaker": "Cassius",
+   "text": "Lucien! You got tall. And sad. You were always sad, but now it's tall.",
+   "emotion": "smile",
+   "sfx": [
+    "footsteps_slow"
+   ],
+   "visual": "academy | cassius:smile closeup flags0"
+  },
+  {
+   "id": "L079",
+   "scene": "s04_arrival",
+   "speaker": "Kai_inner",
+   "text": "Prince Cassius of Valdren. Twenty. Handsome in a way that felt rehearsed. He hugged Lucien like an old friend.",
+   "emotion": "tense",
+   "sfx": [],
+   "visual": "academy | cassius:smile flags0 | lucien:shock flags3"
+  },
+  {
+   "id": "L080",
+   "scene": "s04_arrival",
+   "speaker": "Kai_inner",
+   "text": "Lucien hugged him back like a man holding a snake politely.",
+   "emotion": "deadpan",
+   "sfx": [
+    "comedic_sting"
+   ],
+   "visual": "academy | lucien:deadpan closeup flags3"
+  },
+  {
+   "id": "L081",
+   "scene": "s04_arrival",
+   "speaker": "Lucien",
+   "text": "Cassius. You're early.",
+   "emotion": "cold",
+   "sfx": [],
+   "visual": "academy | lucien:serious flags3"
+  },
+  {
+   "id": "L082",
+   "scene": "s04_arrival",
+   "speaker": "Cassius",
+   "text": "I'm always early. You're always surprised. It's our tradition.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "academy | cassius:smirk flags0"
+  },
+  {
+   "id": "L083",
+   "scene": "s04_arrival",
+   "speaker": "Kai_inner",
+   "text": "Then he did something strange. He walked down the line of servants and greeted every single one. By name.",
+   "emotion": "curious",
+   "sfx": [
+    "footsteps"
+   ],
+   "visual": "academy | crowd_silhouettes"
+  },
+  {
+   "id": "L084",
+   "scene": "s04_arrival",
+   "speaker": "Cassius",
+   "text": "Elsa. The famous head maid. My guard captain still has nightmares about you. These are for you.",
+   "emotion": "smile",
+   "sfx": [
+    "paper_rustle"
+   ],
+   "visual": "academy | cassius:smile flags0 | elsa:shock flags4"
+  },
+  {
+   "id": "L085",
+   "scene": "s04_arrival",
+   "speaker": "Kai_inner",
+   "text": "Roses. Elsa accepted them the way you accept a suspicious package.",
+   "emotion": "deadpan",
+   "sfx": [],
+   "visual": "academy | elsa:serious closeup flags4"
+  },
+  {
+   "id": "L086",
+   "scene": "s04_arrival",
+   "speaker": "Kai_inner",
+   "text": "He knew Celia's name. Aria's. Dorian's. He even knew Rook's sister's name, and nobody knows Rook's sister's name.",
+   "emotion": "tense",
+   "sfx": [],
+   "visual": "academy | rook:serious closeup"
+  },
+  {
+   "id": "L087",
+   "scene": "s04_arrival",
+   "speaker": "Kai_inner",
+   "text": "Then he got to Finn. And he walked past him. Like Finn was furniture.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "academy | finn:sad flags1"
+  },
+  {
+   "id": "L088",
+   "scene": "s04_arrival",
+   "speaker": "Finn",
+   "text": "...It's fine. I'm used to it. I have a very background face.",
+   "emotion": "sad",
+   "sfx": [],
+   "visual": "academy | finn:sad closeup flags1"
+  },
+  {
+   "id": "L089",
+   "scene": "s04_arrival",
+   "speaker": "Kai_inner",
+   "text": "And I looked up. Over Prince Cassius. Above the most dangerous smile I had ever seen.",
+   "emotion": "dread",
+   "sfx": [
+    "heartbeat"
+   ],
+   "visual": "academy | cassius:calm closeup flags0"
+  },
+  {
+   "id": "L090",
+   "scene": "s04_arrival",
+   "speaker": "Kai_inner",
+   "text": "Zero flags. Nothing. Not one.",
+   "emotion": "dread",
+   "sfx": [
+    "sub_drop"
+   ],
+   "visual": "academy | cassius:smirk flags0 | red_light"
+  },
+  {
+   "id": "L091",
+   "scene": "s04_arrival",
+   "speaker": "Kai_inner",
+   "text": "In a novel, there's only one kind of character who can't die. The one the plot still needs.",
+   "emotion": "dread",
+   "sfx": [],
+   "visual": "kai:shock closeup"
+  },
+  {
+   "id": "L092",
+   "scene": "s04_arrival",
+   "speaker": "Kai_inner",
+   "text": "And over Lucien's head, two new flags appeared. Three. Then five.",
+   "emotion": "dread",
+   "sfx": [
+    "ui_tick",
+    "heartbeat_fast"
+   ],
+   "visual": "academy | lucien:tense flags5 | red_light"
+  },
+  {
+   "id": "L093",
+   "scene": "s04_arrival",
+   "speaker": "System",
+   "text": "Warning. Lucien, five death flags.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime",
+    "glitch"
+   ],
+   "visual": "academy | ui:flags 5 red"
+  },
+  {
+   "id": "L094",
+   "scene": "s04_arrival",
+   "speaker": "Cassius",
+   "text": "And you. You must be the butler. The one who isn't in the book.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "academy | cassius:smirk closeup flags0"
+  },
+  {
+   "id": "L095",
+   "scene": "s04_arrival",
+   "speaker": "Kai_inner",
+   "text": "He said it quietly. Just for me.",
+   "emotion": "dread",
+   "sfx": [
+    "footsteps_slow",
+    "sub_drop"
+   ],
+   "visual": "kai:shock closeup"
+  },
+  {
+   "id": "L096",
+   "scene": "s04_arrival",
+   "speaker": "Kai_inner",
+   "text": "Then he smiled, and walked on, and said hello to a gardener. By name.",
+   "emotion": "dread",
+   "sfx": [],
+   "visual": "kai:shock closeup"
+  },
+  {
+   "id": "L097",
+   "scene": "s04b_aria",
+   "speaker": "Kai_inner",
+   "text": "That night, I couldn't find Aria. Then I heard it.",
+   "emotion": "tense",
+   "sfx": [
+    "blade_swing",
+    "impact_soft",
+    "blade_swing"
+   ],
+   "visual": "training_yard | aria:angry flags2"
+  },
+  {
+   "id": "L098",
+   "scene": "s04b_aria",
+   "speaker": "Kai_inner",
+   "text": "A sword hitting a post. Over and over. In the dark.",
+   "emotion": "tense",
+   "sfx": [],
+   "visual": "training_yard | aria:angry flags2"
+  },
+  {
+   "id": "L099",
+   "scene": "s04b_aria",
+   "speaker": "Kai_inner",
+   "text": "Aria's second flag. Chapter three hundred and sixty-one.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "draft_page | text:CHAPTER 361"
+  },
+  {
+   "id": "L100",
+   "scene": "s04b_aria",
+   "speaker": "Kai_inner",
+   "text": "She holds a bridge alone so the others can escape. She holds it very well. For a while.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "draft_page | text:CHAPTER 361"
+  },
+  {
+   "id": "L101",
+   "scene": "s04b_aria",
+   "speaker": "Kai",
+   "text": "You know you can't fight a flag with a sword, right?",
+   "emotion": "calm",
+   "sfx": [],
+   "visual": "training_yard | kai:calm"
+  },
+  {
+   "id": "L102",
+   "scene": "s04b_aria",
+   "speaker": "Aria",
+   "text": "I can fight anything with a sword. That's the whole point of me.",
+   "emotion": "angry",
+   "sfx": [],
+   "visual": "training_yard | aria:angry closeup flags2"
+  },
+  {
+   "id": "L103",
+   "scene": "s04b_aria",
+   "speaker": "Aria",
+   "text": "I'm the one who stands at the front so nobody else has to.",
+   "emotion": "angry",
+   "sfx": [],
+   "visual": "training_yard | aria:angry closeup flags2"
+  },
+  {
+   "id": "L104",
+   "scene": "s04b_aria",
+   "speaker": "Kai",
+   "text": "And in the book, that's exactly how you die. Alone at the front. Because you never once asked for help.",
+   "emotion": "serious",
+   "sfx": [
+    "sub_drop"
+   ],
+   "visual": "training_yard | kai:serious closeup"
+  },
+  {
+   "id": "L105",
+   "scene": "s04b_aria",
+   "speaker": "Kai_inner",
+   "text": "She stopped. Sweat in her eyes. Red hair stuck to her face.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "training_yard | aria:sad flags2"
+  },
+  {
+   "id": "L106",
+   "scene": "s04b_aria",
+   "speaker": "Kai_inner",
+   "text": "She looked very young for a second. Then very angry.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "training_yard | aria:sad flags2"
+  },
+  {
+   "id": "L107",
+   "scene": "s04b_aria",
+   "speaker": "Aria",
+   "text": "...Fine. Then help me. Hold the other side of the post. If I hit you, it's your fault.",
+   "emotion": "dry",
+   "sfx": [],
+   "visual": "training_yard | aria:smirk closeup flags2"
+  },
+  {
+   "id": "L108",
+   "scene": "s04b_aria",
+   "speaker": "Kai_inner",
+   "text": "So I held the post. Lucien came out with a lantern and held the other side.",
+   "emotion": "warm",
+   "sfx": [
+    "footsteps",
+    "comedic_sting"
+   ],
+   "visual": "training_yard | elsa:serious flags4"
+  },
+  {
+   "id": "L109",
+   "scene": "s04b_aria",
+   "speaker": "Kai_inner",
+   "text": "Then Finn. Then Elsa, in her nightgown, with a frying pan, for reasons.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "training_yard | elsa:serious flags4"
+  },
+  {
+   "id": "L110",
+   "scene": "s04b_aria",
+   "speaker": "Kai_inner",
+   "text": "Aria hit the post until midnight. Nobody let go. And over her head, quietly, a flag fell.",
+   "emotion": "awed",
+   "sfx": [
+    "chime",
+    "magic_flare"
+   ],
+   "visual": "training_yard | aria:smile closeup flags1 | gold_light"
+  },
+  {
+   "id": "L111",
+   "scene": "s04b_aria",
+   "speaker": "System",
+   "text": "Death flag removed. Aria. Two to one.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime"
+   ],
+   "visual": "training_yard | ui:flags 1 gold"
+  },
+  {
+   "id": "L112",
+   "scene": "s04b_aria",
+   "speaker": "Aria",
+   "text": "Don't tell anyone I asked for help.",
+   "emotion": "dry",
+   "sfx": [],
+   "visual": "training_yard | aria:deadpan flags1"
+  },
+  {
+   "id": "L113",
+   "scene": "s04b_aria",
+   "speaker": "Kai",
+   "text": "I'll only tell the System. It already knows.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "training_yard | kai:smirk closeup"
+  },
+  {
+   "id": "L114",
+   "scene": "s05_finn",
+   "speaker": "Kai_inner",
+   "text": "That night I couldn't sleep. So I read. Chapter three hundred and fifty-eight, from memory, in the dark.",
+   "emotion": "quiet",
+   "sfx": [
+    "clock",
+    "page_turn"
+   ],
+   "visual": "servant_room | kai:serious"
+  },
+  {
+   "id": "L115",
+   "scene": "s05_finn",
+   "speaker": "Kai_inner",
+   "text": "Lucien kneels to Cassius in front of two kingdoms.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "book_page"
+  },
+  {
+   "id": "L116",
+   "scene": "s05_finn",
+   "speaker": "Kai_inner",
+   "text": "The Concord is signed on Valdren's terms. And one more sentence. At the very bottom.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "book_page"
+  },
+  {
+   "id": "L117",
+   "scene": "s05_finn",
+   "speaker": "Kai_inner",
+   "text": "A servant boy died in the crowd. His name was not recorded.",
+   "emotion": "dread",
+   "sfx": [
+    "sub_drop",
+    "heartbeat"
+   ],
+   "visual": "book_page | text:NAME NOT RECORDED"
+  },
+  {
+   "id": "L118",
+   "scene": "s05_finn",
+   "speaker": "Kai_inner",
+   "text": "I'd read it four times. I'd never once wondered who he was.",
+   "emotion": "sad",
+   "sfx": [],
+   "visual": "kai:sad closeup"
+  },
+  {
+   "id": "L119",
+   "scene": "s05_finn",
+   "speaker": "Kai_inner",
+   "text": "In the morning, Finn's single flag had a crack in it. Like a page about to turn.",
+   "emotion": "dread",
+   "sfx": [
+    "glitch"
+   ],
+   "visual": "kitchen | finn:smile flags2"
+  },
+  {
+   "id": "L120",
+   "scene": "s05_finn",
+   "speaker": "Kai_inner",
+   "text": "Day twenty-four. I found Finn in the training yard, losing a fight to a straw dummy.",
+   "emotion": "deadpan",
+   "sfx": [
+    "blade_swing",
+    "impact_soft"
+   ],
+   "visual": "training_yard | finn:determined flags2"
+  },
+  {
+   "id": "L121",
+   "scene": "s05_finn",
+   "speaker": "Finn",
+   "text": "I want to be a knight. I've wanted it since I was six.",
+   "emotion": "sad",
+   "sfx": [],
+   "visual": "training_yard | finn:sad closeup flags2"
+  },
+  {
+   "id": "L122",
+   "scene": "s05_finn",
+   "speaker": "Finn",
+   "text": "I'm the worst sword student in the Academy. The dummy is winning.",
+   "emotion": "sad",
+   "sfx": [],
+   "visual": "training_yard | finn:sad closeup flags2"
+  },
+  {
+   "id": "L123",
+   "scene": "s05_finn",
+   "speaker": "Aria",
+   "text": "He's not the worst. He's second worst. Dorian is the worst. Dorian once stabbed a tree and apologized to it.",
+   "emotion": "dry",
+   "sfx": [
+    "comedic_sting"
+   ],
+   "visual": "training_yard | aria:smirk flags1"
+  },
+  {
+   "id": "L124",
+   "scene": "s05_finn",
+   "speaker": "Kai_inner",
+   "text": "So Aria and I trained him. For six hours. He fell down forty times.",
+   "emotion": "warm",
+   "sfx": [
+    "footsteps_run",
+    "impact_soft",
+    "impact_soft"
+   ],
+   "visual": "training_yard | finn:determined closeup flags2 | speed_lines"
+  },
+  {
+   "id": "L125",
+   "scene": "s05_finn",
+   "speaker": "Kai_inner",
+   "text": "He got up forty times. That part he was good at.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "training_yard | finn:determined closeup flags2 | speed_lines"
+  },
+  {
+   "id": "L126",
+   "scene": "s05_finn",
+   "speaker": "Kai_inner",
+   "text": "And somewhere around the thirtieth fall, I noticed something.",
+   "emotion": "curious",
+   "sfx": [],
+   "visual": "kai:curious closeup"
+  },
+  {
+   "id": "L127",
+   "scene": "s05_finn",
+   "speaker": "Finn",
+   "text": "Thanks, Martin. Hi, Greta. Oh, Tomas, how's your knee?",
+   "emotion": "smile",
+   "sfx": [
+    "footsteps"
+   ],
+   "visual": "training_yard | finn:smile flags2"
+  },
+  {
+   "id": "L128",
+   "scene": "s05_finn",
+   "speaker": "Kai_inner",
+   "text": "Every person who walked past the yard, Finn said their name.",
+   "emotion": "awed",
+   "sfx": [],
+   "visual": "training_yard | crowd_silhouettes"
+  },
+  {
+   "id": "L129",
+   "scene": "s05_finn",
+   "speaker": "Kai_inner",
+   "text": "The stable boy. The laundry women. The night guard with the bad knee.",
+   "emotion": "awed",
+   "sfx": [],
+   "visual": "training_yard | crowd_silhouettes"
+  },
+  {
+   "id": "L130",
+   "scene": "s05_finn",
+   "speaker": "Kai",
+   "text": "Finn. How many people work at the Academy?",
+   "emotion": "curious",
+   "sfx": [],
+   "visual": "training_yard | kai:curious"
+  },
+  {
+   "id": "L131",
+   "scene": "s05_finn",
+   "speaker": "Finn",
+   "text": "Three hundred and twelve. Three hundred and eleven. Old Benno retired on Tuesday. We had cake.",
+   "emotion": "calm",
+   "sfx": [],
+   "visual": "training_yard | finn:calm closeup flags2"
+  },
+  {
+   "id": "L132",
+   "scene": "s05_finn",
+   "speaker": "Kai",
+   "text": "And you know all of them?",
+   "emotion": "shock",
+   "sfx": [],
+   "visual": "training_yard | kai:shock"
+  },
+  {
+   "id": "L133",
+   "scene": "s05_finn",
+   "speaker": "Finn",
+   "text": "Of course. Nobody else remembers the background people. Somebody has to.",
+   "emotion": "smile",
+   "sfx": [],
+   "visual": "training_yard | finn:smile closeup flags2"
+  },
+  {
+   "id": "L134",
+   "scene": "s05_finn",
+   "speaker": "Kai_inner",
+   "text": "And I understood why the book never recorded his name. The book never looked where Finn looked.",
+   "emotion": "awed",
+   "sfx": [
+    "chime"
+   ],
+   "visual": "kai:sad closeup"
+  },
+  {
+   "id": "L135",
+   "scene": "s05_finn",
+   "speaker": "Kai",
+   "text": "New quest. The Valdren delegation. Forty people. Learn every name by tonight.",
+   "emotion": "determined",
+   "sfx": [],
+   "visual": "training_yard | kai:determined closeup"
+  },
+  {
+   "id": "L136",
+   "scene": "s05_finn",
+   "speaker": "Finn",
+   "text": "That's not a knight quest. That's a party guest quest.",
+   "emotion": "confused",
+   "sfx": [],
+   "visual": "training_yard | finn:shock flags2"
+  },
+  {
+   "id": "L137",
+   "scene": "s05_finn",
+   "speaker": "Kai",
+   "text": "Trust me. In this book, it's the most dangerous quest there is.",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "training_yard | kai:serious"
+  },
+  {
+   "id": "L138",
+   "scene": "s05_finn",
+   "speaker": "Kai_inner",
+   "text": "By dinner, Finn knew forty names. Forty faces. Who snored, who limped, who was homesick for a dog.",
+   "emotion": "warm",
+   "sfx": [
+    "paper_rustle",
+    "quill"
+   ],
+   "visual": "kitchen | finn:smile flags2"
+  },
+  {
+   "id": "L139",
+   "scene": "s05_finn",
+   "speaker": "System",
+   "text": "Co-op quest complete. Bond with Finn, deepened.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime"
+   ],
+   "visual": "kitchen | ui:quest gold"
+  },
+  {
+   "id": "L140",
+   "scene": "s05_finn",
+   "speaker": "System",
+   "text": "Level up.",
+   "emotion": "cold",
+   "sfx": [
+    "magic_flare"
+   ],
+   "visual": "kitchen | ui:level 16 to 17 gold | levelup"
+  },
+  {
+   "id": "L141",
+   "scene": "s05_finn",
+   "speaker": "Kai_inner",
+   "text": "Level seventeen. But Finn's flags didn't fall. They grew. Two. Then three.",
+   "emotion": "dread",
+   "sfx": [
+    "ui_tick",
+    "sub_drop"
+   ],
+   "visual": "kitchen | finn:smile closeup flags3 | red_light"
+  },
+  {
+   "id": "L142",
+   "scene": "s05_finn",
+   "speaker": "Kai_inner",
+   "text": "The closer he got to the story, the more the story wanted him.",
+   "emotion": "dread",
+   "sfx": [],
+   "visual": "kai:tense closeup"
+  },
+  {
+   "id": "L143",
+   "scene": "s05b_knife",
+   "speaker": "Kai_inner",
+   "text": "That evening, Elsa found Finn in the kitchen, still in his training clothes. Covered in mud. Smiling.",
+   "emotion": "warm",
+   "sfx": [
+    "door_creak",
+    "cutlery"
+   ],
+   "visual": "kitchen | elsa:calm flags4"
+  },
+  {
+   "id": "L144",
+   "scene": "s05b_knife",
+   "speaker": "Elsa",
+   "text": "Every knight should know one dishonest trick. Come here. Hold the knife like a spoon you don't trust.",
+   "emotion": "dry",
+   "sfx": [
+    "blade_draw"
+   ],
+   "visual": "kitchen | elsa:serious closeup flags4"
+  },
+  {
+   "id": "L145",
+   "scene": "s05b_knife",
+   "speaker": "Kai_inner",
+   "text": "She put a potato on the shelf across the room. And taught Finn to throw a potato knife.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "kitchen | finn:determined flags3"
+  },
+  {
+   "id": "L146",
+   "scene": "s05b_knife",
+   "speaker": "Kai_inner",
+   "text": "His first throw hit the ceiling. His second hit the soup.",
+   "emotion": "deadpan",
+   "sfx": [
+    "blade_swing",
+    "impact_soft",
+    "comedic_sting"
+   ],
+   "visual": "kitchen | lucien:shock flags5"
+  },
+  {
+   "id": "L147",
+   "scene": "s05b_knife",
+   "speaker": "Kai_inner",
+   "text": "His tenth hit Lucien's chair while Lucien was in it.",
+   "emotion": "deadpan",
+   "sfx": [],
+   "visual": "kitchen | lucien:shock flags5"
+  },
+  {
+   "id": "L148",
+   "scene": "s05b_knife",
+   "speaker": "Lucien",
+   "text": "I am the crown prince!",
+   "emotion": "shout",
+   "sfx": [],
+   "visual": "kitchen | lucien:shout closeup flags5"
+  },
+  {
+   "id": "L149",
+   "scene": "s05b_knife",
+   "speaker": "Elsa",
+   "text": "Then duck like one, Your Highness.",
+   "emotion": "dry",
+   "sfx": [],
+   "visual": "kitchen | elsa:smirk closeup flags4"
+  },
+  {
+   "id": "L150",
+   "scene": "s05b_knife",
+   "speaker": "Kai_inner",
+   "text": "On the fiftieth throw, the knife hit the potato. Dead center. Finn screamed so loud the horses answered.",
+   "emotion": "warm",
+   "sfx": [
+    "impact",
+    "comedic_sting"
+   ],
+   "visual": "kitchen | finn:smile closeup flags3 | speed_lines"
+  },
+  {
+   "id": "L151",
+   "scene": "s05b_knife",
+   "speaker": "Kai_inner",
+   "text": "And when Elsa reached up to take the knife back, her sleeve slipped.",
+   "emotion": "curious",
+   "sfx": [],
+   "visual": "kitchen | elsa:serious flags4"
+  },
+  {
+   "id": "L152",
+   "scene": "s05b_knife",
+   "speaker": "Kai_inner",
+   "text": "On her wrist, an old tattoo. A number. Seven.",
+   "emotion": "curious",
+   "sfx": [],
+   "visual": "kitchen | elsa:serious flags4"
+  },
+  {
+   "id": "L153",
+   "scene": "s05b_knife",
+   "speaker": "Finn",
+   "text": "Miss Elsa. What's the seven?",
+   "emotion": "curious",
+   "sfx": [],
+   "visual": "kitchen | finn:calm flags3"
+  },
+  {
+   "id": "L154",
+   "scene": "s05b_knife",
+   "speaker": "Elsa",
+   "text": "An old life, Finn. One where I threw knives for a living. Peel the potatoes.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "kitchen | elsa:sad closeup flags4"
+  },
+  {
+   "id": "L155",
+   "scene": "s05b_knife",
+   "speaker": "Kai_inner",
+   "text": "She pulled the sleeve down. Nobody asked again. But I remembered it.",
+   "emotion": "quiet",
+   "sfx": [
+    "sub_drop"
+   ],
+   "visual": "kai:serious closeup"
+  },
+  {
+   "id": "L156",
+   "scene": "s05b_knife",
+   "speaker": "Kai_inner",
+   "text": "The North remembered it too. We just didn't know yet.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "kai:serious closeup"
+  },
+  {
+   "id": "L157",
+   "scene": "s06_banquet",
+   "speaker": "Kai_inner",
+   "text": "Day twenty-five. The state banquet. Two kingdoms at one table. Four hundred candles. Zero trust.",
+   "emotion": "tense",
+   "sfx": [
+    "cutlery",
+    "glass"
+   ],
+   "visual": "banquet | crowd_silhouettes"
+  },
+  {
+   "id": "L158",
+   "scene": "s06_banquet",
+   "speaker": "Kai_inner",
+   "text": "I served wine. Elsa served soup. Between the two of us, nobody was poisoned. That was the bar.",
+   "emotion": "deadpan",
+   "sfx": [
+    "glass"
+   ],
+   "visual": "banquet | elsa:serious flags4"
+  },
+  {
+   "id": "L159",
+   "scene": "s06_banquet",
+   "speaker": "Cassius",
+   "text": "Do you still write poems, Lucien? You wrote me one when we were nine. It rhymed sword with sword.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "banquet | cassius:smirk flags0"
+  },
+  {
+   "id": "L160",
+   "scene": "s06_banquet",
+   "speaker": "Lucien",
+   "text": "You beat me in every duel from age seven to fifteen.",
+   "emotion": "dry",
+   "sfx": [],
+   "visual": "banquet | lucien:deadpan closeup flags5"
+  },
+  {
+   "id": "L161",
+   "scene": "s06_banquet",
+   "speaker": "Lucien",
+   "text": "I was writing about the only thing I saw. Your sword.",
+   "emotion": "dry",
+   "sfx": [],
+   "visual": "banquet | lucien:deadpan closeup flags5"
+  },
+  {
+   "id": "L162",
+   "scene": "s06_banquet",
+   "speaker": "Kai_inner",
+   "text": "They had been friends. Real ones. Before their fathers made them rivals.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "banquet | lucien:sad flags5"
+  },
+  {
+   "id": "L163",
+   "scene": "s06_banquet",
+   "speaker": "Kai_inner",
+   "text": "You could see it in how well they knew where to hurt.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "banquet | lucien:sad flags5"
+  },
+  {
+   "id": "L164",
+   "scene": "s06_banquet",
+   "speaker": "Cassius",
+   "text": "Then let's make it nine years. The Tournament final. You and me. In front of everyone.",
+   "emotion": "smirk",
+   "sfx": [
+    "riser_short"
+   ],
+   "visual": "banquet | cassius:smirk closeup flags0"
+  },
+  {
+   "id": "L165",
+   "scene": "s06_banquet",
+   "speaker": "Kai_inner",
+   "text": "Lucien's flags flickered. Five. Five. Five. The chapter was locking into place.",
+   "emotion": "dread",
+   "sfx": [
+    "heartbeat"
+   ],
+   "visual": "banquet | lucien:tense closeup flags5 | red_light"
+  },
+  {
+   "id": "L166",
+   "scene": "s06_banquet",
+   "speaker": "Lucien",
+   "text": "Accepted.",
+   "emotion": "cold",
+   "sfx": [
+    "impact"
+   ],
+   "visual": "banquet | lucien:determined flags5"
+  },
+  {
+   "id": "L167",
+   "scene": "s06_banquet",
+   "speaker": "Dorian",
+   "text": "I have prepared a poem for this occasion of peace between our kingdoms.",
+   "emotion": "serious",
+   "sfx": [
+    "paper_rustle"
+   ],
+   "visual": "banquet | dorian:serious"
+  },
+  {
+   "id": "L168",
+   "scene": "s06_banquet",
+   "speaker": "Kai_inner",
+   "text": "Elsa took the poem out of his hand without breaking eye contact with the Valdren ambassador.",
+   "emotion": "smirk",
+   "sfx": [
+    "comedic_sting"
+   ],
+   "visual": "banquet | elsa:smirk closeup flags4"
+  },
+  {
+   "id": "L169",
+   "scene": "s06_banquet",
+   "speaker": "Kai_inner",
+   "text": "It was beautiful. The taking, not the poem.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "banquet | elsa:smirk closeup flags4"
+  },
+  {
+   "id": "L170",
+   "scene": "s06_banquet",
+   "speaker": "Kai_inner",
+   "text": "Across the room, Rook was playing cards with Cassius.",
+   "emotion": "tense",
+   "sfx": [
+    "paper_rustle"
+   ],
+   "visual": "banquet | rook:serious closeup"
+  },
+  {
+   "id": "L171",
+   "scene": "s06_banquet",
+   "speaker": "Kai_inner",
+   "text": "Rook is the best cheat in the kingdom. He lost six hands in a row.",
+   "emotion": "tense",
+   "sfx": [],
+   "visual": "banquet | rook:serious closeup"
+  },
+  {
+   "id": "L172",
+   "scene": "s06_banquet",
+   "speaker": "Rook",
+   "text": "He doesn't cheat better than me. He cheats like he already read the deck.",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "banquet | rook:serious"
+  },
+  {
+   "id": "L173",
+   "scene": "s06_banquet",
+   "speaker": "Kai_inner",
+   "text": "Like he already read the deck. I put down the wine very carefully.",
+   "emotion": "dread",
+   "sfx": [
+    "sub_drop"
+   ],
+   "visual": "kai:shock closeup"
+  },
+  {
+   "id": "L174",
+   "scene": "s06_banquet",
+   "speaker": "Celia",
+   "text": "He doesn't pray. Before the meal. Everyone from Valdren prayed. He moved his lips, but he was counting.",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "banquet | celia:serious flags6"
+  },
+  {
+   "id": "L175",
+   "scene": "s06_banquet",
+   "speaker": "Seren",
+   "text": "Kai. In the book, Cassius is perfect. The readers loved him. The author loved him. He never makes a mistake.",
+   "emotion": "tense",
+   "sfx": [],
+   "visual": "banquet | seren:tense closeup"
+  },
+  {
+   "id": "L176",
+   "scene": "s06_banquet",
+   "speaker": "Seren",
+   "text": "But he never says anything about a butler. Because there is no butler.",
+   "emotion": "dread",
+   "sfx": [],
+   "visual": "banquet | seren:serious"
+  },
+  {
+   "id": "L177",
+   "scene": "s06_banquet",
+   "speaker": "Kai_inner",
+   "text": "At midnight, the banquet ended. Cassius stopped at the door. Raised his glass. To me. Only to me.",
+   "emotion": "dread",
+   "sfx": [
+    "glass",
+    "clock"
+   ],
+   "visual": "banquet | cassius:smirk closeup flags0 | red_light"
+  },
+  {
+   "id": "L178",
+   "scene": "s06_banquet",
+   "speaker": "Cassius",
+   "text": "To chapter three hundred and fifty-eight. I hope you liked it. I've read it a hundred times.",
+   "emotion": "cold",
+   "sfx": [
+    "sub_drop"
+   ],
+   "visual": "banquet | cassius:smirk flags0"
+  },
+  {
+   "id": "L179",
+   "scene": "s06_banquet",
+   "speaker": "Kai_inner",
+   "text": "He walked out. I stood there with a jug of wine.",
+   "emotion": "dread",
+   "sfx": [],
+   "visual": "kai:shock closeup"
+  },
+  {
+   "id": "L180",
+   "scene": "s06_banquet",
+   "speaker": "Kai_inner",
+   "text": "And a very new feeling. The feeling of not being the only reader in the room.",
+   "emotion": "dread",
+   "sfx": [],
+   "visual": "kai:shock closeup"
+  },
+  {
+   "id": "L181",
+   "scene": "s06b_walk",
+   "speaker": "Kai_inner",
+   "text": "After the banquet, Celia asked me to walk her back to the chapel.",
+   "emotion": "calm",
+   "sfx": [
+    "footsteps_slow",
+    "wind"
+   ],
+   "visual": "garden_night | celia:calm flags6"
+  },
+  {
+   "id": "L182",
+   "scene": "s06b_walk",
+   "speaker": "Kai_inner",
+   "text": "The garden was full of lanterns. And Valdren guards. Mostly guards.",
+   "emotion": "calm",
+   "sfx": [],
+   "visual": "garden_night | celia:calm flags6"
+  },
+  {
+   "id": "L183",
+   "scene": "s06b_walk",
+   "speaker": "Celia",
+   "text": "Six flags. Kai, I've never thought about what I'd do with a long life.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "garden_night | celia:sad closeup flags6"
+  },
+  {
+   "id": "L184",
+   "scene": "s06b_walk",
+   "speaker": "Celia",
+   "text": "Saintesses don't get long lives. It's in the job description.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "garden_night | celia:sad closeup flags6"
+  },
+  {
+   "id": "L185",
+   "scene": "s06b_walk",
+   "speaker": "Kai",
+   "text": "So think about it now. If you had sixty more years. What would you do?",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "garden_night | kai:smile"
+  },
+  {
+   "id": "L186",
+   "scene": "s06b_walk",
+   "speaker": "Kai_inner",
+   "text": "She thought about it for a long time. Very seriously. Like a theological question.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "garden_night | celia:serious flags6"
+  },
+  {
+   "id": "L187",
+   "scene": "s06b_walk",
+   "speaker": "Celia",
+   "text": "A bakery. A small one. In the lower town. I would make that jam.",
+   "emotion": "smile",
+   "sfx": [],
+   "visual": "garden_night | celia:smile closeup flags6"
+  },
+  {
+   "id": "L188",
+   "scene": "s06b_walk",
+   "speaker": "Celia",
+   "text": "The sinful one. And I would sell it to the Church at triple price.",
+   "emotion": "smile",
+   "sfx": [],
+   "visual": "garden_night | celia:smile closeup flags6"
+  },
+  {
+   "id": "L189",
+   "scene": "s06b_walk",
+   "speaker": "Kai",
+   "text": "That's the most heretical thing I've ever heard. I love it.",
+   "emotion": "smile",
+   "sfx": [
+    "chime"
+   ],
+   "visual": "garden_night | kai:smile closeup"
+  },
+  {
+   "id": "L190",
+   "scene": "s06b_walk",
+   "speaker": "System",
+   "text": "Bond with Celia: forty-five percent.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime"
+   ],
+   "visual": "garden_night | ui:quest gold"
+  },
+  {
+   "id": "L191",
+   "scene": "s06b_walk",
+   "speaker": "Celia",
+   "text": "Kai. Be careful of Prince Cassius. When he looked at you tonight, it wasn't hatred.",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "garden_night | celia:serious closeup flags6"
+  },
+  {
+   "id": "L192",
+   "scene": "s06b_walk",
+   "speaker": "Celia",
+   "text": "It was envy. Like a man in a cage looking at a man with a key.",
+   "emotion": "quiet",
+   "sfx": [
+    "sub_drop"
+   ],
+   "visual": "garden_night | celia:sad flags6"
+  },
+  {
+   "id": "L193",
+   "scene": "s06b_walk",
+   "speaker": "Kai_inner",
+   "text": "I didn't have a key. I had a quill and a very bad feeling.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "kai:serious closeup"
+  },
+  {
+   "id": "L194",
+   "scene": "s06b_walk",
+   "speaker": "Kai_inner",
+   "text": "But I kept that sentence. I would need it.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "kai:serious closeup"
+  },
+  {
+   "id": "L195",
+   "scene": "s07_training",
+   "speaker": "Kai_inner",
+   "text": "Days twenty-six to twenty-eight. Operation: Lucien does not kneel.",
+   "emotion": "determined",
+   "sfx": [
+    "whoosh"
+   ],
+   "visual": "training_yard | lucien:determined flags5"
+  },
+  {
+   "id": "L196",
+   "scene": "s07_training",
+   "speaker": "Kai_inner",
+   "text": "Aria fought him every morning. Elsa fought him every evening.",
+   "emotion": "smirk",
+   "sfx": [
+    "blade_swing",
+    "blade_ring"
+   ],
+   "visual": "training_yard | aria:shout flags1 | speed_lines"
+  },
+  {
+   "id": "L197",
+   "scene": "s07_training",
+   "speaker": "Kai_inner",
+   "text": "In between, he lost to me at chess, to keep him humble.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "training_yard | aria:shout flags1 | speed_lines"
+  },
+  {
+   "id": "L198",
+   "scene": "s07_training",
+   "speaker": "Aria",
+   "text": "You're fast. You're strong. And you're predictable. You fight like a textbook.",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "training_yard | aria:serious closeup flags1"
+  },
+  {
+   "id": "L199",
+   "scene": "s07_training",
+   "speaker": "Lucien",
+   "text": "I am a textbook. I was raised by six fencing masters and a manual.",
+   "emotion": "dry",
+   "sfx": [],
+   "visual": "training_yard | lucien:deadpan flags5"
+  },
+  {
+   "id": "L200",
+   "scene": "s07_training",
+   "speaker": "Elsa",
+   "text": "Then Cassius has read the manual. And the masters. He learned to fight by learning you.",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "training_yard | elsa:serious flags4"
+  },
+  {
+   "id": "L201",
+   "scene": "s07_training",
+   "speaker": "Kai_inner",
+   "text": "Day twenty-seven, Lucien lost to Aria nineteen times. On the twentieth, he lost to Elsa. She was holding a broom.",
+   "emotion": "deadpan",
+   "sfx": [
+    "impact",
+    "comedic_sting"
+   ],
+   "visual": "training_yard | elsa:smirk closeup flags4"
+  },
+  {
+   "id": "L202",
+   "scene": "s07_training",
+   "speaker": "Lucien",
+   "text": "Kai. Help. You've read the book. How do I beat him?",
+   "emotion": "urgent",
+   "sfx": [],
+   "visual": "training_yard | lucien:sad closeup flags5"
+  },
+  {
+   "id": "L203",
+   "scene": "s07_training",
+   "speaker": "Kai",
+   "text": "In the book, you don't. In the book, you fight like the Lucien in chapter one. Perfect. Proud. Alone.",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "training_yard | kai:serious"
+  },
+  {
+   "id": "L204",
+   "scene": "s07_training",
+   "speaker": "Kai",
+   "text": "But you're not that Lucien anymore. That Lucien never ate jam on a roof. Never peeled potatoes with knights.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "training_yard | kai:smile closeup"
+  },
+  {
+   "id": "L205",
+   "scene": "s07_training",
+   "speaker": "Kai",
+   "text": "Don't fight like the prince he studied. Fight like the idiot I know.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "training_yard | kai:smirk"
+  },
+  {
+   "id": "L206",
+   "scene": "s07_training",
+   "speaker": "Lucien",
+   "text": "...Was that a pep talk or an insult?",
+   "emotion": "confused",
+   "sfx": [],
+   "visual": "training_yard | lucien:shock flags5"
+  },
+  {
+   "id": "L207",
+   "scene": "s07_training",
+   "speaker": "Kai",
+   "text": "It's a margin note.",
+   "emotion": "deadpan",
+   "sfx": [
+    "quill"
+   ],
+   "visual": "training_yard | kai:deadpan closeup"
+  },
+  {
+   "id": "L208",
+   "scene": "s07_training",
+   "speaker": "Kai_inner",
+   "text": "On day twenty-eight, Lucien stopped fighting like a textbook. He fought like Finn.",
+   "emotion": "warm",
+   "sfx": [
+    "footsteps_run",
+    "blade_ring",
+    "impact_soft"
+   ],
+   "visual": "training_yard | lucien:determined closeup flags5 | speed_lines"
+  },
+  {
+   "id": "L209",
+   "scene": "s07_training",
+   "speaker": "Kai_inner",
+   "text": "He fell down and got up. He fought like Celia. He didn't stop.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "training_yard | lucien:determined closeup flags5 | speed_lines"
+  },
+  {
+   "id": "L210",
+   "scene": "s07_training",
+   "speaker": "Kai_inner",
+   "text": "He fought like Elsa. He cheated a little. He fought like Dorian. He apologized to the tree.",
+   "emotion": "smirk",
+   "sfx": [
+    "comedic_sting"
+   ],
+   "visual": "training_yard | dorian:smile"
+  },
+  {
+   "id": "L211",
+   "scene": "s07_training",
+   "speaker": "Kai_inner",
+   "text": "And on the thirty-first round, he beat Aria. For the first time in his life.",
+   "emotion": "awed",
+   "sfx": [
+    "blade_ring",
+    "impact_big"
+   ],
+   "visual": "training_yard | aria:shock closeup flags1 | impact_frame"
+  },
+  {
+   "id": "L212",
+   "scene": "s07_training",
+   "speaker": "Aria",
+   "text": "...Again. Right now. That was luck.",
+   "emotion": "angry",
+   "sfx": [],
+   "visual": "training_yard | aria:angry flags1"
+  },
+  {
+   "id": "L213",
+   "scene": "s07_training",
+   "speaker": "Lucien",
+   "text": "It was not luck. It was a team.",
+   "emotion": "smile",
+   "sfx": [],
+   "visual": "training_yard | lucien:smile closeup flags4"
+  },
+  {
+   "id": "L214",
+   "scene": "s07_training",
+   "speaker": "Kai_inner",
+   "text": "Over his head, one flag fell. Five to four.",
+   "emotion": "awed",
+   "sfx": [
+    "chime",
+    "magic_flare"
+   ],
+   "visual": "training_yard | lucien:smile flags4 | gold_light"
+  },
+  {
+   "id": "L215",
+   "scene": "s07_training",
+   "speaker": "System",
+   "text": "Death flag removed. Lucien. Five to four.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime"
+   ],
+   "visual": "training_yard | ui:flags 4 gold"
+  },
+  {
+   "id": "L216",
+   "scene": "s07_training",
+   "speaker": "System",
+   "text": "Level up.",
+   "emotion": "cold",
+   "sfx": [
+    "magic_flare",
+    "riser_short"
+   ],
+   "visual": "training_yard | ui:level 17 to 18 gold | levelup"
+  },
+  {
+   "id": "L217",
+   "scene": "s07_training",
+   "speaker": "Kai_inner",
+   "text": "Level eighteen. That night, Lucien and I sat on the roof. Without jam. The jam had been confiscated by Elsa.",
+   "emotion": "warm",
+   "sfx": [
+    "wind"
+   ],
+   "visual": "tower_night | lucien:calm flags4"
+  },
+  {
+   "id": "L218",
+   "scene": "s07_training",
+   "speaker": "Lucien",
+   "text": "Why does he have zero? Cassius. You said everyone has flags.",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "tower_night | lucien:serious closeup flags4"
+  },
+  {
+   "id": "L219",
+   "scene": "s07_training",
+   "speaker": "Kai",
+   "text": "Because the story loves him. He's the character the author never wanted to lose.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "tower_night | kai:sad"
+  },
+  {
+   "id": "L220",
+   "scene": "s07_training",
+   "speaker": "Lucien",
+   "text": "The story loved me too. Once. Chapter one. Then it changed its mind.",
+   "emotion": "sad",
+   "sfx": [],
+   "visual": "tower_night | lucien:sad closeup flags4"
+  },
+  {
+   "id": "L221",
+   "scene": "s07_training",
+   "speaker": "Lucien",
+   "text": "Maybe he's not the villain, Kai. Maybe he's just the next me. Before it changes its mind about him too.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "tower_night | lucien:sad flags4"
+  },
+  {
+   "id": "L222",
+   "scene": "s07_training",
+   "speaker": "Kai_inner",
+   "text": "I didn't have an answer. I wrote it down instead. Lucien was right more often than the book ever allowed.",
+   "emotion": "quiet",
+   "sfx": [
+    "quill"
+   ],
+   "visual": "kai:sad closeup"
+  },
+  {
+   "id": "L223",
+   "scene": "s07b_eve",
+   "speaker": "Kai_inner",
+   "text": "Day twenty-nine. The Academy was full of flags. The real kind. Banners for the tournament. I kept flinching at them.",
+   "emotion": "deadpan",
+   "sfx": [
+    "wind",
+    "birds"
+   ],
+   "visual": "festival | crowd_silhouettes"
+  },
+  {
+   "id": "L224",
+   "scene": "s07b_eve",
+   "speaker": "Kai_inner",
+   "text": "Rook's little sister came to watch the tournament. Eleven years old, healthy now, with a cat in a basket.",
+   "emotion": "warm",
+   "sfx": [
+    "footsteps"
+   ],
+   "visual": "festival | rook:calm"
+  },
+  {
+   "id": "L225",
+   "scene": "s07b_eve",
+   "speaker": "Kai_inner",
+   "text": "Rook had not let go of her hand in an hour.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "festival | rook:calm"
+  },
+  {
+   "id": "L226",
+   "scene": "s07b_eve",
+   "speaker": "Rook",
+   "text": "Prince Cassius said hello to her. By name. Pip. Kai, I never told anyone her name. Not even you.",
+   "emotion": "tense",
+   "sfx": [],
+   "visual": "festival | rook:serious closeup"
+  },
+  {
+   "id": "L227",
+   "scene": "s07b_eve",
+   "speaker": "Kai",
+   "text": "He's read the deck, Rook. Every card. Including the ones that fell under the table.",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "festival | kai:serious"
+  },
+  {
+   "id": "L228",
+   "scene": "s07b_eve",
+   "speaker": "Rook",
+   "text": "Then I'll stand next to her tomorrow. With every card I have.",
+   "emotion": "determined",
+   "sfx": [
+    "paper_rustle"
+   ],
+   "visual": "festival | rook:determined"
+  },
+  {
+   "id": "L229",
+   "scene": "s07b_eve",
+   "speaker": "Kai_inner",
+   "text": "Meanwhile, Headmaster Corvin had spent three days in the restricted archive.",
+   "emotion": "curious",
+   "sfx": [
+    "door_creak",
+    "page_turn"
+   ],
+   "visual": "archive | corvin:serious"
+  },
+  {
+   "id": "L230",
+   "scene": "s07b_eve",
+   "speaker": "Kai_inner",
+   "text": "He came out with dust in his beard and a word.",
+   "emotion": "curious",
+   "sfx": [],
+   "visual": "archive | corvin:serious"
+  },
+  {
+   "id": "L231",
+   "scene": "s07b_eve",
+   "speaker": "Corvin",
+   "text": "Faces that don't finish. There is a name for them in the oldest records. The Unwritten.",
+   "emotion": "serious",
+   "sfx": [
+    "sub_drop"
+   ],
+   "visual": "archive | corvin:serious closeup"
+  },
+  {
+   "id": "L232",
+   "scene": "s07b_eve",
+   "speaker": "Corvin",
+   "text": "Characters an author started and abandoned. They belong to no chapter. So they go wherever someone sends them.",
+   "emotion": "dread",
+   "sfx": [],
+   "visual": "archive | corvin:sad closeup"
+  },
+  {
+   "id": "L233",
+   "scene": "s07b_eve",
+   "speaker": "Kai",
+   "text": "Someone like the Editor.",
+   "emotion": "dread",
+   "sfx": [],
+   "visual": "archive | kai:tense closeup"
+  },
+  {
+   "id": "L234",
+   "scene": "s07b_eve",
+   "speaker": "Corvin",
+   "text": "Someone who prefers stories loud. Wars are very loud, Kai.",
+   "emotion": "cold",
+   "sfx": [],
+   "visual": "archive | corvin:serious"
+  },
+  {
+   "id": "L235",
+   "scene": "s07b_eve",
+   "speaker": "Kai_inner",
+   "text": "Unwritten. The word sat in my chest like a stone.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "kai:sad closeup"
+  },
+  {
+   "id": "L236",
+   "scene": "s07b_eve",
+   "speaker": "Kai_inner",
+   "text": "It was the closest thing I had to a name for myself.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "kai:sad closeup"
+  },
+  {
+   "id": "L237",
+   "scene": "s07b_eve",
+   "speaker": "Kai_inner",
+   "text": "Dorian, meanwhile, had entered the tournament. Nobody could stop him.",
+   "emotion": "deadpan",
+   "sfx": [
+    "comedic_sting"
+   ],
+   "visual": "festival | dorian:smirk"
+  },
+  {
+   "id": "L238",
+   "scene": "s07b_eve",
+   "speaker": "Kai_inner",
+   "text": "He said a poet must suffer for his art. He was about to.",
+   "emotion": "deadpan",
+   "sfx": [],
+   "visual": "festival | dorian:smirk"
+  },
+  {
+   "id": "L239",
+   "scene": "s08_fortyone",
+   "speaker": "Kai_inner",
+   "text": "Day twenty-nine. The night before the tournament. Finn volunteered for night patrol. Nobody had asked.",
+   "emotion": "tense",
+   "sfx": [
+    "footsteps_slow",
+    "clock"
+   ],
+   "visual": "corridor_night | finn:serious flags3"
+  },
+  {
+   "id": "L240",
+   "scene": "s08_fortyone",
+   "speaker": "Kai_inner",
+   "text": "At two in the morning, he knocked on my door. White as paper.",
+   "emotion": "dread",
+   "sfx": [
+    "door_creak",
+    "heartbeat"
+   ],
+   "visual": "servant_room | finn:shock closeup flags3"
+  },
+  {
+   "id": "L241",
+   "scene": "s08_fortyone",
+   "speaker": "Finn",
+   "text": "Kai. Valdren has forty people. I know forty names. I counted them in the east wing. Twice.",
+   "emotion": "urgent",
+   "sfx": [],
+   "visual": "servant_room | finn:shock flags3"
+  },
+  {
+   "id": "L242",
+   "scene": "s08_fortyone",
+   "speaker": "Finn",
+   "text": "There are forty-one.",
+   "emotion": "dread",
+   "sfx": [
+    "sub_drop"
+   ],
+   "visual": "servant_room | finn:tense closeup flags3 | red_light"
+  },
+  {
+   "id": "L243",
+   "scene": "s08_fortyone",
+   "speaker": "Kai_inner",
+   "text": "A guard in crimson. Standing in the corridor by the armory. Finn said hello. The guard didn't answer.",
+   "emotion": "dread",
+   "sfx": [],
+   "visual": "corridor_night | crowd_silhouettes | red_light"
+  },
+  {
+   "id": "L244",
+   "scene": "s08_fortyone",
+   "speaker": "Finn",
+   "text": "Everyone answers when you say hello. Even the grumpy ones.",
+   "emotion": "dread",
+   "sfx": [],
+   "visual": "corridor_night | finn:shock closeup flags3"
+  },
+  {
+   "id": "L245",
+   "scene": "s08_fortyone",
+   "speaker": "Finn",
+   "text": "Even the horses. He just looked at me. And his face was...",
+   "emotion": "dread",
+   "sfx": [],
+   "visual": "corridor_night | finn:shock closeup flags3"
+  },
+  {
+   "id": "L246",
+   "scene": "s08_fortyone",
+   "speaker": "Finn",
+   "text": "Blurry. Like a page somebody erased and didn't finish.",
+   "emotion": "dread",
+   "sfx": [
+    "glitch",
+    "sub_drop"
+   ],
+   "visual": "corridor_night | finn:tense flags3"
+  },
+  {
+   "id": "L247",
+   "scene": "s08_fortyone",
+   "speaker": "Kai_inner",
+   "text": "And as he said it, his flags multiplied. Three. Four. Five. Six. Like a book flipping to its saddest page.",
+   "emotion": "dread",
+   "sfx": [
+    "ui_tick",
+    "heartbeat_fast"
+   ],
+   "visual": "servant_room | finn:tense closeup flags6 | red_light"
+  },
+  {
+   "id": "L248",
+   "scene": "s08_fortyone",
+   "speaker": "System",
+   "text": "Warning. Finn, six death flags. Chapter three hundred and fifty-eight is approaching.",
+   "emotion": "glitch",
+   "sfx": [
+    "glitch",
+    "system_chime"
+   ],
+   "visual": "servant_room | ui:flags 6 red"
+  },
+  {
+   "id": "L249",
+   "scene": "s08_fortyone",
+   "speaker": "Kai",
+   "text": "Finn. Listen to me. Don't come to the tournament tomorrow. Stay in the kitchen. Stay with Elsa. Please.",
+   "emotion": "urgent",
+   "sfx": [],
+   "visual": "servant_room | kai:urgent closeup"
+  },
+  {
+   "id": "L250",
+   "scene": "s08_fortyone",
+   "speaker": "Finn",
+   "text": "Why? How many flags do I have now?",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "servant_room | finn:calm flags6"
+  },
+  {
+   "id": "L251",
+   "scene": "s08_fortyone",
+   "speaker": "Kai_inner",
+   "text": "I didn't answer fast enough. He saw it in my face. Finn always sees the face.",
+   "emotion": "sad",
+   "sfx": [],
+   "visual": "kai:sad closeup"
+  },
+  {
+   "id": "L252",
+   "scene": "s08_fortyone",
+   "speaker": "Finn",
+   "text": "Kai. If I'm a background character, then I'm the only one who can see the background. That's where he is.",
+   "emotion": "determined",
+   "sfx": [],
+   "visual": "servant_room | finn:determined closeup flags6"
+  },
+  {
+   "id": "L253",
+   "scene": "s08_fortyone",
+   "speaker": "Finn",
+   "text": "Knights don't stay in the kitchen.",
+   "emotion": "determined",
+   "sfx": [
+    "blade_draw"
+   ],
+   "visual": "servant_room | finn:determined flags6 | rim_light"
+  },
+  {
+   "id": "L254",
+   "scene": "s08_fortyone",
+   "speaker": "Kai_inner",
+   "text": "I wanted to argue. Then I remembered who I'd been, one hundred chapters ago.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "kai:sad closeup"
+  },
+  {
+   "id": "L255",
+   "scene": "s08_fortyone",
+   "speaker": "Kai_inner",
+   "text": "A butler with no name in a book that didn't want him.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "kai:sad closeup"
+  },
+  {
+   "id": "L256",
+   "scene": "s08_fortyone",
+   "speaker": "Kai",
+   "text": "...Then we do it together. You find him. We catch him. Nobody dies in the background tomorrow.",
+   "emotion": "determined",
+   "sfx": [],
+   "visual": "servant_room | kai:determined closeup"
+  },
+  {
+   "id": "L257",
+   "scene": "s08_fortyone",
+   "speaker": "Kai_inner",
+   "text": "We woke the party at three in the morning. Elsa was already awake. Elsa is always already awake.",
+   "emotion": "deadpan",
+   "sfx": [
+    "door_creak",
+    "footsteps"
+   ],
+   "visual": "kitchen | elsa:serious flags4"
+  },
+  {
+   "id": "L258",
+   "scene": "s08_fortyone",
+   "speaker": "Elsa",
+   "text": "The armory has a gallery over the arena. One crossbow. One shot. Aimed at whoever kneels.",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "kitchen | elsa:serious closeup flags4"
+  },
+  {
+   "id": "L259",
+   "scene": "s08_fortyone",
+   "speaker": "Elsa",
+   "text": "If a Valdren guard kills our prince at a peace tournament, there's no peace. There's a war.",
+   "emotion": "cold",
+   "sfx": [],
+   "visual": "kitchen | elsa:angry flags4"
+  },
+  {
+   "id": "L260",
+   "scene": "s08_fortyone",
+   "speaker": "Kai_inner",
+   "text": "Who wants a war between two kingdoms? Somebody who prefers the story loud. The Editor's ink was all over this.",
+   "emotion": "dread",
+   "sfx": [
+    "sub_drop"
+   ],
+   "visual": "kitchen | red_letters"
+  },
+  {
+   "id": "L261",
+   "scene": "s08_fortyone",
+   "speaker": "Kai_inner",
+   "text": "So we made a plan. Celia at the healers' tent. Aria in the bracket.",
+   "emotion": "determined",
+   "sfx": [],
+   "visual": "kitchen | crowd_silhouettes"
+  },
+  {
+   "id": "L262",
+   "scene": "s08_fortyone",
+   "speaker": "Kai_inner",
+   "text": "Rook in the crowd. Elsa near the gallery. Lucien in the final.",
+   "emotion": "determined",
+   "sfx": [],
+   "visual": "kitchen | crowd_silhouettes"
+  },
+  {
+   "id": "L263",
+   "scene": "s08_fortyone",
+   "speaker": "Kai_inner",
+   "text": "And Finn, in the background. Where nobody looks. Where he sees everything.",
+   "emotion": "determined",
+   "sfx": [],
+   "visual": "kitchen | finn:determined closeup flags6"
+  },
+  {
+   "id": "L264",
+   "scene": "s08_fortyone",
+   "speaker": "Kai_inner",
+   "text": "Afterwards, everyone went to bed to pretend to sleep. Elsa stayed in the kitchen. So did I.",
+   "emotion": "quiet",
+   "sfx": [
+    "clock"
+   ],
+   "visual": "kitchen | elsa:sad flags4"
+  },
+  {
+   "id": "L265",
+   "scene": "s08_fortyone",
+   "speaker": "Elsa",
+   "text": "He came to me at twelve. From the orphanage in the lower town.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "kitchen | elsa:sad closeup flags4"
+  },
+  {
+   "id": "L266",
+   "scene": "s08_fortyone",
+   "speaker": "Elsa",
+   "text": "Skinny. Polite. He knew my name before I told him.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "kitchen | elsa:sad closeup flags4"
+  },
+  {
+   "id": "L267",
+   "scene": "s08_fortyone",
+   "speaker": "Elsa",
+   "text": "He asked if the kitchen needed a knight.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "kitchen | elsa:smile flags4"
+  },
+  {
+   "id": "L268",
+   "scene": "s08_fortyone",
+   "speaker": "Elsa",
+   "text": "I said the kitchen needed a boy who washes pots. He said that's how knights start.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "kitchen | elsa:smile flags4"
+  },
+  {
+   "id": "L269",
+   "scene": "s08_fortyone",
+   "speaker": "Kai",
+   "text": "He was right.",
+   "emotion": "smile",
+   "sfx": [],
+   "visual": "kitchen | kai:smile"
+  },
+  {
+   "id": "L270",
+   "scene": "s08_fortyone",
+   "speaker": "Elsa",
+   "text": "He usually is. Don't tell him. It goes to his head.",
+   "emotion": "dry",
+   "sfx": [],
+   "visual": "kitchen | elsa:smirk closeup flags4"
+  },
+  {
+   "id": "L271",
+   "scene": "s08_fortyone",
+   "speaker": "Kai_inner",
+   "text": "Then she did something I'd never seen her do. She put her hand on my shoulder. Just for a second.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "kitchen | elsa:sad closeup flags4"
+  },
+  {
+   "id": "L272",
+   "scene": "s08_fortyone",
+   "speaker": "Elsa",
+   "text": "Bring him back, Kai. Whatever the book says. I've buried enough soldiers in my life. I won't bury a dishwasher.",
+   "emotion": "serious",
+   "sfx": [
+    "sub_drop"
+   ],
+   "visual": "kitchen | elsa:serious closeup flags4"
+  },
+  {
+   "id": "L273",
+   "scene": "s08_fortyone",
+   "speaker": "Kai",
+   "text": "I'll bring him back. And then he'll wash the pots. As a knight.",
+   "emotion": "determined",
+   "sfx": [],
+   "visual": "kitchen | kai:determined closeup"
+  },
+  {
+   "id": "L274",
+   "scene": "s09_tournament",
+   "speaker": "Kai_inner",
+   "text": "Day thirty. I woke at five. Elsa had already ironed my jacket, sharpened four knives, and packed a lunch.",
+   "emotion": "deadpan",
+   "sfx": [
+    "clock",
+    "blade_draw"
+   ],
+   "visual": "kitchen | elsa:serious flags4"
+  },
+  {
+   "id": "L275",
+   "scene": "s09_tournament",
+   "speaker": "Kai_inner",
+   "text": "The lunch had a knife in it too.",
+   "emotion": "deadpan",
+   "sfx": [],
+   "visual": "kitchen | elsa:serious flags4"
+  },
+  {
+   "id": "L276",
+   "scene": "s09_tournament",
+   "speaker": "Kai_inner",
+   "text": "Day thirty. The Tournament of Crowns. Banners. Trumpets. Ten thousand people, and one of them was blank.",
+   "emotion": "tense",
+   "sfx": [
+    "crowd_panic",
+    "bell_distant"
+   ],
+   "visual": "arena | crowd_silhouettes | light_beam"
+  },
+  {
+   "id": "L277",
+   "scene": "s09_tournament",
+   "speaker": "Kai_inner",
+   "text": "Aria won her first round in eleven seconds. Her second in nine. Her opponent asked if he could go home.",
+   "emotion": "smirk",
+   "sfx": [
+    "blade_ring",
+    "impact"
+   ],
+   "visual": "arena | aria:smirk closeup flags1 | speed_lines"
+  },
+  {
+   "id": "L278",
+   "scene": "s09_tournament",
+   "speaker": "Kai_inner",
+   "text": "Dorian lost his first round in four seconds. He was very gracious about it. He read the winner a poem.",
+   "emotion": "deadpan",
+   "sfx": [
+    "comedic_sting"
+   ],
+   "visual": "arena | dorian:smile"
+  },
+  {
+   "id": "L279",
+   "scene": "s09_tournament",
+   "speaker": "Kai_inner",
+   "text": "Celia set up the healers' tent by the east gate.",
+   "emotion": "warm",
+   "sfx": [
+    "magic_hum"
+   ],
+   "visual": "arena | celia:smile flags6"
+  },
+  {
+   "id": "L280",
+   "scene": "s09_tournament",
+   "speaker": "Kai_inner",
+   "text": "Within an hour, she had treated nine bruises, two sprains, and Dorian's pride.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "arena | celia:smile flags6"
+  },
+  {
+   "id": "L281",
+   "scene": "s09_tournament",
+   "speaker": "Kai_inner",
+   "text": "Rook stood in the third row, his sister's hand in one fist, a deck of cards in the other.",
+   "emotion": "tense",
+   "sfx": [],
+   "visual": "arena | rook:serious closeup"
+  },
+  {
+   "id": "L282",
+   "scene": "s09_tournament",
+   "speaker": "Kai_inner",
+   "text": "Watching the gallery. Like I asked.",
+   "emotion": "tense",
+   "sfx": [],
+   "visual": "arena | rook:serious closeup"
+  },
+  {
+   "id": "L283",
+   "scene": "s09_tournament",
+   "speaker": "Kai_inner",
+   "text": "And at noon, the final. Lucien of this kingdom. Cassius of Valdren. Exactly as chapter three hundred and fifty-eight promised.",
+   "emotion": "tense",
+   "sfx": [
+    "riser_long"
+   ],
+   "visual": "arena | lucien:determined flags4 | cassius:smirk flags0"
+  },
+  {
+   "id": "L284",
+   "scene": "s09_tournament",
+   "speaker": "Cassius",
+   "text": "Ready to kneel, old friend?",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "arena | cassius:smirk closeup flags0"
+  },
+  {
+   "id": "L285",
+   "scene": "s09_tournament",
+   "speaker": "Lucien",
+   "text": "No. But I'm ready to fall down. And get up. As many times as it takes.",
+   "emotion": "determined",
+   "sfx": [
+    "blade_draw"
+   ],
+   "visual": "arena | lucien:determined closeup flags4 | rim_light gold"
+  },
+  {
+   "id": "L286",
+   "scene": "s09_tournament",
+   "speaker": "Kai_inner",
+   "text": "They fought. The first minute was the book. Cassius knew every move. Then Lucien did something stupid.",
+   "emotion": "tense",
+   "sfx": [
+    "blade_swing",
+    "blade_ring",
+    "blade_ring"
+   ],
+   "visual": "arena | lucien:shout | speed_lines"
+  },
+  {
+   "id": "L287",
+   "scene": "s09_tournament",
+   "speaker": "Kai_inner",
+   "text": "He tripped. On purpose. He rolled under the blade, like Finn falling for the fortieth time, and came up laughing.",
+   "emotion": "awed",
+   "sfx": [
+    "whoosh",
+    "impact"
+   ],
+   "visual": "arena | lucien:smile closeup flags4 | speed_lines"
+  },
+  {
+   "id": "L288",
+   "scene": "s09_tournament",
+   "speaker": "Cassius",
+   "text": "...That's not in the manual.",
+   "emotion": "shock",
+   "sfx": [],
+   "visual": "arena | cassius:shock closeup flags0"
+  },
+  {
+   "id": "L289",
+   "scene": "s09_tournament",
+   "speaker": "Lucien",
+   "text": "No. It's in the margins.",
+   "emotion": "smirk",
+   "sfx": [
+    "blade_ring",
+    "impact_big"
+   ],
+   "visual": "arena | lucien:smirk flags4 | impact_frame"
+  },
+  {
+   "id": "L290",
+   "scene": "s09_tournament",
+   "speaker": "Kai_inner",
+   "text": "For four minutes, two princes fought as equals. The crowd forgot to breathe. I forgot to look at the gallery.",
+   "emotion": "tense",
+   "sfx": [
+    "blade_ring",
+    "crowd_panic"
+   ],
+   "visual": "arena | crowd_silhouettes"
+  },
+  {
+   "id": "L291",
+   "scene": "s09_tournament",
+   "speaker": "Kai_inner",
+   "text": "Finn didn't forget.",
+   "emotion": "dread",
+   "sfx": [
+    "heartbeat_fast"
+   ],
+   "visual": "arena | finn:serious flags6 | red_light"
+  },
+  {
+   "id": "L292",
+   "scene": "s09_tournament",
+   "speaker": "Kai_inner",
+   "text": "Then Cassius's blade caught Lucien's wrist. The sword flew. Lucien went down on one knee.",
+   "emotion": "dread",
+   "sfx": [
+    "blade_ring",
+    "impact_big",
+    "sub_drop"
+   ],
+   "visual": "arena | lucien:pain flags5 | cassius:smirk flags0"
+  },
+  {
+   "id": "L293",
+   "scene": "s09_tournament",
+   "speaker": "Cassius",
+   "text": "Kneel properly, Lucien. The whole world is reading.",
+   "emotion": "cold",
+   "sfx": [],
+   "visual": "arena | cassius:smirk closeup flags0 | rim_light"
+  },
+  {
+   "id": "L294",
+   "scene": "s09_tournament",
+   "speaker": "Kai_inner",
+   "text": "This is the page. The chapter clicked into place. And above the arena, in the gallery, a crossbow turned.",
+   "emotion": "dread",
+   "sfx": [
+    "riser_short",
+    "heartbeat_fast"
+   ],
+   "visual": "arena | red_light | crowd_silhouettes"
+  },
+  {
+   "id": "L295",
+   "scene": "s09_tournament",
+   "speaker": "Kai_inner",
+   "text": "Finn was already running. Six flags over his head. Through the crowd. Saying names as he went.",
+   "emotion": "urgent",
+   "sfx": [
+    "footsteps_run"
+   ],
+   "visual": "arena | finn:shout closeup flags6 | speed_lines"
+  },
+  {
+   "id": "L296",
+   "scene": "s09_tournament",
+   "speaker": "Finn",
+   "text": "Excuse me, Greta! Sorry, Tomas! Hi, Martin, move, please!",
+   "emotion": "shout",
+   "sfx": [
+    "crowd_panic"
+   ],
+   "visual": "arena | finn:shout flags6 | speed_lines"
+  },
+  {
+   "id": "L297",
+   "scene": "s09_tournament",
+   "speaker": "Kai_inner",
+   "text": "In the book, the boy reaches the prince and takes the bolt. His name is not recorded.",
+   "emotion": "dread",
+   "sfx": [],
+   "visual": "book_page | text:NAME NOT RECORDED"
+  },
+  {
+   "id": "L298",
+   "scene": "s09_tournament",
+   "speaker": "Kai_inner",
+   "text": "I took out my quill. My hand was shaking. I wrote in the margin of the world.",
+   "emotion": "determined",
+   "sfx": [
+    "quill"
+   ],
+   "visual": "kai:determined closeup | rim_light"
+  },
+  {
+   "id": "L299",
+   "scene": "s09_tournament",
+   "speaker": "Kai_inner",
+   "text": "Margin note. The boy in the background has a name. His name is Finn.",
+   "emotion": "determined",
+   "sfx": [
+    "quill",
+    "magic_flare"
+   ],
+   "visual": "quill_write | text:The boy in the background has a name. Finn."
+  },
+  {
+   "id": "L300",
+   "scene": "s09_tournament",
+   "speaker": "Kai_inner",
+   "text": "And Finn didn't run to the prince. He ran to the gallery.",
+   "emotion": "awed",
+   "sfx": [
+    "footsteps_run",
+    "whoosh"
+   ],
+   "visual": "arena | finn:determined closeup flags6 | speed_lines"
+  },
+  {
+   "id": "L301",
+   "scene": "s09_tournament",
+   "speaker": "Finn",
+   "text": "Hey! Forty-one! You don't have a name, do you? I checked!",
+   "emotion": "shout",
+   "sfx": [
+    "impact"
+   ],
+   "visual": "corridor_night | finn:shout flags6 | red_light"
+  },
+  {
+   "id": "L302",
+   "scene": "s09_tournament",
+   "speaker": "Kai_inner",
+   "text": "The blank guard turned. The crossbow turned with him. Toward Finn.",
+   "emotion": "dread",
+   "sfx": [
+    "blade_draw",
+    "sub_drop"
+   ],
+   "visual": "corridor_night | crowd_silhouettes | red_light"
+  },
+  {
+   "id": "L303",
+   "scene": "s09_tournament",
+   "speaker": "Kai_inner",
+   "text": "Then a potato knife hit the crossbow out of his hands.",
+   "emotion": "smirk",
+   "sfx": [
+    "blade_swing",
+    "impact_big"
+   ],
+   "visual": "corridor_night | elsa:shout closeup flags4 | impact_frame"
+  },
+  {
+   "id": "L304",
+   "scene": "s09_tournament",
+   "speaker": "Elsa",
+   "text": "Nobody shoots my kitchen staff.",
+   "emotion": "cold",
+   "sfx": [],
+   "visual": "corridor_night | elsa:angry flags4"
+  },
+  {
+   "id": "L305",
+   "scene": "s09_tournament",
+   "speaker": "Kai_inner",
+   "text": "Aria came over the railing in full armor.",
+   "emotion": "determined",
+   "sfx": [
+    "impact",
+    "footsteps_run"
+   ],
+   "visual": "corridor_night | aria:shout flags1 | speed_lines"
+  },
+  {
+   "id": "L306",
+   "scene": "s09_tournament",
+   "speaker": "Kai_inner",
+   "text": "Rook came from the stairs with a deck of cards and very bad intentions.",
+   "emotion": "determined",
+   "sfx": [],
+   "visual": "corridor_night | aria:shout flags1 | speed_lines"
+  },
+  {
+   "id": "L307",
+   "scene": "s09_tournament",
+   "speaker": "Kai_inner",
+   "text": "And the blank guard smiled with a face that wasn't there. And came apart. Like wet ink. Into nothing.",
+   "emotion": "dread",
+   "sfx": [
+    "glitch",
+    "sub_drop"
+   ],
+   "visual": "corridor_night | red_letters | smoke"
+  },
+  {
+   "id": "L308",
+   "scene": "s09_tournament",
+   "speaker": "Kai_inner",
+   "text": "Something hit Finn's arm on the way. A sliver of the bolt. Blood on his sleeve.",
+   "emotion": "dread",
+   "sfx": [
+    "impact_soft",
+    "heartbeat"
+   ],
+   "visual": "corridor_night | finn:pain closeup flags6"
+  },
+  {
+   "id": "L309",
+   "scene": "s09_tournament",
+   "speaker": "Celia",
+   "text": "Hold still. I heal everyone. Even knights.",
+   "emotion": "warm",
+   "sfx": [
+    "magic_flare"
+   ],
+   "visual": "corridor_night | celia:smile closeup flags6 | gold_light"
+  },
+  {
+   "id": "L310",
+   "scene": "s09_tournament",
+   "speaker": "Kai_inner",
+   "text": "And then, all at once, Finn's flags began to fall. Six. Five. Four. Three. Two. One.",
+   "emotion": "awed",
+   "sfx": [
+    "chime",
+    "chime",
+    "magic_flare"
+   ],
+   "visual": "corridor_night | finn:shock flags1 | gold_light"
+  },
+  {
+   "id": "L311",
+   "scene": "s09_tournament",
+   "speaker": "Kai_inner",
+   "text": "Zero.",
+   "emotion": "awed",
+   "sfx": [
+    "chime",
+    "riser_short"
+   ],
+   "visual": "corridor_night | finn:smile closeup flags0 | rim_light gold"
+  },
+  {
+   "id": "L312",
+   "scene": "s09_tournament",
+   "speaker": "System",
+   "text": "Six death flags removed. Finn. Chapter three hundred and fifty-eight, rewritten.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime",
+    "magic_flare"
+   ],
+   "visual": "corridor_night | ui:flags 0 gold"
+  },
+  {
+   "id": "L313",
+   "scene": "s09_tournament",
+   "speaker": "System",
+   "text": "Level up.",
+   "emotion": "cold",
+   "sfx": [
+    "magic_flare",
+    "riser_long"
+   ],
+   "visual": "corridor_night | ui:level 18 to 19 gold | levelup"
+  },
+  {
+   "id": "L314",
+   "scene": "s10_draw",
+   "speaker": "Kai_inner",
+   "text": "Down in the arena, nobody knew any of this had happened. They only saw Lucien. Still on one knee.",
+   "emotion": "quiet",
+   "sfx": [
+    "crowd_panic"
+   ],
+   "visual": "arena | lucien:pain flags4"
+  },
+  {
+   "id": "L315",
+   "scene": "s10_draw",
+   "speaker": "Kai_inner",
+   "text": "And they saw him stand up. Without his sword. Without permission. Without the chapter.",
+   "emotion": "awed",
+   "sfx": [
+    "riser_short"
+   ],
+   "visual": "arena | lucien:determined closeup flags3 | rim_light gold"
+  },
+  {
+   "id": "L316",
+   "scene": "s10_draw",
+   "speaker": "Lucien",
+   "text": "I don't kneel, Cassius. I fall down. Then I stand back up. My friends taught me that this month.",
+   "emotion": "determined",
+   "sfx": [],
+   "visual": "arena | lucien:determined flags3"
+  },
+  {
+   "id": "L317",
+   "scene": "s10_draw",
+   "speaker": "Kai_inner",
+   "text": "For one long moment, Cassius looked at him. Then he did something the book never wrote. He lowered his blade.",
+   "emotion": "awed",
+   "sfx": [
+    "blade_lower"
+   ],
+   "visual": "arena | cassius:calm closeup flags0"
+  },
+  {
+   "id": "L318",
+   "scene": "s10_draw",
+   "speaker": "Cassius",
+   "text": "A draw. The final of the Tournament of Crowns is a draw. Let both kingdoms write that down.",
+   "emotion": "calm",
+   "sfx": [],
+   "visual": "arena | cassius:smile flags0 | lucien:shock flags3"
+  },
+  {
+   "id": "L319",
+   "scene": "s10_draw",
+   "speaker": "Kai_inner",
+   "text": "Ten thousand people screamed. The Concord was signed that evening.",
+   "emotion": "warm",
+   "sfx": [
+    "crowd_panic",
+    "bell_distant"
+   ],
+   "visual": "arena | crowd_silhouettes | light_beam"
+  },
+  {
+   "id": "L320",
+   "scene": "s10_draw",
+   "speaker": "Kai_inner",
+   "text": "On equal terms. For the first time in two hundred years.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "arena | crowd_silhouettes | light_beam"
+  },
+  {
+   "id": "L321",
+   "scene": "s10_draw",
+   "speaker": "Kai_inner",
+   "text": "Afterwards, Cassius found me alone behind the stands. He wasn't smiling anymore. He looked tired.",
+   "emotion": "tense",
+   "sfx": [
+    "footsteps_slow"
+   ],
+   "visual": "arena | cassius:serious flags0"
+  },
+  {
+   "id": "L322",
+   "scene": "s10_draw",
+   "speaker": "Cassius",
+   "text": "You changed chapter three hundred and fifty-eight. I've tried to change it a hundred times. It never moves for me.",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "arena | cassius:sad closeup flags0"
+  },
+  {
+   "id": "L323",
+   "scene": "s10_draw",
+   "speaker": "Kai",
+   "text": "Who are you?",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "arena | kai:serious closeup"
+  },
+  {
+   "id": "L324",
+   "scene": "s10_draw",
+   "speaker": "Cassius",
+   "text": "A prince with zero flags. Do you know what that means, butler? I can't die. The story won't let me.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "arena | cassius:sad flags0"
+  },
+  {
+   "id": "L325",
+   "scene": "s10_draw",
+   "speaker": "Cassius",
+   "text": "I also can't leave. Can't choose. Can't stop being exactly who it needs.",
+   "emotion": "cold",
+   "sfx": [
+    "sub_drop"
+   ],
+   "visual": "arena | cassius:serious closeup flags0 | rim_light"
+  },
+  {
+   "id": "L326",
+   "scene": "s10_draw",
+   "speaker": "Cassius",
+   "text": "A favourite character is just a prisoner with good lighting.",
+   "emotion": "cold",
+   "sfx": [],
+   "visual": "arena | cassius:serious closeup flags0 | rim_light"
+  },
+  {
+   "id": "L327",
+   "scene": "s10_draw",
+   "speaker": "Kai_inner",
+   "text": "Then he smiled again. The rehearsed smile. And walked back to his kingdom, saying hello to everybody. By name.",
+   "emotion": "quiet",
+   "sfx": [
+    "footsteps_slow"
+   ],
+   "visual": "arena | cassius:smirk flags0"
+  },
+  {
+   "id": "L328",
+   "scene": "s10_draw",
+   "speaker": "Kai_inner",
+   "text": "Except this time, he stopped in front of Finn.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "arena | finn:shock flags0"
+  },
+  {
+   "id": "L329",
+   "scene": "s10_draw",
+   "speaker": "Cassius",
+   "text": "Finn, isn't it? Thank you. I won't forget it.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "arena | cassius:smile closeup flags0"
+  },
+  {
+   "id": "L330",
+   "scene": "s10_draw",
+   "speaker": "Finn",
+   "text": "...He knows my name. Kai. A prince knows my name.",
+   "emotion": "shock",
+   "sfx": [],
+   "visual": "arena | finn:shock closeup flags0"
+  },
+  {
+   "id": "L331",
+   "scene": "s10_draw",
+   "speaker": "Kai",
+   "text": "Everyone knows your name now, Finn.",
+   "emotion": "smile",
+   "sfx": [],
+   "visual": "arena | kai:smile"
+  },
+  {
+   "id": "L332",
+   "scene": "s10_draw",
+   "speaker": "Kai_inner",
+   "text": "Later, Lucien found Cassius at his carriage. I wasn't listening. I was standing behind a pillar, carefully not listening.",
+   "emotion": "smirk",
+   "sfx": [
+    "footsteps_slow"
+   ],
+   "visual": "carriage | lucien:serious flags3"
+  },
+  {
+   "id": "L333",
+   "scene": "s10_draw",
+   "speaker": "Lucien",
+   "text": "You lowered your blade. In every duel since we were seven, you never lowered your blade.",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "carriage | lucien:serious closeup flags3"
+  },
+  {
+   "id": "L334",
+   "scene": "s10_draw",
+   "speaker": "Cassius",
+   "text": "In every duel since we were seven, you never stood up.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "carriage | cassius:sad closeup flags0"
+  },
+  {
+   "id": "L335",
+   "scene": "s10_draw",
+   "speaker": "Cassius",
+   "text": "I wanted to see what happens next. I've never seen what happens next.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "carriage | cassius:sad closeup flags0"
+  },
+  {
+   "id": "L336",
+   "scene": "s10_draw",
+   "speaker": "Lucien",
+   "text": "Then write to me. Like when we were nine. I promise not to rhyme sword with sword.",
+   "emotion": "smile",
+   "sfx": [],
+   "visual": "carriage | lucien:smile flags3"
+  },
+  {
+   "id": "L337",
+   "scene": "s10_draw",
+   "speaker": "Kai_inner",
+   "text": "Cassius laughed. A real laugh, not a rehearsed one. It sounded rusty.",
+   "emotion": "quiet",
+   "sfx": [
+    "door_slam",
+    "footsteps"
+   ],
+   "visual": "carriage | cassius:smirk flags0"
+  },
+  {
+   "id": "L338",
+   "scene": "s10_draw",
+   "speaker": "Kai_inner",
+   "text": "Then the carriage door closed, and the rehearsed smile came back.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "carriage | cassius:smirk flags0"
+  },
+  {
+   "id": "L339",
+   "scene": "s10_draw",
+   "speaker": "Kai_inner",
+   "text": "Rival, friend, prisoner. I didn't know which one would come back in the next arc. Probably all three.",
+   "emotion": "thoughtful",
+   "sfx": [],
+   "visual": "kai:serious closeup"
+  },
+  {
+   "id": "L340",
+   "scene": "s11_roof",
+   "speaker": "Kai_inner",
+   "text": "That night, Headmaster Corvin did something unusual. He wrote a name into the Academy's book of honors.",
+   "emotion": "warm",
+   "sfx": [
+    "quill",
+    "page_turn"
+   ],
+   "visual": "library | corvin:smile"
+  },
+  {
+   "id": "L341",
+   "scene": "s11_roof",
+   "speaker": "Corvin",
+   "text": "Finn of the lower kitchen. For seeing what no one else saw. Knight candidate, first class.",
+   "emotion": "warm",
+   "sfx": [
+    "chime"
+   ],
+   "visual": "book_page | text:FINN"
+  },
+  {
+   "id": "L342",
+   "scene": "s11_roof",
+   "speaker": "Finn",
+   "text": "...I'm in a book. Kai. I'm in a book. Is this how you feel all the time?",
+   "emotion": "awed",
+   "sfx": [],
+   "visual": "library | finn:shock closeup flags0"
+  },
+  {
+   "id": "L343",
+   "scene": "s11_roof",
+   "speaker": "Kai",
+   "text": "Mostly I feel tired. But yes. A little.",
+   "emotion": "smile",
+   "sfx": [],
+   "visual": "library | kai:smile closeup"
+  },
+  {
+   "id": "L344",
+   "scene": "s11_roof",
+   "speaker": "Kai_inner",
+   "text": "Somewhere far away, on a phone in another world, someone left a comment on chapter three hundred and fifty-eight.",
+   "emotion": "curious",
+   "sfx": [],
+   "visual": "phone_comment | text:wait who is FINN?? why is he my favourite now"
+  },
+  {
+   "id": "L345",
+   "scene": "s11_roof",
+   "speaker": "Kai_inner",
+   "text": "Then the party went up to the roof. Elsa returned the jam. It was a special occasion.",
+   "emotion": "warm",
+   "sfx": [
+    "wind",
+    "cutlery"
+   ],
+   "visual": "tower_night | elsa:smile flags3"
+  },
+  {
+   "id": "L346",
+   "scene": "s11_roof",
+   "speaker": "Kai_inner",
+   "text": "And I counted. Finn, zero. Aria, one. Lucien, three. Elsa, three. Celia, five.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "tower_night | celia:smile flags5"
+  },
+  {
+   "id": "L347",
+   "scene": "s11_roof",
+   "speaker": "Kai_inner",
+   "text": "Dorian stood up and announced a poem in Finn's honor. This time, nobody stopped him. Not even Elsa.",
+   "emotion": "warm",
+   "sfx": [
+    "paper_rustle"
+   ],
+   "visual": "tower_night | dorian:smile"
+  },
+  {
+   "id": "L348",
+   "scene": "s11_roof",
+   "speaker": "Dorian",
+   "text": "Finn. Who knew every name. And now, every name knows Finn.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "tower_night | dorian:smile closeup"
+  },
+  {
+   "id": "L349",
+   "scene": "s11_roof",
+   "speaker": "Kai_inner",
+   "text": "That was the whole poem. It was the best thing he had ever written.",
+   "emotion": "warm",
+   "sfx": [
+    "wind"
+   ],
+   "visual": "tower_night | finn:smile closeup flags0"
+  },
+  {
+   "id": "L350",
+   "scene": "s11_roof",
+   "speaker": "Kai_inner",
+   "text": "Finn cried. Rook said it was the wind. It was not the wind.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "tower_night | finn:smile closeup flags0"
+  },
+  {
+   "id": "L351",
+   "scene": "s11_roof",
+   "speaker": "Kai_inner",
+   "text": "Still too many. But fewer than the book. Every single one, fewer than the book.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "tower_night | lucien:smile flags3"
+  },
+  {
+   "id": "L352",
+   "scene": "s11_roof",
+   "speaker": "System",
+   "text": "Status update. Level nineteen. Death flags removed this episode: eleven.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime"
+   ],
+   "visual": "tower_night | ui:stats"
+  },
+  {
+   "id": "L353",
+   "scene": "s11_roof",
+   "speaker": "Lucien",
+   "text": "Kai. Your left eye. It's doing the thing again.",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "tower_night | lucien:serious closeup flags3"
+  },
+  {
+   "id": "L354",
+   "scene": "s11_roof",
+   "speaker": "Kai",
+   "text": "It's not a lie this time. It's a smile. They look similar on me.",
+   "emotion": "smile",
+   "sfx": [],
+   "visual": "tower_night | kai:smile closeup"
+  },
+  {
+   "id": "L355",
+   "scene": "s11_roof",
+   "speaker": "Kai_inner",
+   "text": "Then a raven landed on the railing. Black. Huge. Rude.",
+   "emotion": "tense",
+   "sfx": [
+    "raven",
+    "wind"
+   ],
+   "visual": "tower_night | raven"
+  },
+  {
+   "id": "L356",
+   "scene": "s11_roof",
+   "speaker": "Kai_inner",
+   "text": "With a letter tied to its leg. Sealed with a wolf.",
+   "emotion": "tense",
+   "sfx": [],
+   "visual": "tower_night | raven"
+  },
+  {
+   "id": "L357",
+   "scene": "s11_roof",
+   "speaker": "Kai_inner",
+   "text": "The North. Varn's seal.",
+   "emotion": "tense",
+   "sfx": [
+    "paper_rustle"
+   ],
+   "visual": "tower_night | kai:tense"
+  },
+  {
+   "id": "L358",
+   "scene": "s11_roof",
+   "speaker": "Kai_inner",
+   "text": "To the party. The North is falling. The Hollow walk at night.",
+   "emotion": "dread",
+   "sfx": [
+    "sub_drop"
+   ],
+   "visual": "letter | text:To the party. / The North is falling. / The Hollow walk at night. / We need Elsa / of the Seventh Guard. / — Varn"
+  },
+  {
+   "id": "L359",
+   "scene": "s11_roof",
+   "speaker": "Kai_inner",
+   "text": "We need soldiers. We need Elsa of the Seventh Guard.",
+   "emotion": "dread",
+   "sfx": [],
+   "visual": "letter | text:To the party. / The North is falling. / The Hollow walk at night. / We need Elsa / of the Seventh Guard. / — Varn"
+  },
+  {
+   "id": "L360",
+   "scene": "s11_roof",
+   "speaker": "Kai_inner",
+   "text": "Everyone turned to Elsa. Elsa, who peels potatoes. Elsa, who throws knives like other people breathe.",
+   "emotion": "tense",
+   "sfx": [],
+   "visual": "tower_night | elsa:shock closeup flags3"
+  },
+  {
+   "id": "L361",
+   "scene": "s11_roof",
+   "speaker": "Elsa",
+   "text": "...I was hoping nobody would ever say that name again.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "tower_night | elsa:sad closeup flags3"
+  },
+  {
+   "id": "L362",
+   "scene": "s11_roof",
+   "speaker": "Kai_inner",
+   "text": "And over Elsa's head, slowly, one new flag rose. Three. Four.",
+   "emotion": "dread",
+   "sfx": [
+    "ui_tick",
+    "sub_drop"
+   ],
+   "visual": "tower_night | elsa:sad flags4 | red_light"
+  },
+  {
+   "id": "L363",
+   "scene": "s11_roof",
+   "speaker": "System",
+   "text": "World collapse in seventy days.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime"
+   ],
+   "visual": "tower_night | ui:collapse 70"
+  },
+  {
+   "id": "L364",
+   "scene": "s11_roof",
+   "speaker": "Kai_inner",
+   "text": "Seventy days. Level nineteen. Thirty-one to go. And somewhere in the North, the Seventh Guard was waiting for its captain.",
+   "emotion": "determined",
+   "sfx": [],
+   "visual": "kai:determined closeup"
+  },
+  {
+   "id": "L365",
+   "scene": "s12_end",
+   "speaker": "Kai",
+   "text": "Next time. The North. A war camp, a snowstorm, and Elsa's past. With knives.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "north_camp | kai:smirk closeup"
+  },
+  {
+   "id": "L366",
+   "scene": "s12_end",
+   "speaker": "Kai",
+   "text": "Snow, wolves, an army of faces that don't finish. And Varn, who has never once said please.",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "north_camp | kai:serious closeup"
+  },
+  {
+   "id": "L367",
+   "scene": "s12_end",
+   "speaker": "Kai",
+   "text": "Seventy days. Thirty-one levels. One very scary head maid. Totally normal week.",
+   "emotion": "deadpan",
+   "sfx": [],
+   "visual": "system_world | kai:deadpan closeup"
+  }
+ ],
+ "word_count": 4653
+}
