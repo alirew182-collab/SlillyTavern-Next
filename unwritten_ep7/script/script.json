@@ -175,7 +175,7 @@
    "sfx": [
     "page_turn"
    ],
-   "visual": "black | text:TEN DAYS EARLIER"
+   "visual": "page_turn | title:TEN DAYS EARLIER"
   },
   {
    "id": "L009",

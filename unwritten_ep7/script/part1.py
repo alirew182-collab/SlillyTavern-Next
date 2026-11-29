@@ -12,7 +12,7 @@ L("System", "World collapse in eighty days.", "cold", ["system_chime"], "cathedr
 L("Kai_inner", "Level fifteen. Thirty-five to go. And I might not make it to tomorrow.", "deadpan", [],
   "kai:deadpan closeup")
 L("none", "", "neutral", ["impact_big", "whoosh"], "series_logo", dur=3.2)
-L("Kai_inner", "Ten days earlier.", "calm", ["page_turn"], "black | text:TEN DAYS EARLIER")
+L("Kai_inner", "Ten days earlier.", "calm", ["page_turn"], "page_turn | title:TEN DAYS EARLIER")
 
 # ---------------------------------------------------------------------------
 scene("s02_morning", "Day 11: knights for breakfast", "manor_day", "light_ostinato")
