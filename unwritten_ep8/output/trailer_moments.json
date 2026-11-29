@@ -1,0 +1,83 @@
+[
+ {
+  "id": "L003",
+  "start": 14.247,
+  "end": 17.229,
+  "timecode": "0:14",
+  "speaker": "Cassius",
+  "text": "Kneel properly, Lucien. The whole world is reading.",
+  "why": "Cold open"
+ },
+ {
+  "id": "L013",
+  "start": 60.096,
+  "end": 66.169,
+  "timecode": "1:00",
+  "speaker": "Kai",
+  "text": "Okay. Since midnight, I can see death flags. Over everyone. Little red flags. Like bookmarks.",
+  "why": "Death flags"
+ },
+ {
+  "id": "L057",
+  "start": 234.709,
+  "end": 239.961,
+  "timecode": "3:54",
+  "speaker": "Kai_inner",
+  "text": "Level sixteen. For a nap. The most powerful nap in the history of Crown of Ash.",
+  "why": "The nap"
+ },
+ {
+  "id": "L090",
+  "start": 393.413,
+  "end": 395.551,
+  "timecode": "6:33",
+  "speaker": "Kai_inner",
+  "text": "Zero flags. Nothing. Not one.",
+  "why": "Prince Cassius"
+ },
+ {
+  "id": "L117",
+  "start": 509.642,
+  "end": 513.859,
+  "timecode": "8:29",
+  "speaker": "Kai_inner",
+  "text": "A servant boy died in the crowd. His name was not recorded.",
+  "why": "Chapter 358"
+ },
+ {
+  "id": "L242",
+  "start": 1081.19,
+  "end": 1082.565,
+  "timecode": "18:01",
+  "speaker": "Finn",
+  "text": "There are forty-one.",
+  "why": "The forty-first"
+ },
+ {
+  "id": "L299",
+  "start": 1361.437,
+  "end": 1365.899,
+  "timecode": "22:41",
+  "speaker": "Kai_inner",
+  "text": "Margin note. The boy in the background has a name. His name is Finn.",
+  "why": "Margin note"
+ },
+ {
+  "id": "L304",
+  "start": 1381.907,
+  "end": 1383.899,
+  "timecode": "23:01",
+  "speaker": "Elsa",
+  "text": "Nobody shoots my kitchen staff.",
+  "why": "Elsa"
+ },
+ {
+  "id": "L325",
+  "start": 1480.274,
+  "end": 1484.599,
+  "timecode": "24:40",
+  "speaker": "Cassius",
+  "text": "I also can't leave. Can't choose. Can't stop being exactly who it needs.",
+  "why": "Cassius's cage"
+ }
+]
