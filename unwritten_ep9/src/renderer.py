@@ -488,6 +488,20 @@ class Renderer:
                 d.polygon([(cx - r * s, cy), (cx - r * 0.4 * s, cy - r * 1.2 * s + 10 * math.sin(t * 17 + j)),
                            (cx, cy - r * 2 * s), (cx + r * 0.5 * s, cy - r * 1.1 * s), (cx + r * s, cy)],
                           fill=c + (230,))
+        if "fire_wall" in fl:           # Varn's fire: a row of real flames along the wall
+            d = ImageDraw.Draw(layer)
+            BGS.glow(layer, (255, 120, 40), (0, H * 0.45, W, H * 1.05), 60, 190)
+            d = ImageDraw.Draw(layer)
+            n_ = 9
+            for k in range(n_):
+                cx = W * (k + 0.5) / n_
+                cy = H * 0.86
+                r = W / n_ * 0.62 * (1 + 0.12 * math.sin(t * 11 + k * 1.7))
+                for j, c in enumerate(((200, 40, 20), (255, 120, 30), (255, 210, 90))):
+                    s_ = 1 - j * 0.3
+                    d.polygon([(cx - r * s_, cy), (cx - r * 0.4 * s_, cy - r * 1.3 * s_ + 12 * math.sin(t * 17 + j + k)),
+                               (cx + 8 * math.sin(t * 9 + k), cy - r * 2.3 * s_), (cx + r * 0.5 * s_, cy - r * 1.2 * s_),
+                               (cx + r * s_, cy)], fill=c + (235,))
         if "red_rain" in fl or shot["v"]["bg"] == ("library", "archive_red"):
             rng = np.random.default_rng(7)
             for k in range(70):

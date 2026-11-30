@@ -128,7 +128,7 @@ L("Elsa", "So I waited outside. All night. When I opened the door in the morning
 L("Kai_inner", "And I remembered. Not this world. The real one. The book. Chapter one. The first sentence of the whole story.", "awed",
   ["page_turn"], "kai:shock closeup")
 L("Kai_inner", "The princess died before the story began. That was it. One line. So that the king could be sad and the plot could start.", "dread",
-  [], "book_page | head:CHAPTER_1 | text:THE PRINCESS DIED BEFORE THE STORY BEGAN")
+  [], "book_page | head:CHAPTER_1 | text:BEFORE THE STORY BEGAN")
 L("Kai", "Elsa. It wasn't you. It was a sentence. The book needed a sad king, so it wrote a dead princess. Nobody could have stopped it. Nobody even knew it was there.", "serious",
   [], "north_camp | kai:serious closeup")
 L("Elsa", "I was in the corridor, Kai. Two steps away. A sentence doesn't care if you're two steps away. I do.", "angry",
@@ -173,9 +173,9 @@ L("Kai_inner", "And there it was. The book had made Varn say it. Lock the door. 
 L("Kai", "Varn, no! Not the door! Elsa!", "shout", ["footsteps_run"], "lower_town_snow | kai:shout speed_lines")
 L("Kai_inner", "Then the Hollows moved. All at once. Hundreds of unfinished soldiers, climbing the wall like ink running up a page.", "panic",
   ["crowd_panic", "impact_big"], "lower_town_snow | crowd_silhouettes | red_light | speed_lines")
-L("Varn", "Burn.", "cold", ["fire_roar", "whoosh_fire"], "lower_town_snow | varn:angry flags2 | flame_wall")
+L("Varn", "Burn.", "cold", ["fire_roar", "whoosh_fire"], "lower_town_snow | varn:angry flags2 | fire_wall")
 L("Kai_inner", "Fire ran along the wall from one end to the other. In the book, that fire burned a manor. Here, it was standing between a city and the dark.", "awed",
-  ["fire_roar"], "lower_town_snow | flame_burst")
+  ["fire_roar"], "lower_town_snow | fire_wall")
 L("Kai_inner", "Aria held the gate with a sword in each hand. Lucien held the stairs. Bram and the Seventh held the yard, back to back, like one old animal.", "determined",
   ["blade_ring", "impact"], "north_camp | aria:shout flags1 | speed_lines")
 L("Bram", "Seventh! Wrists! If you forget your name, read it!", "shout", ["blade_ring", "crowd_panic"],
@@ -258,7 +258,7 @@ L("Kai_inner", "And I counted. Mira, one. Varn, two. Elsa, two. Lucien, two. Ari
 L("System", "Status update. Level twenty-three. Bond with Varn. Bond with Mira. The North remembers.", "cold", ["system_chime"],
   "north_camp | ui:stats")
 L("Kai_inner", "Somewhere far away, on a phone in another world, someone left a comment on chapter two hundred and ninety-seven.", "curious",
-  [], "phone_comment | reader | text:WAIT mira LIVES?? and varn said PLEASE?? who is writing this")
+  [], "phone_comment | reader | ch:297 | text:WAIT mira LIVES?? and varn said PLEASE?? who is writing this")
 L("Kai_inner", "The comment had four hundred likes. Varn would have hated every single one of them.", "smirk", [],
   "north_camp | varn:angry flags2")
 L("Kai_inner", "Before we left, Mira pulled my scarf. All eleven feet of it. She looked at me the way she looks at pages.", "quiet",

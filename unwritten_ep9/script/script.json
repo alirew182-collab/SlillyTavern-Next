@@ -163,7 +163,7 @@
     "war_horn",
     "fire_roar"
    ],
-   "visual": "lower_town_snow | varn:angry closeup flags2 | flame_wall"
+   "visual": "lower_town_snow | varn:angry closeup flags2 | fire_wall"
   },
   {
    "id": "L005",
@@ -2561,7 +2561,7 @@
    "text": "The princess died before the story began. That was it. One line.",
    "emotion": "dread",
    "sfx": [],
-   "visual": "book_page | head:CHAPTER_1 | text:THE PRINCESS DIED BEFORE THE STORY BEGAN"
+   "visual": "book_page | head:CHAPTER_1 | text:BEFORE THE STORY BEGAN"
   },
   {
    "id": "L250",
@@ -2570,7 +2570,7 @@
    "text": "So that the king could be sad and the plot could start.",
    "emotion": "dread",
    "sfx": [],
-   "visual": "book_page | head:CHAPTER_1 | text:THE PRINCESS DIED BEFORE THE STORY BEGAN"
+   "visual": "book_page | head:CHAPTER_1 | text:BEFORE THE STORY BEGAN"
   },
   {
    "id": "L251",
@@ -2875,7 +2875,7 @@
     "fire_roar",
     "whoosh_fire"
    ],
-   "visual": "lower_town_snow | varn:angry flags2 | flame_wall"
+   "visual": "lower_town_snow | varn:angry flags2 | fire_wall"
   },
   {
    "id": "L282",
@@ -2886,7 +2886,7 @@
    "sfx": [
     "fire_roar"
    ],
-   "visual": "lower_town_snow | flame_burst"
+   "visual": "lower_town_snow | fire_wall"
   },
   {
    "id": "L283",
@@ -2895,7 +2895,7 @@
    "text": "In the book, that fire burned a manor. Here, it was standing between a city and the dark.",
    "emotion": "awed",
    "sfx": [],
-   "visual": "lower_town_snow | flame_burst"
+   "visual": "lower_town_snow | fire_wall"
   },
   {
    "id": "L284",
@@ -3558,7 +3558,7 @@
    "text": "Somewhere far away, on a phone in another world, someone left a comment on chapter two hundred and ninety-seven.",
    "emotion": "curious",
    "sfx": [],
-   "visual": "phone_comment | reader | text:WAIT mira LIVES?? and varn said PLEASE?? who is writing this"
+   "visual": "phone_comment | reader | ch:297 | text:WAIT mira LIVES?? and varn said PLEASE?? who is writing this"
   },
   {
    "id": "L350",

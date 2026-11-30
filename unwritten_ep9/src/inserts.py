@@ -134,7 +134,7 @@ def phone(w, h, t, flags=(), text=None):
     f = font("sans", int(pw * 0.05), "SemiBold")
     fb = font("sans", int(pw * 0.055), "ExtraBold")
     ch399 = "ch399" in flags
-    d.text((x0 + 30, y0 + 40), f"Crown of Ash · Ch. {399 if ch399 else (358 if 'reader' in flags else 300)} · Comments", font=f, fill=(170, 180, 200, 255))
+    d.text((x0 + 30, y0 + 40), f"Crown of Ash · Ch. {next((f_[3:] for f_ in flags if f_.startswith('ch:')), None) or (399 if ch399 else (358 if 'reader' in flags else 300))} · Comments", font=f, fill=(170, 180, 200, 255))
     cy = y0 + ph * 0.25
     for i, (u, c) in enumerate((("ashfan99", "best novel ever!!"), ("lucienstan", "my king deserved better"))):
         d.ellipse([x0 + 30, cy, x0 + 90, cy + 60], fill=(80, 90, 130, 255))

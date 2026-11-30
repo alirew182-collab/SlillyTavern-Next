@@ -7,7 +7,7 @@ L("Kai_inner", "Day forty. The fortress of Ashford. A blizzard so thick you coul
 L("Kai_inner", "Beyond the wall, an army was standing in the snow. They didn't breathe. They didn't blink. Their faces were not finished.", "dread",
   ["sub_drop", "wolf_howl"], "lower_town_snow | crowd_silhouettes | red_light")
 L("Varn", "Fire on the wall. Nobody steps back. Nobody.", "command", ["war_horn", "fire_roar"],
-  "lower_town_snow | varn:angry closeup flags2 | flame_wall")
+  "lower_town_snow | varn:angry closeup flags2 | fire_wall")
 L("Kai_inner", "Somewhere on the wall, Aria was laughing. Lucien was not laughing. Lucien was standing in front of a duke who wanted him dead, holding a sword, back to back.", "tense",
   ["blade_ring"], "lower_town_snow | lucien:determined flags2 | speed_lines")
 L("Kai_inner", "Chapter two hundred and ninety-seven. The winter siege. In the book, the silver-haired girl closes her eyes in the snow.", "quiet",
