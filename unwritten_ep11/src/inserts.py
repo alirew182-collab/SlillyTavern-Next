@@ -1107,7 +1107,7 @@ def card(w, h, t, flags=()):
     s_ = min(w, h) / 1080
     for k in range(0, w, int(60 * s_)):      # felt texture
         d.line([(k, 0), (k + h * 0.3, h)], fill=(30, 80, 56, 60), width=2)
-    cw, ch = 420 * s_, 600 * s_
+    cw, ch = 370 * s_, 530 * s_
 
     def one(cx, cy, label, ashy, flip_t):
         k = min(1.0, max(0.0, flip_t))
@@ -1146,10 +1146,10 @@ def card(w, h, t, flags=()):
             for (x, y, a) in ((box[0] + 50 * s_, box[1] + 60 * s_, "lt"), (box[2] - 50 * s_, box[3] - 60 * s_, "rb")):
                 dd.text((x, y), "A", font=font("anton", int(72 * s_)), fill=(220, 40, 50, 255), anchor="mm")
             lab, lc = "ACE OF HEARTS", (255, 120, 110)
-        dd.text((cx, cy + ch / 2 + 70 * s_), lab, font=font("anton", int(64 * s_)), fill=lc + (255,), anchor="mm",
+        dd.text((cx, cy + ch / 2 + 56 * s_), lab, font=font("anton", int(56 * s_)), fill=lc + (255,), anchor="mm",
                 stroke_width=4, stroke_fill=INK)
 
-    cy = h / 2 - 30 * s_
+    cy = h / 2 - (120 if w > h else 30) * s_
     if two:
         one(w / 2 - 280 * s_, cy, "CROWN OF ASH", True, (t - 0.2) / 0.6)
         one(w / 2 + 280 * s_, cy, "ACE OF HEARTS", False, (t - 1.2) / 0.6)

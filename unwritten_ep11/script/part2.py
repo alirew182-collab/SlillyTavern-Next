@@ -50,7 +50,7 @@ L("Kai", "Of course it did. Hell has never once let me finish a plan.", "deadpan
 L("Kai_inner", "And because Rook had torn the card, the story tried a different road. If the thief won't sell the prince, take the prince.", "dread",
   ["footsteps_run"], "lark | red_light")
 L("Kai_inner", "Eight men in House red. In an alley that was too narrow for a fight and too wide for an escape.", "tense",
-  ["blade_draw"], "lark | guard:angry")
+  ["blade_draw"], "lark | guard:angry | red_light")
 L("Elsa", "Highness, behind me. Rook, left wall. Kai, sit down somewhere and be a cane.", "command",
   ["blade_draw"], "lark | elsa:angry closeup flags2")
 L("Kai_inner", "Elsa had two kitchen knives and a goat. Lucien had blue fire. Rook had knives in places I don't want to describe.", "tense",

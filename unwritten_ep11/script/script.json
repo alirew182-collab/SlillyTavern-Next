@@ -2004,7 +2004,7 @@
    "sfx": [
     "blade_draw"
    ],
-   "visual": "lark | guard:angry"
+   "visual": "lark | guard:angry | red_light"
   },
   {
    "id": "L195",
@@ -2013,7 +2013,7 @@
    "text": "In an alley that was too narrow for a fight and too wide for an escape.",
    "emotion": "tense",
    "sfx": [],
-   "visual": "lark | guard:angry"
+   "visual": "lark | guard:angry | red_light"
   },
   {
    "id": "L196",
