@@ -1,0 +1,2961 @@
+{
+ "series": "UNWRITTEN",
+ "episode": 12,
+ "title": "The Tower of Drafts",
+ "full_title": "UNWRITTEN · Ep. 12 — The Tower of Drafts",
+ "scenes": [
+  {
+   "scene": "s01_hook",
+   "title": "Hook: two Luciens",
+   "ambience": "manor_night",
+   "music": "tension_pulse"
+  },
+  {
+   "scene": "s02_key",
+   "title": "Day 61: the key",
+   "ambience": "manor_day",
+   "music": "investigation"
+  },
+  {
+   "scene": "s02b_roof",
+   "title": "Night 61: the roof, again",
+   "ambience": "manor_night",
+   "music": "resolve"
+  },
+  {
+   "scene": "s03_door",
+   "title": "Day 62: the door",
+   "ambience": "archive",
+   "music": "dark_pad"
+  },
+  {
+   "scene": "s03b_unfinished",
+   "title": "Day 62: the unfinished",
+   "ambience": "archive",
+   "music": "tension_pulse"
+  },
+  {
+   "scene": "s04_outline",
+   "title": "Days 62–63: the outline",
+   "ambience": "archive",
+   "music": "investigation"
+  },
+  {
+   "scene": "s05_sketch",
+   "title": "Days 64–65: draft two",
+   "ambience": "archive",
+   "music": "light_ostinato"
+  },
+  {
+   "scene": "s06_cut",
+   "title": "Days 66–67: deleted scenes",
+   "ambience": "archive",
+   "music": "dark_pad"
+  },
+  {
+   "scene": "s07_stairs",
+   "title": "Night 67: the stairs",
+   "ambience": "archive",
+   "music": "resolve"
+  },
+  {
+   "scene": "s08_top",
+   "title": "Day 68: draft one",
+   "ambience": "manor_night",
+   "music": "climax"
+  },
+  {
+   "scene": "s08b_want",
+   "title": "Day 68: what do you want",
+   "ambience": "manor_night",
+   "music": "investigation"
+  },
+  {
+   "scene": "s08c_cassius",
+   "title": "Day 68: the reader on the balcony",
+   "ambience": "manor_night",
+   "music": "dark_pad"
+  },
+  {
+   "scene": "s09_fall",
+   "title": "Day 69–70: the fall of the Tower",
+   "ambience": "archive",
+   "music": "climax"
+  },
+  {
+   "scene": "s10_count",
+   "title": "Night 70: the count",
+   "ambience": "manor_night",
+   "music": "resolve"
+  },
+  {
+   "scene": "s11_end",
+   "title": "Next time",
+   "ambience": "manor_night",
+   "music": "resolve"
+  }
+ ],
+ "lines": [
+  {
+   "id": "L001",
+   "scene": "s01_hook",
+   "speaker": "Kai_inner",
+   "text": "Night sixty-eight. The top of the Tower of Drafts. Paper falling like snow. And two crown princes.",
+   "emotion": "quiet",
+   "sfx": [
+    "wind",
+    "paper_rustle"
+   ],
+   "visual": "tower_night | kai:serious closeup flags24"
+  },
+  {
+   "id": "L002",
+   "scene": "s01_hook",
+   "speaker": "Kai_inner",
+   "text": "One of them was ours. Tired. Bleeding a little. Wearing Elsa's scarf, badly.",
+   "emotion": "tense",
+   "sfx": [],
+   "visual": "tower_night | lucien:pain closeup flags1"
+  },
+  {
+   "id": "L003",
+   "scene": "s01_hook",
+   "speaker": "Kai_inner",
+   "text": "The other one was perfect. Grey ink for hair. Red eyes. Not a single wrinkle. Not a single flag.",
+   "emotion": "dread",
+   "sfx": [
+    "sub_drop"
+   ],
+   "visual": "tower_night | draft:smirk closeup | red_light"
+  },
+  {
+   "id": "L004",
+   "scene": "s01_hook",
+   "speaker": "DraftLucien",
+   "text": "Kneel, copy. She wrote me first. She loved me first. You are what she settled for.",
+   "emotion": "cold",
+   "sfx": [],
+   "visual": "tower_night | draft:angry closeup | red_light"
+  },
+  {
+   "id": "L005",
+   "scene": "s01_hook",
+   "speaker": "Lucien",
+   "text": "Funny. That's exactly what my tutors used to say. You'd have got along.",
+   "emotion": "dry",
+   "sfx": [],
+   "visual": "tower_night | lucien:smirk closeup flags1"
+  },
+  {
+   "id": "L006",
+   "scene": "s01_hook",
+   "speaker": "Kai_inner",
+   "text": "And on a balcony above us, reading a book with his feet up, the Prince of Valdren.",
+   "emotion": "dread",
+   "sfx": [
+    "page_turn"
+   ],
+   "visual": "tower_night | cassius:smirk flags0"
+  },
+  {
+   "id": "L007",
+   "scene": "s01_hook",
+   "speaker": "Kai_inner",
+   "text": "Waiting for the ending.",
+   "emotion": "dread",
+   "sfx": [],
+   "visual": "tower_night | cassius:smirk flags0"
+  },
+  {
+   "id": "L008",
+   "scene": "s01_hook",
+   "speaker": "Cassius",
+   "text": "Don't mind me, butler. I've read both versions. I'm only here to see which one the story keeps.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "tower_night | cassius:smirk closeup flags0"
+  },
+  {
+   "id": "L009",
+   "scene": "s01_hook",
+   "speaker": "System",
+   "text": "Difficulty: Hell. World collapse in thirty-two days.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime",
+    "glitch"
+   ],
+   "visual": "tower_night | ui:collapse 32"
+  },
+  {
+   "id": "L010",
+   "scene": "s01_hook",
+   "speaker": "none",
+   "text": "",
+   "emotion": "neutral",
+   "sfx": [
+    "impact_big",
+    "whoosh"
+   ],
+   "visual": "series_logo",
+   "dur": 3.2
+  },
+  {
+   "id": "L011",
+   "scene": "s01_hook",
+   "speaker": "Kai_inner",
+   "text": "Seven days earlier.",
+   "emotion": "calm",
+   "sfx": [
+    "page_turn"
+   ],
+   "visual": "page_turn | title:SEVEN DAYS EARLIER"
+  },
+  {
+   "id": "L012",
+   "scene": "s02_key",
+   "speaker": "Kai_inner",
+   "text": "Day sixty-one. We came home from Lark with a goat, a sworn oath, and a key nobody wanted to touch.",
+   "emotion": "calm",
+   "sfx": [
+    "footsteps"
+   ],
+   "visual": "manor_gate_day | kai:calm flags22"
+  },
+  {
+   "id": "L013",
+   "scene": "s02_key",
+   "speaker": "Kai_inner",
+   "text": "Elsa wanted to boil it. Seren wanted to frame it.",
+   "emotion": "smirk",
+   "sfx": [
+    "comedic_sting"
+   ],
+   "visual": "kitchen | elsa:serious flags2"
+  },
+  {
+   "id": "L014",
+   "scene": "s02_key",
+   "speaker": "Kai_inner",
+   "text": "The goat wanted to eat it. The goat lost the vote.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "kitchen | elsa:serious flags2"
+  },
+  {
+   "id": "L015",
+   "scene": "s02_key",
+   "speaker": "Seren",
+   "text": "Ink-black iron. A tower on the bow. Three teeth. This is chapter three twenty-five, Kai. The Tower of Drafts.",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "library | seren:serious closeup"
+  },
+  {
+   "id": "L016",
+   "scene": "s02_key",
+   "speaker": "Seren",
+   "text": "In the book, it's only one page. The hero opens a door and sees everything the author threw away.",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "library | seren:serious closeup"
+  },
+  {
+   "id": "L017",
+   "scene": "s02_key",
+   "speaker": "Seren",
+   "text": "Then he closes the door, and it's never mentioned again. I always hated that page. It was lazy.",
+   "emotion": "dry",
+   "sfx": [],
+   "visual": "library | seren:smirk closeup"
+  },
+  {
+   "id": "L018",
+   "scene": "s02_key",
+   "speaker": "Kai_inner",
+   "text": "The headmaster came down from the Archive that afternoon. Corvin never comes down. He brought his own chair.",
+   "emotion": "tense",
+   "sfx": [
+    "footsteps_slow"
+   ],
+   "visual": "library | corvin:serious"
+  },
+  {
+   "id": "L019",
+   "scene": "s02_key",
+   "speaker": "Corvin",
+   "text": "A draft is a life that was started and stopped.",
+   "emotion": "dread",
+   "sfx": [],
+   "visual": "library | corvin:serious closeup"
+  },
+  {
+   "id": "L020",
+   "scene": "s02_key",
+   "speaker": "Corvin",
+   "text": "It doesn't rot. It waits. And it is very, very hungry.",
+   "emotion": "dread",
+   "sfx": [],
+   "visual": "library | corvin:serious closeup"
+  },
+  {
+   "id": "L021",
+   "scene": "s02_key",
+   "speaker": "Corvin",
+   "text": "When a draft meets the version that replaced it, it wants its place back.",
+   "emotion": "dread",
+   "sfx": [
+    "sub_drop"
+   ],
+   "visual": "library | corvin:serious closeup | red_light"
+  },
+  {
+   "id": "L022",
+   "scene": "s02_key",
+   "speaker": "Corvin",
+   "text": "That is the only thing it wants.",
+   "emotion": "dread",
+   "sfx": [],
+   "visual": "library | corvin:serious closeup | red_light"
+  },
+  {
+   "id": "L023",
+   "scene": "s02_key",
+   "speaker": "Kai_inner",
+   "text": "I looked at Lucien. For the first time since day forty-nine, the flag over his head moved.",
+   "emotion": "dread",
+   "sfx": [
+    "heartbeat"
+   ],
+   "visual": "library | lucien:serious closeup flags1 | red_light"
+  },
+  {
+   "id": "L024",
+   "scene": "s02_key",
+   "speaker": "System",
+   "text": "Lucien. Flag one. Replaced by Draft One.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime",
+    "glitch"
+   ],
+   "visual": "library | ui:event red"
+  },
+  {
+   "id": "L025",
+   "scene": "s02_key",
+   "speaker": "Lucien",
+   "text": "Well. It's nice to finally know what it says. I'd been imagining something with a horse.",
+   "emotion": "dry",
+   "sfx": [],
+   "visual": "library | lucien:smirk closeup flags1"
+  },
+  {
+   "id": "L026",
+   "scene": "s02_key",
+   "speaker": "Corvin",
+   "text": "Three teeth. The key opens for three. No more. The Tower is very strict about its guest list.",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "library | corvin:calm closeup"
+  },
+  {
+   "id": "L027",
+   "scene": "s02_key",
+   "speaker": "Rook",
+   "text": "Three. A prince, a thief, and a butler. Sounds like the start of a joke. Let's go be the joke.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "library | rook:smirk closeup flags1"
+  },
+  {
+   "id": "L028",
+   "scene": "s02_key",
+   "speaker": "Elsa",
+   "text": "Highness. You will come back with the same number of fingers.",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "kitchen | elsa:serious closeup flags2"
+  },
+  {
+   "id": "L029",
+   "scene": "s02_key",
+   "speaker": "Elsa",
+   "text": "Kai, you will count them. Rook, you will count Kai.",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "kitchen | elsa:serious closeup flags2"
+  },
+  {
+   "id": "L030",
+   "scene": "s02_key",
+   "speaker": "Kai_inner",
+   "text": "Celia came by before sunset with a blessing.",
+   "emotion": "deadpan",
+   "sfx": [
+    "magic_hum"
+   ],
+   "visual": "cathedral | celia:calm flags4"
+  },
+  {
+   "id": "L031",
+   "scene": "s02_key",
+   "speaker": "Kai_inner",
+   "text": "It bounced off me, as always. Hell rule one. No healing for the Reader.",
+   "emotion": "deadpan",
+   "sfx": [],
+   "visual": "cathedral | celia:calm flags4"
+  },
+  {
+   "id": "L032",
+   "scene": "s02_key",
+   "speaker": "Celia",
+   "text": "It still works on them. A prince and a thief, blessed by the Church.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "cathedral | celia:smirk closeup flags4"
+  },
+  {
+   "id": "L033",
+   "scene": "s02_key",
+   "speaker": "Celia",
+   "text": "My bishops would faint. I'm going to tell them anyway.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "cathedral | celia:smirk closeup flags4"
+  },
+  {
+   "id": "L034",
+   "scene": "s02_key",
+   "speaker": "Celia",
+   "text": "And Kai. Paper burns, but it also remembers.",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "cathedral | celia:serious closeup flags4"
+  },
+  {
+   "id": "L035",
+   "scene": "s02_key",
+   "speaker": "Celia",
+   "text": "Whatever you see up there, it was loved once. Be kind to it.",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "cathedral | celia:serious closeup flags4"
+  },
+  {
+   "id": "L036",
+   "scene": "s02_key",
+   "speaker": "Kai_inner",
+   "text": "I didn't know yet how much I'd need that sentence. Saints are annoying like that.",
+   "emotion": "thoughtful",
+   "sfx": [],
+   "visual": "cathedral | kai:thoughtful closeup flags22"
+  },
+  {
+   "id": "L037",
+   "scene": "s02_key",
+   "speaker": "Kai_inner",
+   "text": "And at dawn, Hal was waiting at the gate again. Twice in one month. People were starting to talk.",
+   "emotion": "warm",
+   "sfx": [
+    "birds"
+   ],
+   "visual": "training_yard | hal:calm flags1"
+  },
+  {
+   "id": "L038",
+   "scene": "s02_key",
+   "speaker": "Hal",
+   "text": "Margin boy. Never fight anything that can't get tired. You'll lose. Find out what it can't do instead.",
+   "emotion": "calm",
+   "sfx": [],
+   "visual": "training_yard | hal:calm closeup flags1"
+  },
+  {
+   "id": "L039",
+   "scene": "s02b_roof",
+   "speaker": "Kai_inner",
+   "text": "That night, the roof. Again. It was becoming a tradition. Elsa had started leaving a blanket up there.",
+   "emotion": "warm",
+   "sfx": [
+    "wind"
+   ],
+   "visual": "tower_night | lucien:calm flags1"
+  },
+  {
+   "id": "L040",
+   "scene": "s02b_roof",
+   "speaker": "Kai_inner",
+   "text": "Lucien brought the blue cup. Rook brought a deck of cards.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "tower_night | rook:smirk flags1"
+  },
+  {
+   "id": "L041",
+   "scene": "s02b_roof",
+   "speaker": "Kai_inner",
+   "text": "I brought my ribs, which still came everywhere with me.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "tower_night | rook:smirk flags1"
+  },
+  {
+   "id": "L042",
+   "scene": "s02b_roof",
+   "speaker": "Lucien",
+   "text": "Kai. If I meet him. The first me. What if he's better? What if everyone likes him more?",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "tower_night | lucien:sad closeup flags1"
+  },
+  {
+   "id": "L043",
+   "scene": "s02b_roof",
+   "speaker": "Rook",
+   "text": "Then we'll take him to Lark and see if he can bluff. If he can't, he's not better. That's science.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "tower_night | rook:smirk closeup flags1"
+  },
+  {
+   "id": "L044",
+   "scene": "s02b_roof",
+   "speaker": "Kai",
+   "text": "Young master. In the book, nobody ever asked you what you wanted. Here, Elsa asks you every morning. About breakfast.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "tower_night | kai:smile closeup flags22"
+  },
+  {
+   "id": "L045",
+   "scene": "s02b_roof",
+   "speaker": "Lucien",
+   "text": "That's true. And I always say porridge. And she always makes eggs. It's the best part of my day.",
+   "emotion": "smile",
+   "sfx": [],
+   "visual": "tower_night | lucien:smile closeup flags1"
+  },
+  {
+   "id": "L046",
+   "scene": "s02b_roof",
+   "speaker": "Kai_inner",
+   "text": "Rook dealt three cards face down. Nobody looked. We just sat there. Three idiots on a roof, not playing.",
+   "emotion": "warm",
+   "sfx": [
+    "cards"
+   ],
+   "visual": "tower_night | gold_light"
+  },
+  {
+   "id": "L047",
+   "scene": "s02b_roof",
+   "speaker": "Rook",
+   "text": "Brothers' rule. Whoever comes back from the Tower last buys jam for a month. Elsa's prices.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "tower_night | rook:smile closeup flags1"
+  },
+  {
+   "id": "L048",
+   "scene": "s02b_roof",
+   "speaker": "Lucien",
+   "text": "Elsa's jam isn't for sale.",
+   "emotion": "dry",
+   "sfx": [],
+   "visual": "tower_night | lucien:smirk closeup flags1"
+  },
+  {
+   "id": "L049",
+   "scene": "s02b_roof",
+   "speaker": "Rook",
+   "text": "Exactly. So nobody comes back last. We all come back together. I'm a genius.",
+   "emotion": "smile",
+   "sfx": [],
+   "visual": "tower_night | rook:smile closeup flags1 | gold_light"
+  },
+  {
+   "id": "L050",
+   "scene": "s03_door",
+   "speaker": "Kai_inner",
+   "text": "Day sixty-two. North of the capital, in a field where nothing had ever stood, there was a tower.",
+   "emotion": "awed",
+   "sfx": [
+    "wind"
+   ],
+   "visual": "drafts_tower | red_light"
+  },
+  {
+   "id": "L051",
+   "scene": "s03_door",
+   "speaker": "Kai_inner",
+   "text": "Made of paper. Stacked pages, a thousand floors high, rustling in a wind that wasn't blowing.",
+   "emotion": "awed",
+   "sfx": [
+    "paper_rustle"
+   ],
+   "visual": "drafts_tower"
+  },
+  {
+   "id": "L052",
+   "scene": "s03_door",
+   "speaker": "Kai_inner",
+   "text": "The key turned by itself. Like it had been waiting for this lock longer than we'd been alive.",
+   "emotion": "tense",
+   "sfx": [
+    "door_creak",
+    "sub_drop"
+   ],
+   "visual": "drafts_tower | kai:tense flags22"
+  },
+  {
+   "id": "L053",
+   "scene": "s03_door",
+   "speaker": "System",
+   "text": "Entering chapter three hundred and twenty-five. Guests detected: Lucien. Rook. Third guest: character not found.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime",
+    "glitch"
+   ],
+   "visual": "drafts_tower | ui:event red"
+  },
+  {
+   "id": "L054",
+   "scene": "s03_door",
+   "speaker": "Kai_inner",
+   "text": "Of course. I'm not in the book. So I'm not in any draft either. The Tower simply couldn't see me.",
+   "emotion": "thoughtful",
+   "sfx": [],
+   "visual": "drafts_tower | kai:thoughtful closeup flags22"
+  },
+  {
+   "id": "L055",
+   "scene": "s03_door",
+   "speaker": "Rook",
+   "text": "Brother. You're invisible to paper. Do you understand what a cheater could do with that?",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "drafts_tower | rook:smirk closeup flags1"
+  },
+  {
+   "id": "L056",
+   "scene": "s03_door",
+   "speaker": "Rook",
+   "text": "Don't answer. I'll dream about it.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "drafts_tower | rook:smirk closeup flags1"
+  },
+  {
+   "id": "L057",
+   "scene": "s03b_unfinished",
+   "speaker": "Kai_inner",
+   "text": "Behind the door was a staircase. And on every step, someone was sitting. Grey. Faceless. Half-drawn.",
+   "emotion": "dread",
+   "sfx": [
+    "paper_rustle",
+    "sub_drop"
+   ],
+   "visual": "drafts_tower | hollow:calm | red_light"
+  },
+  {
+   "id": "L058",
+   "scene": "s03b_unfinished",
+   "speaker": "Corvin",
+   "text": "Characters an author started and abandoned. Don't let them touch you. They'll try to finish themselves with you.",
+   "emotion": "dread",
+   "sfx": [],
+   "visual": "letter | text:Don't let the unfinished / touch you. / They will try to / finish themselves / with you. — C."
+  },
+  {
+   "id": "L059",
+   "scene": "s03b_unfinished",
+   "speaker": "Kai_inner",
+   "text": "They turned toward Lucien first. A prince is very finished. Very tempting. Then toward Rook.",
+   "emotion": "tense",
+   "sfx": [
+    "whoosh"
+   ],
+   "visual": "drafts_tower | hollow:angry | red_light"
+  },
+  {
+   "id": "L060",
+   "scene": "s03b_unfinished",
+   "speaker": "Kai_inner",
+   "text": "They didn't turn toward me at all. They looked straight through me. Like I was a stain on the page.",
+   "emotion": "thoughtful",
+   "sfx": [],
+   "visual": "drafts_tower | kai:thoughtful closeup flags22"
+  },
+  {
+   "id": "L061",
+   "scene": "s03b_unfinished",
+   "speaker": "Kai",
+   "text": "Young master. Rook. Hold my hands. Close your eyes. Walk exactly where I walk.",
+   "emotion": "calm",
+   "sfx": [],
+   "visual": "drafts_tower | kai:serious closeup flags22"
+  },
+  {
+   "id": "L062",
+   "scene": "s03b_unfinished",
+   "speaker": "Rook",
+   "text": "Brother, if this is a trick to hold my hand, you could have just asked.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "drafts_tower | rook:smirk closeup flags1"
+  },
+  {
+   "id": "L063",
+   "scene": "s03b_unfinished",
+   "speaker": "Kai_inner",
+   "text": "Three hundred steps. Grey fingers reaching. And every time they reached, they found only me. And I wasn't there.",
+   "emotion": "tense",
+   "sfx": [
+    "footsteps_slow",
+    "heartbeat"
+   ],
+   "visual": "drafts_tower | kai:tense closeup flags22 | red_light"
+  },
+  {
+   "id": "L064",
+   "scene": "s03b_unfinished",
+   "speaker": "Kai_inner",
+   "text": "So their hands slid off. Like rain off a window. The paper couldn't hold onto something it had never written.",
+   "emotion": "awed",
+   "sfx": [
+    "paper_rustle"
+   ],
+   "visual": "drafts_tower | hollow:shock"
+  },
+  {
+   "id": "L065",
+   "scene": "s03b_unfinished",
+   "speaker": "Lucien",
+   "text": "Kai. That was the most terrifying walk of my life.",
+   "emotion": "dry",
+   "sfx": [],
+   "visual": "drafts_tower | lucien:shock closeup flags1"
+  },
+  {
+   "id": "L066",
+   "scene": "s03b_unfinished",
+   "speaker": "Lucien",
+   "text": "And I've walked into a cathedral with Celia's carriage chasing me.",
+   "emotion": "dry",
+   "sfx": [],
+   "visual": "drafts_tower | lucien:shock closeup flags1"
+  },
+  {
+   "id": "L067",
+   "scene": "s03b_unfinished",
+   "speaker": "Kai",
+   "text": "You did very well, young master. You only screamed twice.",
+   "emotion": "deadpan",
+   "sfx": [],
+   "visual": "drafts_tower | kai:deadpan closeup flags22"
+  },
+  {
+   "id": "L068",
+   "scene": "s03b_unfinished",
+   "speaker": "Lucien",
+   "text": "That was Rook.",
+   "emotion": "dry",
+   "sfx": [
+    "comedic_sting"
+   ],
+   "visual": "drafts_tower | lucien:smirk closeup flags1"
+  },
+  {
+   "id": "L069",
+   "scene": "s03b_unfinished",
+   "speaker": "Rook",
+   "text": "It was a manly scream. A tactical scream. It confused them.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "drafts_tower | rook:smirk closeup flags1"
+  },
+  {
+   "id": "L070",
+   "scene": "s04_outline",
+   "speaker": "Kai_inner",
+   "text": "The first floor was the outline. The whole world on index cards. Pinned to a wall. Connected with red string.",
+   "emotion": "awed",
+   "sfx": [
+    "paper_rustle"
+   ],
+   "visual": "tower_outline"
+  },
+  {
+   "id": "L071",
+   "scene": "s04_outline",
+   "speaker": "Kai_inner",
+   "text": "Every card was a person. Every person was three lines long. It's how the author first met all of us.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "tower_outline | gold_light"
+  },
+  {
+   "id": "L072",
+   "scene": "s04_outline",
+   "speaker": "Kai_inner",
+   "text": "Rook found his card first. He read it. Then he stopped moving. Rook never stops moving.",
+   "emotion": "sad",
+   "sfx": [],
+   "visual": "tower_outline | rook:shock closeup flags1"
+  },
+  {
+   "id": "L073",
+   "scene": "s04_outline",
+   "speaker": "Rook",
+   "text": "Rook. Funny. Betrays the prince. Drowns. And then in brackets. Make it sad.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "letter | text:ROOK / — funny / — betrays the prince / — drowns / (make it sad)"
+  },
+  {
+   "id": "L074",
+   "scene": "s04_outline",
+   "speaker": "Rook",
+   "text": "That's it. That's me. Three lines and a note. She didn't even give me a last name.",
+   "emotion": "sad",
+   "sfx": [],
+   "visual": "tower_outline | rook:sad closeup flags1"
+  },
+  {
+   "id": "L075",
+   "scene": "s04_outline",
+   "speaker": "Kai_inner",
+   "text": "I'd seen that face before. Pip had it, behind the glass in Lark.",
+   "emotion": "sad",
+   "sfx": [],
+   "visual": "tower_outline | kai:sad closeup flags22"
+  },
+  {
+   "id": "L076",
+   "scene": "s04_outline",
+   "speaker": "Kai_inner",
+   "text": "The face of someone reading their own ending.",
+   "emotion": "sad",
+   "sfx": [],
+   "visual": "tower_outline | kai:sad closeup flags22"
+  },
+  {
+   "id": "L077",
+   "scene": "s04_outline",
+   "speaker": "Kai_inner",
+   "text": "My class has a long name and one rule. Margin Writer.",
+   "emotion": "determined",
+   "sfx": [],
+   "visual": "class_card | text:MARGIN WRITER"
+  },
+  {
+   "id": "L078",
+   "scene": "s04_outline",
+   "speaker": "Kai_inner",
+   "text": "I can't change the story. But I can write in its margins.",
+   "emotion": "determined",
+   "sfx": [],
+   "visual": "class_card | text:MARGIN WRITER"
+  },
+  {
+   "id": "L079",
+   "scene": "s04_outline",
+   "speaker": "Kai_inner",
+   "text": "So I took the pencil from my butler's pocket. Every butler has a pencil. It's in the contract. Section four.",
+   "emotion": "calm",
+   "sfx": [],
+   "visual": "tower_outline | kai:determined closeup flags22"
+  },
+  {
+   "id": "L080",
+   "scene": "s04_outline",
+   "speaker": "Kai",
+   "text": "Two words. In the margin. Next to drowns.",
+   "emotion": "quiet",
+   "sfx": [
+    "quill"
+   ],
+   "visual": "quill_write | text:(he didn't.)"
+  },
+  {
+   "id": "L081",
+   "scene": "s04_outline",
+   "speaker": "Kai_inner",
+   "text": "The card trembled. The red string went slack. And over Rook's head, the last flag fell like a leaf.",
+   "emotion": "awed",
+   "sfx": [
+    "magic_flare"
+   ],
+   "visual": "tower_outline | rook:shock closeup flags0 | gold_light"
+  },
+  {
+   "id": "L082",
+   "scene": "s04_outline",
+   "speaker": "System",
+   "text": "Margin note accepted. Death flag removed. Rook. Drowns in the river. One to zero.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime",
+    "magic_flare"
+   ],
+   "visual": "tower_outline | ui:flags 0"
+  },
+  {
+   "id": "L083",
+   "scene": "s04_outline",
+   "speaker": "System",
+   "text": "Hell rule. Every margin has a price. New death flag for the Reader. Twenty-two to twenty-three.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime",
+    "glitch"
+   ],
+   "visual": "tower_outline | kai:pain closeup flags23 | red_light"
+  },
+  {
+   "id": "L084",
+   "scene": "s04_outline",
+   "speaker": "Rook",
+   "text": "Brother. You just traded a flag for me. Who told you that was a good bet?",
+   "emotion": "angry",
+   "sfx": [],
+   "visual": "tower_outline | rook:angry closeup flags0"
+  },
+  {
+   "id": "L085",
+   "scene": "s04_outline",
+   "speaker": "Kai",
+   "text": "A gambler I know. He said always bet what you can't lose.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "tower_outline | kai:smirk closeup flags23"
+  },
+  {
+   "id": "L086",
+   "scene": "s04_outline",
+   "speaker": "Rook",
+   "text": "That was a joke! Why does nobody understand my jokes are jokes!",
+   "emotion": "shout",
+   "sfx": [
+    "comedic_sting"
+   ],
+   "visual": "tower_outline | rook:shock closeup flags0"
+  },
+  {
+   "id": "L087",
+   "scene": "s04_outline",
+   "speaker": "System",
+   "text": "Bond with Rook deepened. Level up. Level thirty-two.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime"
+   ],
+   "visual": "tower_outline | ui:level 32"
+  },
+  {
+   "id": "L088",
+   "scene": "s04_outline",
+   "speaker": "Kai_inner",
+   "text": "Lucien found his card last. It was the biggest card on the wall. Gold ink. Underlined twice.",
+   "emotion": "tense",
+   "sfx": [],
+   "visual": "tower_outline | lucien:serious flags1"
+  },
+  {
+   "id": "L089",
+   "scene": "s04_outline",
+   "speaker": "Lucien",
+   "text": "Lucien. Perfect. Never tired. Never wants anything. In brackets. Readers will love him.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "letter | text:LUCIEN / — perfect / — never tired / — never wants anything / (readers will love him)"
+  },
+  {
+   "id": "L090",
+   "scene": "s04_outline",
+   "speaker": "Lucien",
+   "text": "Never wants anything. Kai. I wanted a blue cup. Is that allowed?",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "tower_outline | lucien:sad closeup flags1"
+  },
+  {
+   "id": "L091",
+   "scene": "s04_outline",
+   "speaker": "Kai",
+   "text": "You got a blue cup, young master. It's in your room. Elsa dusts it twice a day.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "tower_outline | kai:smile closeup flags23"
+  },
+  {
+   "id": "L092",
+   "scene": "s04_outline",
+   "speaker": "Lucien",
+   "text": "Then I'm already off the card. Good. I never liked cards. You've all seen me play.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "tower_outline | lucien:smirk closeup flags1"
+  },
+  {
+   "id": "L093",
+   "scene": "s05_sketch",
+   "speaker": "Kai_inner",
+   "text": "The second floor was draft two. A pencil world. Half-drawn houses.",
+   "emotion": "awed",
+   "sfx": [
+    "paper_rustle"
+   ],
+   "visual": "tower_sketch"
+  },
+  {
+   "id": "L094",
+   "scene": "s05_sketch",
+   "speaker": "Kai_inner",
+   "text": "And on the right side, nothing. Just the word to do.",
+   "emotion": "awed",
+   "sfx": [],
+   "visual": "tower_sketch"
+  },
+  {
+   "id": "L095",
+   "scene": "s05_sketch",
+   "speaker": "Kai_inner",
+   "text": "In draft two, the author had tried writing a comedy.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "tower_sketch | gold_light"
+  },
+  {
+   "id": "L096",
+   "scene": "s05_sketch",
+   "speaker": "Kai_inner",
+   "text": "She gave up after nine pages. We found out why very quickly.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "tower_sketch | gold_light"
+  },
+  {
+   "id": "L097",
+   "scene": "s05_sketch",
+   "speaker": "Kai_inner",
+   "text": "Sketch Rook was a pirate captain. On land. With no ship. He was very sad about the ship.",
+   "emotion": "smirk",
+   "sfx": [
+    "comedic_sting"
+   ],
+   "visual": "tower_sketch | rook:smirk flags0"
+  },
+  {
+   "id": "L098",
+   "scene": "s05_sketch",
+   "speaker": "Rook",
+   "text": "He's handsome, though. Look at that hat. Brother, can I keep the hat? Can we bribe a drawing?",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "tower_sketch | rook:smile closeup flags0"
+  },
+  {
+   "id": "L099",
+   "scene": "s05_sketch",
+   "speaker": "Kai_inner",
+   "text": "Sketch Lucien was a poet. He rhymed sword with sword. Then he rhymed it again. Then he cried about it.",
+   "emotion": "deadpan",
+   "sfx": [],
+   "visual": "tower_sketch | lucien:shock flags1"
+  },
+  {
+   "id": "L100",
+   "scene": "s05_sketch",
+   "speaker": "Lucien",
+   "text": "Cassius told me I wrote him a poem like that when we were nine.",
+   "emotion": "dry",
+   "sfx": [],
+   "visual": "tower_sketch | lucien:shock closeup flags1"
+  },
+  {
+   "id": "L101",
+   "scene": "s05_sketch",
+   "speaker": "Lucien",
+   "text": "I thought he was lying. He wasn't lying.",
+   "emotion": "dry",
+   "sfx": [],
+   "visual": "tower_sketch | lucien:shock closeup flags1"
+  },
+  {
+   "id": "L102",
+   "scene": "s05_sketch",
+   "speaker": "Kai_inner",
+   "text": "And sketch Elsa was a bandit queen. With an eyepatch.",
+   "emotion": "smirk",
+   "sfx": [
+    "comedic_sting"
+   ],
+   "visual": "tower_sketch | elsa:smirk flags2"
+  },
+  {
+   "id": "L103",
+   "scene": "s05_sketch",
+   "speaker": "Kai_inner",
+   "text": "And a broom. And forty bandits who were all very clean.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "tower_sketch | elsa:smirk flags2"
+  },
+  {
+   "id": "L104",
+   "scene": "s05_sketch",
+   "speaker": "Rook",
+   "text": "Honestly? That's the most realistic one so far.",
+   "emotion": "deadpan",
+   "sfx": [],
+   "visual": "tower_sketch | rook:deadpan closeup flags0"
+  },
+  {
+   "id": "L105",
+   "scene": "s05_sketch",
+   "speaker": "Kai_inner",
+   "text": "There was no sketch Kai. I looked everywhere. Not in the margins.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "tower_sketch | kai:sad closeup flags23"
+  },
+  {
+   "id": "L106",
+   "scene": "s05_sketch",
+   "speaker": "Kai_inner",
+   "text": "Not in the to-do list. Not even crossed out.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "tower_sketch | kai:sad closeup flags23"
+  },
+  {
+   "id": "L107",
+   "scene": "s05_sketch",
+   "speaker": "Kai_inner",
+   "text": "It's a strange feeling, walking through every version of a world and not finding yourself in any of them.",
+   "emotion": "sad",
+   "sfx": [],
+   "visual": "tower_sketch | kai:sad closeup flags23"
+  },
+  {
+   "id": "L108",
+   "scene": "s05_sketch",
+   "speaker": "Lucien",
+   "text": "Kai. You're not in the drafts because nobody had to practise you. You just turned up. Finished.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "tower_sketch | lucien:smile closeup flags1"
+  },
+  {
+   "id": "L109",
+   "scene": "s05_sketch",
+   "speaker": "Kai",
+   "text": "Young master, I'm the least finished person you know. I have three cracked ribs and twenty-three flags.",
+   "emotion": "deadpan",
+   "sfx": [],
+   "visual": "tower_sketch | kai:deadpan closeup flags23"
+  },
+  {
+   "id": "L110",
+   "scene": "s05_sketch",
+   "speaker": "Lucien",
+   "text": "And yet. Here you are. Unwritten and annoying. My favourite kind of finished.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "tower_sketch | lucien:smirk closeup flags1"
+  },
+  {
+   "id": "L111",
+   "scene": "s05_sketch",
+   "speaker": "Kai_inner",
+   "text": "The stairs to floor three were behind a sketch casino. In draft two, the author really liked casinos.",
+   "emotion": "deadpan",
+   "sfx": [
+    "chips"
+   ],
+   "visual": "tower_sketch | kai:deadpan closeup flags23"
+  },
+  {
+   "id": "L112",
+   "scene": "s05_sketch",
+   "speaker": "Kai_inner",
+   "text": "A dealer with no face asked for one hand of cards. Rook sat down before anyone could stop him.",
+   "emotion": "tense",
+   "sfx": [
+    "cards"
+   ],
+   "visual": "tower_sketch | rook:serious flags0"
+  },
+  {
+   "id": "L113",
+   "scene": "s05_sketch",
+   "speaker": "Kai_inner",
+   "text": "The dealer's cards were blank. Every single one. The author had never decided what they were.",
+   "emotion": "thoughtful",
+   "sfx": [],
+   "visual": "tower_sketch | rook:smirk closeup flags0"
+  },
+  {
+   "id": "L114",
+   "scene": "s05_sketch",
+   "speaker": "Rook",
+   "text": "Blank cards? Then I declare mine is an ace. Prove it isn't. Go on. I'll wait.",
+   "emotion": "smirk",
+   "sfx": [
+    "impact"
+   ],
+   "visual": "tower_sketch | rook:smirk closeup flags0"
+  },
+  {
+   "id": "L115",
+   "scene": "s05_sketch",
+   "speaker": "Kai_inner",
+   "text": "The dealer thought about it for a long time. Then it handed Rook the key and quietly erased itself.",
+   "emotion": "smirk",
+   "sfx": [
+    "comedic_sting"
+   ],
+   "visual": "tower_sketch | rook:smile closeup flags0"
+  },
+  {
+   "id": "L116",
+   "scene": "s05_sketch",
+   "speaker": "Rook",
+   "text": "First time I ever won by telling the truth about lying. I feel very strange. Is this growth?",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "tower_sketch | rook:smile closeup flags0"
+  },
+  {
+   "id": "L117",
+   "scene": "s05_sketch",
+   "speaker": "System",
+   "text": "Party event complete. Escape draft two. Level up. Level thirty-three.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime"
+   ],
+   "visual": "tower_sketch | ui:level 33"
+  },
+  {
+   "id": "L118",
+   "scene": "s06_cut",
+   "speaker": "Kai_inner",
+   "text": "The third floor was deleted scenes. Red lines through everything.",
+   "emotion": "dread",
+   "sfx": [
+    "wind",
+    "sub_drop"
+   ],
+   "visual": "tower_cut"
+  },
+  {
+   "id": "L119",
+   "scene": "s06_cut",
+   "speaker": "Kai_inner",
+   "text": "Ash in the air. And it was quiet. Too quiet for paper.",
+   "emotion": "dread",
+   "sfx": [],
+   "visual": "tower_cut"
+  },
+  {
+   "id": "L120",
+   "scene": "s06_cut",
+   "speaker": "Kai_inner",
+   "text": "Somebody was sitting by a crossed-out window. A woman with Lucien's hair.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "tower_cut | queen:calm flags0"
+  },
+  {
+   "id": "L121",
+   "scene": "s06_cut",
+   "speaker": "Kai_inner",
+   "text": "And Lucien's eyes. And Lucien's terrible posture when he's sad.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "tower_cut | queen:calm flags0"
+  },
+  {
+   "id": "L122",
+   "scene": "s06_cut",
+   "speaker": "Lucien",
+   "text": "Mother?",
+   "emotion": "shock",
+   "sfx": [],
+   "visual": "tower_cut | lucien:shock closeup flags1"
+  },
+  {
+   "id": "L123",
+   "scene": "s06_cut",
+   "speaker": "Kai_inner",
+   "text": "In the book, the queen dies when Lucien is five. One sentence. Chapter two. Most readers skip it.",
+   "emotion": "sad",
+   "sfx": [
+    "page_turn"
+   ],
+   "visual": "book_page | head:CHAPTER_2 | text:THE QUEEN IS DEAD"
+  },
+  {
+   "id": "L124",
+   "scene": "s06_cut",
+   "speaker": "Queen",
+   "text": "Not mother, darling. A deleted scene of her. In the first draft, I lived.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "tower_cut | queen:smile closeup"
+  },
+  {
+   "id": "L125",
+   "scene": "s06_cut",
+   "speaker": "Queen",
+   "text": "I watched you grow up. I was very annoying about it.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "tower_cut | queen:smile closeup"
+  },
+  {
+   "id": "L126",
+   "scene": "s06_cut",
+   "speaker": "Lucien",
+   "text": "Then why... Why did she cut you?",
+   "emotion": "sad",
+   "sfx": [],
+   "visual": "tower_cut | lucien:sad closeup flags1"
+  },
+  {
+   "id": "L127",
+   "scene": "s06_cut",
+   "speaker": "Queen",
+   "text": "Because with me, you were happy. And she needed a hero who was alone. Lonely heroes sell better, I'm told.",
+   "emotion": "sad",
+   "sfx": [],
+   "visual": "tower_cut | queen:calm closeup"
+  },
+  {
+   "id": "L128",
+   "scene": "s06_cut",
+   "speaker": "Kai_inner",
+   "text": "Lucien sat down on the floor. Like a five-year-old. Like someone had just read him chapter two out loud.",
+   "emotion": "sad",
+   "sfx": [],
+   "visual": "tower_cut | lucien:sad closeup flags1"
+  },
+  {
+   "id": "L129",
+   "scene": "s06_cut",
+   "speaker": "Queen",
+   "text": "Upstairs is the boy she wanted. Draft one. Perfect. He never cries. He never asks for anything. He frightens me.",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "tower_cut | queen:serious closeup | red_light"
+  },
+  {
+   "id": "L130",
+   "scene": "s06_cut",
+   "speaker": "Queen",
+   "text": "You are the boy she got. You cry. You steal wine.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "tower_cut | queen:smile closeup | gold_light"
+  },
+  {
+   "id": "L131",
+   "scene": "s06_cut",
+   "speaker": "Queen",
+   "text": "You climb onto roofs with butlers. What she got is better.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "tower_cut | queen:smile closeup | gold_light"
+  },
+  {
+   "id": "L132",
+   "scene": "s06_cut",
+   "speaker": "Lucien",
+   "text": "How do you know what I do? You're a deleted scene.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "tower_cut | lucien:sad closeup flags1"
+  },
+  {
+   "id": "L133",
+   "scene": "s06_cut",
+   "speaker": "Queen",
+   "text": "Deleted scenes can still hear, darling. We're just not allowed to speak. Until someone visits.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "tower_cut | queen:smile closeup"
+  },
+  {
+   "id": "L134",
+   "scene": "s06_cut",
+   "speaker": "Queen",
+   "text": "Tell me about Elsa. Is she still terrifying? Does she still hide jam in the flour bin?",
+   "emotion": "smile",
+   "sfx": [],
+   "visual": "tower_cut | queen:smile closeup"
+  },
+  {
+   "id": "L135",
+   "scene": "s06_cut",
+   "speaker": "Lucien",
+   "text": "She has a captain's badge now. From the North. She keeps it in her apron. She thinks nobody knows.",
+   "emotion": "smile",
+   "sfx": [],
+   "visual": "tower_cut | lucien:smile closeup flags1"
+  },
+  {
+   "id": "L136",
+   "scene": "s06_cut",
+   "speaker": "Queen",
+   "text": "Good. Somebody should have a badge in that house.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "tower_cut | queen:smile closeup"
+  },
+  {
+   "id": "L137",
+   "scene": "s06_cut",
+   "speaker": "Queen",
+   "text": "Your father never gave out a single one. He was very stingy with praise.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "tower_cut | queen:smile closeup"
+  },
+  {
+   "id": "L138",
+   "scene": "s06_cut",
+   "speaker": "Lucien",
+   "text": "He still is. He told me last month that my sword work was adequate. I nearly fainted.",
+   "emotion": "dry",
+   "sfx": [],
+   "visual": "tower_cut | lucien:smirk closeup flags1"
+  },
+  {
+   "id": "L139",
+   "scene": "s06_cut",
+   "speaker": "Kai_inner",
+   "text": "They talked for an hour. About nothing. Breakfast. Horses.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "tower_cut | lucien:smile closeup flags1 | gold_light"
+  },
+  {
+   "id": "L140",
+   "scene": "s06_cut",
+   "speaker": "Kai_inner",
+   "text": "Which tutor had the worst wig. I've never seen him laugh like that.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "tower_cut | lucien:smile closeup flags1 | gold_light"
+  },
+  {
+   "id": "L141",
+   "scene": "s06_cut",
+   "speaker": "Kai_inner",
+   "text": "Rook sat next to me on a crossed-out bench. He didn't say a word. For Rook, that's a speech.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "tower_cut | rook:calm flags0"
+  },
+  {
+   "id": "L142",
+   "scene": "s06_cut",
+   "speaker": "Queen",
+   "text": "When you meet him, don't try to be better than him.",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "tower_cut | queen:serious closeup"
+  },
+  {
+   "id": "L143",
+   "scene": "s06_cut",
+   "speaker": "Queen",
+   "text": "You'll lose. Ask him what he wants. He won't know.",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "tower_cut | queen:serious closeup"
+  },
+  {
+   "id": "L144",
+   "scene": "s06_cut",
+   "speaker": "Kai_inner",
+   "text": "Never fight anything that can't get tired.",
+   "emotion": "thoughtful",
+   "sfx": [],
+   "visual": "tower_cut | kai:thoughtful closeup flags23"
+  },
+  {
+   "id": "L145",
+   "scene": "s06_cut",
+   "speaker": "Kai_inner",
+   "text": "Find out what it can't do instead. Hal and a deleted queen. Same lesson.",
+   "emotion": "thoughtful",
+   "sfx": [],
+   "visual": "tower_cut | kai:thoughtful closeup flags23"
+  },
+  {
+   "id": "L146",
+   "scene": "s06_cut",
+   "speaker": "Kai_inner",
+   "text": "She hugged him. Lucien. Not me. But she looked over his shoulder at me and mouthed two words. Thank you.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "tower_cut | queen:smile closeup | gold_light"
+  },
+  {
+   "id": "L147",
+   "scene": "s06_cut",
+   "speaker": "System",
+   "text": "Bond with Lucien deepened. Hidden memory unlocked. The margins remember. Level up. Level thirty-four.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime"
+   ],
+   "visual": "tower_cut | ui:level 34"
+  },
+  {
+   "id": "L148",
+   "scene": "s07_stairs",
+   "speaker": "Kai_inner",
+   "text": "That night we sat on the paper stairs, eating Elsa's emergency jam with our fingers. The Tower creaked around us.",
+   "emotion": "warm",
+   "sfx": [
+    "paper_rustle"
+   ],
+   "visual": "drafts_tower | rook:smile flags0"
+  },
+  {
+   "id": "L149",
+   "scene": "s07_stairs",
+   "speaker": "Lucien",
+   "text": "What if he's the real one? He's what she wanted. I'm a correction. I'm the version with mistakes.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "drafts_tower | lucien:sad closeup flags1"
+  },
+  {
+   "id": "L150",
+   "scene": "s07_stairs",
+   "speaker": "Rook",
+   "text": "My mum wanted a girl. She got me. She called me her best mistake every day for twelve years.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "drafts_tower | rook:smile closeup flags0"
+  },
+  {
+   "id": "L151",
+   "scene": "s07_stairs",
+   "speaker": "Rook",
+   "text": "Then she got Pip, and said she'd been right to wait. But she kept calling me the best mistake. So.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "drafts_tower | rook:smirk closeup flags0"
+  },
+  {
+   "id": "L152",
+   "scene": "s07_stairs",
+   "speaker": "Kai",
+   "text": "Young master. Nobody climbs onto a roof for a draft. They climb for you. I've checked. Twice. With broken ribs.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "drafts_tower | kai:smile closeup flags23"
+  },
+  {
+   "id": "L153",
+   "scene": "s07_stairs",
+   "speaker": "Lucien",
+   "text": "You two are the worst brothers. You never let me be dramatic for more than a minute.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "drafts_tower | lucien:smile closeup flags1"
+  },
+  {
+   "id": "L154",
+   "scene": "s07_stairs",
+   "speaker": "Rook",
+   "text": "That's the job, prince. Fifty seconds of drama, then jam. It's in the oath. Small print.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "drafts_tower | rook:smirk closeup flags0"
+  },
+  {
+   "id": "L155",
+   "scene": "s07_stairs",
+   "speaker": "Kai_inner",
+   "text": "Later, when Lucien was asleep on the stairs, Rook sat next to me. He wasn't shuffling. His hands were still.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "drafts_tower | rook:calm closeup flags0"
+  },
+  {
+   "id": "L156",
+   "scene": "s07_stairs",
+   "speaker": "Rook",
+   "text": "Brother. That flag you took for me.",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "drafts_tower | rook:serious closeup flags0"
+  },
+  {
+   "id": "L157",
+   "scene": "s07_stairs",
+   "speaker": "Rook",
+   "text": "If it comes for you, I'm going to be very angry. Just so you know in advance.",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "drafts_tower | rook:serious closeup flags0"
+  },
+  {
+   "id": "L158",
+   "scene": "s07_stairs",
+   "speaker": "Kai",
+   "text": "Noted. I'll put it in the margins.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "drafts_tower | kai:smirk closeup flags23"
+  },
+  {
+   "id": "L159",
+   "scene": "s07_stairs",
+   "speaker": "Rook",
+   "text": "Put it in big letters. Underline it. Draw a goat next to it. The goat makes everything official.",
+   "emotion": "smile",
+   "sfx": [],
+   "visual": "drafts_tower | rook:smile closeup flags0 | gold_light"
+  },
+  {
+   "id": "L160",
+   "scene": "s08_top",
+   "speaker": "Kai_inner",
+   "text": "Day sixty-eight. The top floor. No walls. Just night, and pages falling upward, and a throne made of crossed-out chapters.",
+   "emotion": "awed",
+   "sfx": [
+    "wind",
+    "paper_rustle"
+   ],
+   "visual": "tower_night | red_light"
+  },
+  {
+   "id": "L161",
+   "scene": "s08_top",
+   "speaker": "Kai_inner",
+   "text": "And on the throne, Lucien. The first one. Draft one. Written in pencil, gone over in ink, never once erased.",
+   "emotion": "dread",
+   "sfx": [
+    "sub_drop"
+   ],
+   "visual": "tower_night | draft:calm closeup | red_light"
+  },
+  {
+   "id": "L162",
+   "scene": "s08_top",
+   "speaker": "DraftLucien",
+   "text": "You came. Good. I've been sitting here for eleven years. I'd like my life back now.",
+   "emotion": "cold",
+   "sfx": [],
+   "visual": "tower_night | draft:smirk closeup"
+  },
+  {
+   "id": "L163",
+   "scene": "s08_top",
+   "speaker": "Lucien",
+   "text": "You can't have it. It's using it.",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "tower_night | lucien:serious closeup flags1"
+  },
+  {
+   "id": "L164",
+   "scene": "s08_top",
+   "speaker": "DraftLucien",
+   "text": "It's mine. I was the first sentence. You're a rewrite. Rewrites don't get to say no.",
+   "emotion": "cold",
+   "sfx": [],
+   "visual": "tower_night | draft:angry closeup | red_light"
+  },
+  {
+   "id": "L165",
+   "scene": "s08_top",
+   "speaker": "Kai_inner",
+   "text": "He drew his sword. The same sword. The same stance. Except his elbow was perfect, and his breath never moved.",
+   "emotion": "tense",
+   "sfx": [
+    "blade_draw"
+   ],
+   "visual": "tower_night | draft:angry closeup"
+  },
+  {
+   "id": "L166",
+   "scene": "s08_top",
+   "speaker": "Kai_inner",
+   "text": "Lucien's blue fire hit him three times. Draft one didn't flinch.",
+   "emotion": "tense",
+   "sfx": [
+    "magic_flare",
+    "impact"
+   ],
+   "visual": "tower_night | lucien:angry closeup flags1"
+  },
+  {
+   "id": "L167",
+   "scene": "s08_top",
+   "speaker": "Kai_inner",
+   "text": "He didn't burn. You can't burn something that was never finished.",
+   "emotion": "tense",
+   "sfx": [],
+   "visual": "tower_night | lucien:angry closeup flags1"
+  },
+  {
+   "id": "L168",
+   "scene": "s08_top",
+   "speaker": "Kai_inner",
+   "text": "Rook threw six knives. Draft one caught five.",
+   "emotion": "tense",
+   "sfx": [
+    "blade_swing",
+    "impact"
+   ],
+   "visual": "tower_night | rook:angry closeup flags0"
+  },
+  {
+   "id": "L169",
+   "scene": "s08_top",
+   "speaker": "Kai_inner",
+   "text": "The sixth went through him like he was a page. Which he was.",
+   "emotion": "tense",
+   "sfx": [],
+   "visual": "tower_night | rook:angry closeup flags0"
+  },
+  {
+   "id": "L170",
+   "scene": "s08_top",
+   "speaker": "Rook",
+   "text": "Prince! He's you, but boring! Hit him where you're interesting!",
+   "emotion": "shout",
+   "sfx": [],
+   "visual": "tower_night | rook:angry closeup flags0"
+  },
+  {
+   "id": "L171",
+   "scene": "s08_top",
+   "speaker": "Lucien",
+   "text": "Where exactly is that, Rook?",
+   "emotion": "angry",
+   "sfx": [
+    "blade_swing"
+   ],
+   "visual": "tower_night | lucien:angry closeup flags1"
+  },
+  {
+   "id": "L172",
+   "scene": "s08_top",
+   "speaker": "Rook",
+   "text": "I don't know! The eyebrows! Use the eyebrows!",
+   "emotion": "shout",
+   "sfx": [
+    "comedic_sting"
+   ],
+   "visual": "tower_night | rook:shock closeup flags0"
+  },
+  {
+   "id": "L173",
+   "scene": "s08_top",
+   "speaker": "Kai_inner",
+   "text": "And then he hit Lucien. Once. Twice. Three times. Like a man who had practised one fight for eleven years.",
+   "emotion": "dread",
+   "sfx": [
+    "impact_big",
+    "crash"
+   ],
+   "visual": "tower_night | lucien:pain closeup flags1 | red_light"
+  },
+  {
+   "id": "L174",
+   "scene": "s08_top",
+   "speaker": "DraftLucien",
+   "text": "Kneel, copy. She wrote me first. She loved me first. You are what she settled for.",
+   "emotion": "cold",
+   "sfx": [],
+   "visual": "tower_night | draft:angry closeup | red_light"
+  },
+  {
+   "id": "L175",
+   "scene": "s08_top",
+   "speaker": "Lucien",
+   "text": "Funny. That's exactly what my tutors used to say. You'd have got along.",
+   "emotion": "dry",
+   "sfx": [],
+   "visual": "tower_night | lucien:smirk closeup flags1"
+  },
+  {
+   "id": "L176",
+   "scene": "s08_top",
+   "speaker": "Kai_inner",
+   "text": "And this was the moment from the beginning. The balcony. The book. The Prince of Valdren, turning a page.",
+   "emotion": "quiet",
+   "sfx": [
+    "page_turn"
+   ],
+   "visual": "tower_night | cassius:smirk closeup flags0"
+  },
+  {
+   "id": "L177",
+   "scene": "s08_top",
+   "speaker": "Cassius",
+   "text": "Don't mind me, butler. I've read both versions. I'm only here to see which one the story keeps.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "tower_night | cassius:smirk closeup flags0"
+  },
+  {
+   "id": "L178",
+   "scene": "s08_top",
+   "speaker": "Kai",
+   "text": "You read draft one? It was never published.",
+   "emotion": "shock",
+   "sfx": [],
+   "visual": "tower_night | kai:shock closeup flags23"
+  },
+  {
+   "id": "L179",
+   "scene": "s08_top",
+   "speaker": "Cassius",
+   "text": "Some of us read more than the book, butler.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "tower_night | cassius:smirk closeup flags0 | red_light"
+  },
+  {
+   "id": "L180",
+   "scene": "s08_top",
+   "speaker": "Cassius",
+   "text": "Some of us read the bin. I always liked him better. No crying.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "tower_night | cassius:smirk closeup flags0 | red_light"
+  },
+  {
+   "id": "L181",
+   "scene": "s08_top",
+   "speaker": "Kai_inner",
+   "text": "Then my own head got heavier. I counted. Twenty-four. The Tower had finally noticed me.",
+   "emotion": "dread",
+   "sfx": [
+    "sub_drop",
+    "heartbeat"
+   ],
+   "visual": "tower_night | kai:shock closeup flags24 | red_light"
+  },
+  {
+   "id": "L182",
+   "scene": "s08_top",
+   "speaker": "System",
+   "text": "New death flag. Kai. Erased in the Tower. Twenty-three to twenty-four.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime",
+    "glitch"
+   ],
+   "visual": "tower_night | ui:flags 24"
+  },
+  {
+   "id": "L183",
+   "scene": "s08b_want",
+   "speaker": "Kai_inner",
+   "text": "Never fight anything that can't get tired. Draft one couldn't. The card said so. Never tired. Never wants anything.",
+   "emotion": "thoughtful",
+   "sfx": [],
+   "visual": "tower_night | kai:thoughtful closeup flags24"
+  },
+  {
+   "id": "L184",
+   "scene": "s08b_want",
+   "speaker": "Kai_inner",
+   "text": "He couldn't be beaten. But maybe he could be asked. The queen had said it. Ask him what he wants.",
+   "emotion": "determined",
+   "sfx": [],
+   "visual": "tower_night | kai:determined closeup flags24"
+  },
+  {
+   "id": "L185",
+   "scene": "s08b_want",
+   "speaker": "Kai",
+   "text": "Young master! Stop winning! You're terrible at it! Ask him the question!",
+   "emotion": "shout",
+   "sfx": [],
+   "visual": "tower_night | kai:angry closeup flags24"
+  },
+  {
+   "id": "L186",
+   "scene": "s08b_want",
+   "speaker": "Kai_inner",
+   "text": "Lucien lowered his sword.",
+   "emotion": "tense",
+   "sfx": [
+    "blade_lower"
+   ],
+   "visual": "tower_night | lucien:calm closeup flags1"
+  },
+  {
+   "id": "L187",
+   "scene": "s08b_want",
+   "speaker": "Kai_inner",
+   "text": "On the top of a paper tower, in front of a man who wanted his life. He just lowered it.",
+   "emotion": "tense",
+   "sfx": [],
+   "visual": "tower_night | lucien:calm closeup flags1"
+  },
+  {
+   "id": "L188",
+   "scene": "s08b_want",
+   "speaker": "Lucien",
+   "text": "What do you want?",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "tower_night | lucien:serious closeup flags1"
+  },
+  {
+   "id": "L189",
+   "scene": "s08b_want",
+   "speaker": "DraftLucien",
+   "text": "Your life.",
+   "emotion": "cold",
+   "sfx": [],
+   "visual": "tower_night | draft:angry closeup"
+  },
+  {
+   "id": "L190",
+   "scene": "s08b_want",
+   "speaker": "Lucien",
+   "text": "No. That's what you're for. What do you want? A cup. A song. A day off. Anything.",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "tower_night | lucien:serious closeup flags1"
+  },
+  {
+   "id": "L191",
+   "scene": "s08b_want",
+   "speaker": "Kai_inner",
+   "text": "Draft one opened his mouth. Then closed it. Then opened it again.",
+   "emotion": "awed",
+   "sfx": [
+    "glitch"
+   ],
+   "visual": "tower_night | draft:shock closeup"
+  },
+  {
+   "id": "L192",
+   "scene": "s08b_want",
+   "speaker": "Kai_inner",
+   "text": "Like a book with the next page torn out.",
+   "emotion": "awed",
+   "sfx": [],
+   "visual": "tower_night | draft:shock closeup"
+  },
+  {
+   "id": "L193",
+   "scene": "s08b_want",
+   "speaker": "DraftLucien",
+   "text": "I... wasn't written wanting. She said readers would love me more that way.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "tower_night | draft:shock closeup"
+  },
+  {
+   "id": "L194",
+   "scene": "s08b_want",
+   "speaker": "Lucien",
+   "text": "I want a blue cup. I want to see snow on day ninety-six.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "tower_night | lucien:smile closeup flags1 | gold_light"
+  },
+  {
+   "id": "L195",
+   "scene": "s08b_want",
+   "speaker": "Lucien",
+   "text": "I want my brothers to stop losing at cards. Your turn.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "tower_night | lucien:smile closeup flags1 | gold_light"
+  },
+  {
+   "id": "L196",
+   "scene": "s08b_want",
+   "speaker": "DraftLucien",
+   "text": "I don't... I can't...",
+   "emotion": "shaken",
+   "sfx": [
+    "glitch"
+   ],
+   "visual": "tower_night | draft:shock closeup"
+  },
+  {
+   "id": "L197",
+   "scene": "s08b_want",
+   "speaker": "Kai_inner",
+   "text": "He couldn't. Eleven years on a throne, and he'd never once been allowed to be tired.",
+   "emotion": "sad",
+   "sfx": [],
+   "visual": "tower_night | draft:calm closeup"
+  },
+  {
+   "id": "L198",
+   "scene": "s08b_want",
+   "speaker": "Kai_inner",
+   "text": "Or bored. Or sad. Or anything.",
+   "emotion": "sad",
+   "sfx": [],
+   "visual": "tower_night | draft:calm closeup"
+  },
+  {
+   "id": "L199",
+   "scene": "s08b_want",
+   "speaker": "Kai_inner",
+   "text": "But a margin needs a page. And his page lay on the throne behind him.",
+   "emotion": "tense",
+   "sfx": [],
+   "visual": "draft_page | text:DRAFT ONE"
+  },
+  {
+   "id": "L200",
+   "scene": "s08b_want",
+   "speaker": "Kai_inner",
+   "text": "Open. Like a crown he'd put down.",
+   "emotion": "tense",
+   "sfx": [],
+   "visual": "draft_page | text:DRAFT ONE"
+  },
+  {
+   "id": "L201",
+   "scene": "s08b_want",
+   "speaker": "Kai_inner",
+   "text": "Draft one could see Lucien. He could see Rook. But I'm not in any draft.",
+   "emotion": "determined",
+   "sfx": [],
+   "visual": "tower_night | kai:determined closeup flags24"
+  },
+  {
+   "id": "L202",
+   "scene": "s08b_want",
+   "speaker": "Kai_inner",
+   "text": "To him, I was an empty space on the floor.",
+   "emotion": "determined",
+   "sfx": [],
+   "visual": "tower_night | kai:determined closeup flags24"
+  },
+  {
+   "id": "L203",
+   "scene": "s08b_want",
+   "speaker": "Kai_inner",
+   "text": "So I walked. Across the top of the Tower. Past his sword.",
+   "emotion": "tense",
+   "sfx": [
+    "footsteps_slow",
+    "heartbeat"
+   ],
+   "visual": "tower_night | draft:shock closeup | red_light"
+  },
+  {
+   "id": "L204",
+   "scene": "s08b_want",
+   "speaker": "Kai_inner",
+   "text": "Close enough to smell the pencil. He never turned his head.",
+   "emotion": "tense",
+   "sfx": [],
+   "visual": "tower_night | draft:shock closeup | red_light"
+  },
+  {
+   "id": "L205",
+   "scene": "s08b_want",
+   "speaker": "Kai_inner",
+   "text": "Up on the balcony, Cassius stopped reading. He could see me. He was the only one who could. He smiled.",
+   "emotion": "dread",
+   "sfx": [],
+   "visual": "tower_night | cassius:smirk closeup flags0"
+  },
+  {
+   "id": "L206",
+   "scene": "s08b_want",
+   "speaker": "Kai_inner",
+   "text": "I can't change the story. But I can write in its margins.",
+   "emotion": "determined",
+   "sfx": [],
+   "visual": "draft_page | text:DRAFT ONE"
+  },
+  {
+   "id": "L207",
+   "scene": "s08b_want",
+   "speaker": "Kai_inner",
+   "text": "And his page had very wide margins. Nobody had ever used them.",
+   "emotion": "determined",
+   "sfx": [],
+   "visual": "draft_page | text:DRAFT ONE"
+  },
+  {
+   "id": "L208",
+   "scene": "s08b_want",
+   "speaker": "Kai",
+   "text": "Four words. In the margin.",
+   "emotion": "quiet",
+   "sfx": [
+    "quill"
+   ],
+   "visual": "quill_write | text:He was very tired."
+  },
+  {
+   "id": "L209",
+   "scene": "s08b_want",
+   "speaker": "Kai_inner",
+   "text": "Draft one's sword hit the paper floor. Then his knees did.",
+   "emotion": "awed",
+   "sfx": [
+    "blade_lower",
+    "impact_soft"
+   ],
+   "visual": "tower_night | draft:calm closeup | gold_light"
+  },
+  {
+   "id": "L210",
+   "scene": "s08b_want",
+   "speaker": "Kai_inner",
+   "text": "For the first time in eleven years, he sat down without being told.",
+   "emotion": "awed",
+   "sfx": [],
+   "visual": "tower_night | draft:calm closeup | gold_light"
+  },
+  {
+   "id": "L211",
+   "scene": "s08b_want",
+   "speaker": "DraftLucien",
+   "text": "Oh. So this is what it's like. It's heavy. Why does everyone keep doing it?",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "tower_night | draft:calm closeup"
+  },
+  {
+   "id": "L212",
+   "scene": "s08b_want",
+   "speaker": "Lucien",
+   "text": "Because afterwards you get to rest. That's the good part. Nobody tells you about the good part.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "tower_night | lucien:smile closeup flags1"
+  },
+  {
+   "id": "L213",
+   "scene": "s08b_want",
+   "speaker": "DraftLucien",
+   "text": "I don't have an ending. She never wrote one. Drafts don't get endings. We just stop.",
+   "emotion": "sad",
+   "sfx": [],
+   "visual": "tower_night | draft:sad closeup"
+  },
+  {
+   "id": "L214",
+   "scene": "s08b_want",
+   "speaker": "Lucien",
+   "text": "Then I'll give you one. Kai. Write it down. Exactly as I say it.",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "tower_night | lucien:serious closeup flags1"
+  },
+  {
+   "id": "L215",
+   "scene": "s08b_want",
+   "speaker": "Lucien",
+   "text": "He sat down. He was tired. And for the first time, somebody let him rest.",
+   "emotion": "quiet",
+   "sfx": [
+    "quill"
+   ],
+   "visual": "quill_write | text:He sat down. He was tired. And for the first time, somebody let him rest."
+  },
+  {
+   "id": "L216",
+   "scene": "s08b_want",
+   "speaker": "Kai_inner",
+   "text": "Draft one closed his eyes. The grey ink of his hair softened.",
+   "emotion": "awed",
+   "sfx": [
+    "paper_rustle",
+    "magic_hum"
+   ],
+   "visual": "tower_night | draft:calm closeup | gold_light"
+  },
+  {
+   "id": "L217",
+   "scene": "s08b_want",
+   "speaker": "Kai_inner",
+   "text": "And slowly, very slowly, he came apart into pages.",
+   "emotion": "awed",
+   "sfx": [],
+   "visual": "tower_night | draft:calm closeup | gold_light"
+  },
+  {
+   "id": "L218",
+   "scene": "s08b_want",
+   "speaker": "Kai_inner",
+   "text": "Not torn. Not burned. Just put away. Like a book someone had finally finished.",
+   "emotion": "quiet",
+   "sfx": [
+    "page_turn"
+   ],
+   "visual": "tower_night | gold_light"
+  },
+  {
+   "id": "L219",
+   "scene": "s08b_want",
+   "speaker": "Kai_inner",
+   "text": "And over Lucien's head, the last red flag faded. Not with a flash. With a sigh.",
+   "emotion": "awed",
+   "sfx": [
+    "magic_flare"
+   ],
+   "visual": "tower_night | lucien:calm closeup flags0 | gold_light"
+  },
+  {
+   "id": "L220",
+   "scene": "s08b_want",
+   "speaker": "System",
+   "text": "Death flag removed. Lucien. Replaced by Draft One. One to zero.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime",
+    "magic_flare"
+   ],
+   "visual": "tower_night | ui:flags 0"
+  },
+  {
+   "id": "L221",
+   "scene": "s08b_want",
+   "speaker": "Kai_inner",
+   "text": "Lucien. Zero. Not because the story loved him. Because he'd stopped belonging to it.",
+   "emotion": "awed",
+   "sfx": [],
+   "visual": "tower_night | lucien:smile closeup flags0 | gold_light"
+  },
+  {
+   "id": "L222",
+   "scene": "s08b_want",
+   "speaker": "System",
+   "text": "Hidden lesson complete. A draft cannot be beaten. It can be finished. Level thirty-five.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime"
+   ],
+   "visual": "tower_night | ui:level 35"
+  },
+  {
+   "id": "L223",
+   "scene": "s08c_cassius",
+   "speaker": "Kai_inner",
+   "text": "Up on the balcony, slowly, Cassius closed his book. And clapped. Three times. Like a critic.",
+   "emotion": "tense",
+   "sfx": [
+    "impact_soft"
+   ],
+   "visual": "tower_night | cassius:smirk closeup flags0"
+  },
+  {
+   "id": "L224",
+   "scene": "s08c_cassius",
+   "speaker": "Cassius",
+   "text": "Interesting. There's no chapter where a draft gets an ending. You keep writing things that aren't in the book, butler.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "tower_night | cassius:smirk closeup flags0"
+  },
+  {
+   "id": "L225",
+   "scene": "s08c_cassius",
+   "speaker": "Kai",
+   "text": "Who are you? You knew Pip's name. You knew Odile's table. You read the bin. Nobody reads the bin.",
+   "emotion": "angry",
+   "sfx": [],
+   "visual": "tower_night | kai:angry closeup flags24"
+  },
+  {
+   "id": "L226",
+   "scene": "s08c_cassius",
+   "speaker": "Cassius",
+   "text": "A reader. Like you.",
+   "emotion": "cold",
+   "sfx": [],
+   "visual": "tower_night | cassius:calm closeup flags0 | red_light"
+  },
+  {
+   "id": "L227",
+   "scene": "s08c_cassius",
+   "speaker": "Cassius",
+   "text": "Except I read it a hundred times, and you read it once, on a bus, in the rain.",
+   "emotion": "cold",
+   "sfx": [],
+   "visual": "tower_night | cassius:calm closeup flags0 | red_light"
+  },
+  {
+   "id": "L228",
+   "scene": "s08c_cassius",
+   "speaker": "Kai_inner",
+   "text": "I had never told anyone about the bus. Not Seren. Not Lucien. Not even the System.",
+   "emotion": "dread",
+   "sfx": [
+    "sub_drop",
+    "heartbeat"
+   ],
+   "visual": "tower_night | kai:shock closeup flags24 | red_light"
+  },
+  {
+   "id": "L229",
+   "scene": "s08c_cassius",
+   "speaker": "Cassius",
+   "text": "There are two readers in this book, butler.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "tower_night | cassius:smirk closeup flags0 | red_light"
+  },
+  {
+   "id": "L230",
+   "scene": "s08c_cassius",
+   "speaker": "Cassius",
+   "text": "Did you never wonder who sent you here? And why they sent you?",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "tower_night | cassius:smirk closeup flags0 | red_light"
+  },
+  {
+   "id": "L231",
+   "scene": "s08c_cassius",
+   "speaker": "Cassius",
+   "text": "See you at Maximum. Eleven days. I'd bring a coat. It gets cold when the chapters start running.",
+   "emotion": "smirk",
+   "sfx": [
+    "whoosh"
+   ],
+   "visual": "tower_night | cassius:smirk closeup flags0"
+  },
+  {
+   "id": "L232",
+   "scene": "s08c_cassius",
+   "speaker": "Kai_inner",
+   "text": "Then he stepped off the balcony into the falling pages, and the pages closed over him like water.",
+   "emotion": "dread",
+   "sfx": [
+    "paper_rustle",
+    "whoosh"
+   ],
+   "visual": "tower_night | red_light"
+  },
+  {
+   "id": "L233",
+   "scene": "s09_fall",
+   "speaker": "Kai_inner",
+   "text": "And then the Tower started falling. A chapter that has been finished doesn't need to stand anymore.",
+   "emotion": "tense",
+   "sfx": [
+    "crash",
+    "paper_rustle"
+   ],
+   "visual": "drafts_tower | red_light"
+  },
+  {
+   "id": "L234",
+   "scene": "s09_fall",
+   "speaker": "System",
+   "text": "Hell rule two. Chapter three hundred and twenty-five is ending. Exit in four minutes. Or become a deleted scene.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime",
+    "glitch"
+   ],
+   "visual": "drafts_tower | ui:event red"
+  },
+  {
+   "id": "L235",
+   "scene": "s09_fall",
+   "speaker": "Kai_inner",
+   "text": "We ran. Floor four, floor three. Paper stairs folding under our feet like a book being shut.",
+   "emotion": "tense",
+   "sfx": [
+    "footsteps_run",
+    "crash"
+   ],
+   "visual": "tower_cut | kai:panic flags24"
+  },
+  {
+   "id": "L236",
+   "scene": "s09_fall",
+   "speaker": "Kai_inner",
+   "text": "Rook carried Lucien. Lucien complained the whole way. That's how I knew he was fine.",
+   "emotion": "smirk",
+   "sfx": [
+    "footsteps_run"
+   ],
+   "visual": "tower_cut | rook:angry flags0"
+  },
+  {
+   "id": "L237",
+   "scene": "s09_fall",
+   "speaker": "Kai_inner",
+   "text": "On the third floor, by the crossed-out window, the queen was standing. Waving. She couldn't come. Deleted scenes can't leave.",
+   "emotion": "sad",
+   "sfx": [],
+   "visual": "tower_cut | queen:smile closeup | gold_light"
+  },
+  {
+   "id": "L238",
+   "scene": "s09_fall",
+   "speaker": "Queen",
+   "text": "Go, darling. Climb more roofs. Steal more wine. Let them see you tired.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "tower_cut | queen:smile closeup | gold_light"
+  },
+  {
+   "id": "L239",
+   "scene": "s09_fall",
+   "speaker": "Lucien",
+   "text": "I'll come back! I'll find a way to visit! I have a key! Technically it's Kai's key!",
+   "emotion": "shout",
+   "sfx": [],
+   "visual": "tower_cut | lucien:sad closeup flags0"
+  },
+  {
+   "id": "L240",
+   "scene": "s09_fall",
+   "speaker": "Kai_inner",
+   "text": "Floor two. Sketch Rook saluted us from his shipless ship. Sketch Lucien was still rhyming sword with sword.",
+   "emotion": "smirk",
+   "sfx": [
+    "comedic_sting"
+   ],
+   "visual": "tower_sketch | gold_light"
+  },
+  {
+   "id": "L241",
+   "scene": "s09_fall",
+   "speaker": "Kai_inner",
+   "text": "Floor one. The outline wall was coming down card by card.",
+   "emotion": "tense",
+   "sfx": [
+    "paper_rustle",
+    "crash"
+   ],
+   "visual": "tower_outline | kai:tense flags24"
+  },
+  {
+   "id": "L242",
+   "scene": "s09_fall",
+   "speaker": "Kai_inner",
+   "text": "I grabbed one card on the way past. I don't know why.",
+   "emotion": "tense",
+   "sfx": [],
+   "visual": "tower_outline | kai:tense flags24"
+  },
+  {
+   "id": "L243",
+   "scene": "s09_fall",
+   "speaker": "Kai_inner",
+   "text": "Time runs strangely in a tower of paper.",
+   "emotion": "awed",
+   "sfx": [
+    "impact_big",
+    "whoosh"
+   ],
+   "visual": "manor_dawn | gold_light"
+  },
+  {
+   "id": "L244",
+   "scene": "s09_fall",
+   "speaker": "Kai_inner",
+   "text": "We fell out into the grass at dawn on day seventy. Behind us, the Tower folded shut.",
+   "emotion": "awed",
+   "sfx": [],
+   "visual": "manor_dawn | gold_light"
+  },
+  {
+   "id": "L245",
+   "scene": "s09_fall",
+   "speaker": "Kai_inner",
+   "text": "Like a book. Put back on a shelf. By someone who'd finished reading it.",
+   "emotion": "quiet",
+   "sfx": [
+    "page_turn",
+    "birds"
+   ],
+   "visual": "manor_dawn"
+  },
+  {
+   "id": "L246",
+   "scene": "s09_fall",
+   "speaker": "Kai_inner",
+   "text": "Somebody was waiting in the grass. Elsa, with a lantern that had burned all night. Aria, asleep on her sword.",
+   "emotion": "warm",
+   "sfx": [
+    "birds"
+   ],
+   "visual": "manor_dawn | elsa:shock flags2"
+  },
+  {
+   "id": "L247",
+   "scene": "s09_fall",
+   "speaker": "Kai_inner",
+   "text": "And Hal. Leaning on a wooden sword.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "manor_dawn | hal:calm flags1"
+  },
+  {
+   "id": "L248",
+   "scene": "s09_fall",
+   "speaker": "Kai_inner",
+   "text": "He said he'd come for the walk. It was nine miles from the city.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "manor_dawn | hal:calm flags1"
+  },
+  {
+   "id": "L249",
+   "scene": "s09_fall",
+   "speaker": "Elsa",
+   "text": "Fingers. Now. All of you. Hold them up.",
+   "emotion": "command",
+   "sfx": [],
+   "visual": "manor_dawn | elsa:serious closeup flags2"
+  },
+  {
+   "id": "L250",
+   "scene": "s09_fall",
+   "speaker": "Kai_inner",
+   "text": "Thirty fingers. Elsa counted them twice. Then she counted Rook's again, because he'd crossed two on purpose.",
+   "emotion": "smirk",
+   "sfx": [
+    "comedic_sting"
+   ],
+   "visual": "manor_dawn | rook:smirk closeup flags0"
+  },
+  {
+   "id": "L251",
+   "scene": "s09_fall",
+   "speaker": "Hal",
+   "text": "Margin boy. Did you fight the thing that can't get tired?",
+   "emotion": "calm",
+   "sfx": [],
+   "visual": "manor_dawn | hal:calm closeup flags1"
+  },
+  {
+   "id": "L252",
+   "scene": "s09_fall",
+   "speaker": "Kai",
+   "text": "No, Master Hal. We asked it what it wanted. It didn't know. So we gave it a chair.",
+   "emotion": "calm",
+   "sfx": [],
+   "visual": "manor_dawn | kai:calm closeup flags24"
+  },
+  {
+   "id": "L253",
+   "scene": "s09_fall",
+   "speaker": "Hal",
+   "text": "A chair. Hm. Better than a sword, most days. Still terrible. Come back tomorrow.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "manor_dawn | hal:smirk closeup flags1"
+  },
+  {
+   "id": "L254",
+   "scene": "s09_fall",
+   "speaker": "Aria",
+   "text": "He says that to me every day. Don't let it go to your head. Your head has enough flags.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "manor_dawn | aria:smirk closeup flags0"
+  },
+  {
+   "id": "L255",
+   "scene": "s09_fall",
+   "speaker": "System",
+   "text": "Chapter three hundred and twenty-five complete. Bond deepened. Brothers. Level up. Level thirty-six.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime"
+   ],
+   "visual": "manor_dawn | ui:level 36"
+  },
+  {
+   "id": "L256",
+   "scene": "s09_fall",
+   "speaker": "Kai_inner",
+   "text": "And the flags I'd earned in the Tower went with it.",
+   "emotion": "awed",
+   "sfx": [
+    "magic_flare"
+   ],
+   "visual": "manor_dawn | kai:calm closeup flags22 | gold_light"
+  },
+  {
+   "id": "L257",
+   "scene": "s09_fall",
+   "speaker": "Kai_inner",
+   "text": "Erased in the Tower. Gone. The price of a margin. Gone.",
+   "emotion": "awed",
+   "sfx": [],
+   "visual": "manor_dawn | kai:calm closeup flags22 | gold_light"
+  },
+  {
+   "id": "L258",
+   "scene": "s09_fall",
+   "speaker": "System",
+   "text": "Death flags removed. Kai. Twenty-four to twenty-two. Reason: chapter finished.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime",
+    "magic_flare"
+   ],
+   "visual": "manor_dawn | ui:flags 22"
+  },
+  {
+   "id": "L259",
+   "scene": "s10_count",
+   "speaker": "Kai_inner",
+   "text": "That night, Elsa counted Lucien's fingers. Ten. Then she counted them again.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "kitchen | elsa:smile closeup flags2"
+  },
+  {
+   "id": "L260",
+   "scene": "s10_count",
+   "speaker": "Kai_inner",
+   "text": "Then she hugged him for a very long time.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "kitchen | elsa:smile closeup flags2"
+  },
+  {
+   "id": "L261",
+   "scene": "s10_count",
+   "speaker": "Elsa",
+   "text": "You're tired, Highness. You're allowed to be tired. Sit. Jam. Bed. That's an order from a maid.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "kitchen | elsa:smile closeup flags2"
+  },
+  {
+   "id": "L262",
+   "scene": "s10_count",
+   "speaker": "Lucien",
+   "text": "Elsa. Did you know my mother?",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "kitchen | lucien:sad closeup flags0"
+  },
+  {
+   "id": "L263",
+   "scene": "s10_count",
+   "speaker": "Elsa",
+   "text": "...She sang off-key on purpose. To make you laugh. You were four. I didn't think you'd remember.",
+   "emotion": "sad",
+   "sfx": [],
+   "visual": "kitchen | elsa:sad closeup flags2"
+  },
+  {
+   "id": "L264",
+   "scene": "s10_count",
+   "speaker": "Lucien",
+   "text": "I didn't. Somebody reminded me.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "kitchen | lucien:smile closeup flags0 | gold_light"
+  },
+  {
+   "id": "L265",
+   "scene": "s10_count",
+   "speaker": "Kai_inner",
+   "text": "Then I counted. Lucien, zero. Rook, zero. Elsa, two. Hal, one. Pip, zero, and bragging about it in letters.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "kitchen | rook:smile flags0"
+  },
+  {
+   "id": "L266",
+   "scene": "s10_count",
+   "speaker": "Kai_inner",
+   "text": "And me. Twenty-two. Thirty-six levels. Fourteen to go. And thirty days to do it.",
+   "emotion": "determined",
+   "sfx": [],
+   "visual": "kitchen | kai:determined closeup flags22"
+  },
+  {
+   "id": "L267",
+   "scene": "s10_count",
+   "speaker": "System",
+   "text": "Status update. Level thirty-six. Bond with Lucien. Bond with Rook. The margins remember.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime"
+   ],
+   "visual": "kitchen | ui:stats"
+  },
+  {
+   "id": "L268",
+   "scene": "s10_count",
+   "speaker": "Kai_inner",
+   "text": "Somewhere far away, on a phone in another world, someone left a comment on chapter three hundred and twenty-five.",
+   "emotion": "curious",
+   "sfx": [],
+   "visual": "phone_comment | reader | ch:325 | text:why does the fan wiki suddenly say there were TWO luciens??"
+  },
+  {
+   "id": "L269",
+   "scene": "s10_count",
+   "speaker": "Kai_inner",
+   "text": "Somebody replied, I remember that. Somebody else replied, no you don't.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "library | seren:smirk closeup"
+  },
+  {
+   "id": "L270",
+   "scene": "s10_count",
+   "speaker": "Kai_inner",
+   "text": "Twelve hundred likes. The internet was arguing with a draft.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "library | seren:smirk closeup"
+  },
+  {
+   "id": "L271",
+   "scene": "s10_count",
+   "speaker": "Kai_inner",
+   "text": "And the card I grabbed from the outline wall. I finally looked at it.",
+   "emotion": "dread",
+   "sfx": [
+    "sub_drop"
+   ],
+   "visual": "kitchen | kai:shock closeup flags22 | red_light"
+  },
+  {
+   "id": "L272",
+   "scene": "s10_count",
+   "speaker": "Kai_inner",
+   "text": "It wasn't any of us. It was blank. Except for a title.",
+   "emotion": "dread",
+   "sfx": [],
+   "visual": "kitchen | kai:shock closeup flags22 | red_light"
+  },
+  {
+   "id": "L273",
+   "scene": "s10_count",
+   "speaker": "Kai_inner",
+   "text": "The Reader. Then nothing. Not a single line. Just one word in the margin, in someone else's handwriting.",
+   "emotion": "dread",
+   "sfx": [],
+   "visual": "letter | text:THE READER / / / (send him.)"
+  },
+  {
+   "id": "L274",
+   "scene": "s10_count",
+   "speaker": "Kai_inner",
+   "text": "Two readers in this book. Someone sent me. And for the first time, I wondered who was holding the pencil.",
+   "emotion": "dread",
+   "sfx": [
+    "sub_drop"
+   ],
+   "visual": "kai:serious closeup flags22 | red_light"
+  },
+  {
+   "id": "L275",
+   "scene": "s10_count",
+   "speaker": "Kai_inner",
+   "text": "I took the card to the library at midnight. Seren was still awake. Seren is always still awake.",
+   "emotion": "tense",
+   "sfx": [
+    "footsteps"
+   ],
+   "visual": "library | seren:serious"
+  },
+  {
+   "id": "L276",
+   "scene": "s10_count",
+   "speaker": "Seren",
+   "text": "Send him. That's not the author's handwriting, Kai. I've read every page she ever signed. Her esses lean left.",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "library | seren:serious closeup"
+  },
+  {
+   "id": "L277",
+   "scene": "s10_count",
+   "speaker": "Kai",
+   "text": "Hana. When you woke up here. Did anyone send you?",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "library | kai:serious closeup flags22"
+  },
+  {
+   "id": "L278",
+   "scene": "s10_count",
+   "speaker": "Seren",
+   "text": "No. I fell asleep reading on a train and woke up as Seren.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "library | seren:sad closeup"
+  },
+  {
+   "id": "L279",
+   "scene": "s10_count",
+   "speaker": "Seren",
+   "text": "Nobody sent me. I was an accident. A very well-read accident.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "library | seren:sad closeup"
+  },
+  {
+   "id": "L280",
+   "scene": "s10_count",
+   "speaker": "Seren",
+   "text": "But you didn't wake up as anyone, did you?",
+   "emotion": "dread",
+   "sfx": [
+    "sub_drop"
+   ],
+   "visual": "library | seren:serious closeup | red_light"
+  },
+  {
+   "id": "L281",
+   "scene": "s10_count",
+   "speaker": "Seren",
+   "text": "You woke up as a butler who isn't in the book. That's not an accident. That's a placement.",
+   "emotion": "dread",
+   "sfx": [],
+   "visual": "library | seren:serious closeup | red_light"
+  },
+  {
+   "id": "L282",
+   "scene": "s10_count",
+   "speaker": "Kai_inner",
+   "text": "A placement. Like a card dealt face down. By someone who already knew how the hand would end.",
+   "emotion": "dread",
+   "sfx": [],
+   "visual": "card | text:FACE DOWN"
+  },
+  {
+   "id": "L283",
+   "scene": "s10_count",
+   "speaker": "Seren",
+   "text": "Corvin says the Witch of the Archive keeps a record of every pen that ever touched this world.",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "library | seren:serious closeup"
+  },
+  {
+   "id": "L284",
+   "scene": "s10_count",
+   "speaker": "Seren",
+   "text": "Every single one.",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "library | seren:serious closeup"
+  },
+  {
+   "id": "L285",
+   "scene": "s10_count",
+   "speaker": "Seren",
+   "text": "If somebody wrote send him, the Witch knows whose pen it was. We start tomorrow. Bring coffee. Bring two coffees.",
+   "emotion": "determined",
+   "sfx": [],
+   "visual": "library | seren:smirk closeup"
+  },
+  {
+   "id": "L286",
+   "scene": "s10_count",
+   "speaker": "Kai_inner",
+   "text": "When I came back to the kitchen, Lucien was asleep at the table.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "kitchen | lucien:sleep flags0 | gold_light"
+  },
+  {
+   "id": "L287",
+   "scene": "s10_count",
+   "speaker": "Kai_inner",
+   "text": "Holding the blue cup. Snoring, slightly. Elsa had put a blanket over him.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "kitchen | lucien:sleep flags0 | gold_light"
+  },
+  {
+   "id": "L288",
+   "scene": "s10_count",
+   "speaker": "Kai_inner",
+   "text": "Rook was asleep under the table. The goat was asleep on Rook.",
+   "emotion": "warm",
+   "sfx": [
+    "comedic_sting"
+   ],
+   "visual": "kitchen | rook:sleep flags0"
+  },
+  {
+   "id": "L289",
+   "scene": "s10_count",
+   "speaker": "Kai_inner",
+   "text": "It was the most unwritten thing I'd ever seen.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "kitchen | rook:sleep flags0"
+  },
+  {
+   "id": "L290",
+   "scene": "s10_count",
+   "speaker": "Kai_inner",
+   "text": "I put the blank card in my pocket. Next to Pip's ace.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "card | text:FACE DOWN"
+  },
+  {
+   "id": "L291",
+   "scene": "s10_count",
+   "speaker": "Kai_inner",
+   "text": "Two cards nobody had written. One of them was mine.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "card | text:FACE DOWN"
+  },
+  {
+   "id": "L292",
+   "scene": "s10_count",
+   "speaker": "System",
+   "text": "World collapse in thirty days. Eleven days to difficulty change.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime",
+    "glitch"
+   ],
+   "visual": "kitchen | ui:collapse 30"
+  },
+  {
+   "id": "L293",
+   "scene": "s11_end",
+   "speaker": "Kai",
+   "text": "Next time. Learning to Write. Seren teaches me how a sentence works. Corvin teaches me how to survive one.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "library | kai:smirk closeup"
+  },
+  {
+   "id": "L294",
+   "scene": "s11_end",
+   "speaker": "Kai",
+   "text": "And the Witch of the Archive wants her pen back. Apparently I've been borrowing it. For a year. Without asking.",
+   "emotion": "deadpan",
+   "sfx": [],
+   "visual": "system_world | kai:deadpan closeup"
+  }
+ ],
+ "word_count": 4091
+}
