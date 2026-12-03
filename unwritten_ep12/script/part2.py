@@ -184,7 +184,7 @@ L("Kai_inner", "Somebody replied, I remember that. Somebody else replied, no you
 L("Kai_inner", "And the card I grabbed from the outline wall. I finally looked at it. It wasn't any of us. It was blank. Except for a title.", "dread",
   ["sub_drop"], "kitchen | kai:shock closeup flags22 | red_light")
 L("Kai_inner", "The Reader. Then nothing. Not a single line. Just one word in the margin, in someone else's handwriting.", "dread",
-  [], "letter | text:THE READER / / / (send him.)")
+  [], "letter | text:THE READER / (send him.)")
 L("Kai_inner", "Two readers in this book. Someone sent me. And for the first time, I wondered who was holding the pencil.", "dread",
   ["sub_drop"], "kai:serious closeup flags22 | red_light")
 L("Kai_inner", "I took the card to the library at midnight. Seren was still awake. Seren is always still awake.", "tense",

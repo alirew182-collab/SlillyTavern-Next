@@ -1268,7 +1268,7 @@
    "text": "Somebody was sitting by a crossed-out window. A woman with Lucien's hair.",
    "emotion": "quiet",
    "sfx": [],
-   "visual": "tower_cut | queen:calm flags0"
+   "visual": "tower_cut | queen:calm"
   },
   {
    "id": "L121",
@@ -1277,7 +1277,7 @@
    "text": "And Lucien's eyes. And Lucien's terrible posture when he's sad.",
    "emotion": "quiet",
    "sfx": [],
-   "visual": "tower_cut | queen:calm flags0"
+   "visual": "tower_cut | queen:calm"
   },
   {
    "id": "L122",
@@ -2754,7 +2754,7 @@
    "text": "The Reader. Then nothing. Not a single line. Just one word in the margin, in someone else's handwriting.",
    "emotion": "dread",
    "sfx": [],
-   "visual": "letter | text:THE READER / / / (send him.)"
+   "visual": "letter | text:THE READER / (send him.)"
   },
   {
    "id": "L274",

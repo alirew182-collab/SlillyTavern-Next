@@ -213,7 +213,7 @@ scene("s06_cut", "Days 66–67: deleted scenes", "archive", "dark_pad")
 L("Kai_inner", "The third floor was deleted scenes. Red lines through everything. Ash in the air. And it was quiet. Too quiet for paper.", "dread",
   ["wind", "sub_drop"], "tower_cut")
 L("Kai_inner", "Somebody was sitting by a crossed-out window. A woman with Lucien's hair. And Lucien's eyes. And Lucien's terrible posture when he's sad.", "quiet",
-  [], "tower_cut | queen:calm flags0")
+  [], "tower_cut | queen:calm")
 L("Lucien", "Mother?", "shock", [], "tower_cut | lucien:shock closeup flags1")
 L("Kai_inner", "In the book, the queen dies when Lucien is five. One sentence. Chapter two. Most readers skip it.", "sad",
   ["page_turn"], "book_page | head:CHAPTER_2 | text:THE QUEEN IS DEAD")
