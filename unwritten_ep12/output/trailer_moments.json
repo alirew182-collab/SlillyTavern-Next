@@ -1,0 +1,74 @@
+[
+ {
+  "id": "L004",
+  "start": 19.027,
+  "end": 24.04,
+  "timecode": "0:19",
+  "speaker": "DraftLucien",
+  "text": "Kneel, copy. She wrote me first. She loved me first. You are what she settled for.",
+  "why": "Cold open"
+ },
+ {
+  "id": "L021",
+  "start": 100.189,
+  "end": 104.875,
+  "timecode": "1:40",
+  "speaker": "Corvin",
+  "text": "When a draft meets the version that replaced it, it wants its place back.",
+  "why": "The Tower"
+ },
+ {
+  "id": "L073",
+  "start": 370.17,
+  "end": 374.254,
+  "timecode": "6:10",
+  "speaker": "Rook",
+  "text": "Rook. Funny. Betrays the prince. Drowns. And then in brackets. Make it sad.",
+  "why": "The outline"
+ },
+ {
+  "id": "L104",
+  "start": 516.646,
+  "end": 519.261,
+  "timecode": "8:36",
+  "speaker": "Rook",
+  "text": "Honestly? That's the most realistic one so far.",
+  "why": "Draft two"
+ },
+ {
+  "id": "L127",
+  "start": 627.856,
+  "end": 633.878,
+  "timecode": "10:27",
+  "speaker": "Queen",
+  "text": "Because with me, you were happy. And she needed a hero who was alone. Lonely heroes sell better, I'm told.",
+  "why": "The deleted queen"
+ },
+ {
+  "id": "L188",
+  "start": 934.823,
+  "end": 935.92,
+  "timecode": "15:34",
+  "speaker": "Lucien",
+  "text": "What do you want?",
+  "why": "Draft One"
+ },
+ {
+  "id": "L215",
+  "start": 1040.357,
+  "end": 1044.749,
+  "timecode": "17:20",
+  "speaker": "Lucien",
+  "text": "He sat down. He was tired. And for the first time, somebody let him rest.",
+  "why": "An ending"
+ },
+ {
+  "id": "L229",
+  "start": 1113.484,
+  "end": 1115.879,
+  "timecode": "18:33",
+  "speaker": "Cassius",
+  "text": "There are two readers in this book, butler.",
+  "why": "Two readers"
+ }
+]
