@@ -70,14 +70,34 @@ def flags_over(d, cx, y, n, fw=34):
         d.polygon([(fx, y), (fx + fw, y + fw * 0.33), (fx, y + fw * 0.7)], fill=(230, 40, 50), outline=INK)
 
 
+def _bust(name, expr):
+    """Anime-pass bust (rig head + painted torso) with a thin outline glow; falls back to the flat drawing."""
+    import rig
+    from PIL import ImageFilter
+    try:
+        hb, hf = rig.head(name, expr, 0, False)
+        t = rig.parts(name)["torso"]
+    except Exception:
+        return CH.get(name, expr)
+    b = Image.new("RGBA", (900, 1100), (0, 0, 0, 0))
+    b.alpha_composite(hb, (0, 0))
+    b.alpha_composite(t.crop((rig.OX, 0, rig.OX + 900, 1100)))
+    b.alpha_composite(hf, (0, 0))
+    a = b.getchannel("A").filter(ImageFilter.MaxFilter(13)).filter(ImageFilter.GaussianBlur(2))
+    rim = Image.new("RGBA", b.size, (255, 255, 255, 255))
+    rim.putalpha(a)
+    rim.alpha_composite(b)
+    return rim
+
+
 def thumbnail(variant):
     W, H = 1280, 720
     if variant == "A":
         im = bg("library", "witch_red")
         BGS.glow(im, (140, 255, 210), (700, 0, 1300, 720), 110, 160)
         BGS.glow(im, (255, 70, 60), (380, 0, 900, 720), 110, 150)
-        c1 = CH.get("Kai", "shock").resize((520, 636))
-        c2 = CH.get("Vesper", "angry").resize((580, 710))
+        c1 = _bust("Kai", "shock").resize((520, 636))
+        c2 = _bust("Vesper", "angry").resize((580, 710))
         im.alpha_composite(c1, (500, 130))
         im.alpha_composite(c2, (760, 40))
         d = ImageDraw.Draw(im)
@@ -87,7 +107,7 @@ def thumbnail(variant):
     else:
         im = bg("library", "witch")
         BGS.glow(im, (255, 80, 70), (600, 0, 1300, 720), 110, 160)
-        c = CH.get("Kai", "shock").resize((600, 734))
+        c = _bust("Kai", "shock").resize((600, 734))
         im.alpha_composite(c, (660, 60))
         d = ImageDraw.Draw(im)
         d.text((330, 240), "I SENT", font=font("anton", 130), fill=WHITE, anchor="mm", stroke_width=9, stroke_fill=INK)
@@ -104,10 +124,10 @@ def playlist_cover():
     im = bg("library", "archive")
     d = ImageDraw.Draw(im)
     for name, x, ex in (("Lucien", 120, "calm"), ("Elsa", 900, "smirk")):
-        c = CH.get(name, ex).resize((360, 440))
+        c = _bust(name, ex).resize((360, 440))
         im.alpha_composite(c, (x, 300))
     BGS.glow(im, CYAN, (330, 140, 950, 760), 80, 140)
-    k = CH.get("Kai", "smirk").resize((520, 636))
+    k = _bust("Kai", "smirk").resize((520, 636))
     im.alpha_composite(k, (380, 120))
     d = ImageDraw.Draw(im)
     w = logo(d, 640, 120, 150, anchor_left=False)

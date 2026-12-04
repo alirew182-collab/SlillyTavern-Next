@@ -396,6 +396,9 @@ def _init(name, ttl, chunks, headline):
 
 def _render(args):
     n0, n1, path = args
+    if path.exists():
+        return path
+    final, path = path, path.with_suffix(".part.mp4")
     R = _CTX["R"]
     ttl = _CTX["ttl"]
     p = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
@@ -421,7 +424,8 @@ def _render(args):
         p.stdin.write(img.convert("RGB").tobytes())
     p.stdin.close()
     p.wait()
-    return path
+    path.replace(final)
+    return final
 
 
 def _tail_bg(R, t, n):
@@ -451,7 +455,7 @@ def build(name, spec):
     nfr = int(round(total * FPS))
     step = 300
     jobs = [(a, min(nfr, a + step), TR / f"{name}_{a // step:03d}.mp4") for a in range(0, nfr, step)]
-    with Pool(4, initializer=_init, initargs=(name, ttl, chunks, spec["headline"])) as pool:
+    with Pool(2, maxtasksperchild=3, initializer=_init, initargs=(name, ttl, chunks, spec["headline"])) as pool:
         for pth in pool.imap_unordered(_render, jobs):
             pass
     lst = TR / f"{name}_list.txt"
