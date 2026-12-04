@@ -98,6 +98,10 @@ def _limb(length, w0, w1, col, cuff=None, pad=40, bulge=0.0, skin_from=None, ski
     if bulge > 0.22 and skin_from is None:  # muscle crease through the sleeve
         d.line(_P(bez((cx - wm * 0.15, pad + L * 0.28), (cx + wm * 0.05, pad + L * 0.5), (cx - wm * 0.05, pad + L * 0.66))),
                fill=shade(col, 0.6), width=3 * SS)
+    if skin_from is None:   # fabric folds near the joint
+        for j, (fy, fl) in enumerate(((0.78, 0.5), (0.86, 0.36))):
+            d.line(_P(bez((cx - wm * fl, pad + L * fy), (cx, pad + L * fy + 12), (cx + wm * fl * 0.6, pad + L * fy - 6))),
+                   fill=shade(col, 0.62), width=3 * SS)
     if cuff:
         _poly(d, [(cx - w1 / 2 - 3, pad + L - 34), (cx + w1 / 2 + 3, pad + L - 34),
                   (cx + w1 / 2 + 3, pad + L), (cx - w1 / 2 - 3, pad + L)], cuff, 4)
@@ -108,7 +112,7 @@ def _limb(length, w0, w1, col, cuff=None, pad=40, bulge=0.0, skin_from=None, ski
 #   tl torso length, ll leg length, sw shoulder width, ww waist, hip hips, al arm length, aw arm thickness,
 #   mus muscle bulge, sc overall scale (child), stoop (deg, elders), rolled (bare forearms)
 BUILD_DEF_M = dict(tl=0.92, ll=1.0, sw=0.96, ww=0.86, hip=0.9, al=1.0, aw=1.0, mus=0.06, sc=1.0, stoop=0, rolled=False)
-BUILD_DEF_F = dict(tl=0.9, ll=1.07, sw=0.8, ww=0.66, hip=1.1, al=0.95, aw=0.82, mus=0.0, sc=0.98, stoop=0, rolled=False, bust=1.0)
+BUILD_DEF_F = dict(tl=0.9, ll=1.07, sw=0.8, ww=0.62, hip=1.16, al=0.95, aw=0.82, mus=0.0, sc=0.98, stoop=0, rolled=False, bust=1.0)
 BUILD = {
     "Kai": dict(sw=1.02, aw=1.0, mus=0.1, ll=1.0),                          # 19, 178 cm, lean athletic butler
     "KaiCasual": dict(sw=1.02, aw=1.0, mus=0.1, ll=1.0),
@@ -125,10 +129,10 @@ BUILD = {
     "Varn": dict(sw=1.1, aw=1.04, mus=0.14, ll=1.04, sc=1.05),
     "Editor": dict(sw=1.0, aw=0.96, ll=1.1),
     "Guard": dict(sw=1.08, aw=1.1, mus=0.18, ww=1.0, sc=1.04),
-    "Seren": dict(ll=1.05, sc=0.97),                                           # 17, 163 cm, slender
-    "Elsa": dict(ww=0.74, sc=0.98, aw=0.84, mus=0.0),                         # head maid, strong from work
-    "Pip": dict(tl=0.74, ll=0.78, sw=0.7, ww=0.7, hip=0.72, al=0.8, aw=0.7, sc=0.84, bust=0),   # 12-year-old
-    "Vesper": dict(sw=0.82, ww=0.74, ll=1.06, sc=1.0, stoop=3, bust=0.8),               # 64, tall thin witch
+    "Seren": dict(ll=1.05, sc=0.97, bust=0.3, ww=0.7, hip=1.02),   # 17: age-appropriate, no emphasis                                           # 17, 163 cm, slender
+    "Elsa": dict(ww=0.62, hip=1.16, sc=0.98, aw=0.84, mus=0.0, bust=1.1),                         # head maid, strong from work
+    "Pip": dict(tl=0.74, ll=0.78, sw=0.7, ww=0.76, hip=0.74, al=0.8, aw=0.7, sc=0.84, bust=0),   # 12-year-old
+    "Vesper": dict(sw=0.82, ww=0.66, hip=1.12, ll=1.06, sc=1.0, stoop=2, bust=0.95),               # 64, tall thin witch
     "Odile": dict(sw=0.84, ww=0.66, ll=1.07, bust=1.1, sc=0.99),
     "Mira": dict(), "Celia": dict(), "Queen": dict(sc=0.98),
     "Aria": dict(sw=0.92, aw=0.9, mus=0.08, ww=0.74, sc=0.98),                 # knight
@@ -260,7 +264,29 @@ def _torso(name):
     if o == "tailcoat":
         _poly(d, _cr([(cx - ww, wy), (cx + ww, wy), (cx + hw + 30, hipy + L * 0.42), (cx, hipy + L * 0.3),
                       (cx - hw - 30, hipy + L * 0.42)], 3), c, 5)
-    if long_robe:
+    if long_robe and female:
+        # fitted dress: cape (cloak) or long skirt (maid) that follows the waist and flares from the hips
+        floor = hipy + L - 30
+        if o == "cloak":
+            cape = shade(c, 0.78)
+            _poly(d, _cr([(cx - cw + 20, y0 + 40), (cx + cw - 20, y0 + 40), (cx + cw + 60, hipy), (cx + cw + 190, floor),
+                          (cx - cw - 190, floor), (cx - cw - 60, hipy)], 3), cape, 6)
+            for sd in (-1, 1):
+                d.line(_P([(cx + sd * (cw + 150), floor - 10), (cx + sd * (cw + 40), hipy - 40)]), fill=c2, width=6 * SS)
+        skirt = _cr([(cx - ww, wy), (cx + ww, wy), (cx + hw * 1.12, hipy), (cx + hw + 130, floor), (cx, floor + 18),
+                     (cx - hw - 130, floor), (cx - hw * 1.12, hipy)], 4)
+        _poly(d, skirt, c, 6)
+        _poly(d, [p for p in skirt if p[0] < cx - hw * 0.5] + [(cx - hw * 0.5, floor), (cx - hw * 0.5, hipy)], shade(c, 0.68), 0)
+        for k in range(5):
+            x0 = cx - hw * 0.7 + k * hw * 0.35
+            d.line(_P(bez((x0, hipy + 40), (x0 + (k - 2) * 20, hipy + L * 0.45), (cx - hw - 90 + k * (hw + 90) / 2, floor - 10))),
+                   fill=shade(c, 0.72), width=4 * SS)
+        if o == "maid":
+            _poly(d, _cr([(cx - ww * 0.9, wy + 30), (cx + ww * 0.9, wy + 30), (cx + hw * 0.95, hipy + 40), (cx + hw + 40, hipy + L * 0.72),
+                          (cx - hw - 40, hipy + L * 0.72), (cx - hw * 0.95, hipy + 40)], 3), c2, 5)
+        else:
+            d.line(_P([(cx, wy + 40), (cx, floor)]), fill=shade(c, 0.6), width=4 * SS)
+    elif long_robe:
         top = y0 + 80
         _poly(d, [(cx - cw + 10, top), (cx + cw - 10, top), (cx + cw + 40, hipy), (cx + cw + 150, hipy + L - 30),
                   (cx - cw - 150, hipy + L - 30), (cx - cw - 40, hipy)], c, 6)
@@ -288,9 +314,9 @@ def _torso(name):
     # ---- torso: V-shape for men, waist for women
     chest_w = cw - 10
     tc = c if o != "vest" else c2
-    bw = (cw + 26 * b.get("bust", 0)) if female else chest_w - 6
+    bw = (cw + 40 * b.get("bust", 0)) if female else chest_w - 6
     body = _cr([(cx - nw - 10, y0 - 8), (cx - cw + 30, y0 + 6), (cx - cw, y0 + 80), (cx - bw, y0 + T * 0.3),
-                (cx - ww, wy), (cx - hw * (1.06 if female else 0.94), hipy), (cx + hw * (1.06 if female else 0.94), hipy),
+                (cx - ww, wy), (cx - hw * (1.1 if female else 0.94), hipy), (cx + hw * (1.1 if female else 0.94), hipy),
                 (cx + ww, wy), (cx + bw, y0 + T * 0.3), (cx + cw, y0 + 80), (cx + cw - 30, y0 + 6),
                 (cx + nw + 10, y0 - 8)], 4)
     _poly(d, body, tc, 6)
@@ -298,13 +324,17 @@ def _torso(name):
     _poly(d, shadow, shade(tc, 0.66), 0)
     if female and b.get("bust", 0) > 0:
         bs = b.get("bust", 1.0)
-        for sd in (-1, 1):   # chest: soft shading under each side + a highlight on top
-            bx = cx + sd * cw * 0.42
-            r = 92 * bs
-            d.arc([(bx - r) * SS, (y0 + T * 0.18) * SS, (bx + r) * SS, (y0 + T * 0.18 + r * 1.7) * SS], 15, 165,
-                  fill=shade(tc, 0.6), width=5 * SS)
-            d.arc([(bx - r * 0.6) * SS, (y0 + T * 0.17) * SS, (bx + r * 0.6) * SS, (y0 + T * 0.17 + r) * SS], 200, 300,
-                  fill=shade(tc, 1.35) if sum(tc) < 500 else shade(tc, 1.1), width=4 * SS)
+        for sd in (-1, 1):   # chest: rounded form with a cel shadow underneath and a soft highlight
+            bx = cx + sd * cw * 0.4
+            r = 86 * bs
+            top_ = y0 + T * 0.14
+            d.chord([(bx - r) * SS, top_ * SS, (bx + r) * SS, (top_ + r * 1.9) * SS], 20, 160, fill=shade(tc, 0.62))
+            d.arc([(bx - r) * SS, top_ * SS, (bx + r) * SS, (top_ + r * 1.9) * SS], 10, 170, fill=INK, width=3 * SS)
+            d.chord([(bx - r * 0.82) * SS, (top_ + r * 0.1) * SS, (bx + r * 0.82) * SS, (top_ + r * 1.6) * SS], 10, 170,
+                    fill=tc)
+            hx = bx - sd * r * 0.1
+            d.ellipse([(hx - r * 0.42) * SS, (top_ + r * 0.42) * SS, (hx + r * 0.1) * SS, (top_ + r * 0.75) * SS],
+                      fill=shade(tc, 1.3) if sum(tc) < 500 else shade(tc, 1.08))
         for sd in (-1, 1):   # hip line
             d.line(_P(bez((cx + sd * ww, wy + 20), (cx + sd * hw * 1.08, wy + (hipy - wy) * 0.6), (cx + sd * hw, hipy))),
                    fill=shade(tc, 0.7), width=3 * SS)
