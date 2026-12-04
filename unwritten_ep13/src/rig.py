@@ -13,7 +13,7 @@ import math
 import numpy as np
 from functools import lru_cache
 
-from PIL import Image, ImageDraw
+from PIL import Image, ImageDraw, ImageFilter
 
 import characters as C
 from characters import INK, bez, curve, ellipse, poly, shade
@@ -481,11 +481,18 @@ def _head(name, expr, m, blink):
 AI_DIR = C.CACHE / "rig_ai"
 
 
+def _crisp(im):
+    rgb = im.convert("RGB").filter(ImageFilter.UnsharpMask(radius=2.2, percent=70, threshold=2))
+    out = rgb.convert("RGBA")
+    out.putalpha(im.getchannel("A"))
+    return out
+
+
 @lru_cache(maxsize=96)
 def head(name, expr, m, blink):
     fb, ff = AI_DIR / f"{name}_{expr}_{m}_{int(blink)}_back.png", AI_DIR / f"{name}_{expr}_{m}_{int(blink)}_front.png"
-    if fb.exists() and ff.exists():      # anime pass
-        return Image.open(fb).convert("RGBA"), Image.open(ff).convert("RGBA")
+    if fb.exists() and ff.exists():      # anime pass (generated at 512x640: crisp it up for close-ups)
+        return tuple(_crisp(Image.open(f).convert("RGBA")) for f in (fb, ff))
     return _head(name, expr, m, blink)
 
 
