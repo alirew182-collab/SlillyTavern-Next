@@ -22,7 +22,7 @@ RW, RH = 1500, 3200          # rig canvas (1x)
 SS = 2                       # supersampling for part art
 SH_L, SH_R = (OX + 268, 800), (OX + 632, 800)     # shoulder pivots
 HIP_L, HIP_R = (OX + 380, 1500), (OX + 520, 1500)
-UA, FA = 400, 360            # upper arm / forearm length
+UA, FA = 350, 320            # upper arm / forearm length
 TH, SN = 640, 620            # thigh / shin length
 
 
@@ -159,23 +159,41 @@ def foot_offset(name):
     return (G["foot"] + 40 - 425) * G["b"]["sc"]
 
 
-def _hand(kind, skin, prop_col=None):
-    """Hand pointing down from the wrist; pivot at the wrist."""
-    W, H = 220, 300 if kind not in ("sword", "quill") else 760
+def _finger(d, x, y, ln, w, ang, col):
+    """Capsule finger from (x, y) pointing down, rotated by ang degrees (+ outward to the right)."""
+    a = math.radians(ang)
+    ex, ey = x + math.sin(a) * ln, y + math.cos(a) * ln
+    nx, ny = math.cos(a) * w / 2, -math.sin(a) * w / 2
+    _poly(d, [(x - nx, y - ny), (x + nx, y + ny), (ex + nx * 0.8, ey + ny * 0.8), (ex - nx * 0.8, ey - ny * 0.8)], col, 3)
+    _ell(d, (ex - w * 0.4, ey - w * 0.4, ex + w * 0.4, ey + w * 0.4), col, 0)
+    d.arc([(ex - w * 0.42) * SS, (ey - w * 0.42) * SS, (ex + w * 0.42) * SS, (ey + w * 0.42) * SS],
+          -math.degrees(a) - 10, -math.degrees(a) + 190, fill=INK, width=3 * SS)
+
+
+def _hand(kind, skin, prop_col=None, slim=1.0):
+    """Slender anime hand pointing down from the wrist; pivot at the wrist."""
+    W, H = 220, 320 if kind not in ("sword", "quill") else 760
     im, d = _canvas(W, H)
     cx, top = W / 2, 30
-    sk2 = shade(skin, 0.8)
+    sk2 = shade(skin, 0.82)
+    pw = 74 * slim                       # palm width
     if kind == "fist":
-        _ell(d, (cx - 52, top, cx + 52, top + 100), skin, 5)
+        _poly(d, _cr([(cx - pw / 2, top), (cx + pw / 2, top), (cx + pw / 2 + 6, top + 60), (cx + pw / 2 - 4, top + 100),
+                      (cx - pw / 2 + 4, top + 104), (cx - pw / 2 - 6, top + 60)], 4), skin, 4)
         for k in range(3):
-            d.line(_P([(cx - 36 + k * 24, top + 70), (cx - 36 + k * 24, top + 96)]), fill=INK, width=3 * SS)
-        _ell(d, (cx + 30, top + 20, cx + 62, top + 62), sk2, 4)                       # thumb
+            x = cx - pw / 2 + 14 + k * (pw - 28) / 2
+            d.arc([(x - 14) * SS, (top + 70) * SS, (x + 14) * SS, (top + 102) * SS], 20, 160, fill=INK, width=3 * SS)
+        _poly(d, _cr([(cx + pw / 2 - 6, top + 26), (cx + pw / 2 + 14, top + 44), (cx + pw / 2 - 2, top + 76),
+                      (cx + pw / 2 - 18, top + 60)], 3), sk2, 3)                                    # thumb over fingers
     elif kind == "point":
-        _ell(d, (cx - 46, top, cx + 46, top + 86), skin, 5)
-        _poly(d, [(cx - 12, top + 70), (cx + 12, top + 70), (cx + 10, top + 175), (cx - 10, top + 175)], skin, 4)
-        _poly(d, [(cx + 14, top + 64), (cx + 34, top + 64), (cx + 32, top + 150), (cx + 14, top + 150)], skin, 4)
+        _poly(d, _cr([(cx - pw / 2, top), (cx + pw / 2, top), (cx + pw / 2 + 4, top + 70), (cx - pw / 2 - 4, top + 76)], 4), skin, 4)
+        _finger(d, cx - 8, top + 64, 92, 20 * slim, 0, skin)                                         # index
+        for k in range(3):
+            d.arc([(cx - 4 + k * 16 - 10) * SS, (top + 62) * SS, (cx - 4 + k * 16 + 10) * SS, (top + 90) * SS], 0, 180,
+                  fill=INK, width=3 * SS)
+        _finger(d, cx + pw / 2 - 6, top + 24, 46, 20 * slim, -38, sk2)                               # thumb
     elif kind in ("sword", "quill"):
-        _ell(d, (cx - 50, top, cx + 50, top + 96), skin, 5)
+        _poly(d, _cr([(cx - pw / 2, top), (cx + pw / 2, top), (cx + pw / 2 + 6, top + 80), (cx - pw / 2 - 6, top + 84)], 4), skin, 4)
         if kind == "sword":
             _poly(d, [(cx - 70, top + 52), (cx + 70, top + 52), (cx + 70, top + 70), (cx - 70, top + 70)], (190, 160, 70), 4)
             _poly(d, [(cx - 18, top + 70), (cx + 18, top + 70), (cx + 14, top + 640), (cx, top + 700), (cx - 14, top + 640)],
@@ -186,14 +204,18 @@ def _hand(kind, skin, prop_col=None):
             _poly(d, [(cx - 5, top + 60), (cx + 5, top + 60), (cx + 3, top + 330), (cx - 3, top + 330)], (40, 30, 30), 2)
             _poly(d, [(cx, top + 120), (cx + 46, top + 250), (cx + 6, top + 420), (cx - 10, top + 260)], (240, 236, 226), 4)
             d.line(_P([(cx, top + 130), (cx + 4, top + 410)]), fill=(150, 140, 130), width=2 * SS)
-        _ell(d, (cx - 56, top + 30, cx - 24, top + 70), sk2, 4)
-    else:   # open hand
-        _poly(d, [(cx - 44, top), (cx + 44, top), (cx + 48, top + 90), (cx - 48, top + 90)], skin, 5)
+        for k in range(3):
+            d.arc([(cx - pw / 2 + 10 + k * 20) * SS, (top + 60) * SS, (cx - pw / 2 + 34 + k * 20) * SS, (top + 92) * SS], 0, 180,
+                  fill=INK, width=3 * SS)
+        _finger(d, cx + pw / 2 - 4, top + 26, 44, 20 * slim, -40, sk2)
+    else:   # open hand: palm + four tapered fingers + thumb
+        _poly(d, _cr([(cx - pw / 2, top), (cx + pw / 2, top), (cx + pw / 2 + 4, top + 74), (cx - pw / 2 - 2, top + 78)], 4), skin, 4)
+        lens = (74, 86, 82, 66)
         for k in range(4):
-            x = cx - 40 + k * 26
-            _poly(d, [(x, top + 84), (x + 20, top + 84), (x + 18, top + 150 - abs(k - 1.5) * 12),
-                      (x + 2, top + 150 - abs(k - 1.5) * 12)], skin, 3)
-        _poly(d, [(cx - 44, top + 20), (cx - 78, top + 70), (cx - 66, top + 88), (cx - 40, top + 60)], skin, 3)
+            x = cx - pw / 2 + 10 + k * (pw - 20) / 3
+            _finger(d, x, top + 70, lens[k] * slim ** 0.5, 19 * slim, (k - 1.5) * 4, skin)
+        _finger(d, cx - pw / 2 + 2, top + 22, 54, 21 * slim, 34, skin)                               # thumb
+        d.line(_P(bez((cx - pw * 0.3, top + 30), (cx, top + 52), (cx + pw * 0.3, top + 36))), fill=sk2, width=3 * SS)
     return _down(im), (W / 2, top)
 
 
@@ -240,21 +262,38 @@ def _torso(name):
     lx = hw * 0.48
     # ---- legs (anime: long, tapered, knee shape)
     if not long_robe:
-        leg = (52, 44, 52) if female else pants
+        leg = (44, 38, 48) if female else pants
+        boot = (64, 42, 38)
         for sd in (-1, 1):
-            hx = cx + sd * lx
-            tw, kw, aw_ = hw * 0.5, 62 * (0.9 if female else 1.0) * b["aw"] ** 0.5, 40
-            pts = _cr([(hx - sd * tw * 0.2 - tw, hipy - 40), (hx + tw * 0.9, hipy - 40), (hx + kw, knee),
-                       (hx + kw * 0.95, knee + L * 0.16), (hx + aw_, hipy + L - 50), (hx - aw_, hipy + L - 50),
-                       (hx - kw * 0.9, knee + L * 0.12), (hx - kw, knee)], 5)
+            hx = cx + sd * lx * (0.92 if female else 1.0)
+            tw = hw * (0.44 if female else 0.5)
+            kw = (46 if female else 62) * b["aw"] ** 0.5
+            cw_ = kw * (1.04 if female else 0.98)          # calf
+            aw_ = 28 if female else 40
+            foot = hipy + L - 50
+            pts = _cr([(hx - tw * 1.1, hipy - 40), (hx + tw * 0.9, hipy - 40), (hx + kw, knee),
+                       (hx + cw_, knee + L * 0.14), (hx + aw_, foot), (hx - aw_, foot),
+                       (hx - cw_ * 0.95, knee + L * 0.12), (hx - kw, knee)], 6)
             _poly(d, pts, leg, 5)
-            _poly(d, [(hx - tw * 0.9, hipy - 30), (hx - tw * 0.45, hipy - 30), (hx - aw_ * 0.4, hipy + L - 60),
-                      (hx - aw_ * 0.95, hipy + L - 60)], shade(leg, 0.7), 0)
-            d.line(_P(bez((hx + tw * 0.4, hipy + 40), (hx + kw * 0.7, knee - 80), (hx + kw * 0.5, knee + 60))),
-                   fill=shade(leg, 1.4) if sum(leg) < 400 else shade(leg, 1.1), width=4 * SS)
-            fx = hx + sd * 14
-            _poly(d, _cr([(fx - 46, hipy + L - 60), (fx + 46, hipy + L - 60), (fx + 50 + sd * 34, hipy + L + 20),
-                          (fx - 50 + sd * 34, hipy + L + 30)], 4), shoe, 4)
+            _poly(d, [(hx - tw, hipy - 30), (hx - tw * 0.5, hipy - 30), (hx - aw_ * 0.4, foot - 10), (hx - aw_ * 0.95, foot - 10)],
+                  shade(leg, 0.7), 0)
+            d.line(_P(bez((hx + tw * 0.35, hipy + 40), (hx + kw * 0.6, knee - 80), (hx + kw * 0.45, knee + 40))),
+                   fill=shade(leg, 1.6) if sum(leg) < 400 else shade(leg, 1.1), width=4 * SS)
+            d.arc([(hx - kw * 0.5) * SS, (knee - 30) * SS, (hx + kw * 0.5) * SS, (knee + 20) * SS], 200, 340,
+                  fill=shade(leg, 0.6), width=3 * SS)                                         # knee
+            fx = hx + sd * 10
+            if female:   # knee boots with a small heel
+                bt = knee + L * 0.08
+                _poly(d, _cr([(hx - cw_ * 1.02, bt), (hx + cw_ * 1.02, bt), (hx + aw_ + 6, foot), (fx + 44 + sd * 18, foot + 50),
+                              (fx - 40 + sd * 18, foot + 56), (hx - aw_ - 6, foot)], 4), boot, 4)
+                _poly(d, [(hx - cw_ * 1.04, bt - 6), (hx + cw_ * 1.04, bt - 6), (hx + cw_ * 1.04, bt + 18), (hx - cw_ * 1.04, bt + 18)],
+                      shade(boot, 1.25), 3)
+                d.line(_P([(hx + cw_ * 0.4, bt + 30), (hx + aw_ * 0.5, foot - 20)]), fill=shade(boot, 1.5), width=4 * SS)
+                _poly(d, [(fx - 30 - sd * 10, foot + 40), (fx - 6 - sd * 10, foot + 40), (fx - 8 - sd * 10, foot + 78), (fx - 28 - sd * 10, foot + 78)],
+                      shade(boot, 0.7), 3)
+            else:        # pointed dress shoes with a shine
+                _poly(d, _cr([(fx - 44, foot - 10), (fx + 44, foot - 10), (fx + 52 + sd * 40, foot + 58), (fx - 48 + sd * 26, foot + 66)], 4), shoe, 4)
+                d.line(_P([(fx - 10 + sd * 10, foot + 22), (fx + 22 + sd * 22, foot + 40)]), fill=(150, 140, 150), width=4 * SS)
     else:
         for sd in (-1, 1):
             fx = cx + sd * 62
@@ -299,11 +338,23 @@ def _torso(name):
         else:
             _poly(d, [(cx - 50, y0 + 270), (cx + 50, y0 + 270), (cx + 60, hipy + L - 30), (cx - 60, hipy + L - 30)], (30, 30, 44), 4)
     elif female and o not in ("armor",):
-        sk_b = hipy + L * 0.36
-        _poly(d, _cr([(cx - ww, wy), (cx + ww, wy), (cx + hw + 80, sk_b), (cx, sk_b + 16), (cx - hw - 80, sk_b)], 3), c, 6)
-        for k in range(5):
-            d.line(_P([(cx - ww * 0.8 + k * ww * 0.4, wy + 30), (cx - hw - 60 + k * (hw + 60) / 2, sk_b - 6)]),
-                   fill=shade(c, 0.7), width=4 * SS)
+        sk_b = hipy + L * 0.3
+        # shadow the skirt casts on the thighs
+        _poly(d, _cr([(cx - hw - 40, sk_b - 20), (cx + hw + 40, sk_b - 20), (cx + hw + 10, sk_b + 50), (cx - hw - 10, sk_b + 50)], 3),
+              shade((44, 38, 48), 0.6), 0)
+        # pleated skirt: alternating light/dark panels, hem trim
+        n = 8
+        top_l, top_r = cx - ww, cx + ww
+        bot_l, bot_r = cx - hw - 70, cx + hw + 70
+        for k in range(n):
+            t0, t1 = k / n, (k + 1) / n
+            pan = [(top_l + (top_r - top_l) * t0, wy), (top_l + (top_r - top_l) * t1, wy),
+                   (bot_l + (bot_r - bot_l) * t1, sk_b + 8 * math.sin(math.pi * t1)), (bot_l + (bot_r - bot_l) * t0, sk_b + 8 * math.sin(math.pi * t0))]
+            _poly(d, pan, c if k % 2 == 0 else shade(c, 0.8), 3)
+        _poly(d, [p for p in [(cx - ww, wy), (cx - ww * 0.4, wy), (cx - hw * 0.5, sk_b), (bot_l, sk_b)]], shade(c, 0.66), 0)
+        hem = [(bot_l + (bot_r - bot_l) * t / 20, sk_b + 8 * math.sin(math.pi * t / 20)) for t in range(21)]
+        d.line(_P(hem), fill=acc, width=8 * SS)
+        d.line(_P([(x, y - 14) for x, y in hem]), fill=shade(acc, 0.8), width=3 * SS)
     # ---- neck
     nw = 56 * (1.25 if b["mus"] > 0.3 else 1.0) * (0.85 if female else 1.0)
     _poly(d, [(cx - nw, 560), (cx + nw, 560), (cx + nw + 8, y0 + 12), (cx - nw - 8, y0 + 12)], skin, 4)
@@ -322,6 +373,11 @@ def _torso(name):
     _poly(d, body, tc, 6)
     shadow = [p for p in body if p[0] < cx - cw * 0.45] + [(cx - cw * 0.45, hipy), (cx - cw * 0.45, y0 + 10)]
     _poly(d, shadow, shade(tc, 0.66), 0)
+    # anime cel touches: cast shadow from the head on the upper chest, rim light on the lit side
+    d.chord([(cx - nw * 2.2) * SS, (y0 - 70) * SS, (cx + nw * 2.2) * SS, (y0 + 70) * SS], 0, 180, fill=shade(tc, 0.7))
+    rim = [p for p in body if p[0] > cx + cw * 0.55]
+    if len(rim) > 2:
+        d.line(_P(rim), fill=shade(tc, 1.6) if sum(tc) < 400 else shade(tc, 1.15), width=5 * SS)
     if female and b.get("bust", 0) > 0:
         bs = b.get("bust", 1.0)
         for sd in (-1, 1):   # chest: rounded form with a cel shadow underneath and a soft highlight
@@ -362,6 +418,12 @@ def _torso(name):
             _ell(d, (cx - 10, y, cx + 10, y + 20), acc, 2)
     else:
         _poly(d, [(cx - 80, y0 - 14), (cx, y0 + 190), (cx + 80, y0 - 14), (cx + 60, y0 - 24), (cx, y0 + 46), (cx - 60, y0 - 24)], c2, 4)
+        if female and o in ("jacket", "vest", "tailcoat"):
+            bowc = (200, 50, 60) if o != "vest" else acc
+            for sd in (-1, 1):
+                _poly(d, _cr([(cx, y0 + 40), (cx + sd * 70, y0 + 10), (cx + sd * 78, y0 + 74), (cx + sd * 20, y0 + 56)], 3), bowc, 4)
+                _poly(d, [(cx + sd * 6, y0 + 60), (cx + sd * 30, y0 + 150), (cx + sd * 50, y0 + 140), (cx + sd * 18, y0 + 56)], shade(bowc, 0.85), 3)
+            _ell(d, (cx - 16, y0 + 30, cx + 16, y0 + 66), shade(bowc, 0.9), 3)
         if o == "tailcoat":
             for sd in (-1, 1):
                 _poly(d, _cr([(cx + sd * 120, y0 - 18), (cx, y0 + 190), (cx + sd * 50, wy + 40), (cx + sd * ww, wy + 30),
@@ -449,7 +511,8 @@ def _parts_code(name, g, G, bd, sleeve, cuff, skin, aw):
         "upper": _limb(G["ua"], 122 * aw, 104 * aw, sleeve, bulge=bd["mus"]),
         "fore": _limb(G["fa"], 104 * aw, 80 * aw, sleeve, None if bd["rolled"] else cuff, bulge=bd["mus"] * 0.7,
                       skin_from=0.12 if bd["rolled"] else None, skin=skin),
-        "hands": {k: _hand(k, skin, (225, 230, 240)) for k in ("open", "fist", "point", "sword", "quill")},
+        "hands": {k: _hand(k, skin, (225, 230, 240), 0.86 if g.get("female") else (0.8 if bd["sc"] < 0.9 else 1.0))
+                  for k in ("open", "fist", "point", "sword", "quill")},
     }
 
 
