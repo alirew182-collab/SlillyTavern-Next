@@ -129,8 +129,7 @@ def _grade(im):
     return Image.fromarray(np.clip(a, 0, 255).astype(np.uint8))
 
 
-BG_STYLE = ("anime background art, no humans, scenery, highly detailed, beautiful lighting, painterly, "
-            "makoto shinkai style, studio anime film, masterpiece, best quality")
+BG_STYLE = "anime background, scenery, no humans, masterpiece, best quality"
 BG_NEG = "person, people, girl, boy, character, text, watermark, signature, lowres, blurry"
 BG_PROMPTS = {}       # "kind_variant" -> prompt; filled by the episode (script/bg_prompts.json)
 
@@ -144,7 +143,7 @@ def make_bg(key, prompt, seed=7):
     out.parent.mkdir(parents=True, exist_ok=True)
     t2i = StableDiffusionPipeline(**pipe().components)
     t2i.set_progress_bar_config(disable=True)
-    im = t2i(f"{prompt}, {BG_STYLE}", negative_prompt=BG_NEG, num_inference_steps=8, guidance_scale=1.5,
+    im = t2i(f"{BG_STYLE}, {prompt}", negative_prompt=BG_NEG, num_inference_steps=8, guidance_scale=2.0,
              width=912, height=512, generator=torch.Generator().manual_seed(seed)).images[0]
     _grade(im).save(out)
     return out
