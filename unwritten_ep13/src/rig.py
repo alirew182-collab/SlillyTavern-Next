@@ -1,0 +1,614 @@
+"""FULL-BODY RIG (episode 13+).
+
+The original head art (hair, face, eyes, mouth shapes, blink) from characters.py sits on a
+cut-out body: torso + articulated arms (shoulder, elbow, wrist) with hand shapes (open, fist,
+point, holding a quill or a sword) and legs. Poses are joint angles; acting picks a pose from
+the line (who speaks, emotion, sfx) and animates it (gestures, punches, sword swings, writing).
+
+Coordinates are the bust's 1x space (head centre x=450, face anchor y=425) shifted right by OX
+so arms have room. Angles are degrees from "hanging straight down", positive = away from the
+body's centre line (outward), negative = across the body.
+"""
+import math
+from functools import lru_cache
+
+from PIL import Image, ImageDraw
+
+import characters as C
+from characters import INK, bez, curve, ellipse, poly, shade
+
+OX = 300                     # bust x -> rig x
+RW, RH = 1500, 3200          # rig canvas (1x)
+SS = 2                       # supersampling for part art
+SH_L, SH_R = (OX + 268, 800), (OX + 632, 800)     # shoulder pivots
+HIP_L, HIP_R = (OX + 380, 1500), (OX + 520, 1500)
+UA, FA = 400, 360            # upper arm / forearm length
+TH, SN = 640, 620            # thigh / shin length
+
+
+# ------------------------------------------------------------------ part art
+def _canvas(w, h):
+    im = Image.new("RGBA", (w * SS, h * SS), (0, 0, 0, 0))
+    return im, ImageDraw.Draw(im)
+
+
+def _P(pts):
+    return [(x * SS, y * SS) for x, y in pts]
+
+
+def _poly(d, pts, fill, w=5):
+    d.polygon(_P(pts), fill=fill)
+    if w:
+        q = _P(pts)
+        d.line(q + [q[0]], fill=INK, width=w * SS, joint="curve")
+
+
+def _ell(d, box, fill, w=4):
+    d.ellipse([box[0] * SS, box[1] * SS, box[2] * SS, box[3] * SS], fill=fill, outline=INK if w else None, width=w * SS)
+
+
+def _down(im):
+    return im.resize((im.width // SS, im.height // SS), Image.LANCZOS)
+
+
+def _cr(pts, n=6):
+    """Closed Catmull-Rom smoothing."""
+    out = []
+    m = len(pts)
+    for i in range(m):
+        p0, p1, p2, p3 = pts[i - 1], pts[i], pts[(i + 1) % m], pts[(i + 2) % m]
+        for j in range(n):
+            t = j / n
+            t2, t3 = t * t, t * t * t
+            out.append(tuple(0.5 * ((2 * p1[c]) + (-p0[c] + p2[c]) * t + (2 * p0[c] - 5 * p1[c] + 4 * p2[c] - p3[c]) * t2 +
+                                    (-p0[c] + 3 * p1[c] - 3 * p2[c] + p3[c]) * t3) for c in (0, 1)))
+    return out
+
+
+def _limb(length, w0, w1, col, cuff=None, pad=40, bulge=0.0, skin_from=None, skin=None):
+    """Vertical tapered limb with a muscle bulge; pivot = (W/2, pad). skin_from: rolled sleeve (0..1)."""
+    W = int(max(w0, w1) * (1 + bulge) + pad * 2)
+    H = int(length + pad * 2)
+    im, d = _canvas(W, H)
+    cx = W / 2
+    wm = (w0 + w1) / 2 * (1 + bulge)
+    L = length
+    right = [(cx + w0 / 2, pad), (cx + wm / 2, pad + L * 0.33), (cx + (wm + w1) / 4 + 2, pad + L * 0.7), (cx + w1 / 2, pad + L)]
+    left = [(cx - w1 / 2, pad + L), (cx - (wm + w1) / 4 - 2, pad + L * 0.7), (cx - wm / 2 * 0.96, pad + L * 0.38), (cx - w0 / 2, pad)]
+    cap_t = [(cx - w0 * 0.35, pad - w0 * 0.42), (cx + w0 * 0.35, pad - w0 * 0.42)]
+    cap_b = [(cx + w1 * 0.3, pad + L + w1 * 0.4), (cx - w1 * 0.3, pad + L + w1 * 0.4)]
+    shape = _cr(cap_t + right + cap_b + left, 5)
+    _poly(d, shape, col, 5)
+    if skin_from is not None:   # rolled sleeve: bare forearm below skin_from
+        y0 = pad + L * skin_from
+        sk = [p for p in shape if p[1] >= y0]
+        if len(sk) > 3:
+            _poly(d, sk, skin, 0)
+            d.line(_P([(cx - wm / 2, y0), (cx + wm / 2, y0)]), fill=INK, width=4 * SS)
+            _poly(d, [(cx - wm / 2 - 3, y0 - 30), (cx + wm / 2 + 3, y0 - 30), (cx + wm / 2 + 3, y0), (cx - wm / 2 - 3, y0)], col, 4)
+            # muscle line
+            d.line(_P(bez((cx + wm * 0.18, y0 + 40), (cx + wm * 0.05, y0 + L * 0.25), (cx + w1 * 0.1, pad + L - 20))),
+                   fill=shade(skin, 0.7), width=3 * SS)
+    # cel shadow: one side, follows the bulge
+    sh = [(x, y) for (x, y) in shape if x < cx - 2]
+    _poly(d, [(cx - w0 * 0.12, pad)] + sh + [(cx - w1 * 0.16, pad + L)], shade(col if skin_from is None else col, 0.72), 0)
+    # soft highlight on the other side
+    d.line(_P(bez((cx + w0 * 0.28, pad + 14), (cx + wm * 0.36, pad + L * 0.4), (cx + w1 * 0.26, pad + L * 0.85))),
+           fill=shade(col, 1.35) if sum(col) < 600 else shade(col, 1.08), width=5 * SS)
+    if bulge > 0.22 and skin_from is None:  # muscle crease through the sleeve
+        d.line(_P(bez((cx - wm * 0.15, pad + L * 0.28), (cx + wm * 0.05, pad + L * 0.5), (cx - wm * 0.05, pad + L * 0.66))),
+               fill=shade(col, 0.6), width=3 * SS)
+    if cuff:
+        _poly(d, [(cx - w1 / 2 - 3, pad + L - 34), (cx + w1 / 2 + 3, pad + L - 34),
+                  (cx + w1 / 2 + 3, pad + L), (cx - w1 / 2 - 3, pad + L)], cuff, 4)
+    return _down(im), (W / 2, pad)
+
+
+# per-character build: height & body type for age and character
+#   tl torso length, ll leg length, sw shoulder width, ww waist, hip hips, al arm length, aw arm thickness,
+#   mus muscle bulge, sc overall scale (child), stoop (deg, elders), rolled (bare forearms)
+BUILD_DEF_M = dict(tl=0.92, ll=1.0, sw=0.96, ww=0.86, hip=0.9, al=1.0, aw=1.0, mus=0.06, sc=1.0, stoop=0, rolled=False)
+BUILD_DEF_F = dict(tl=0.9, ll=1.07, sw=0.8, ww=0.66, hip=1.1, al=0.95, aw=0.82, mus=0.0, sc=0.98, stoop=0, rolled=False, bust=1.0)
+BUILD = {
+    "Kai": dict(sw=1.02, aw=1.0, mus=0.1, ll=1.0),                          # 19, 178 cm, lean athletic butler
+    "KaiCasual": dict(sw=1.02, aw=1.0, mus=0.1, ll=1.0),
+    "Lucien": dict(sw=1.08, aw=1.02, mus=0.12, ll=1.04, sc=1.03),               # 19, 185 cm, trained prince
+    "Rook": dict(sw=0.98, aw=0.98, mus=0.14, ww=0.8, ll=0.98, rolled=True),     # 20, wiry rogue, bare forearms
+    "Cassius": dict(sw=0.94, aw=0.92, mus=0.08, ll=1.05, sc=1.03),             # tall, thin, elegant
+    "Dorian": dict(sw=1.06, aw=1.0, mus=0.12, ll=1.0),
+    "Finn": dict(sw=0.96, aw=0.96, mus=0.06, ll=0.98, sc=0.98),
+    "Tobias": dict(sw=1.0, aw=1.0, mus=0.1, rolled=True),
+    "Hal": dict(sw=1.08, aw=1.12, mus=0.2, ww=1.0, ll=0.98, sc=1.0, stoop=3),   # 70, old swordmaster, still huge arms
+    "Bram": dict(sw=1.14, aw=1.16, mus=0.24, ww=1.08, tl=1.0, ll=1.0, sc=1.06),   # 45, soldier, 190 cm
+    "Corvin": dict(sw=0.92, aw=0.9, mus=0.0, ww=0.9, ll=1.03, sc=1.02, stoop=4),  # 62, tall thin headmaster
+    "CorvinEditor": dict(sw=0.92, aw=0.9, mus=0.0, ww=0.9, ll=1.03, sc=1.02, stoop=4),
+    "Varn": dict(sw=1.1, aw=1.04, mus=0.14, ll=1.04, sc=1.05),
+    "Editor": dict(sw=1.0, aw=0.96, ll=1.1),
+    "Guard": dict(sw=1.08, aw=1.1, mus=0.18, ww=1.0, sc=1.04),
+    "Seren": dict(ll=1.05, sc=0.97),                                           # 17, 163 cm, slender
+    "Elsa": dict(ww=0.74, sc=0.98, aw=0.84, mus=0.0),                         # head maid, strong from work
+    "Pip": dict(tl=0.74, ll=0.78, sw=0.7, ww=0.7, hip=0.72, al=0.8, aw=0.7, sc=0.84, bust=0),   # 12-year-old
+    "Vesper": dict(sw=0.82, ww=0.74, ll=1.06, sc=1.0, stoop=3, bust=0.8),               # 64, tall thin witch
+    "Odile": dict(sw=0.84, ww=0.66, ll=1.07, bust=1.1, sc=0.99),
+    "Mira": dict(), "Celia": dict(), "Queen": dict(sc=0.98),
+    "Aria": dict(sw=0.92, aw=0.9, mus=0.08, ww=0.74, sc=0.98),                 # knight
+    "DraftLucien": dict(sw=1.08, aw=1.02, mus=0.12, ll=1.04, sc=1.03),
+    "Hollow": dict(sw=1.0, aw=0.86, ll=1.1, sc=1.06),
+}
+
+
+def build_of(name):
+    g = C.DESIGN[name]
+    b = dict(BUILD_DEF_F if g.get("female") else BUILD_DEF_M)
+    b.update(BUILD.get(name, {}))
+    return b
+
+
+def figure_height(name):
+    b = build_of(name)
+    return (730 + 770 * b["tl"] + (TH + SN) * b["ll"] + 80) * b["sc"]
+
+
+def foot_offset(name):
+    """Rig units * scale from the face anchor down to the soles."""
+    G = geom(name)
+    return (G["foot"] + 40 - 425) * G["b"]["sc"]
+
+
+def _hand(kind, skin, prop_col=None):
+    """Hand pointing down from the wrist; pivot at the wrist."""
+    W, H = 220, 300 if kind not in ("sword", "quill") else 760
+    im, d = _canvas(W, H)
+    cx, top = W / 2, 30
+    sk2 = shade(skin, 0.8)
+    if kind == "fist":
+        _ell(d, (cx - 52, top, cx + 52, top + 100), skin, 5)
+        for k in range(3):
+            d.line(_P([(cx - 36 + k * 24, top + 70), (cx - 36 + k * 24, top + 96)]), fill=INK, width=3 * SS)
+        _ell(d, (cx + 30, top + 20, cx + 62, top + 62), sk2, 4)                       # thumb
+    elif kind == "point":
+        _ell(d, (cx - 46, top, cx + 46, top + 86), skin, 5)
+        _poly(d, [(cx - 12, top + 70), (cx + 12, top + 70), (cx + 10, top + 175), (cx - 10, top + 175)], skin, 4)
+        _poly(d, [(cx + 14, top + 64), (cx + 34, top + 64), (cx + 32, top + 150), (cx + 14, top + 150)], skin, 4)
+    elif kind in ("sword", "quill"):
+        _ell(d, (cx - 50, top, cx + 50, top + 96), skin, 5)
+        if kind == "sword":
+            _poly(d, [(cx - 70, top + 52), (cx + 70, top + 52), (cx + 70, top + 70), (cx - 70, top + 70)], (190, 160, 70), 4)
+            _poly(d, [(cx - 18, top + 70), (cx + 18, top + 70), (cx + 14, top + 640), (cx, top + 700), (cx - 14, top + 640)],
+                  prop_col or (215, 222, 236), 4)
+            d.line(_P([(cx, top + 90), (cx, top + 630)]), fill=(255, 255, 255), width=3 * SS)
+            _poly(d, [(cx - 10, top - 26), (cx + 10, top - 26), (cx + 10, top + 52), (cx - 10, top + 52)], (70, 40, 30), 3)
+        else:
+            _poly(d, [(cx - 5, top + 60), (cx + 5, top + 60), (cx + 3, top + 330), (cx - 3, top + 330)], (40, 30, 30), 2)
+            _poly(d, [(cx, top + 120), (cx + 46, top + 250), (cx + 6, top + 420), (cx - 10, top + 260)], (240, 236, 226), 4)
+            d.line(_P([(cx, top + 130), (cx + 4, top + 410)]), fill=(150, 140, 130), width=2 * SS)
+        _ell(d, (cx - 56, top + 30, cx - 24, top + 70), sk2, 4)
+    else:   # open hand
+        _poly(d, [(cx - 44, top), (cx + 44, top), (cx + 48, top + 90), (cx - 48, top + 90)], skin, 5)
+        for k in range(4):
+            x = cx - 40 + k * 26
+            _poly(d, [(x, top + 84), (x + 20, top + 84), (x + 18, top + 150 - abs(k - 1.5) * 12),
+                      (x + 2, top + 150 - abs(k - 1.5) * 12)], skin, 3)
+        _poly(d, [(cx - 44, top + 20), (cx - 78, top + 70), (cx - 66, top + 88), (cx - 40, top + 60)], skin, 3)
+    return _down(im), (W / 2, top)
+
+
+def _colors(g):
+    c, c2, acc = g["cloth"], g["cloth2"], g["accent"]
+    o = g["outfit"]
+    sleeve = {"vest": c2, "maid": c, "armor": c2}.get(o, c)
+    cuff = {"tailcoat": (235, 235, 240), "jacket": acc, "maid": (240, 240, 245), "cloak": c2, "armor": acc}.get(o)
+    pants = shade(c, 0.55) if o not in ("vest", "armor") else (52, 46, 44)
+    return sleeve, cuff, pants
+
+
+def geom(name):
+    """Joint positions for a character's build (rig units, before overall scale)."""
+    b = build_of(name)
+    cx = OX + 450
+    y0 = 730
+    T = 770 * b["tl"]
+    cw = 290 * b["sw"]
+    hipy = y0 + T
+    L = (TH + SN) * b["ll"]
+    return dict(b=b, cx=cx, y0=y0, T=T, cw=cw, hipy=hipy, L=L,
+                sh_l=(cx - cw + 50 * b["aw"], y0 + 104), sh_r=(cx + cw - 50 * b["aw"], y0 + 104),
+                ua=UA * b["al"], fa=FA * b["al"], foot=hipy + L)
+
+
+def _torso(name):
+    """Neck, torso, outfit and legs (static stance), shaped by the character's build."""
+    g = C.DESIGN[name]
+    G = geom(name)
+    b, cx, y0, T, cw, hipy, L = G["b"], G["cx"], G["y0"], G["T"], G["cw"], G["hipy"], G["L"]
+    im, d = _canvas(RW, int(G["foot"] + 140))
+    c, c2, acc = g["cloth"], g["cloth2"], g["accent"]
+    o = g["outfit"]
+    skin = g["skin"]
+    female = g.get("female")
+    sleeve, cuff, pants = _colors(g)
+    ww = 200 * b["ww"]
+    hw = 190 * b["hip"]
+    wy = y0 + T * 0.62
+    long_robe = o in ("cloak", "maid")
+    shoe = (40, 30, 30)
+    knee = hipy + L * 0.51
+    lx = hw * 0.48
+    # ---- legs (anime: long, tapered, knee shape)
+    if not long_robe:
+        leg = (52, 44, 52) if female else pants
+        for sd in (-1, 1):
+            hx = cx + sd * lx
+            tw, kw, aw_ = hw * 0.5, 62 * (0.9 if female else 1.0) * b["aw"] ** 0.5, 40
+            pts = _cr([(hx - sd * tw * 0.2 - tw, hipy - 40), (hx + tw * 0.9, hipy - 40), (hx + kw, knee),
+                       (hx + kw * 0.95, knee + L * 0.16), (hx + aw_, hipy + L - 50), (hx - aw_, hipy + L - 50),
+                       (hx - kw * 0.9, knee + L * 0.12), (hx - kw, knee)], 5)
+            _poly(d, pts, leg, 5)
+            _poly(d, [(hx - tw * 0.9, hipy - 30), (hx - tw * 0.45, hipy - 30), (hx - aw_ * 0.4, hipy + L - 60),
+                      (hx - aw_ * 0.95, hipy + L - 60)], shade(leg, 0.7), 0)
+            d.line(_P(bez((hx + tw * 0.4, hipy + 40), (hx + kw * 0.7, knee - 80), (hx + kw * 0.5, knee + 60))),
+                   fill=shade(leg, 1.4) if sum(leg) < 400 else shade(leg, 1.1), width=4 * SS)
+            fx = hx + sd * 14
+            _poly(d, _cr([(fx - 46, hipy + L - 60), (fx + 46, hipy + L - 60), (fx + 50 + sd * 34, hipy + L + 20),
+                          (fx - 50 + sd * 34, hipy + L + 30)], 4), shoe, 4)
+    else:
+        for sd in (-1, 1):
+            fx = cx + sd * 62
+            _poly(d, _cr([(fx - 56, hipy + L - 50), (fx + 56, hipy + L - 50), (fx + 70, hipy + L + 30), (fx - 70, hipy + L + 30)], 4),
+                  shoe, 4)
+    # ---- coat tails / robes / skirt behind the torso
+    if o == "tailcoat":
+        _poly(d, _cr([(cx - ww, wy), (cx + ww, wy), (cx + hw + 30, hipy + L * 0.42), (cx, hipy + L * 0.3),
+                      (cx - hw - 30, hipy + L * 0.42)], 3), c, 5)
+    if long_robe:
+        top = y0 + 80
+        _poly(d, [(cx - cw + 10, top), (cx + cw - 10, top), (cx + cw + 40, hipy), (cx + cw + 150, hipy + L - 30),
+                  (cx - cw - 150, hipy + L - 30), (cx - cw - 40, hipy)], c, 6)
+        _poly(d, [(cx - cw + 10, top), (cx - cw + 80, top), (cx - cw + 20, hipy), (cx - cw - 60, hipy + L - 30),
+                  (cx - cw - 150, hipy + L - 30), (cx - cw - 40, hipy)], shade(c, 0.65), 0)
+        for k in range(3):
+            d.line(_P([(cx - 120 + k * 120, hipy + 80), (cx - 170 + k * 170, hipy + L - 40)]), fill=shade(c, 0.75), width=4 * SS)
+        if o == "maid":
+            _poly(d, [(cx - ww - 20, wy + 60), (cx + ww + 20, wy + 60), (cx + hw + 70, hipy + L * 0.75), (cx - hw - 70, hipy + L * 0.75)], c2, 5)
+        else:
+            _poly(d, [(cx - 50, y0 + 270), (cx + 50, y0 + 270), (cx + 60, hipy + L - 30), (cx - 60, hipy + L - 30)], (30, 30, 44), 4)
+    elif female and o not in ("armor",):
+        sk_b = hipy + L * 0.36
+        _poly(d, _cr([(cx - ww, wy), (cx + ww, wy), (cx + hw + 80, sk_b), (cx, sk_b + 16), (cx - hw - 80, sk_b)], 3), c, 6)
+        for k in range(5):
+            d.line(_P([(cx - ww * 0.8 + k * ww * 0.4, wy + 30), (cx - hw - 60 + k * (hw + 60) / 2, sk_b - 6)]),
+                   fill=shade(c, 0.7), width=4 * SS)
+    # ---- neck
+    nw = 56 * (1.25 if b["mus"] > 0.3 else 1.0) * (0.85 if female else 1.0)
+    _poly(d, [(cx - nw, 560), (cx + nw, 560), (cx + nw + 8, y0 + 12), (cx - nw - 8, y0 + 12)], skin, 4)
+    _poly(d, [(cx - nw, 600), (cx + nw, 600), (cx + nw, 650), (cx - nw, 668)], shade(skin, 0.78), 0)
+    if b["mus"] > 0.3:   # strong neck: sternocleidomastoid lines
+        for sd in (-1, 1):
+            d.line(_P([(cx + sd * nw * 0.7, 610), (cx + sd * 12, y0)]), fill=shade(skin, 0.68), width=3 * SS)
+    # ---- torso: V-shape for men, waist for women
+    chest_w = cw - 10
+    tc = c if o != "vest" else c2
+    bw = (cw + 26 * b.get("bust", 0)) if female else chest_w - 6
+    body = _cr([(cx - nw - 10, y0 - 8), (cx - cw + 30, y0 + 6), (cx - cw, y0 + 80), (cx - bw, y0 + T * 0.3),
+                (cx - ww, wy), (cx - hw * (1.06 if female else 0.94), hipy), (cx + hw * (1.06 if female else 0.94), hipy),
+                (cx + ww, wy), (cx + bw, y0 + T * 0.3), (cx + cw, y0 + 80), (cx + cw - 30, y0 + 6),
+                (cx + nw + 10, y0 - 8)], 4)
+    _poly(d, body, tc, 6)
+    shadow = [p for p in body if p[0] < cx - cw * 0.45] + [(cx - cw * 0.45, hipy), (cx - cw * 0.45, y0 + 10)]
+    _poly(d, shadow, shade(tc, 0.66), 0)
+    if female and b.get("bust", 0) > 0:
+        bs = b.get("bust", 1.0)
+        for sd in (-1, 1):   # chest: soft shading under each side + a highlight on top
+            bx = cx + sd * cw * 0.42
+            r = 92 * bs
+            d.arc([(bx - r) * SS, (y0 + T * 0.18) * SS, (bx + r) * SS, (y0 + T * 0.18 + r * 1.7) * SS], 15, 165,
+                  fill=shade(tc, 0.6), width=5 * SS)
+            d.arc([(bx - r * 0.6) * SS, (y0 + T * 0.17) * SS, (bx + r * 0.6) * SS, (y0 + T * 0.17 + r) * SS], 200, 300,
+                  fill=shade(tc, 1.35) if sum(tc) < 500 else shade(tc, 1.1), width=4 * SS)
+        for sd in (-1, 1):   # hip line
+            d.line(_P(bez((cx + sd * ww, wy + 20), (cx + sd * hw * 1.08, wy + (hipy - wy) * 0.6), (cx + sd * hw, hipy))),
+                   fill=shade(tc, 0.7), width=3 * SS)
+    X = lambda x: cx + (x - 450) * (cw / 182)
+    Yt = lambda y: y0 + (y - 730) * (T / 770)
+    if o == "hoodie":
+        _poly(d, [(X(330), y0 - 18), (X(390), y0 - 70), (X(450), y0 - 18), (X(510), y0 - 70), (X(570), y0 - 18), (cx, y0 + 60)],
+              shade(c, 0.75), 5)
+        d.line(_P([(cx - 25, y0 + 50), (cx - 32, y0 + 200)]), fill=c2, width=5 * SS)
+        d.line(_P([(cx + 25, y0 + 50), (cx + 32, y0 + 200)]), fill=c2, width=5 * SS)
+        _poly(d, [(cx - 110, Yt(1200)), (cx + 110, Yt(1200)), (cx + 130, Yt(1380)), (cx - 130, Yt(1380))], shade(c, 0.85), 4)
+    elif o == "armor":
+        _poly(d, _cr([(cx - cw * 0.66, y0 + 40), (cx + cw * 0.66, y0 + 40), (cx + ww * 0.9, wy), (cx - ww * 0.9, wy)], 3), c2, 5)
+        d.line(_P([(cx, y0 + 40), (cx, wy)]), fill=shade(c2, 0.6), width=5 * SS)
+        for sd in (-1, 1):
+            d.arc([(cx + sd * 60 - 60) * SS, (y0 + 90) * SS, (cx + sd * 60 + 60) * SS, (y0 + 230) * SS], 20, 160,
+                  fill=shade(c2, 0.6), width=4 * SS)
+        _poly(d, [(cx - hw, hipy - 70), (cx + hw, hipy - 70), (cx + hw, hipy - 10), (cx - hw, hipy - 10)], acc, 4)
+    elif o == "cloak":
+        _poly(d, [(cx - 150, y0 - 30), (cx - 200, 470), (cx - 110, 520), (cx - 50, y0 - 10)], c2, 5)
+        _poly(d, [(cx + 150, y0 - 30), (cx + 200, 470), (cx + 110, 520), (cx + 50, y0 - 10)], c2, 5)
+        _poly(d, [(cx - 50, y0 - 10), (cx, y0 + 50), (cx + 50, y0 - 10), (cx + 50, hipy), (cx - 50, hipy)], (30, 30, 44), 4)
+        for k in range(5):
+            y = y0 + 90 + k * T * 0.15
+            _ell(d, (cx - 10, y, cx + 10, y + 20), acc, 2)
+    else:
+        _poly(d, [(cx - 80, y0 - 14), (cx, y0 + 190), (cx + 80, y0 - 14), (cx + 60, y0 - 24), (cx, y0 + 46), (cx - 60, y0 - 24)], c2, 4)
+        if o == "tailcoat":
+            for sd in (-1, 1):
+                _poly(d, _cr([(cx + sd * 120, y0 - 18), (cx, y0 + 190), (cx + sd * 50, wy + 40), (cx + sd * ww, wy + 30),
+                              (cx + sd * (cw - 20), y0 + 110)], 3), shade(c, 1.3), 5)
+            _poly(d, [(cx - 35, y0 + 14), (cx, y0 + 29), (cx + 35, y0 + 14), (cx + 35, y0 + 54), (cx, y0 + 39), (cx - 35, y0 + 54)], acc, 3)
+            for k in range(3):
+                y = y0 + 230 + k * 70 * b["tl"]
+                _ell(d, (cx - 10, y, cx + 10, y + 20), (200, 200, 210), 2)
+        elif o == "jacket":
+            for sd in (-1, 1):
+                _poly(d, _cr([(cx + sd * 120, y0 - 18), (cx, y0 + 190), (cx + sd * 40, hipy), (cx + sd * hw * 0.94, hipy),
+                              (cx + sd * ww, wy), (cx + sd * (cw - 20), y0 + 110)], 3), shade(c, 1.2), 5)
+                # epaulette
+                _poly(d, _cr([(cx + sd * (cw - 80), y0 - 6), (cx + sd * (cw + 20), y0 + 40), (cx + sd * (cw + 10), y0 + 90),
+                              (cx + sd * (cw - 90), y0 + 40)], 3), acc, 4)
+            d.line(_P([(cx - 120, y0 - 18), (cx, y0 + 190), (cx + 120, y0 - 18)]), fill=acc, width=6 * SS)
+            for k in range(4):
+                y = y0 + 230 + k * 80 * b["tl"]
+                _ell(d, (cx - 12, y, cx + 12, y + 24), acc, 2)
+        elif o == "maid":
+            _poly(d, [(cx - 120, y0 - 18), (cx, y0 + 50), (cx + 120, y0 - 18), (cx + 150, y0 + 50), (cx, y0 + 110), (cx - 150, y0 + 50)], c2, 5)
+            _ell(d, (cx - 20, y0 + 50, cx + 20, y0 + 90), (30, 30, 40), 3)
+        elif o == "vest":
+            for sd in (-1, 1):
+                _poly(d, _cr([(cx + sd * 120, y0 - 18), (cx, y0 + 190), (cx + sd * 30, hipy), (cx + sd * hw * 0.94, hipy),
+                              (cx + sd * ww, wy), (cx + sd * (cw - 40), y0 + 90)], 3), c, 5)
+            if b["mus"] > 0.3:   # chest lines under the shirt
+                for sd in (-1, 1):
+                    d.arc([(cx + sd * 70 - 70) * SS, (y0 + 80) * SS, (cx + sd * 70 + 70) * SS, (y0 + 220) * SS], 30, 150,
+                          fill=shade(c2, 0.7), width=3 * SS)
+        if not long_robe:
+            _poly(d, [(cx - hw * 0.95, hipy - 60), (cx + hw * 0.95, hipy - 60), (cx + hw * 0.95, hipy), (cx - hw * 0.95, hipy)],
+                  (40, 34, 34), 4)
+            _poly(d, [(cx - 22, hipy - 60), (cx + 22, hipy - 60), (cx + 22, hipy), (cx - 22, hipy)], acc, 3)
+    return _down(im)
+
+
+def _head(name, expr, m, blink):
+    """(back hair, face + front hair) on the bust canvas, from the original art."""
+    g = C.DESIGN[name]
+    size = (C.CW * C.S, C.CH * C.S)
+
+    def layer(fn, *a):
+        im = Image.new("RGBA", size, (0, 0, 0, 0))
+        fn(ImageDraw.Draw(im), *a)
+        return im.resize((C.CW, C.CH), Image.LANCZOS)
+
+    back = layer(C.hair_back, g)
+    front = layer(lambda d: (C.face(d, g, expr, m, blink), C.beard(d, g) if g.get("beard") else None, C.hair_front(d, g)))
+    # cut away the bust's neck area below the jaw so it doesn't double up with the rig neck
+    return back, front
+
+
+@lru_cache(maxsize=96)
+def head(name, expr, m, blink):
+    return _head(name, expr, m, blink)
+
+
+@lru_cache(maxsize=48)
+def parts(name):
+    g = C.DESIGN[name]
+    G = geom(name)
+    bd = G["b"]
+    sleeve, cuff, _ = _colors(g)
+    skin = g["skin"]
+    aw = bd["aw"]
+    return {
+        "torso": _torso(name),
+        "upper": _limb(G["ua"], 122 * aw, 104 * aw, sleeve, bulge=bd["mus"]),
+        "fore": _limb(G["fa"], 104 * aw, 80 * aw, sleeve, None if bd["rolled"] else cuff, bulge=bd["mus"] * 0.7,
+                      skin_from=0.12 if bd["rolled"] else None, skin=skin),
+        "hands": {k: _hand(k, skin, (225, 230, 240)) for k in ("open", "fist", "point", "sword", "quill")},
+    }
+
+
+@lru_cache(maxsize=512)
+def _scaled(name, key, k_bucket):
+    k = k_bucket / 64
+    p = parts(name)
+    if key == "torso":
+        im = p["torso"]
+        return im.resize((max(1, int(im.width * k)), max(1, int(im.height * k))), Image.BILINEAR), (0, 0)
+    if key.startswith("hand_"):
+        im, piv = p["hands"][key[5:]]
+    else:
+        im, piv = p[key]
+    return im.resize((max(1, int(im.width * k)), max(1, int(im.height * k))), Image.BILINEAR), (piv[0] * k, piv[1] * k)
+
+
+@lru_cache(maxsize=256)
+def _scaled_head(name, expr, m, blink, k_bucket):
+    k = k_bucket / 64
+    b, f = head(name, expr, m, blink)
+    sz = (max(1, int(C.CW * k)), max(1, int(C.CH * k)))
+    return b.resize(sz, Image.BILINEAR), f.resize(sz, Image.BILINEAR)
+
+
+def _paste_rot(dst, im, piv, ang, at):
+    """Paste `im` rotated by `ang` (deg, CCW on screen) so its pivot lands on `at`."""
+    if abs(ang) > 0.3:
+        w, h = im.size
+        r = im.rotate(ang, resample=Image.BICUBIC, expand=True)
+        vx, vy = piv[0] - w / 2, piv[1] - h / 2
+        a = math.radians(ang)
+        rx = vx * math.cos(a) + vy * math.sin(a)
+        ry = -vx * math.sin(a) + vy * math.cos(a)
+        px, py = r.width / 2 + rx, r.height / 2 + ry
+        im = r
+    else:
+        px, py = piv
+    dst.alpha_composite(im, (int(at[0] - px), int(at[1] - py)))
+
+
+# ------------------------------------------------------------------ poses
+# arm = (upper, fore, hand); angles outward-from-down. Legs = (spread) extra.
+POSES = {
+    "idle": ((7, 3, "open"), (7, 3, "open")),
+    "talk": ((7, 3, "open"), (28, 118, "open")),
+    "talk2": ((26, 112, "open"), (7, 3, "open")),
+    "cross": ((10, -96, "fist"), (12, -86, "fist")),
+    "hips": ((38, -38, "fist"), (38, -38, "fist")),
+    "chest": ((4, -128, "open"), (7, 3, "open")),
+    "shock": ((62, 150, "open"), (62, 150, "open")),
+    "angry": ((10, 6, "fist"), (42, 172, "fist")),
+    "fists": ((18, -112, "fist"), (18, -112, "fist")),
+    "sad": ((2, -24, "open"), (2, -24, "open")),
+    "write": ((7, 3, "open"), (14, -102, "quill")),
+    "write_air": ((7, 3, "open"), (58, 132, "point")),
+    "point": ((7, 3, "open"), (-82, -86, "point")),
+    "guard": ((24, -150, "fist"), (24, -140, "fist")),
+    "punch": ((24, -150, "fist"), (-88, -90, "fist")),
+    "sword_up": ((10, -40, "open"), (150, 176, "sword")),
+    "sword_down": ((10, -40, "open"), (-38, -70, "sword")),
+    "sword_guard": ((10, -60, "fist"), (24, -60, "sword")),
+    "dodge": ((60, 140, "open"), (50, 130, "open")),
+}
+FIGHT = {"punch", "guard", "sword_up", "sword_down", "sword_guard", "dodge"}
+
+
+def _lerp_pose(a, b, k):
+    out = []
+    for (u0, f0, h0), (u1, f1, h1) in zip(POSES[a] if isinstance(a, str) else a, POSES[b] if isinstance(b, str) else b):
+        out.append((u0 + (u1 - u0) * k, f0 + (f1 - f0) * k, h1 if k > 0.5 else h0))
+    return tuple(out)
+
+
+def ease(x):
+    x = max(0.0, min(1.0, x))
+    return x * x * (3 - 2 * x)
+
+
+SWORD_USERS = {"Hal", "Aria", "Bram", "Lucien", "Guard"}
+
+
+def choose(name, words, line, speaking, t_rel, on_right):
+    """-> (arms, body_dx, body_dy, wide) for this character at t_rel seconds into the line."""
+    emo = line.get("emotion", "")
+    sfx = line.get("sfx", [])
+    explicit = next((w[5:] for w in words if w.startswith("pose:")), None)
+    expr_word = next((w for w in words if w in ("shock", "panic", "nervous", "angry", "shout", "smile", "smirk", "sad",
+                                                  "determined", "deadpan", "thoughtful", "warm", "pain", "awe", "serious",
+                                                  "dry", "suspicious", "sleep")), "")
+    dx = dy = 0.0
+    wide = False
+    ph = (hash(name) % 7) * 0.4
+    if explicit:
+        pose = explicit
+    elif expr_word == "sleep":
+        pose = "idle"
+    elif any(s in sfx for s in ("blade_swing", "blade_draw")) and name in SWORD_USERS:
+        k = t_rel / 0.42
+        if k < 1:
+            arms = _lerp_pose("sword_up", "sword_down", ease(k))
+            return _mirror(arms, on_right), (1 - k) * 0 + 30 * math.sin(math.pi * min(1, k)) * (-1 if on_right else 1), 0, True
+        pose = "sword_guard"
+        wide = True
+    elif speaking and "quill" in sfx and name == "Corvin" or (speaking and "magic_flare" in sfx and name == "Corvin"):
+        pose = "write_air"
+    elif "quill" in sfx and name in ("Kai", "Vesper", "Seren", "Lucien"):
+        pose = "write"
+    elif any(s in sfx for s in ("impact", "impact_big", "whoosh")) and expr_word in ("pain", "shock", "panic"):
+        k = t_rel / 0.35
+        arms = _lerp_pose("dodge", "guard", ease(k))
+        dx = (1 - ease(k)) * 60 * (1 if on_right else -1)
+        return _mirror(arms, on_right), dx, 0, False
+    elif speaking and any(s in sfx for s in ("impact", "impact_big", "whoosh")) and expr_word in ("angry", "shout", "determined"):
+        k = t_rel / 0.22
+        arms = _lerp_pose("guard", "punch", ease(k)) if k < 1 else _lerp_pose("punch", "guard", ease((t_rel - 0.22) / 0.5))
+        dx = 50 * math.sin(math.pi * min(1, t_rel / 0.6)) * (-1 if on_right else 1)
+        return _mirror(arms, on_right), dx, 0, False
+    elif expr_word in ("shock", "panic"):
+        pose = "shock"
+    elif expr_word in ("angry", "shout") and speaking:
+        pose = "angry"
+    elif expr_word == "determined":
+        pose = "fists"
+    elif expr_word in ("deadpan", "dry", "suspicious") or (expr_word == "smirk" and not speaking):
+        pose = "cross"
+    elif expr_word == "smirk":
+        pose = "hips"
+    elif expr_word in ("sad",):
+        pose = "sad"
+    elif expr_word in ("warm", "thoughtful"):
+        pose = "chest"
+    elif speaking:
+        pose = "talk" if (hash(line.get("text", "")) % 2) else "talk2"
+    else:
+        pose = "idle"
+    arms = POSES[pose]
+    # settle in from idle at the start of the line, then live motion
+    k = ease(t_rel / 0.3)
+    arms = _lerp_pose("idle", pose, k)
+    live = []
+    for j, (u, f, h) in enumerate(arms):
+        if pose in ("talk", "talk2") and speaking and f > 60:
+            f += 14 * math.sin(2 * math.pi * (t_rel / 1.3) + ph)
+            u += 5 * math.sin(2 * math.pi * (t_rel / 1.3) + ph + 0.6)
+        elif pose == "angry" and f > 100:
+            f += 7 * math.sin(t_rel * 22)
+        elif pose == "shock":
+            f += 4 * math.sin(t_rel * 30 + j)
+        elif pose == "write" and h == "quill":
+            f += 6 * math.sin(t_rel * 9) + 3 * math.sin(t_rel * 23)
+            u += 3 * math.sin(t_rel * 5)
+        elif pose == "write_air" and h == "point":
+            f += 22 * math.sin(t_rel * 5.5)
+            u += 10 * math.sin(t_rel * 5.5 + 1)
+        else:
+            u += 2.2 * math.sin(2 * math.pi * t_rel / 3.1 + ph + j)
+            f += 3 * math.sin(2 * math.pi * t_rel / 3.1 + ph + j + 0.5)
+        live.append((u, f, h))
+    return _mirror(tuple(live), on_right), dx, dy, wide or pose in FIGHT
+
+
+def _mirror(arms, on_right):
+    """Poses are authored with the 'acting' arm on screen-right; characters on the right side of the
+    frame act with their screen-left arm (towards the centre)."""
+    if on_right:
+        return (arms[1], arms[0])
+    return arms
+
+
+# ------------------------------------------------------------------ draw
+def draw(layer, name, expr, m, blink, arms, k, X, Y, tilt=0.0, body_dx=0.0, body_dy=0.0, trail=None):
+    """Composite the full figure onto `layer`. (X, Y) = where the bust face anchor (450, 425) lands;
+    k = output pixels per rig unit."""
+    G = geom(name)
+    bd = G["b"]
+    k = k * bd["sc"]
+    kb = max(4, int(round(k * 64)))
+    k = kb / 64
+    tilt = tilt + bd["stoop"] * 0.0
+    ox = X + body_dx * k - (450 + OX) * k
+    oy = Y + body_dy * k - 425 * k + bd["stoop"] * 6 * k
+    to = lambda p: (ox + p[0] * k, oy + p[1] * k)
+    hb, hf = _scaled_head(name, expr, m, blink, kb)
+    neck = to((OX + 450, 640 + bd["stoop"] * 4))
+    hpiv = (450 * k, 640 * k)
+    _paste_rot(layer, hb, hpiv, tilt, neck)
+    torso, _ = _scaled(name, "torso", kb)
+    layer.alpha_composite(torso, (int(ox), int(oy + bd["stoop"] * 4 * k)))
+    _paste_rot(layer, hf, hpiv, tilt, neck)
+    up, up_piv = _scaled(name, "upper", kb)
+    fo, fo_piv = _scaled(name, "fore", kb)
+    UAk, FAk = G["ua"], G["fa"]
+    for side, sh, (ua, fa, hand) in ((-1, G["sh_l"], arms[0]), (1, G["sh_r"], arms[1])):
+        a_u = side * ua
+        a_f = side * fa
+        s = to((sh[0], sh[1] + bd["stoop"] * 4))
+        e = (s[0] + math.sin(math.radians(a_u)) * UAk * k, s[1] + math.cos(math.radians(a_u)) * UAk * k)
+        w = (e[0] + math.sin(math.radians(a_f)) * FAk * k, e[1] + math.cos(math.radians(a_f)) * FAk * k)
+        _paste_rot(layer, up, up_piv, a_u, s)
+        _paste_rot(layer, fo, fo_piv, a_f, e)
+        hi, hpv = _scaled(name, "hand_" + hand, kb)
+        if side == -1 and hand in ("open", "point", "quill", "sword"):
+            hi = hi.transpose(Image.FLIP_LEFT_RIGHT)
+            hpv = (hi.width - hpv[0], hpv[1])
+        _paste_rot(layer, hi, hpv, a_f, w)
+        if trail is not None and hand in ("point", "quill"):
+            trail.append(w)

@@ -13,6 +13,7 @@ from PIL import Image, ImageDraw
 
 import backgrounds as BGS
 import characters as CH
+import rig as RIG
 import effects as FX
 import inserts as INS
 import ui_system as UI
@@ -346,13 +347,14 @@ class Renderer:
             raw = next((w_ for w_ in words if w_ in EXPR), "calm")
             if exp == "shock" and age_sh < 0.3:
                 size = int(size * (1 + 0.07 * (1 - ease(age_sh / 0.3))) / 4) * 4
-            img = self._scaled_char(name, exp, m, blink, sil, size)
+            use_rig = not sil and "erasing" not in words and "erasing" not in shot["v"]["flags"] and "fade" not in words
+            img = None if use_rig else self._scaled_char(name, exp, m, blink, sil, size)
             tilt = 0.0
             nod = 0.0
             if speaking and not sil:
                 tilt = 1.4 * math.sin(2 * math.pi * t / 1.9 + ph) + (1.2 if line["emotion"] in ("shout", "angry") else 0)
                 nod = 4 * abs(math.sin(2 * math.pi * t / 0.8)) * size / 900
-            if tilt:
+            if tilt and img is not None:
                 img = img.rotate(tilt, resample=Image.BICUBIC, center=(size / 2, 600 * size / 900))
             breath += nod + 3 * math.sin(2 * math.pi * t / 2.7 + ph) * size / 900
             sway = 4 * math.sin(2 * math.pi * t / 5.3 + ph) * size / 900
@@ -386,6 +388,22 @@ class Renderer:
                 img.putalpha(img.getchannel("A").point(lambda v: int(v * alpha)))
             if sil and name == "Varn":
                 BGS.glow(layer, FIRE, (X - size * 0.5, Y - fy, X + size * 0.5, Y + size), 90, 70)
+            if use_rig:
+                k_ = size / 900
+                arms, bdx, bdy, wide = RIG.choose(name, words, line, speaking, t - line["start"], X > self.W / 2)
+                # heights: taller people stand taller (feet share one floor), relative to Kai
+                Yr = Y + (RIG.foot_offset("Kai") - RIG.foot_offset(name)) * k_ * 0.55
+                if wide and "closeup" not in words and "closeup" not in shot["v"]["flags"]:
+                    k_ *= 0.62
+                    Yr = self.H * 0.97 - RIG.foot_offset(name) * k_
+                trail = [] if "write_air" in str(arms) else None
+                RIG.draw(layer, name, exp, m, blink, arms, k_, X, Yr, tilt, bdx, bdy)
+                if not sil:
+                    FX.manpu(layer, raw, X, Yr - 425 * k_, 900 * k_, t)
+                nfl = next((int(w_[5:]) for w_ in words if re.fullmatch(r"flags\d+", w_)), None)
+                if nfl is not None:
+                    self.draw_head_flags(layer, X, Yr - 425 * k_ + 900 * k_ * 0.1, 900 * k_, nfl, t)
+                continue
             layer.alpha_composite(img, (int(X - size / 2), int(Y - fy)))
             if not sil:
                 FX.manpu(layer, raw, X, Y - fy, size, t)
