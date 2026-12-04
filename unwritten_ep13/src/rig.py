@@ -490,9 +490,14 @@ def _crisp(im):
 
 @lru_cache(maxsize=96)
 def head(name, expr, m, blink):
-    fb, ff = AI_DIR / f"{name}_{expr}_{m}_{int(blink)}_back.png", AI_DIR / f"{name}_{expr}_{m}_{int(blink)}_front.png"
-    if fb.exists() and ff.exists():      # anime pass (generated at 512x640: crisp it up for close-ups)
-        return tuple(_crisp(Image.open(f).convert("RGBA")) for f in (fb, ff))
+    # anime pass (generated at 512x640: crisp it up for close-ups); a character with an anime pass but without
+    # this expression borrows the nearest generated one, so the style never drops back to the flat drawing
+    near = {"shock": ("shock", "angry", "calm", "smirk"), "angry": ("angry", "shock", "calm", "smirk"),
+            "smirk": ("smirk", "calm", "angry", "shock")}.get(expr, (expr, "calm", "smirk", "shock", "angry"))
+    for e in near:
+        fb, ff = AI_DIR / f"{name}_{e}_{m}_{int(blink)}_back.png", AI_DIR / f"{name}_{e}_{m}_{int(blink)}_front.png"
+        if fb.exists() and ff.exists():
+            return tuple(_crisp(Image.open(f).convert("RGBA")) for f in (fb, ff))
     return _head(name, expr, m, blink)
 
 
