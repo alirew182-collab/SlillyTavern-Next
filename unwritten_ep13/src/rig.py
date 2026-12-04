@@ -10,6 +10,7 @@ so arms have room. Angles are degrees from "hanging straight down", positive = a
 body's centre line (outward), negative = across the body.
 """
 import math
+import numpy as np
 from functools import lru_cache
 
 from PIL import Image, ImageDraw
@@ -376,7 +377,7 @@ def _torso(name):
     # anime cel touches: cast shadow from the head on the upper chest, rim light on the lit side
     d.chord([(cx - nw * 2.2) * SS, (y0 - 70) * SS, (cx + nw * 2.2) * SS, (y0 + 70) * SS], 0, 180, fill=shade(tc, 0.7))
     rim = [p for p in body if p[0] > cx + cw * 0.55]
-    if len(rim) > 2:
+    if len(rim) > 2 and not C.CLEAN:
         d.line(_P(rim), fill=shade(tc, 1.6) if sum(tc) < 400 else shade(tc, 1.15), width=5 * SS)
     if female and b.get("bust", 0) > 0:
         bs = b.get("bust", 1.0)
@@ -496,13 +497,72 @@ def parts(name):
     sleeve, cuff, _ = _colors(g)
     skin = g["skin"]
     aw = bd["aw"]
-    out = _parts_code(name, g, G, bd, sleeve, cuff, skin, aw)
+    out = dict(parts_code(name))
     if (AI_DIR / f"{name}_torso.png").exists():      # anime pass: same shapes/pivots, repainted
         out["torso"] = Image.open(AI_DIR / f"{name}_torso.png").convert("RGBA")
         for k in ("upper", "fore"):
             out[k] = (Image.open(AI_DIR / f"{name}_{k}.png").convert("RGBA"), out[k][1])
+        # painted shoulder lives on the torso: fade the sleeve's top cap into it (no square block at the joint)
+        im, piv = out["upper"]
+        a = np.asarray(im.getchannel("A"), np.float32)
+        y = np.arange(im.height, dtype=np.float32)[:, None]
+        y0, y1 = piv[1] - 30, piv[1] + G["ua"] * 0.14
+        a = a * np.clip((y - y0) / (y1 - y0), 0, 1) ** 0.8
+        im.putalpha(Image.fromarray(a.astype(np.uint8)))
         out["hands"] = {h: (Image.open(AI_DIR / f"{name}_hand_{h}.png").convert("RGBA"), v[1]) for h, v in out["hands"].items()}
     return out
+
+
+@lru_cache(maxsize=48)
+def parts_code(name):
+    g = C.DESIGN[name]
+    G = geom(name)
+    bd = G["b"]
+    sleeve, cuff, _ = _colors(g)
+    return _parts_code(name, g, G, bd, sleeve, cuff, g["skin"], bd["aw"])
+
+
+def layout(name, expr="calm", arms=None, m=0, blink=False):
+    """Code-drawn figure at k=1 (no stoop) as placed parts, for the anime pass.
+    Returns (size, items); item = dict(key, im, piv, ang, at). Composite order = list order."""
+    G = geom(name)
+    p = parts_code(name)
+    hb, hf = _head(name, expr, m, blink)
+    torso = p["torso"]
+    items = [dict(key="head_back", im=hb, piv=(0, 0), ang=0, at=(OX, 0)),
+             dict(key="torso", im=torso, piv=(0, 0), ang=0, at=(0, 0)),
+             dict(key="head_front", im=hf, piv=(0, 0), ang=0, at=(OX, 0))]
+    for side, sh, (ua, fa, hand) in ((-1, G["sh_l"], arms[0]), (1, G["sh_r"], arms[1])) if arms else ():
+        a_u, a_f = side * ua, side * fa
+        e = (sh[0] + math.sin(math.radians(a_u)) * G["ua"], sh[1] + math.cos(math.radians(a_u)) * G["ua"])
+        w = (e[0] + math.sin(math.radians(a_f)) * G["fa"], e[1] + math.cos(math.radians(a_f)) * G["fa"])
+        hi, hpv = p["hands"][hand]
+        if side == -1 and hand in ("open", "point", "quill", "sword"):
+            hi = hi.transpose(Image.FLIP_LEFT_RIGHT)
+            hpv = (hi.width - hpv[0], hpv[1])
+        sd = "L" if side < 0 else "R"
+        items += [dict(key="upper_" + sd, im=p["upper"][0], piv=p["upper"][1], ang=a_u, at=sh),
+                  dict(key="fore_" + sd, im=p["fore"][0], piv=p["fore"][1], ang=a_f, at=e),
+                  dict(key=f"hand_{hand}_" + sd, im=hi, piv=hpv, ang=a_f, at=w)]
+    return (RW, torso.height), items
+
+
+def compose(size, items, keys=None):
+    out = Image.new("RGBA", size, (0, 0, 0, 0))
+    for it in items:
+        if keys is None or it["key"] in keys:
+            _paste_rot(out, it["im"], it["piv"], it["ang"], it["at"])
+    return out
+
+
+def extract(painted, it):
+    """Inverse of _paste_rot: cut part `it` back out of a painted full-figure canvas (alpha from the code part)."""
+    at, piv, im = it["at"], it["piv"], it["im"]
+    src = painted.rotate(-it["ang"], resample=Image.BICUBIC, center=at) if abs(it["ang"]) > 0.3 else painted
+    x0, y0 = int(round(at[0] - piv[0])), int(round(at[1] - piv[1]))
+    crop = src.crop((x0, y0, x0 + im.width, y0 + im.height)).convert("RGBA")
+    crop.putalpha(im.getchannel("A"))
+    return crop
 
 
 def _parts_code(name, g, G, bd, sleeve, cuff, skin, aw):

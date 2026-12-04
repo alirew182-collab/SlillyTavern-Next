@@ -359,13 +359,25 @@ def beard(d, g):
     curve(d, [(410, 535), (450, 525), (490, 535)], shade(c, 0.7), 6)   # moustache
 
 
+CLEAN = False      # anime-pass input: no hard face shadow plane, no rim light (the model shades itself)
+
+
 def face(d, g, expr, m, blink):
     poly(d, FACE, g["skin"], w=6)
     # cel shadow: left cheek + under the hairline
+    if not CLEAN:
+        _face_shadow(d, g)
+    # ears
+    _face_rest(d, g, expr, m, blink)
+
+
+def _face_shadow(d, g):
     poly(d, [(275, 330), (285, 450), (330, 540), (400, 600), (360, 470), (330, 360)],
          shade(g["skin"], 0.8), outline=None)
     poly(d, [(300, 220), (600, 220), (610, 290), (290, 290)], shade(g["skin"], 0.82), outline=None)
-    # ears
+
+
+def _face_rest(d, g, expr, m, blink):
     for side in (-1, 1):
         ex = 450 + side * 178
         ellipse(d, (ex - 22, 380, ex + 22, 470), g["skin"], w=4)
@@ -428,7 +440,8 @@ def _render(name, expr, m, blink, silhouette=False):
     rim_a = rim_a.filter(ImageFilter.GaussianBlur(1.2))
     rim = Image.new("RGBA", (CW, CH), g["rim"] + (0,))
     rim.putalpha(rim_a.point(lambda v: min(255, int(v * 1.6))))
-    img.alpha_composite(rim)
+    if not CLEAN:
+        img.alpha_composite(rim)
     # soft glow halo behind (for drama)
     return img
 
