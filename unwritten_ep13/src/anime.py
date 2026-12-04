@@ -84,12 +84,12 @@ def pipe():
     return _pipe
 
 
-def _gen(src, prompt, seed, neg=NEG):
+def _gen(src, prompt, seed, neg=NEG, strength=STRENGTH, size=None):
     import torch
     bg = Image.new("RGBA", src.size, (122, 128, 146, 255))
     bg.alpha_composite(src)
-    x = bg.convert("RGB").resize((GW, GH), Image.LANCZOS)
-    im = pipe()(prompt, negative_prompt=neg, image=x, strength=STRENGTH, num_inference_steps=8,
+    x = bg.convert("RGB").resize(size or (GW, GH), Image.LANCZOS)
+    im = pipe()(prompt, negative_prompt=neg, image=x, strength=strength, num_inference_steps=8,
                 guidance_scale=1.5, generator=torch.Generator().manual_seed(seed)).images[0]
     return im.resize(src.size, Image.LANCZOS)
 
@@ -214,6 +214,101 @@ def used_in_timeline(tl_path):
     return sorted(need)
 
 
+# ===========================================================================
+# ANIME PASS FOR THE FULL-BODY RIG: heads (per expression, mouth, blink) and body parts are
+# repainted by the model at moderate strength; shapes (alpha) stay the code-drawn ones, so
+# builds, heights and faces stay recognisable. Results: build/cache/rig_ai/.
+# ===========================================================================
+RIG_OUT = CACHE / "rig_ai"
+HEAD_STRENGTH = 0.45
+BODY_STRENGTH = 0.38
+
+
+def _neg(name):
+    return NEG if C.DESIGN[name].get("female") else NEG + ", " + NEG_MALE
+
+
+def _keep_alpha(ai, orig):
+    out = ai.convert("RGBA")
+    out.putalpha(orig.getchannel("A"))
+    return out
+
+
+def rig_head(name, expr):
+    import rig
+    RIG_OUT.mkdir(parents=True, exist_ok=True)
+    fn = lambda m, b, part: RIG_OUT / f"{name}_{expr}_{m}_{int(b)}_{part}.png"
+    if all(fn(m, b, p).exists() for m in (0, 1, 2) for b in (0, 1) for p in ("back", "front")):
+        return
+    prompt = f"{EXPR_TXT[expr]}, {PROMPTS.get(name, '')}, {POS}"
+    neg = _neg(name)
+    seed = sum(map(ord, name)) * 7 + 11
+    gen = lambda m, b, extra="": _grade(_gen(C._render(name, expr, m, b), prompt + extra, seed, neg, HEAD_STRENGTH))
+    base = gen(0, False)
+    v2 = gen(2, False, ", open mouth, talking")
+    bl = gen(0, True, ", closed eyes")
+    frames = {(0, 0): base, (2, 0): Image.composite(v2, base, _soft_box(base.size, [MOUTH_BOX2]))}
+    mb = MOUTH_BOX2
+    crop = v2.crop(mb)
+    half = crop.resize((crop.width, int(crop.height * 0.62)), Image.LANCZOS)
+    v1 = base.copy()
+    v1.paste(half, (mb[0], mb[1] + int(crop.height * 0.12)))
+    frames[(1, 0)] = Image.composite(v1, base, _soft_box(base.size, [(mb[0] + 25, mb[1] + 18, mb[2] - 25, mb[3] - 30)], 12))
+    em = _soft_box(base.size, EYE_BOXES2, 12)
+    for m in (0, 1, 2):
+        frames[(m, 1)] = Image.composite(bl, frames[(m, 0)], em)
+    for (m, b), im in frames.items():
+        ob, of = rig._head(name, expr, m, bool(b))
+        _keep_alpha(im, of).save(fn(m, b, "front"))
+        _keep_alpha(im, ob).save(fn(m, b, "back"))
+
+
+# v1 bust geometry: mouth ~ (450, 560), eyes at 450±86, y 425
+MOUTH_BOX2 = (380, 520, 520, 610)
+EYE_BOXES2 = ((280, 360, 450, 490), (450, 360, 620, 490))
+
+
+def rig_body(name):
+    import rig
+    RIG_OUT.mkdir(parents=True, exist_ok=True)
+    out = RIG_OUT / f"{name}_torso.png"
+    if out.exists():
+        return
+    p = rig.parts(name)
+    neg = _neg(name)
+    seed = sum(map(ord, name)) * 3 + 5
+    desc = PROMPTS.get(name, "")
+    torso = p["torso"]
+    box = torso.getbbox()
+    crop = torso.crop(box)
+    w, h = crop.size
+    gw = 512
+    gh = int(round(gw * h / w / 8) * 8)
+    gh = min(gh, 1024)
+    ai = _grade(_gen(crop, f"full body, standing, {desc}, anime screencap, cel shading, masterpiece, best quality",
+                     seed, neg + ", head, face", BODY_STRENGTH, (gw, gh)))
+    full = Image.new("RGBA", torso.size, (0, 0, 0, 0))
+    full.paste(_keep_alpha(ai, crop), box[:2])
+    # limbs and hands: laid out on one sheet, repainted lightly together
+    keys = ["upper", "fore"] + [f"hand_{k}" for k in p["hands"]]
+    ims = [p["upper"][0], p["fore"][0]] + [p["hands"][k][0] for k in p["hands"]]
+    W = sum(i.width for i in ims) + 20 * len(ims)
+    H = max(i.height for i in ims)
+    sheet = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    x = 0
+    pos = []
+    for im in ims:
+        sheet.alpha_composite(im, (x, 0))
+        pos.append(x)
+        x += im.width + 20
+    gw = 768
+    gh = max(256, int(round(gw * H / W / 8) * 8))
+    ai = _grade(_gen(sheet, f"anime screencap, cel shading, {desc}, sleeves, hands", seed + 1, neg, 0.3, (gw, min(gh, 1024))))
+    for k, im, x in zip(keys, ims, pos):
+        _keep_alpha(ai.crop((x, 0, x + im.width, im.height)), im).save(RIG_OUT / f"{name}_{k}.png")
+    full.save(out)
+
+
 if __name__ == "__main__":
     cmd = sys.argv[1]
     if cmd == "pregen":
@@ -221,6 +316,21 @@ if __name__ == "__main__":
         print(len(todo), "char/expr pairs:", todo, flush=True)
         for i, (n, e) in enumerate(todo):
             make(n, e)
+            print(f"[{i + 1}/{len(todo)}] {n} {e}", flush=True)
+    elif cmd == "rig":
+        for n in sys.argv[2].split(","):
+            rig_body(n)
+            for e in (sys.argv[3].split(",") if len(sys.argv) > 3 else ["calm"]):
+                rig_head(n, e)
+            print("rig ok", n, flush=True)
+    elif cmd == "rigpregen":
+        todo = used_in_timeline(sys.argv[2])
+        names = sorted({n for n, _ in todo})
+        for n in names:
+            rig_body(n)
+            print("body", n, flush=True)
+        for i, (n, e) in enumerate(todo):
+            rig_head(n, e)
             print(f"[{i + 1}/{len(todo)}] {n} {e}", flush=True)
     elif cmd == "bgs":
         prompts = json.load(open(sys.argv[2]))

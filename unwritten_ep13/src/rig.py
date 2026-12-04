@@ -385,8 +385,14 @@ def _head(name, expr, m, blink):
     return back, front
 
 
+AI_DIR = C.CACHE / "rig_ai"
+
+
 @lru_cache(maxsize=96)
 def head(name, expr, m, blink):
+    fb, ff = AI_DIR / f"{name}_{expr}_{m}_{int(blink)}_back.png", AI_DIR / f"{name}_{expr}_{m}_{int(blink)}_front.png"
+    if fb.exists() and ff.exists():      # anime pass
+        return Image.open(fb).convert("RGBA"), Image.open(ff).convert("RGBA")
     return _head(name, expr, m, blink)
 
 
@@ -398,6 +404,16 @@ def parts(name):
     sleeve, cuff, _ = _colors(g)
     skin = g["skin"]
     aw = bd["aw"]
+    out = _parts_code(name, g, G, bd, sleeve, cuff, skin, aw)
+    if (AI_DIR / f"{name}_torso.png").exists():      # anime pass: same shapes/pivots, repainted
+        out["torso"] = Image.open(AI_DIR / f"{name}_torso.png").convert("RGBA")
+        for k in ("upper", "fore"):
+            out[k] = (Image.open(AI_DIR / f"{name}_{k}.png").convert("RGBA"), out[k][1])
+        out["hands"] = {h: (Image.open(AI_DIR / f"{name}_hand_{h}.png").convert("RGBA"), v[1]) for h, v in out["hands"].items()}
+    return out
+
+
+def _parts_code(name, g, G, bd, sleeve, cuff, skin, aw):
     return {
         "torso": _torso(name),
         "upper": _limb(G["ua"], 122 * aw, 104 * aw, sleeve, bulge=bd["mus"]),
