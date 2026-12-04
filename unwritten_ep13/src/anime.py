@@ -220,8 +220,8 @@ def used_in_timeline(tl_path):
 # builds, heights and faces stay recognisable. Results: build/cache/rig_ai/.
 # ===========================================================================
 RIG_OUT = CACHE / "rig_ai"
-HEAD_STRENGTH = 0.45
-BODY_STRENGTH = 0.38
+HEAD_STRENGTH = 0.6
+BODY_STRENGTH = 0.5
 
 
 def _neg(name):
