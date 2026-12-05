@@ -1097,9 +1097,59 @@ def mix_c(a, b, t):
 INSERTS["difficulty"] = difficulty
 
 
+def outline_card(w, h, t, raw):
+    """An author's outline index card: typed heading, a handwritten line in Kai's right-leaning hand.
+    text:THE READER / (send him.)  -> '(send him' in black ink;  '(send him a friend.)' adds 'a friend.' in a second,
+    blue hand that writes itself in."""
+    head, hand = [x.strip() for x in raw.split(" / ", 1)]
+    im = _canvas(w, h, (18, 16, 26), (40, 34, 30))
+    s_ = min(w, h) / 1080
+    s_ *= min(1.0, w * 0.86 / (980 * s_))
+    cw, ch = int(980 * s_), int(600 * s_)
+    BGS.glow(im, (255, 226, 160), (w / 2 - cw * 0.8, h / 2 - ch * 0.9, w / 2 + cw * 0.8, h / 2 + ch * 0.9), 110, 150)
+    card_ = Image.new("RGBA", (cw, ch), (250, 247, 236, 255))
+    d = ImageDraw.Draw(card_)
+    d.line([(0, int(120 * s_)), (cw, int(120 * s_))], fill=(220, 80, 90, 255), width=max(2, int(4 * s_)))
+    for k in range(1, 6):
+        y = int(120 * s_ + k * 82 * s_)
+        d.line([(0, y), (cw, y)], fill=(150, 190, 230, 255), width=max(1, int(3 * s_)))
+    d.text((int(50 * s_), int(62 * s_)), head.upper(), font=font("mono", int(58 * s_)), fill=(40, 36, 44, 255), anchor="lm")
+    d.rectangle([0, 0, cw - 1, ch - 1], outline=(120, 110, 100, 255), width=max(2, int(4 * s_)))
+    base, extra = hand, ""
+    if "friend" in hand:
+        base, extra = "(send him", hand.replace("(send him", "").strip()
+    fnt = font("sans", int(86 * s_), "Medium")
+    layer = Image.new("RGBA", (cw * 2, ch), (0, 0, 0, 0))
+    ld = ImageDraw.Draw(layer)
+    x0, y0 = int(80 * s_), int(120 * s_ + 2 * 82 * s_ - 70 * s_)
+    ld.text((x0, y0), base, font=fnt, fill=(28, 26, 40, 255))
+    if extra:
+        wb = ld.textlength(base + " ", font=fnt)
+        k = max(0.0, min(1.0, (t - 0.5) / 1.6))
+        shown = extra[:int(round(len(extra) * k))]
+        ld.text((x0 + wb, y0), shown, font=fnt, fill=(30, 70, 170, 255))
+    # handwriting slant: shear so the letters lean right
+    sh = 0.28
+    layer = layer.transform(layer.size, Image.AFFINE, (1, sh, -sh * ch * 0.6, 0, 1, 0), Image.BICUBIC)
+    card_.alpha_composite(layer.crop((0, 0, cw, ch)))
+    rot = card_.rotate(-3.5, resample=Image.BICUBIC, expand=True)
+    shadow = Image.new("RGBA", rot.size, (0, 0, 0, 0))
+    shadow.paste((0, 0, 0, 140), mask=rot.split()[3])
+    shadow = shadow.filter(ImageFilter.GaussianBlur(int(18 * s_)))
+    pz = 1 + 0.03 * min(1.0, t / 3)
+    rot = rot.resize((int(rot.width * pz), int(rot.height * pz)), Image.LANCZOS)
+    cx, cy = (w - rot.width) // 2, (h - rot.height) // 2 - int((60 if w > h else 0) * s_)
+    im.alpha_composite(shadow, (cx + int(16 * s_), cy + int(22 * s_)))
+    im.alpha_composite(rot, (cx, cy))
+    return im
+
+
 def card(w, h, t, flags=()):
     """A single playing card flipping face-up: text:ACE OF HEARTS | CROWN OF ASH | FACE DOWN | TWO CARDS."""
-    txt = (_flag_text(flags) or "ACE OF HEARTS").upper()
+    raw = _flag_text(flags) or "ACE OF HEARTS"
+    if " / " in raw:
+        return outline_card(w, h, t, raw)
+    txt = raw.upper()
     ash = "ASH" in txt
     two = "TWO" in txt
     im = _canvas(w, h, (8, 20, 14), (20, 60, 40))

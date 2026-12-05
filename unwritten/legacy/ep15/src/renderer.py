@@ -395,7 +395,9 @@ class Renderer:
                 k_ = size / 900
                 arms, bdx, bdy, wide = RIG.choose(name, words, line, speaking, t - line["start"], X > self.W / 2)
                 # heights: taller people stand taller (feet share one floor), relative to Kai
-                Yr = Y + (RIG.foot_offset("Kai") - RIG.foot_offset(name)) * k_ * 0.55
+                solo_close = len(shot["v"]["chars"]) <= 1 and ("closeup" in words or "closeup" in shot["v"]["flags"])
+                # a solo close-up frames the face whatever the height (Pip was cropped to her hair)
+                Yr = Y + (RIG.foot_offset("Kai") - RIG.foot_offset(name)) * k_ * (0.08 if solo_close else 0.55)
                 if wide and "closeup" not in words and "closeup" not in shot["v"]["flags"]:
                     k_ *= 0.62
                     Yr = self.H * 0.97 - RIG.foot_offset(name) * k_
