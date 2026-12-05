@@ -1,0 +1,2549 @@
+{
+ "series": "UNWRITTEN",
+ "episode": 15,
+ "title": "The Last Level",
+ "full_title": "UNWRITTEN · Ep. 15 — The Last Level",
+ "scenes": [
+  {
+   "scene": "s01_hook",
+   "title": "Hook: the last page",
+   "ambience": "manor_night",
+   "music": "tension_pulse"
+  },
+  {
+   "scene": "s02_tear",
+   "title": "Day 96: the sky",
+   "ambience": "manor_dawn",
+   "music": "dark_pad"
+  },
+  {
+   "scene": "s03_truth",
+   "title": "Night 96: where I come from",
+   "ambience": "manor_night",
+   "music": "resolve"
+  },
+  {
+   "scene": "s04_phone",
+   "title": "Day 97: two percent",
+   "ambience": "manor_day",
+   "music": "investigation"
+  },
+  {
+   "scene": "s05_cassius",
+   "title": "Night 97: the other reader's offer",
+   "ambience": "manor_night",
+   "music": "dark_pad"
+  },
+  {
+   "scene": "s06_go",
+   "title": "Day 98: everybody says go",
+   "ambience": "manor_day",
+   "music": "resolve"
+  },
+  {
+   "scene": "s07_hana",
+   "title": "Night 98: two coffees",
+   "ambience": "manor_night",
+   "music": "resolve"
+  },
+  {
+   "scene": "s08_lucien",
+   "title": "Day 99: the prince asks a question",
+   "ambience": "manor_day",
+   "music": "dark_pad"
+  },
+  {
+   "scene": "s08b_dinner",
+   "title": "Night 99: the last dinner",
+   "ambience": "manor_night",
+   "music": "light_ostinato"
+  },
+  {
+   "scene": "s09_erase",
+   "title": "Day 100: the white",
+   "ambience": "garden_day",
+   "music": "climax"
+  },
+  {
+   "scene": "s10_roof",
+   "title": "Day 100, 23:50: the tear",
+   "ambience": "manor_night",
+   "music": "tension_pulse"
+  },
+  {
+   "scene": "s11_choice",
+   "title": "Midnight: the last sentence",
+   "ambience": "manor_night",
+   "music": "climax"
+  },
+  {
+   "scene": "s12_card",
+   "title": "Midnight: two readers, one sentence",
+   "ambience": "manor_night",
+   "music": "resolve"
+  },
+  {
+   "scene": "s13_morning",
+   "title": "Day 101: seven o'clock",
+   "ambience": "manor_dawn",
+   "music": "resolve"
+  },
+  {
+   "scene": "s14_end",
+   "title": "Next season",
+   "ambience": "manor_night",
+   "music": "resolve"
+  }
+ ],
+ "lines": [
+  {
+   "id": "L001",
+   "scene": "s01_hook",
+   "speaker": "Kai_inner",
+   "text": "Day one hundred. Eleven fifty at night. The sky above the manor was open like a torn page.",
+   "emotion": "quiet",
+   "sfx": [
+    "wind",
+    "paper_rustle"
+   ],
+   "visual": "sky_tear_night | kai:serious closeup flags1"
+  },
+  {
+   "id": "L002",
+   "scene": "s01_hook",
+   "speaker": "Kai_inner",
+   "text": "On the other side of it, there was a room. A desk. A laptop.",
+   "emotion": "awed",
+   "sfx": [
+    "ui_tick"
+   ],
+   "visual": "author_room"
+  },
+  {
+   "id": "L003",
+   "scene": "s01_hook",
+   "speaker": "Kai_inner",
+   "text": "And a cursor, blinking at the end of chapter three hundred and ninety-nine.",
+   "emotion": "awed",
+   "sfx": [],
+   "visual": "author_room"
+  },
+  {
+   "id": "L004",
+   "scene": "s01_hook",
+   "speaker": "Cassius",
+   "text": "Last train home, butler. Midnight. Half a sentence, and you're back in your own bed. I'd take it.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "sky_tear_night | cassius:smirk closeup"
+  },
+  {
+   "id": "L005",
+   "scene": "s01_hook",
+   "speaker": "Kai_inner",
+   "text": "One sentence left in the quill. One death flag over my head.",
+   "emotion": "tense",
+   "sfx": [
+    "heartbeat"
+   ],
+   "visual": "sky_tear_night | lucien:serious closeup"
+  },
+  {
+   "id": "L006",
+   "scene": "s01_hook",
+   "speaker": "Kai_inner",
+   "text": "And everyone I love standing on a roof, pretending not to watch me.",
+   "emotion": "tense",
+   "sfx": [],
+   "visual": "sky_tear_night | lucien:serious closeup"
+  },
+  {
+   "id": "L007",
+   "scene": "s01_hook",
+   "speaker": "System",
+   "text": "The last level. World collapse at midnight.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime",
+    "glitch"
+   ],
+   "visual": "sky_tear_night | ui:timer 0.17 midnight"
+  },
+  {
+   "id": "L008",
+   "scene": "s01_hook",
+   "speaker": "none",
+   "text": "",
+   "emotion": "neutral",
+   "sfx": [
+    "impact_big",
+    "whoosh"
+   ],
+   "visual": "series_logo",
+   "dur": 3.2
+  },
+  {
+   "id": "L009",
+   "scene": "s01_hook",
+   "speaker": "Kai_inner",
+   "text": "Five days earlier.",
+   "emotion": "calm",
+   "sfx": [
+    "page_turn"
+   ],
+   "visual": "page_turn | title:FIVE DAYS EARLIER"
+  },
+  {
+   "id": "L010",
+   "scene": "s02_tear",
+   "speaker": "Kai_inner",
+   "text": "Day ninety-six. We'd beaten the Hollow King the day before.",
+   "emotion": "dry",
+   "sfx": [
+    "birds"
+   ],
+   "visual": "sky_tear | kai:smile closeup flags1"
+  },
+  {
+   "id": "L011",
+   "scene": "s02_tear",
+   "speaker": "Kai_inner",
+   "text": "I'd slept nine hours. I felt fantastic for almost four minutes.",
+   "emotion": "dry",
+   "sfx": [],
+   "visual": "sky_tear | kai:smile closeup flags1"
+  },
+  {
+   "id": "L012",
+   "scene": "s02_tear",
+   "speaker": "Kai_inner",
+   "text": "Then I looked up. The white line across the sky was wider.",
+   "emotion": "dread",
+   "sfx": [
+    "wind",
+    "sub_drop"
+   ],
+   "visual": "sky_tear | kai:shock closeup flags1 | red_light"
+  },
+  {
+   "id": "L013",
+   "scene": "s02_tear",
+   "speaker": "Kai_inner",
+   "text": "Like someone had started to tear out the page we were living on.",
+   "emotion": "dread",
+   "sfx": [],
+   "visual": "sky_tear | kai:shock closeup flags1 | red_light"
+  },
+  {
+   "id": "L014",
+   "scene": "s02_tear",
+   "speaker": "Kai_inner",
+   "text": "And things were starting to forget themselves. Elsa's tea lost its colour halfway to the cup.",
+   "emotion": "dread",
+   "sfx": [
+    "cup"
+   ],
+   "visual": "kitchen | elsa:shock closeup"
+  },
+  {
+   "id": "L015",
+   "scene": "s02_tear",
+   "speaker": "Elsa",
+   "text": "That's twice in one week. I'm going to have words with whoever is in charge of the sky.",
+   "emotion": "angry",
+   "sfx": [],
+   "visual": "kitchen | elsa:angry closeup"
+  },
+  {
+   "id": "L016",
+   "scene": "s02_tear",
+   "speaker": "Kai_inner",
+   "text": "The birds in the garden forgot their song in the middle and just stood there, embarrassed.",
+   "emotion": "deadpan",
+   "sfx": [
+    "birds",
+    "comedic_sting"
+   ],
+   "visual": "garden_erase | kai:deadpan closeup flags1"
+  },
+  {
+   "id": "L017",
+   "scene": "s02_tear",
+   "speaker": "Pip",
+   "text": "Kai. Kai! The goat's gone pencil!",
+   "emotion": "panic",
+   "sfx": [
+    "footsteps_run"
+   ],
+   "visual": "garden_erase | pip:shock closeup"
+  },
+  {
+   "id": "L018",
+   "scene": "s02_tear",
+   "speaker": "Kai_inner",
+   "text": "She was right. The goat had become a pencil sketch.",
+   "emotion": "deadpan",
+   "sfx": [
+    "comedic_sting"
+   ],
+   "visual": "garden_erase | kai:shock closeup flags1"
+  },
+  {
+   "id": "L019",
+   "scene": "s02_tear",
+   "speaker": "Kai_inner",
+   "text": "It didn't seem to mind. It ate a rose. The rose was also a sketch.",
+   "emotion": "deadpan",
+   "sfx": [],
+   "visual": "garden_erase | kai:shock closeup flags1"
+  },
+  {
+   "id": "L020",
+   "scene": "s02_tear",
+   "speaker": "Kai_inner",
+   "text": "Seren ran a finger along the edge of the fountain. It came away white. Not dusty. Blank.",
+   "emotion": "dread",
+   "sfx": [
+    "paper_rustle"
+   ],
+   "visual": "garden_erase | seren:serious closeup"
+  },
+  {
+   "id": "L021",
+   "scene": "s02_tear",
+   "speaker": "Seren",
+   "text": "It's not a monster this time, Kai. It's the end of the book.",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "garden_erase | seren:serious closeup"
+  },
+  {
+   "id": "L022",
+   "scene": "s02_tear",
+   "speaker": "Seren",
+   "text": "Chapter three ninety-nine is the last one she ever wrote.",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "garden_erase | seren:serious closeup"
+  },
+  {
+   "id": "L023",
+   "scene": "s02_tear",
+   "speaker": "Seren",
+   "text": "We've lived it now. Every page. On day one hundred, we run out of story.",
+   "emotion": "dread",
+   "sfx": [
+    "sub_drop"
+   ],
+   "visual": "sky_tear | seren:sad closeup | red_light"
+  },
+  {
+   "id": "L024",
+   "scene": "s02_tear",
+   "speaker": "Seren",
+   "text": "And after that, there's nothing. Not even a draft.",
+   "emotion": "dread",
+   "sfx": [],
+   "visual": "sky_tear | seren:sad closeup | red_light"
+  },
+  {
+   "id": "L025",
+   "scene": "s02_tear",
+   "speaker": "System",
+   "text": "Chapter three hundred and ninety-nine, final page. World collapse in five days.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime",
+    "glitch"
+   ],
+   "visual": "system_world | ui:collapse 5"
+  },
+  {
+   "id": "L026",
+   "scene": "s02_tear",
+   "speaker": "Kai_inner",
+   "text": "I'd fought a dragon, a church, a casino and a deleted king.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "sky_tear | kai:serious closeup flags1"
+  },
+  {
+   "id": "L027",
+   "scene": "s02_tear",
+   "speaker": "Kai_inner",
+   "text": "I had no idea how to fight the end of a book.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "sky_tear | kai:serious closeup flags1"
+  },
+  {
+   "id": "L028",
+   "scene": "s03_truth",
+   "speaker": "Kai_inner",
+   "text": "That night I asked everyone to the great hall. Elsa brought tea.",
+   "emotion": "warm",
+   "sfx": [
+    "door_creak",
+    "cup"
+   ],
+   "visual": "great_hall | elsa:smirk closeup"
+  },
+  {
+   "id": "L029",
+   "scene": "s03_truth",
+   "speaker": "Kai_inner",
+   "text": "It stayed the colour of tea. She looked very proud of it.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "great_hall | elsa:smirk closeup"
+  },
+  {
+   "id": "L030",
+   "scene": "s03_truth",
+   "speaker": "Kai_inner",
+   "text": "I'd promised myself I'd tell them. Who. Does. What. I'd been working on the what for a hundred days.",
+   "emotion": "nervous",
+   "sfx": [],
+   "visual": "great_hall | kai:nervous closeup flags1"
+  },
+  {
+   "id": "L031",
+   "scene": "s03_truth",
+   "speaker": "Kai",
+   "text": "I'm not from here. In the world where I'm from, all of this is a book.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "great_hall | kai:serious closeup flags1"
+  },
+  {
+   "id": "L032",
+   "scene": "s03_truth",
+   "speaker": "Kai",
+   "text": "You're a book. I read you on the train.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "great_hall | kai:serious closeup flags1"
+  },
+  {
+   "id": "L033",
+   "scene": "s03_truth",
+   "speaker": "Kai_inner",
+   "text": "Every night, after work. The last train. Fluorescent lights, nobody talking. Chapter after chapter, until my stop.",
+   "emotion": "quiet",
+   "sfx": [
+    "wind"
+   ],
+   "visual": "train_night"
+  },
+  {
+   "id": "L034",
+   "scene": "s03_truth",
+   "speaker": "Kai",
+   "text": "I wasn't a butler. I wasn't anything.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "great_hall | kai:sad closeup flags1"
+  },
+  {
+   "id": "L035",
+   "scene": "s03_truth",
+   "speaker": "Kai",
+   "text": "I had a flat with one plant in it, and the plant had given up.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "great_hall | kai:sad closeup flags1"
+  },
+  {
+   "id": "L036",
+   "scene": "s03_truth",
+   "speaker": "Kai_inner",
+   "text": "I waited for somebody to scream. Or faint. Or call the Church. Instead, there was a very long silence.",
+   "emotion": "tense",
+   "sfx": [
+    "clock"
+   ],
+   "visual": "great_hall | kai:nervous closeup flags1"
+  },
+  {
+   "id": "L037",
+   "scene": "s03_truth",
+   "speaker": "Elsa",
+   "text": "I know. You fold napkins like a man who has never been introduced to a napkin.",
+   "emotion": "dry",
+   "sfx": [],
+   "visual": "great_hall | elsa:deadpan closeup"
+  },
+  {
+   "id": "L038",
+   "scene": "s03_truth",
+   "speaker": "Hal",
+   "text": "Day one, boy. Your left foot. Nobody born in this world stands like that.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "great_hall | hal:smirk closeup"
+  },
+  {
+   "id": "L039",
+   "scene": "s03_truth",
+   "speaker": "Corvin",
+   "text": "Forty-six years at the Academy. You were the first student who knew the answers before I'd written the questions.",
+   "emotion": "calm",
+   "sfx": [],
+   "visual": "great_hall | corvin:calm closeup"
+  },
+  {
+   "id": "L040",
+   "scene": "s03_truth",
+   "speaker": "Lucien",
+   "text": "Wait. A book. About me? Am I popular? Be honest. No. Be generous.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "great_hall | lucien:smirk closeup"
+  },
+  {
+   "id": "L041",
+   "scene": "s03_truth",
+   "speaker": "Kai",
+   "text": "You have a fan club. They call themselves the Ashes. They write very long comments about your hair.",
+   "emotion": "deadpan",
+   "sfx": [],
+   "visual": "great_hall | kai:deadpan closeup flags1"
+  },
+  {
+   "id": "L042",
+   "scene": "s03_truth",
+   "speaker": "Lucien",
+   "text": "I knew it. I knew it. Elsa, write that down. Somewhere official.",
+   "emotion": "smile",
+   "sfx": [
+    "comedic_sting"
+   ],
+   "visual": "great_hall | lucien:smile closeup"
+  },
+  {
+   "id": "L043",
+   "scene": "s03_truth",
+   "speaker": "Rook",
+   "text": "Did I die? In the book?",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "great_hall | rook:serious closeup"
+  },
+  {
+   "id": "L044",
+   "scene": "s03_truth",
+   "speaker": "Kai_inner",
+   "text": "Rook doesn't ask questions he doesn't want answered. So I answered.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "great_hall | kai:sad closeup flags1"
+  },
+  {
+   "id": "L045",
+   "scene": "s03_truth",
+   "speaker": "Kai",
+   "text": "Chapter three hundred. You opened a door for the Hollows. You didn't come back.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "great_hall | kai:sad closeup flags1"
+  },
+  {
+   "id": "L046",
+   "scene": "s03_truth",
+   "speaker": "Rook",
+   "text": "Huh. And now I'm here. Drinking Elsa's tea. That's a much better chapter.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "great_hall | rook:smirk closeup"
+  },
+  {
+   "id": "L047",
+   "scene": "s03_truth",
+   "speaker": "Pip",
+   "text": "And me? Did I die?",
+   "emotion": "curious",
+   "sfx": [],
+   "visual": "great_hall | pip:shock closeup"
+  },
+  {
+   "id": "L048",
+   "scene": "s03_truth",
+   "speaker": "Kai",
+   "text": "Pip, you weren't in it. You didn't have a single line.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "great_hall | kai:smile closeup flags1"
+  },
+  {
+   "id": "L049",
+   "scene": "s03_truth",
+   "speaker": "Pip",
+   "text": "Rude. I'm the best part of this book.",
+   "emotion": "angry",
+   "sfx": [
+    "comedic_sting"
+   ],
+   "visual": "great_hall | pip:angry closeup"
+  },
+  {
+   "id": "L050",
+   "scene": "s03_truth",
+   "speaker": "Kai_inner",
+   "text": "She was. She is. Nobody wrote her. She just turned up and refused to leave. Like the goat.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "great_hall | kai:warm closeup flags1 | gold_light"
+  },
+  {
+   "id": "L051",
+   "scene": "s03_truth",
+   "speaker": "Seren",
+   "text": "He's telling the truth. I'm from there too. Second-year literature student. Night shifts in a bookshop. Hana.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "great_hall | seren:calm closeup"
+  },
+  {
+   "id": "L052",
+   "scene": "s03_truth",
+   "speaker": "Elsa",
+   "text": "Well. That explains why you both drink coffee like it's a medical condition.",
+   "emotion": "dry",
+   "sfx": [],
+   "visual": "great_hall | elsa:smirk closeup"
+  },
+  {
+   "id": "L053",
+   "scene": "s03_truth",
+   "speaker": "Kai_inner",
+   "text": "And that was it. A hundred days of hiding it. They took it better than Elsa takes a late delivery.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "great_hall | kai:smile closeup flags1 | gold_light"
+  },
+  {
+   "id": "L054",
+   "scene": "s04_phone",
+   "speaker": "Kai_inner",
+   "text": "Day ninety-seven. I showed them the last thing I'd brought from the other side.",
+   "emotion": "calm",
+   "sfx": [
+    "ui_tick"
+   ],
+   "visual": "study | kai:calm closeup flags1"
+  },
+  {
+   "id": "L055",
+   "scene": "s04_phone",
+   "speaker": "Kai_inner",
+   "text": "My phone. Two percent battery. Since day one.",
+   "emotion": "calm",
+   "sfx": [],
+   "visual": "study | kai:calm closeup flags1"
+  },
+  {
+   "id": "L056",
+   "scene": "s04_phone",
+   "speaker": "Kai_inner",
+   "text": "On the screen, Crown of Ash. Chapter three ninety-nine. My comment from months ago, still at the bottom.",
+   "emotion": "quiet",
+   "sfx": [
+    "ui_tick"
+   ],
+   "visual": "phone_comment | ch399 | author_reply | text:I'm reading."
+  },
+  {
+   "id": "L057",
+   "scene": "s04_phone",
+   "speaker": "Lucien",
+   "text": "My king deserved better. Who wrote that? I like them. Find them. Give them a title.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "study | lucien:smirk closeup"
+  },
+  {
+   "id": "L058",
+   "scene": "s04_phone",
+   "speaker": "Kai_inner",
+   "text": "And under all of them, a new one. From somebody called night reader seventeen. Posted last night.",
+   "emotion": "tense",
+   "sfx": [
+    "ui_tick"
+   ],
+   "visual": "phone_comment | reader | ch:399 | text:the last page is coming. see you on the other side, butler."
+  },
+  {
+   "id": "L059",
+   "scene": "s04_phone",
+   "speaker": "Kai",
+   "text": "Butler. Nobody out there knows I'm a butler. Nobody reads the book like that.",
+   "emotion": "suspicious",
+   "sfx": [],
+   "visual": "study | kai:suspicious closeup flags1"
+  },
+  {
+   "id": "L060",
+   "scene": "s04_phone",
+   "speaker": "Seren",
+   "text": "Somebody does. Somebody who's read it from the inside.",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "study | seren:serious closeup"
+  },
+  {
+   "id": "L061",
+   "scene": "s04_phone",
+   "speaker": "Kai_inner",
+   "text": "There are two readers in this book. Cassius had told me that on day sixty-eight.",
+   "emotion": "dread",
+   "sfx": [
+    "sub_drop"
+   ],
+   "visual": "study | kai:serious closeup flags1 | red_light"
+  },
+  {
+   "id": "L062",
+   "scene": "s04_phone",
+   "speaker": "Kai_inner",
+   "text": "I'd been trying very hard to forget it ever since.",
+   "emotion": "dread",
+   "sfx": [],
+   "visual": "study | kai:serious closeup flags1 | red_light"
+  },
+  {
+   "id": "L063",
+   "scene": "s04_phone",
+   "speaker": "System",
+   "text": "World collapse in four days.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime"
+   ],
+   "visual": "study | ui:collapse 4"
+  },
+  {
+   "id": "L064",
+   "scene": "s05_cassius",
+   "speaker": "Kai_inner",
+   "text": "So that night I went to the garden wall. He was there.",
+   "emotion": "tense",
+   "sfx": [
+    "wind"
+   ],
+   "visual": "garden_night | cassius:smirk closeup"
+  },
+  {
+   "id": "L065",
+   "scene": "s05_cassius",
+   "speaker": "Kai_inner",
+   "text": "Of course he was there. He was eating one of Elsa's apples.",
+   "emotion": "tense",
+   "sfx": [],
+   "visual": "garden_night | cassius:smirk closeup"
+  },
+  {
+   "id": "L066",
+   "scene": "s05_cassius",
+   "speaker": "Kai",
+   "text": "Night reader seventeen.",
+   "emotion": "cold",
+   "sfx": [],
+   "visual": "garden_night | kai:serious closeup flags1"
+  },
+  {
+   "id": "L067",
+   "scene": "s05_cassius",
+   "speaker": "Cassius",
+   "text": "Took you long enough. I read on the night bus. Line seventeen. I'm not very creative with names.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "garden_night | cassius:smirk closeup"
+  },
+  {
+   "id": "L068",
+   "scene": "s05_cassius",
+   "speaker": "Cassius",
+   "text": "I fell in two years before you did. Into a prince nobody remembers.",
+   "emotion": "calm",
+   "sfx": [],
+   "visual": "garden_night | cassius:calm closeup"
+  },
+  {
+   "id": "L069",
+   "scene": "s05_cassius",
+   "speaker": "Cassius",
+   "text": "I read the whole thing, Kai. All of it. Twice.",
+   "emotion": "calm",
+   "sfx": [],
+   "visual": "garden_night | cassius:calm closeup"
+  },
+  {
+   "id": "L070",
+   "scene": "s05_cassius",
+   "speaker": "Cassius",
+   "text": "And I know what the tear is. It's not just the end.",
+   "emotion": "serious",
+   "sfx": [
+    "magic_hum"
+   ],
+   "visual": "sky_tear_night | cassius:serious closeup"
+  },
+  {
+   "id": "L071",
+   "scene": "s05_cassius",
+   "speaker": "Cassius",
+   "text": "It's a door. On the last page, at midnight, readers can walk out.",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "sky_tear_night | cassius:serious closeup"
+  },
+  {
+   "id": "L072",
+   "scene": "s05_cassius",
+   "speaker": "Cassius",
+   "text": "Your bed. Your train. Your phone at a hundred percent. Doesn't that sound nice?",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "garden_night | cassius:smirk closeup"
+  },
+  {
+   "id": "L073",
+   "scene": "s05_cassius",
+   "speaker": "Kai_inner",
+   "text": "It did. I hated how nice it sounded.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "garden_night | kai:sad closeup flags1"
+  },
+  {
+   "id": "L074",
+   "scene": "s05_cassius",
+   "speaker": "Cassius",
+   "text": "And your card. Send him. Half a sentence. Who sends? You do. Send him where? Isn't it obvious?",
+   "emotion": "cold",
+   "sfx": [],
+   "visual": "card | text:THE READER / (send him.)"
+  },
+  {
+   "id": "L075",
+   "scene": "s05_cassius",
+   "speaker": "Cassius",
+   "text": "Send him home. Write that with your last drop of ink, and your last flag goes away.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "garden_night | cassius:smirk closeup | red_light"
+  },
+  {
+   "id": "L076",
+   "scene": "s05_cassius",
+   "speaker": "Cassius",
+   "text": "You live. Out there.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "garden_night | cassius:smirk closeup | red_light"
+  },
+  {
+   "id": "L077",
+   "scene": "s05_cassius",
+   "speaker": "Kai",
+   "text": "And everyone here?",
+   "emotion": "angry",
+   "sfx": [],
+   "visual": "garden_night | kai:angry closeup flags1"
+  },
+  {
+   "id": "L078",
+   "scene": "s05_cassius",
+   "speaker": "Cassius",
+   "text": "Characters, Kai. They end when the book ends. That's what endings are for.",
+   "emotion": "cold",
+   "sfx": [],
+   "visual": "garden_night | cassius:calm closeup | red_light"
+  },
+  {
+   "id": "L079",
+   "scene": "s05_cassius",
+   "speaker": "Kai_inner",
+   "text": "He walked off whistling. He'd stopped whistling last week. I think he'd decided he'd won.",
+   "emotion": "dread",
+   "sfx": [
+    "footsteps_slow"
+   ],
+   "visual": "garden_night | kai:serious closeup flags1 | red_light"
+  },
+  {
+   "id": "L080",
+   "scene": "s05_cassius",
+   "speaker": "System",
+   "text": "Outline card. Status: unfinished. Unfinished things belong to the Unwritten Chapter.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime",
+    "glitch"
+   ],
+   "visual": "system_world | ui:flags 1"
+  },
+  {
+   "id": "L081",
+   "scene": "s06_go",
+   "speaker": "Kai_inner",
+   "text": "Day ninety-eight. I told them about the door. I expected a fight.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "kitchen | kai:sad closeup flags1"
+  },
+  {
+   "id": "L082",
+   "scene": "s06_go",
+   "speaker": "Kai_inner",
+   "text": "What I got was much worse. Everybody agreed with him.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "kitchen | kai:sad closeup flags1"
+  },
+  {
+   "id": "L083",
+   "scene": "s06_go",
+   "speaker": "Hal",
+   "text": "Go home, boy. That's an order. I'd rather miss you than bury you. I've buried enough students.",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "training_yard | hal:serious closeup"
+  },
+  {
+   "id": "L084",
+   "scene": "s06_go",
+   "speaker": "Kai_inner",
+   "text": "Elsa didn't say anything. She just packed me a lunch. For the trip. She was very angry about the sandwiches.",
+   "emotion": "warm",
+   "sfx": [
+    "cutlery"
+   ],
+   "visual": "kitchen | elsa:angry closeup"
+  },
+  {
+   "id": "L085",
+   "scene": "s06_go",
+   "speaker": "Elsa",
+   "text": "There's cheese. You don't like the cheese. Eat it anyway. I don't know what they feed you over there.",
+   "emotion": "angry",
+   "sfx": [],
+   "visual": "kitchen | elsa:sad closeup"
+  },
+  {
+   "id": "L086",
+   "scene": "s06_go",
+   "speaker": "Kai_inner",
+   "text": "Corvin wrote me a reference. Three pages. Excellent butler. Adequate student. Do not let him near a goose.",
+   "emotion": "smirk",
+   "sfx": [
+    "paper_rustle"
+   ],
+   "visual": "letter | text:To whom it may concern, / Kai is welcome anywhere. / / Keep him away from geese. / — Headmaster Corvin"
+  },
+  {
+   "id": "L087",
+   "scene": "s06_go",
+   "speaker": "Kai_inner",
+   "text": "And Pip found me on the stairs. With a piece of paper. And a face like she'd lost a bet.",
+   "emotion": "quiet",
+   "sfx": [
+    "footsteps"
+   ],
+   "visual": "corridor_night | pip:serious closeup"
+  },
+  {
+   "id": "L088",
+   "scene": "s06_go",
+   "speaker": "Pip",
+   "text": "Debt forgiven. You don't owe me silver anymore.",
+   "emotion": "sad",
+   "sfx": [],
+   "visual": "corridor_night | pip:sad closeup"
+  },
+  {
+   "id": "L089",
+   "scene": "s06_go",
+   "speaker": "Pip",
+   "text": "So you don't have to live long enough to pay. You can go.",
+   "emotion": "sad",
+   "sfx": [],
+   "visual": "corridor_night | pip:sad closeup"
+  },
+  {
+   "id": "L090",
+   "scene": "s06_go",
+   "speaker": "Kai_inner",
+   "text": "She'd written it in the same big letters. Every single one of them true. That was the worst part.",
+   "emotion": "sad",
+   "sfx": [],
+   "visual": "letter | text:Kai owes me nothing. / — Pip"
+  },
+  {
+   "id": "L091",
+   "scene": "s06_go",
+   "speaker": "Kai",
+   "text": "Pip. That's the nicest thing anyone's ever done to me, and I hate it.",
+   "emotion": "sad",
+   "sfx": [],
+   "visual": "corridor_night | kai:sad closeup flags1"
+  },
+  {
+   "id": "L092",
+   "scene": "s06_go",
+   "speaker": "Pip",
+   "text": "Good. Hate it out there. Where it's safe.",
+   "emotion": "angry",
+   "sfx": [],
+   "visual": "corridor_night | pip:angry closeup"
+  },
+  {
+   "id": "L093",
+   "scene": "s06_go",
+   "speaker": "Kai_inner",
+   "text": "Rook didn't say go. Rook didn't say anything.",
+   "emotion": "quiet",
+   "sfx": [
+    "cards"
+   ],
+   "visual": "kitchen | rook:sad closeup"
+  },
+  {
+   "id": "L094",
+   "scene": "s06_go",
+   "speaker": "Kai_inner",
+   "text": "He just shuffled cards on the kitchen table all evening, and didn't deal a single one.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "kitchen | rook:sad closeup"
+  },
+  {
+   "id": "L095",
+   "scene": "s06_go",
+   "speaker": "System",
+   "text": "World collapse in two days.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime"
+   ],
+   "visual": "kitchen | ui:collapse 2"
+  },
+  {
+   "id": "L096",
+   "scene": "s07_hana",
+   "speaker": "Kai_inner",
+   "text": "Night ninety-eight. The roof. Two coffees. One for drinking, one for putting out fires.",
+   "emotion": "quiet",
+   "sfx": [
+    "wind"
+   ],
+   "visual": "sky_tear_night | seren:calm closeup"
+  },
+  {
+   "id": "L097",
+   "scene": "s07_hana",
+   "speaker": "Kai_inner",
+   "text": "The sky above us was very bright for midnight.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "sky_tear_night | seren:calm closeup"
+  },
+  {
+   "id": "L098",
+   "scene": "s07_hana",
+   "speaker": "Kai",
+   "text": "You could go too, you know. Your mum's soup. Being invisible. You said you missed it.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "sky_tear_night | kai:calm closeup flags1"
+  },
+  {
+   "id": "L099",
+   "scene": "s07_hana",
+   "speaker": "Seren",
+   "text": "I do. Every day. But my mum's soup has never once proposed to me.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "sky_tear_night | seren:smirk closeup"
+  },
+  {
+   "id": "L100",
+   "scene": "s07_hana",
+   "speaker": "Seren",
+   "text": "Here, the soup is the only thing that hasn't.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "sky_tear_night | seren:smirk closeup"
+  },
+  {
+   "id": "L101",
+   "scene": "s07_hana",
+   "speaker": "Seren",
+   "text": "I'm staying, Kai. I made that choice on day one.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "sky_tear_night | seren:warm closeup | gold_light"
+  },
+  {
+   "id": "L102",
+   "scene": "s07_hana",
+   "speaker": "Seren",
+   "text": "I just didn't say it out loud, in case the book was listening.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "sky_tear_night | seren:warm closeup | gold_light"
+  },
+  {
+   "id": "L103",
+   "scene": "s07_hana",
+   "speaker": "Kai",
+   "text": "And the two words? On the back of the page. You never showed me.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "sky_tear_night | kai:calm closeup flags1"
+  },
+  {
+   "id": "L104",
+   "scene": "s07_hana",
+   "speaker": "Seren",
+   "text": "Not yet. They're true. But I'm still scared of what they'll do to you. When it's time, you'll know.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "sky_tear_night | seren:sad closeup"
+  },
+  {
+   "id": "L105",
+   "scene": "s07_hana",
+   "speaker": "Kai_inner",
+   "text": "Then she drank both coffees. Including the one for fires. She said she'd deal with the fires herself.",
+   "emotion": "warm",
+   "sfx": [
+    "cup",
+    "comedic_sting"
+   ],
+   "visual": "sky_tear_night | seren:smirk closeup"
+  },
+  {
+   "id": "L106",
+   "scene": "s08_lucien",
+   "speaker": "Kai_inner",
+   "text": "Day ninety-nine.",
+   "emotion": "calm",
+   "sfx": [
+    "door_creak"
+   ],
+   "visual": "study | lucien:serious closeup"
+  },
+  {
+   "id": "L107",
+   "scene": "s08_lucien",
+   "speaker": "Kai_inner",
+   "text": "Lucien found me in the study, which was strange, because Lucien avoids the study like it owes him money.",
+   "emotion": "calm",
+   "sfx": [],
+   "visual": "study | lucien:serious closeup"
+  },
+  {
+   "id": "L108",
+   "scene": "s08_lucien",
+   "speaker": "Lucien",
+   "text": "What happens to us? After chapter three ninety-nine. In the book. What does she write?",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "study | lucien:serious closeup"
+  },
+  {
+   "id": "L109",
+   "scene": "s08_lucien",
+   "speaker": "Kai",
+   "text": "Nothing. That's the problem. She stopped. Two years ago. No last chapter. No goodbye. Just a cursor.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "study | kai:sad closeup flags1"
+  },
+  {
+   "id": "L110",
+   "scene": "s08_lucien",
+   "speaker": "Lucien",
+   "text": "Then you write it. You're the one who keeps saying it's who does what. Write us a chapter four hundred.",
+   "emotion": "determined",
+   "sfx": [],
+   "visual": "study | lucien:determined closeup"
+  },
+  {
+   "id": "L111",
+   "scene": "s08_lucien",
+   "speaker": "Kai",
+   "text": "With one sentence? Lucien, the world doesn't fit in one sentence.",
+   "emotion": "angry",
+   "sfx": [],
+   "visual": "study | kai:angry closeup flags1"
+  },
+  {
+   "id": "L112",
+   "scene": "s08_lucien",
+   "speaker": "Lucien",
+   "text": "Mine did. Lucien goes alone. One sentence, and it nearly killed me. Don't tell me sentences are too small.",
+   "emotion": "serious",
+   "sfx": [],
+   "visual": "study | lucien:serious closeup"
+  },
+  {
+   "id": "L113",
+   "scene": "s08_lucien",
+   "speaker": "Kai_inner",
+   "text": "Then he did the thing he does when he's about to be honest.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "study | lucien:sad closeup"
+  },
+  {
+   "id": "L114",
+   "scene": "s08_lucien",
+   "speaker": "Kai_inner",
+   "text": "He looked out of the window, so I couldn't see his face.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "study | lucien:sad closeup"
+  },
+  {
+   "id": "L115",
+   "scene": "s08_lucien",
+   "speaker": "Lucien",
+   "text": "And if you go. I'll write to you every day.",
+   "emotion": "sad",
+   "sfx": [],
+   "visual": "study | lucien:sad closeup"
+  },
+  {
+   "id": "L116",
+   "scene": "s08_lucien",
+   "speaker": "Lucien",
+   "text": "I just don't know what address you put on a letter to another world.",
+   "emotion": "sad",
+   "sfx": [],
+   "visual": "study | lucien:sad closeup"
+  },
+  {
+   "id": "L117",
+   "scene": "s08_lucien",
+   "speaker": "Lucien",
+   "text": "Coffee or tea, Kai. You never answered properly. I'd like to know before you go.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "study | lucien:calm closeup"
+  },
+  {
+   "id": "L118",
+   "scene": "s08_lucien",
+   "speaker": "System",
+   "text": "World collapse in one day.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime"
+   ],
+   "visual": "study | ui:collapse 1"
+  },
+  {
+   "id": "L119",
+   "scene": "s08b_dinner",
+   "speaker": "Kai_inner",
+   "text": "Night ninety-nine. Elsa announced a dinner. Not a goodbye dinner.",
+   "emotion": "warm",
+   "sfx": [
+    "cutlery",
+    "fire_crackle"
+   ],
+   "visual": "great_hall | elsa:serious closeup | gold_light"
+  },
+  {
+   "id": "L120",
+   "scene": "s08b_dinner",
+   "speaker": "Kai_inner",
+   "text": "She was very clear about that. Just a dinner, with every candle in the house.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "great_hall | elsa:serious closeup | gold_light"
+  },
+  {
+   "id": "L121",
+   "scene": "s08b_dinner",
+   "speaker": "Elsa",
+   "text": "Nobody says the word last at my table.",
+   "emotion": "dry",
+   "sfx": [],
+   "visual": "great_hall | elsa:deadpan closeup"
+  },
+  {
+   "id": "L122",
+   "scene": "s08b_dinner",
+   "speaker": "Elsa",
+   "text": "If you say last, you wash up. I'm looking at you, Your Highness.",
+   "emotion": "dry",
+   "sfx": [],
+   "visual": "great_hall | elsa:deadpan closeup"
+  },
+  {
+   "id": "L123",
+   "scene": "s08b_dinner",
+   "speaker": "Lucien",
+   "text": "I wasn't going to say last. I was going to say final. It's a different word. Legally.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "great_hall | lucien:smirk closeup"
+  },
+  {
+   "id": "L124",
+   "scene": "s08b_dinner",
+   "speaker": "Elsa",
+   "text": "Wash up.",
+   "emotion": "cold",
+   "sfx": [
+    "comedic_sting"
+   ],
+   "visual": "great_hall | elsa:angry closeup"
+  },
+  {
+   "id": "L125",
+   "scene": "s08b_dinner",
+   "speaker": "Kai_inner",
+   "text": "Hal and Rook played cards. Hal lost. On purpose. Rook saw.",
+   "emotion": "warm",
+   "sfx": [
+    "cards"
+   ],
+   "visual": "great_hall | hal:smile closeup"
+  },
+  {
+   "id": "L126",
+   "scene": "s08b_dinner",
+   "speaker": "Kai_inner",
+   "text": "Neither of them said a thing. That's how you know it's love in this house.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "great_hall | hal:smile closeup"
+  },
+  {
+   "id": "L127",
+   "scene": "s08b_dinner",
+   "speaker": "Kai_inner",
+   "text": "Corvin made a toast. It was eleven minutes long.",
+   "emotion": "smirk",
+   "sfx": [
+    "cup"
+   ],
+   "visual": "great_hall | corvin:smile closeup"
+  },
+  {
+   "id": "L128",
+   "scene": "s08b_dinner",
+   "speaker": "Kai_inner",
+   "text": "Around minute six, Pip fell asleep in the soup. Nobody woke her.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "great_hall | corvin:smile closeup"
+  },
+  {
+   "id": "L129",
+   "scene": "s08b_dinner",
+   "speaker": "Corvin",
+   "text": "To the boy who read us. And to the girl who stayed.",
+   "emotion": "warm",
+   "sfx": [
+    "cup"
+   ],
+   "visual": "great_hall | corvin:calm closeup | gold_light"
+  },
+  {
+   "id": "L130",
+   "scene": "s08b_dinner",
+   "speaker": "Corvin",
+   "text": "And to whoever is writing this down. Please, write it kindly.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "great_hall | corvin:calm closeup | gold_light"
+  },
+  {
+   "id": "L131",
+   "scene": "s08b_dinner",
+   "speaker": "Kai_inner",
+   "text": "Then the door opened, and Vesper walked in. Vesper doesn't come to dinners. Vesper doesn't come upstairs.",
+   "emotion": "tense",
+   "sfx": [
+    "door_creak"
+   ],
+   "visual": "great_hall | vesper:serious closeup"
+  },
+  {
+   "id": "L132",
+   "scene": "s08b_dinner",
+   "speaker": "Vesper",
+   "text": "Don't look so pleased. I'm here for the bread.",
+   "emotion": "dry",
+   "sfx": [],
+   "visual": "great_hall | vesper:smirk closeup"
+  },
+  {
+   "id": "L133",
+   "scene": "s08b_dinner",
+   "speaker": "Vesper",
+   "text": "And to tell you the quill has one sentence, boy. Not one and a half. Spend it like money.",
+   "emotion": "dry",
+   "sfx": [],
+   "visual": "great_hall | vesper:smirk closeup"
+  },
+  {
+   "id": "L134",
+   "scene": "s08b_dinner",
+   "speaker": "Kai_inner",
+   "text": "She took three rolls and sat next to Hal. Hal lost at cards again.",
+   "emotion": "warm",
+   "sfx": [
+    "cards"
+   ],
+   "visual": "great_hall | vesper:smile closeup | gold_light"
+  },
+  {
+   "id": "L135",
+   "scene": "s08b_dinner",
+   "speaker": "Kai_inner",
+   "text": "On purpose again. Vesper saw. She smiled. I didn't know she could.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "great_hall | vesper:smile closeup | gold_light"
+  },
+  {
+   "id": "L136",
+   "scene": "s08b_dinner",
+   "speaker": "Kai_inner",
+   "text": "I looked around the table. Every face. Every candle. I tried to remember all of it.",
+   "emotion": "quiet",
+   "sfx": [
+    "fire_crackle"
+   ],
+   "visual": "great_hall | kai:warm closeup flags1 | gold_light"
+  },
+  {
+   "id": "L137",
+   "scene": "s08b_dinner",
+   "speaker": "Kai_inner",
+   "text": "Just in case I didn't get to read it twice.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "great_hall | kai:warm closeup flags1 | gold_light"
+  },
+  {
+   "id": "L138",
+   "scene": "s09_erase",
+   "speaker": "Kai_inner",
+   "text": "Day one hundred. The last page. It started at dawn, at the edge of the garden.",
+   "emotion": "dread",
+   "sfx": [
+    "wind",
+    "sub_drop"
+   ],
+   "visual": "garden_erase | kai:shock closeup flags1 | red_light"
+  },
+  {
+   "id": "L139",
+   "scene": "s09_erase",
+   "speaker": "Kai_inner",
+   "text": "A wave of white. Quiet. Like snow that eats things.",
+   "emotion": "dread",
+   "sfx": [],
+   "visual": "garden_erase | kai:shock closeup flags1 | red_light"
+  },
+  {
+   "id": "L140",
+   "scene": "s09_erase",
+   "speaker": "Kai_inner",
+   "text": "The hedge went first. Then the fountain. Then the gardener's shed, with the gardener's very surprised hat still inside.",
+   "emotion": "panic",
+   "sfx": [
+    "paper_rustle",
+    "crash"
+   ],
+   "visual": "garden_erase | kai:panic closeup flags1 | speed_lines"
+  },
+  {
+   "id": "L141",
+   "scene": "s09_erase",
+   "speaker": "Corvin",
+   "text": "Barrier! Everyone behind me! I believe I said this last week. It's still true!",
+   "emotion": "shout",
+   "sfx": [
+    "magic_flare"
+   ],
+   "visual": "garden_erase | corvin:determined closeup | gold_light"
+  },
+  {
+   "id": "L142",
+   "scene": "s09_erase",
+   "speaker": "Kai_inner",
+   "text": "Corvin's barrier held for eleven minutes. Then the white started coming through it.",
+   "emotion": "dread",
+   "sfx": [
+    "glitch"
+   ],
+   "visual": "garden_erase | corvin:shock closeup | red_light"
+  },
+  {
+   "id": "L143",
+   "scene": "s09_erase",
+   "speaker": "Kai_inner",
+   "text": "Not breaking it. Just forgetting it was there.",
+   "emotion": "dread",
+   "sfx": [],
+   "visual": "garden_erase | corvin:shock closeup | red_light"
+  },
+  {
+   "id": "L144",
+   "scene": "s09_erase",
+   "speaker": "Kai_inner",
+   "text": "And then Pip did the smartest thing anyone did all day.",
+   "emotion": "awed",
+   "sfx": [
+    "quill"
+   ],
+   "visual": "letter | text:This fountain is ours. / — Pip"
+  },
+  {
+   "id": "L145",
+   "scene": "s09_erase",
+   "speaker": "Kai_inner",
+   "text": "She took a pencil. A normal pencil. And wrote on the fountain.",
+   "emotion": "awed",
+   "sfx": [],
+   "visual": "letter | text:This fountain is ours. / — Pip"
+  },
+  {
+   "id": "L146",
+   "scene": "s09_erase",
+   "speaker": "System",
+   "text": "Sentence verified. True. Object retained.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime",
+    "magic_flare"
+   ],
+   "visual": "garden_erase | ui:exp"
+  },
+  {
+   "id": "L147",
+   "scene": "s09_erase",
+   "speaker": "Kai_inner",
+   "text": "The white went round it. It just went round it. Like water round a stone.",
+   "emotion": "awed",
+   "sfx": [
+    "magic_hum"
+   ],
+   "visual": "garden_erase | pip:smirk closeup | gold_light"
+  },
+  {
+   "id": "L148",
+   "scene": "s09_erase",
+   "speaker": "Kai",
+   "text": "Small sentences! True ones! Everybody, write on everything you love!",
+   "emotion": "shout",
+   "sfx": [],
+   "visual": "garden_erase | kai:determined closeup flags1 | speed_lines"
+  },
+  {
+   "id": "L149",
+   "scene": "s09_erase",
+   "speaker": "Kai_inner",
+   "text": "So the whole house went to war with pencils.",
+   "emotion": "determined",
+   "sfx": [
+    "quill",
+    "blade_swing"
+   ],
+   "visual": "training_yard | hal:determined closeup | speed_lines"
+  },
+  {
+   "id": "L150",
+   "scene": "s09_erase",
+   "speaker": "Kai_inner",
+   "text": "Hal wrote on the training yard. This yard has heard every complaint. Keep it.",
+   "emotion": "determined",
+   "sfx": [],
+   "visual": "training_yard | hal:determined closeup | speed_lines"
+  },
+  {
+   "id": "L151",
+   "scene": "s09_erase",
+   "speaker": "Kai_inner",
+   "text": "Elsa wrote on the kitchen door. A kitchen with a lit fire is not finished.",
+   "emotion": "smirk",
+   "sfx": [
+    "fire_crackle",
+    "quill"
+   ],
+   "visual": "kitchen | elsa:determined closeup | gold_light"
+  },
+  {
+   "id": "L152",
+   "scene": "s09_erase",
+   "speaker": "Kai_inner",
+   "text": "And then she lit the fire, just to be sure.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "kitchen | elsa:determined closeup | gold_light"
+  },
+  {
+   "id": "L153",
+   "scene": "s09_erase",
+   "speaker": "Kai_inner",
+   "text": "Rook wrote on the deck of cards. Pip wrote on the goat.",
+   "emotion": "smirk",
+   "sfx": [
+    "cards",
+    "comedic_sting"
+   ],
+   "visual": "garden_erase | rook:smirk closeup"
+  },
+  {
+   "id": "L154",
+   "scene": "s09_erase",
+   "speaker": "Kai_inner",
+   "text": "The goat ate the pencil. The sentence held anyway.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "garden_erase | rook:smirk closeup"
+  },
+  {
+   "id": "L155",
+   "scene": "s09_erase",
+   "speaker": "Kai_inner",
+   "text": "Vesper came up from the Archive with her notebook and wrote one sentence on the manor gate.",
+   "emotion": "quiet",
+   "sfx": [
+    "quill"
+   ],
+   "visual": "manor_dawn | vesper:serious closeup"
+  },
+  {
+   "id": "L156",
+   "scene": "s09_erase",
+   "speaker": "Kai_inner",
+   "text": "She wouldn't let me read it.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "manor_dawn | vesper:serious closeup"
+  },
+  {
+   "id": "L157",
+   "scene": "s09_erase",
+   "speaker": "Vesper",
+   "text": "The one who keeps the book doesn't get to be in it, boy. But she's allowed to keep the door.",
+   "emotion": "dry",
+   "sfx": [],
+   "visual": "manor_dawn | vesper:smirk closeup"
+  },
+  {
+   "id": "L158",
+   "scene": "s09_erase",
+   "speaker": "Kai_inner",
+   "text": "By sunset, the world was a white page with a manor in the middle.",
+   "emotion": "awed",
+   "sfx": [
+    "wind",
+    "riser_short"
+   ],
+   "visual": "sky_tear | kai:awed closeup flags1 | gold_light"
+  },
+  {
+   "id": "L159",
+   "scene": "s09_erase",
+   "speaker": "Kai_inner",
+   "text": "Every brick in it held together by somebody's handwriting.",
+   "emotion": "awed",
+   "sfx": [],
+   "visual": "sky_tear | kai:awed closeup flags1 | gold_light"
+  },
+  {
+   "id": "L160",
+   "scene": "s09_erase",
+   "speaker": "System",
+   "text": "Objects retained: four thousand and six. World collapse: postponed to midnight.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime"
+   ],
+   "visual": "sky_tear | ui:timer 6 midnight"
+  },
+  {
+   "id": "L161",
+   "scene": "s09_erase",
+   "speaker": "Kai_inner",
+   "text": "We'd saved the house. But you can't write a sentence on tomorrow.",
+   "emotion": "thoughtful",
+   "sfx": [],
+   "visual": "sky_tear | kai:serious closeup flags1"
+  },
+  {
+   "id": "L162",
+   "scene": "s09_erase",
+   "speaker": "Kai_inner",
+   "text": "Tomorrow isn't an object. Or I thought it wasn't.",
+   "emotion": "thoughtful",
+   "sfx": [],
+   "visual": "sky_tear | kai:serious closeup flags1"
+  },
+  {
+   "id": "L163",
+   "scene": "s10_roof",
+   "speaker": "Kai_inner",
+   "text": "Eleven fifty. Everyone on the roof.",
+   "emotion": "awed",
+   "sfx": [
+    "wind",
+    "magic_hum"
+   ],
+   "visual": "sky_tear_night | kai:shock closeup flags1"
+  },
+  {
+   "id": "L164",
+   "scene": "s10_roof",
+   "speaker": "Kai_inner",
+   "text": "The tear was wide open now, and on the other side, I could see her room.",
+   "emotion": "awed",
+   "sfx": [],
+   "visual": "sky_tear_night | kai:shock closeup flags1"
+  },
+  {
+   "id": "L165",
+   "scene": "s10_roof",
+   "speaker": "Kai_inner",
+   "text": "A small flat. Rain on the window. A cold cup of tea.",
+   "emotion": "quiet",
+   "sfx": [
+    "wind"
+   ],
+   "visual": "author_room"
+  },
+  {
+   "id": "L166",
+   "scene": "s10_roof",
+   "speaker": "Kai_inner",
+   "text": "And a woman asleep at the desk, wrapped in two blankets.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "author_room"
+  },
+  {
+   "id": "L167",
+   "scene": "s10_roof",
+   "speaker": "Seren",
+   "text": "That's her. That's the Author. She fell asleep in the middle of chapter four hundred.",
+   "emotion": "awed",
+   "sfx": [],
+   "visual": "sky_tear_night | seren:shock closeup"
+  },
+  {
+   "id": "L168",
+   "scene": "s10_roof",
+   "speaker": "Seren",
+   "text": "She's been asleep for two years.",
+   "emotion": "awed",
+   "sfx": [],
+   "visual": "sky_tear_night | seren:shock closeup"
+  },
+  {
+   "id": "L169",
+   "scene": "s10_roof",
+   "speaker": "Cassius",
+   "text": "Isn't it sad? All of this, waiting on a tired woman and a laptop. Come on, butler. Door's closing.",
+   "emotion": "smirk",
+   "sfx": [
+    "footsteps"
+   ],
+   "visual": "sky_tear_night | cassius:smirk closeup"
+  },
+  {
+   "id": "L170",
+   "scene": "s10_roof",
+   "speaker": "Kai_inner",
+   "text": "He stepped up to the edge of the tear. Then he stopped and looked back at the manor.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "sky_tear_night | cassius:calm closeup"
+  },
+  {
+   "id": "L171",
+   "scene": "s10_roof",
+   "speaker": "Kai_inner",
+   "text": "Just for a second. I don't think he meant me to see it.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "sky_tear_night | cassius:calm closeup"
+  },
+  {
+   "id": "L172",
+   "scene": "s10_roof",
+   "speaker": "Cassius",
+   "text": "I'm going home, Kai. Somebody has to read the next part from the outside.",
+   "emotion": "cold",
+   "sfx": [
+    "whoosh",
+    "magic_flare"
+   ],
+   "visual": "sky_tear_night | cassius:serious closeup | gold_light"
+  },
+  {
+   "id": "L173",
+   "scene": "s10_roof",
+   "speaker": "Cassius",
+   "text": "Don't be a hero. It's a terrible job.",
+   "emotion": "cold",
+   "sfx": [],
+   "visual": "sky_tear_night | cassius:serious closeup | gold_light"
+  },
+  {
+   "id": "L174",
+   "scene": "s10_roof",
+   "speaker": "Kai_inner",
+   "text": "And he was gone. Through the page. Like he'd never been in the book at all.",
+   "emotion": "quiet",
+   "sfx": [
+    "whoosh",
+    "sub_drop"
+   ],
+   "visual": "sky_tear_night | kai:shock closeup flags1"
+  },
+  {
+   "id": "L175",
+   "scene": "s10_roof",
+   "speaker": "System",
+   "text": "Reader: departed. One reader remaining. Last chance to exit.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime",
+    "glitch"
+   ],
+   "visual": "sky_tear_night | ui:timer 0.17 midnight"
+  },
+  {
+   "id": "L176",
+   "scene": "s11_choice",
+   "speaker": "Kai_inner",
+   "text": "I took out the quill. The crack went all the way through now. Vesper was right. One sentence. Maybe less.",
+   "emotion": "quiet",
+   "sfx": [
+    "quill",
+    "glass"
+   ],
+   "visual": "sky_tear_night | kai:serious closeup flags1"
+  },
+  {
+   "id": "L177",
+   "scene": "s11_choice",
+   "speaker": "Kai_inner",
+   "text": "Send him home. Three words. I could go back to the train, the lights, the plant.",
+   "emotion": "quiet",
+   "sfx": [
+    "heartbeat"
+   ],
+   "visual": "train_night"
+  },
+  {
+   "id": "L178",
+   "scene": "s11_choice",
+   "speaker": "Kai_inner",
+   "text": "I'd live. I'd even get my battery back.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "train_night"
+  },
+  {
+   "id": "L179",
+   "scene": "s11_choice",
+   "speaker": "Kai_inner",
+   "text": "Or I could try to save the world with one sentence.",
+   "emotion": "dread",
+   "sfx": [],
+   "visual": "sky_tear_night | kai:serious closeup flags1 | red_light"
+  },
+  {
+   "id": "L180",
+   "scene": "s11_choice",
+   "speaker": "Kai_inner",
+   "text": "Which is the kind of thing heroes say right before chapter ninety-five.",
+   "emotion": "dread",
+   "sfx": [],
+   "visual": "sky_tear_night | kai:serious closeup flags1 | red_light"
+  },
+  {
+   "id": "L181",
+   "scene": "s11_choice",
+   "speaker": "Kai_inner",
+   "text": "I couldn't write the world survives. Too big. Too brave.",
+   "emotion": "thoughtful",
+   "sfx": [],
+   "visual": "sky_tear_night | kai:calm closeup flags1"
+  },
+  {
+   "id": "L182",
+   "scene": "s11_choice",
+   "speaker": "Kai_inner",
+   "text": "Not true yet. The book doesn't listen to brave. It listens to true.",
+   "emotion": "thoughtful",
+   "sfx": [],
+   "visual": "sky_tear_night | kai:calm closeup flags1"
+  },
+  {
+   "id": "L183",
+   "scene": "s11_choice",
+   "speaker": "Kai_inner",
+   "text": "And I couldn't ask her to keep writing. Asking doesn't count. Seren taught me that. Favours don't count.",
+   "emotion": "thoughtful",
+   "sfx": [],
+   "visual": "sky_tear_night | seren:serious closeup"
+  },
+  {
+   "id": "L184",
+   "scene": "s11_choice",
+   "speaker": "Kai_inner",
+   "text": "Then Lucien, behind me, very quietly, said the stupidest thing anybody has ever said at the end of the world.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "sky_tear_night | lucien:calm closeup"
+  },
+  {
+   "id": "L185",
+   "scene": "s11_choice",
+   "speaker": "Lucien",
+   "text": "Coffee or tea, Kai.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "sky_tear_night | lucien:smile closeup | gold_light"
+  },
+  {
+   "id": "L186",
+   "scene": "s11_choice",
+   "speaker": "Kai_inner",
+   "text": "And I understood. You can't write a sentence on tomorrow. But you can write a sentence that needs one.",
+   "emotion": "awed",
+   "sfx": [
+    "magic_hum",
+    "riser_long"
+   ],
+   "visual": "sky_tear_night | kai:shock closeup flags1 | gold_light"
+  },
+  {
+   "id": "L187",
+   "scene": "s11_choice",
+   "speaker": "Kai_inner",
+   "text": "Something small. Something boring. Something true. Who, Kai. Does, makes. What, coffee.",
+   "emotion": "determined",
+   "sfx": [
+    "quill"
+   ],
+   "visual": "sky_tear_night | kai:determined closeup flags1 | gold_light"
+  },
+  {
+   "id": "L188",
+   "scene": "s11_choice",
+   "speaker": "Kai_inner",
+   "text": "I didn't write it on paper. I reached up and wrote it on the tear.",
+   "emotion": "determined",
+   "sfx": [
+    "quill",
+    "magic_flare",
+    "impact_big"
+   ],
+   "visual": "quill_write | text:Tomorrow at seven, Kai makes Lucien coffee."
+  },
+  {
+   "id": "L189",
+   "scene": "s11_choice",
+   "speaker": "Kai_inner",
+   "text": "On the last page of the book. In the margin, where readers write.",
+   "emotion": "determined",
+   "sfx": [],
+   "visual": "quill_write | text:Tomorrow at seven, Kai makes Lucien coffee."
+  },
+  {
+   "id": "L190",
+   "scene": "s11_choice",
+   "speaker": "Kai_inner",
+   "text": "The quill broke in half on the full stop.",
+   "emotion": "awed",
+   "sfx": [
+    "glass",
+    "magic_flare",
+    "wind"
+   ],
+   "visual": "sky_tear_night | kai:shock closeup flags1 | gold_light | impact_frame"
+  },
+  {
+   "id": "L191",
+   "scene": "s11_choice",
+   "speaker": "Kai_inner",
+   "text": "Both pieces turned to gold dust and blew away, up through the tear.",
+   "emotion": "awed",
+   "sfx": [],
+   "visual": "sky_tear_night | kai:shock closeup flags1 | gold_light | impact_frame"
+  },
+  {
+   "id": "L192",
+   "scene": "s11_choice",
+   "speaker": "System",
+   "text": "Sentence received. Scheduled: tomorrow, seven a.m. Error. Tomorrow does not exist.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime",
+    "glitch",
+    "sub_drop"
+   ],
+   "visual": "system_world | ui:timer 0.01 midnight"
+  },
+  {
+   "id": "L193",
+   "scene": "s11_choice",
+   "speaker": "Kai_inner",
+   "text": "For one second, I thought I'd got it wrong.",
+   "emotion": "panic",
+   "sfx": [
+    "heartbeat_fast"
+   ],
+   "visual": "sky_tear_night | kai:panic closeup flags1 | red_light"
+  },
+  {
+   "id": "L194",
+   "scene": "s11_choice",
+   "speaker": "Kai_inner",
+   "text": "I thought I'd spent the last ink in two worlds on a coffee.",
+   "emotion": "panic",
+   "sfx": [],
+   "visual": "sky_tear_night | kai:panic closeup flags1 | red_light"
+  },
+  {
+   "id": "L195",
+   "scene": "s11_choice",
+   "speaker": "Kai_inner",
+   "text": "Then, on the other side of the tear, the woman in two blankets woke up.",
+   "emotion": "awed",
+   "sfx": [
+    "ui_tick"
+   ],
+   "visual": "author_room"
+  },
+  {
+   "id": "L196",
+   "scene": "s11_choice",
+   "speaker": "Kai_inner",
+   "text": "She rubbed her eyes. She looked at her screen.",
+   "emotion": "awed",
+   "sfx": [
+    "keyboard"
+   ],
+   "visual": "phone_comment | ch399 | author_reply | text:...who wrote this?"
+  },
+  {
+   "id": "L197",
+   "scene": "s11_choice",
+   "speaker": "Kai_inner",
+   "text": "At a sentence she hadn't written, in a hand that leaned right.",
+   "emotion": "awed",
+   "sfx": [],
+   "visual": "phone_comment | ch399 | author_reply | text:...who wrote this?"
+  },
+  {
+   "id": "L198",
+   "scene": "s11_choice",
+   "speaker": "Kai_inner",
+   "text": "And then, for the first time in two years, she started to type.",
+   "emotion": "warm",
+   "sfx": [
+    "keyboard",
+    "riser_long"
+   ],
+   "visual": "phone_comment | ch399 | author_reply | text:Chapter 400. Okay. Let's see what happens at seven."
+  },
+  {
+   "id": "L199",
+   "scene": "s11_choice",
+   "speaker": "System",
+   "text": "Chapter four hundred: begun. Tomorrow: exists. World collapse: cancelled.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime",
+    "magic_flare",
+    "impact_big"
+   ],
+   "visual": "sky_tear_night | ui:gold | gold_light"
+  },
+  {
+   "id": "L200",
+   "scene": "s11_choice",
+   "speaker": "Kai_inner",
+   "text": "The tear stitched itself shut. Not with thread. With words. New ones. Hers. Her esses still leaned left.",
+   "emotion": "awed",
+   "sfx": [
+    "paper_rustle",
+    "magic_hum"
+   ],
+   "visual": "sky_tear_night | kai:warm closeup flags1 | gold_light"
+  },
+  {
+   "id": "L201",
+   "scene": "s12_card",
+   "speaker": "Kai_inner",
+   "text": "Everyone cheered. Elsa hugged Hal. Hal allowed it. Pip hugged the goat.",
+   "emotion": "warm",
+   "sfx": [
+    "crowd_panic",
+    "comedic_sting"
+   ],
+   "visual": "sky_tear_night | elsa:smile closeup | gold_light"
+  },
+  {
+   "id": "L202",
+   "scene": "s12_card",
+   "speaker": "Kai_inner",
+   "text": "The goat was no longer a sketch, and was furious about it.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "sky_tear_night | elsa:smile closeup | gold_light"
+  },
+  {
+   "id": "L203",
+   "scene": "s12_card",
+   "speaker": "Kai_inner",
+   "text": "And the number over my head didn't move. One. One flag.",
+   "emotion": "dread",
+   "sfx": [
+    "sub_drop",
+    "heartbeat"
+   ],
+   "visual": "sky_tear_night | kai:serious closeup flags1 | red_light"
+  },
+  {
+   "id": "L204",
+   "scene": "s12_card",
+   "speaker": "Kai_inner",
+   "text": "My card was still half a sentence. And the quill was gone.",
+   "emotion": "dread",
+   "sfx": [],
+   "visual": "sky_tear_night | kai:serious closeup flags1 | red_light"
+  },
+  {
+   "id": "L205",
+   "scene": "s12_card",
+   "speaker": "System",
+   "text": "Outline card: unfinished. Unfinished things belong to the Unwritten Chapter.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime",
+    "glitch"
+   ],
+   "visual": "card | text:THE READER / (send him.)"
+  },
+  {
+   "id": "L206",
+   "scene": "s12_card",
+   "speaker": "Kai_inner",
+   "text": "My hands started to go white at the edges. Quietly. Like a garden.",
+   "emotion": "dread",
+   "sfx": [
+    "wind"
+   ],
+   "visual": "sky_tear_night | kai:shock closeup flags1 | red_light"
+  },
+  {
+   "id": "L207",
+   "scene": "s12_card",
+   "speaker": "Kai_inner",
+   "text": "And Seren took a folded piece of paper out of her pocket.",
+   "emotion": "quiet",
+   "sfx": [
+    "paper_rustle"
+   ],
+   "visual": "sky_tear_night | seren:serious closeup"
+  },
+  {
+   "id": "L208",
+   "scene": "s12_card",
+   "speaker": "Kai_inner",
+   "text": "The page from the roof. Day ninety-one. The two words she'd never shown me.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "sky_tear_night | seren:serious closeup"
+  },
+  {
+   "id": "L209",
+   "scene": "s12_card",
+   "speaker": "Seren",
+   "text": "I worked out your card weeks ago, Kai. You didn't write send him home.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "sky_tear_night | seren:calm closeup"
+  },
+  {
+   "id": "L210",
+   "scene": "s12_card",
+   "speaker": "Seren",
+   "text": "You wrote it on the train, half asleep, after chapter three ninety-nine.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "sky_tear_night | seren:calm closeup"
+  },
+  {
+   "id": "L211",
+   "scene": "s12_card",
+   "speaker": "Seren",
+   "text": "Lucien goes alone. And you got angry, and you wrote: no.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "sky_tear_night | seren:warm closeup"
+  },
+  {
+   "id": "L212",
+   "scene": "s12_card",
+   "speaker": "Seren",
+   "text": "Send him. You were never talking about you. Him is Lucien.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "sky_tear_night | seren:warm closeup"
+  },
+  {
+   "id": "L213",
+   "scene": "s12_card",
+   "speaker": "Kai_inner",
+   "text": "I remembered. The last train. The comment. My pen running out.",
+   "emotion": "awed",
+   "sfx": [
+    "wind"
+   ],
+   "visual": "train_night"
+  },
+  {
+   "id": "L214",
+   "scene": "s12_card",
+   "speaker": "Kai_inner",
+   "text": "I fell asleep on half a sentence, and I woke up as Butler number two.",
+   "emotion": "awed",
+   "sfx": [],
+   "visual": "train_night"
+  },
+  {
+   "id": "L215",
+   "scene": "s12_card",
+   "speaker": "Seren",
+   "text": "I was scared to show you. If I finished it, it meant you were only sent here for someone else.",
+   "emotion": "sad",
+   "sfx": [],
+   "visual": "sky_tear_night | seren:sad closeup"
+  },
+  {
+   "id": "L216",
+   "scene": "s12_card",
+   "speaker": "Seren",
+   "text": "I didn't know if that would hurt.",
+   "emotion": "sad",
+   "sfx": [],
+   "visual": "sky_tear_night | seren:sad closeup"
+  },
+  {
+   "id": "L217",
+   "scene": "s12_card",
+   "speaker": "Kai_inner",
+   "text": "She unfolded the page and held it under my card. Same ink. Two hands. Two readers. One sentence.",
+   "emotion": "warm",
+   "sfx": [
+    "magic_hum"
+   ],
+   "visual": "card | text:THE READER / (send him a friend.)"
+  },
+  {
+   "id": "L218",
+   "scene": "s12_card",
+   "speaker": "System",
+   "text": "Outline card complete. Co-authors: two readers. Co-author bonus.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime",
+    "magic_flare",
+    "riser_short"
+   ],
+   "visual": "sky_tear_night | ui:level 50 | gold_light | levelup"
+  },
+  {
+   "id": "L219",
+   "scene": "s12_card",
+   "speaker": "System",
+   "text": "Level fifty. The last level. Death flags removed: one. Remaining: zero.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime",
+    "impact_big"
+   ],
+   "visual": "sky_tear_night | ui:flags 0 | gold_light"
+  },
+  {
+   "id": "L220",
+   "scene": "s12_card",
+   "speaker": "Kai",
+   "text": "It doesn't hurt. Being sent for somebody. It's the best job I've ever had.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "sky_tear_night | kai:warm closeup flags0 | gold_light"
+  },
+  {
+   "id": "L221",
+   "scene": "s12_card",
+   "speaker": "Lucien",
+   "text": "So. A friend. That's what you are. In writing. I'm having it framed.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "sky_tear_night | lucien:smirk closeup | gold_light"
+  },
+  {
+   "id": "L222",
+   "scene": "s12_card",
+   "speaker": "Kai_inner",
+   "text": "Zero flags. For the first time in a hundred days, there was nothing above my head but sky.",
+   "emotion": "warm",
+   "sfx": [
+    "wind",
+    "birds"
+   ],
+   "visual": "sky_tear_night | kai:smile closeup flags0 | gold_light"
+  },
+  {
+   "id": "L223",
+   "scene": "s12_card",
+   "speaker": "Kai_inner",
+   "text": "Normal sky. Boring sky.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "sky_tear_night | kai:smile closeup flags0 | gold_light"
+  },
+  {
+   "id": "L224",
+   "scene": "s13_morning",
+   "speaker": "Kai_inner",
+   "text": "Day one hundred and one. A day that didn't exist yesterday.",
+   "emotion": "warm",
+   "sfx": [
+    "birds"
+   ],
+   "visual": "roof_dawn | kai:smile closeup flags0"
+  },
+  {
+   "id": "L225",
+   "scene": "s13_morning",
+   "speaker": "Kai_inner",
+   "text": "I got up at six. It was not raining. It was not autumn.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "roof_dawn | kai:smile closeup flags0"
+  },
+  {
+   "id": "L226",
+   "scene": "s13_morning",
+   "speaker": "Kai_inner",
+   "text": "At seven exactly, I made coffee.",
+   "emotion": "nervous",
+   "sfx": [
+    "cup",
+    "clock"
+   ],
+   "visual": "kitchen | kai:nervous closeup flags0"
+  },
+  {
+   "id": "L227",
+   "scene": "s13_morning",
+   "speaker": "Kai_inner",
+   "text": "I have never been so nervous about a coffee in my life. In either life.",
+   "emotion": "nervous",
+   "sfx": [],
+   "visual": "kitchen | kai:nervous closeup flags0"
+  },
+  {
+   "id": "L228",
+   "scene": "s13_morning",
+   "speaker": "Kai_inner",
+   "text": "Elsa watched me the entire time. She said nothing.",
+   "emotion": "warm",
+   "sfx": [
+    "cup"
+   ],
+   "visual": "kitchen | elsa:smirk closeup"
+  },
+  {
+   "id": "L229",
+   "scene": "s13_morning",
+   "speaker": "Kai_inner",
+   "text": "She moved one cup two centimetres to the left. That's Elsa for I'm proud of you.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "kitchen | elsa:smirk closeup"
+  },
+  {
+   "id": "L230",
+   "scene": "s13_morning",
+   "speaker": "Kai_inner",
+   "text": "I took it up to the roof. Lucien was already there, watching the first sunrise of chapter four hundred.",
+   "emotion": "warm",
+   "sfx": [
+    "footsteps",
+    "birds"
+   ],
+   "visual": "roof_dawn | lucien:calm closeup"
+  },
+  {
+   "id": "L231",
+   "scene": "s13_morning",
+   "speaker": "Lucien",
+   "text": "Coffee. Finally. A straight answer. That only took the end of the world.",
+   "emotion": "smirk",
+   "sfx": [
+    "cup"
+   ],
+   "visual": "roof_dawn | lucien:smirk closeup"
+  },
+  {
+   "id": "L232",
+   "scene": "s13_morning",
+   "speaker": "Lucien",
+   "text": "Kai. Thank you. For the coffee.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "roof_dawn | lucien:smile closeup | gold_light"
+  },
+  {
+   "id": "L233",
+   "scene": "s13_morning",
+   "speaker": "Kai_inner",
+   "text": "He didn't mean the coffee. We both knew.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "roof_dawn | kai:warm closeup flags0 | gold_light"
+  },
+  {
+   "id": "L234",
+   "scene": "s13_morning",
+   "speaker": "Kai_inner",
+   "text": "Neither of us was going to say it. That's how princes and butlers work.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "roof_dawn | kai:warm closeup flags0 | gold_light"
+  },
+  {
+   "id": "L235",
+   "scene": "s13_morning",
+   "speaker": "System",
+   "text": "Sentence fulfilled. Experience gained: one.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime",
+    "magic_flare"
+   ],
+   "visual": "roof_dawn | ui:exp"
+  },
+  {
+   "id": "L236",
+   "scene": "s13_morning",
+   "speaker": "Kai",
+   "text": "One? I saved the world, and I get one?",
+   "emotion": "angry",
+   "sfx": [
+    "comedic_sting"
+   ],
+   "visual": "roof_dawn | kai:angry closeup flags0"
+  },
+  {
+   "id": "L237",
+   "scene": "s13_morning",
+   "speaker": "System",
+   "text": "Difficulty: Normal. Experience is working again. Congratulations. You made a coffee.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime"
+   ],
+   "visual": "roof_dawn | ui:level 50"
+  },
+  {
+   "id": "L238",
+   "scene": "s13_morning",
+   "speaker": "Kai_inner",
+   "text": "The best one I've ever made. Lucien says it was too bitter. He drank all of it.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "roof_dawn | lucien:smile closeup | gold_light"
+  },
+  {
+   "id": "L239",
+   "scene": "s14_end",
+   "speaker": "Kai_inner",
+   "text": "That night, my phone buzzed. Three percent. It had never been three percent.",
+   "emotion": "curious",
+   "sfx": [
+    "ui_tick"
+   ],
+   "visual": "servant_room | kai:shock closeup flags0"
+  },
+  {
+   "id": "L240",
+   "scene": "s14_end",
+   "speaker": "Kai_inner",
+   "text": "Chapter four hundred was up. Eleven thousand comments. And one at the very top. From night reader seventeen.",
+   "emotion": "dread",
+   "sfx": [
+    "ui_tick",
+    "sub_drop"
+   ],
+   "visual": "phone_comment | reader | ch:400 | text:good chapter, butler. i know what happens in 401. do you?"
+  },
+  {
+   "id": "L241",
+   "scene": "s14_end",
+   "speaker": "Kai_inner",
+   "text": "Cassius went home. And he took the ending with him. He's reading this right now. And he's writing back.",
+   "emotion": "dread",
+   "sfx": [
+    "heartbeat"
+   ],
+   "visual": "servant_room | kai:serious closeup flags0 | red_light"
+  },
+  {
+   "id": "L242",
+   "scene": "s14_end",
+   "speaker": "Kai",
+   "text": "End of season two. Level fifty. Zero flags. One coffee.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "library | kai:smirk closeup"
+  },
+  {
+   "id": "L243",
+   "scene": "s14_end",
+   "speaker": "Kai",
+   "text": "And a reader on the other side who knows the next chapter better than I do.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "library | kai:smirk closeup"
+  },
+  {
+   "id": "L244",
+   "scene": "s14_end",
+   "speaker": "Kai",
+   "text": "Next season, the story has two authors. And only one of them wants a happy ending.",
+   "emotion": "determined",
+   "sfx": [],
+   "visual": "system_world | kai:determined closeup"
+  },
+  {
+   "id": "L245",
+   "scene": "s14_end",
+   "speaker": "Kai",
+   "text": "Who. Does. What. See you in chapter four hundred and one.",
+   "emotion": "determined",
+   "sfx": [],
+   "visual": "system_world | kai:determined closeup"
+  }
+ ],
+ "word_count": 3111
+}
