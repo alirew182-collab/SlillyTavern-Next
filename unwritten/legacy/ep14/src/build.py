@@ -142,8 +142,9 @@ def cmd_style():
     R = _renderer()
     d = OUT / "style_frames"
     d.mkdir(exist_ok=True)
-    picks = [("01_hero_kai", "hall_fire | kai:shock"), ("02_villain_varn", "great_hall_fire | varn:closeup red eyes"),
-             ("03_system_window", "servant_room | ui:status 0.3%"), ("04_burning_hall", "great_hall_fire | varn:calm full")]
+    picks = [("01_king", "ink_throne_red | king:smirk"), ("02_bridge", "page_bridge | seren:shock"),
+             ("03_levelup", "kitchen | ui:level 43"), ("04_lucien", "witch_archive | lucien:smirk"),
+             ("05_dawn", "manor_dawn | seren:shock"), ("06_king_calm", "ink_throne | king:calm closeup | gold_light")]
     for name, vis in picks:
         ln = next(l for l in tl["lines"] if l["visual"].startswith(vis))
         t = ln["start"] + min(1.5, ln["dur"] * 0.7)
