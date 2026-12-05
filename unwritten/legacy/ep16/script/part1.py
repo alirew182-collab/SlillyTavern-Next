@@ -142,9 +142,9 @@ L("Lucien", "Kai. Kai. Stop. You're drawing on a prince. Elsa will have us both 
 L("System", "Chapter four hundred and ten outline detected. Title: The Last Chapter.", "cold",
   ["system_chime", "glitch"], "system_world | ui:flags 3")
 L("System", "Lucien goes alone into the Unwritten Chapter and closes it from the inside. The book ends.", "cold",
-  ["system_chime", "sub_drop"], "book_page | head:CHAPTER_410 | text:Lucien goes alone.")
+  ["system_chime", "sub_drop"], "system_world | ui:flags 3")
 L("Kai_inner", "The same sentence. The one I'd spent a hundred days running from. It had just been waiting for its chapter.", "dread",
-  ["wind"], "corridor_day | kai:serious closeup flags0 | red_light")
+  ["wind"], "book_page | head:CHAPTER_410 | text:Lucien goes alone.")
 L("Kai_inner", "And outside, the sky started to rain. Not water. Ink. Black, slow, heavy ink, falling on the roses like the end of a sentence.", "dread",
   ["wind", "sub_drop"], "ink_storm | red_light")
 L("Elsa", "My roses. My washing. Somebody tell the sky I've only just got the tea stains out of the tablecloths.", "angry",

@@ -59,11 +59,11 @@ L("Lucien", "Seren. The door. It's... it's empty. There's nothing to close.", "s
 L("Seren", "Then don't close it. Leave it open. Let the light in. That's what you do with an empty room.", "warm",
   [], "archive | seren:warm closeup | gold_light")
 L("System", "Outline overwritten by Author. Chapter four hundred and ten, revised.", "cold",
-  ["system_chime", "magic_flare", "impact_big"], "book_page | head:CHAPTER_410 | text:Lucien does not go alone.")
+  ["system_chime", "magic_flare", "impact_big"], "archive | lucien:shock closeup flags3 | gold_light | impact_frame")
 L("System", "Death flags removed: three. Remaining: zero. The Unwritten Chapter is empty.", "cold",
   ["system_chime", "impact_big"], "archive | lucien:smile closeup flags0 | gold_light | levelup")
 L("Kai_inner", "Elsa's laundry pen sentence, the one on his sleeve, the one the book had refused, lit up gold. Seren said Elsa pretended not to be smug about it. She failed.", "smirk",
-  ["magic_hum", "comedic_sting"], "archive | elsa:smirk closeup | gold_light")
+  ["magic_hum", "comedic_sting"], "book_page | head:CHAPTER_410 | text:Lucien does not go alone. | glow")
 L("Vesper", "Three hundred years. Three hundred years I kept that door. And she emptied it in an hour with a butler making coffee.", "dry",
   [], "archive | vesper:deadpan closeup | gold_light")
 L("Vesper", "I'd like to go upstairs now, please. Permanently. I hear there are windows.", "warm",

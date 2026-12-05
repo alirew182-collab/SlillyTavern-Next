@@ -1209,7 +1209,7 @@
     "system_chime",
     "sub_drop"
    ],
-   "visual": "book_page | head:CHAPTER_410 | text:Lucien goes alone."
+   "visual": "system_world | ui:flags 3"
   },
   {
    "id": "L103",
@@ -1220,7 +1220,7 @@
    "sfx": [
     "wind"
    ],
-   "visual": "corridor_day | kai:serious closeup flags0 | red_light"
+   "visual": "book_page | head:CHAPTER_410 | text:Lucien goes alone."
   },
   {
    "id": "L104",
@@ -5678,7 +5678,7 @@
     "magic_flare",
     "impact_big"
    ],
-   "visual": "book_page | head:CHAPTER_410 | text:Lucien does not go alone."
+   "visual": "archive | lucien:shock closeup flags3 | gold_light | impact_frame"
   },
   {
    "id": "L563",
@@ -5702,7 +5702,7 @@
     "magic_hum",
     "comedic_sting"
    ],
-   "visual": "archive | elsa:smirk closeup | gold_light"
+   "visual": "book_page | head:CHAPTER_410 | text:Lucien does not go alone. | glow"
   },
   {
    "id": "L565",
@@ -5711,7 +5711,7 @@
    "text": "Seren said Elsa pretended not to be smug about it. She failed.",
    "emotion": "smirk",
    "sfx": [],
-   "visual": "archive | elsa:smirk closeup | gold_light"
+   "visual": "book_page | head:CHAPTER_410 | text:Lucien does not go alone. | glow"
   },
   {
    "id": "L566",
