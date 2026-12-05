@@ -1,0 +1,74 @@
+[
+ {
+  "id": "L004",
+  "start": 15.972,
+  "end": 20.982,
+  "timecode": "0:15",
+  "speaker": "Cassius",
+  "text": "Last train home, butler. Midnight. Half a sentence, and you're back in your own bed. I'd take it.",
+  "why": "Cold open"
+ },
+ {
+  "id": "L017",
+  "start": 72.783,
+  "end": 74.658,
+  "timecode": "1:12",
+  "speaker": "Pip",
+  "text": "Kai. Kai! The goat's gone pencil!",
+  "why": "The goat"
+ },
+ {
+  "id": "L031",
+  "start": 133.833,
+  "end": 138.149,
+  "timecode": "2:13",
+  "speaker": "Kai",
+  "text": "I'm not from here. In the world where I'm from, all of this is a book.",
+  "why": "The truth"
+ },
+ {
+  "id": "L040",
+  "start": 182.42,
+  "end": 186.285,
+  "timecode": "3:02",
+  "speaker": "Lucien",
+  "text": "Wait. A book. About me? Am I popular? Be honest. No. Be generous.",
+  "why": "Lucien's fan club"
+ },
+ {
+  "id": "L088",
+  "start": 401.387,
+  "end": 403.771,
+  "timecode": "6:41",
+  "speaker": "Pip",
+  "text": "Debt forgiven. You don't owe me silver anymore.",
+  "why": "Pip"
+ },
+ {
+  "id": "L148",
+  "start": 664.347,
+  "end": 668.342,
+  "timecode": "11:04",
+  "speaker": "Kai",
+  "text": "Small sentences! True ones! Everybody, write on everything you love!",
+  "why": "War with pencils"
+ },
+ {
+  "id": "L185",
+  "start": 824.354,
+  "end": 825.486,
+  "timecode": "13:44",
+  "speaker": "Lucien",
+  "text": "Coffee or tea, Kai.",
+  "why": "The question"
+ },
+ {
+  "id": "L220",
+  "start": 976.515,
+  "end": 981.231,
+  "timecode": "16:16",
+  "speaker": "Kai",
+  "text": "It doesn't hurt. Being sent for somebody. It's the best job I've ever had.",
+  "why": "Level fifty"
+ }
+]
