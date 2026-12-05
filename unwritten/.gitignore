@@ -1,3 +1,10 @@
 node_modules/
 out/*
 !out/sheets/
+!out/test/
+out/test/*
+!out/test/final.mp4
+!out/test/final_shorts.mp4
+!out/test/subtitles.srt
+!out/test/frames/
+!out/test/contact_sheet.png

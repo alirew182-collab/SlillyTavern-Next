@@ -8,7 +8,7 @@ const P = {
   stand: { L: { sh: 5, el: 6, hand: 'relaxed' }, R: { sh: 5, el: 6, hand: 'relaxed' }, legs: { spread: 3 }, bounce: 0.6 },
   talk: { L: { sh: 8, el: 14, hand: 'relaxed' }, R: { sh: 24, el: 78, wr: -10, hand: 'open' }, legs: { spread: 4 } },
   talk2: { L: { sh: 22, el: 70, wr: 10, hand: 'open' }, R: { sh: 9, el: 16, hand: 'relaxed' }, legs: { spread: 4 }, head: { tilt: -3 } },
-  explain: { L: { sh: 26, el: 74, hand: 'open' }, R: { sh: 30, el: 66, wr: -15, hand: 'open' }, legs: { spread: 5 } },
+  explain: { L: { sh: 22, el: 118, wr: -10, hand: 'open' }, R: { sh: 42, el: -55, wr: 10, hand: 'open' }, legs: { spread: 5 }, head: { tilt: -2 } },
   point: { L: { sh: 8, el: 14, hand: 'relaxed' }, R: { sh: 84, el: 4, wr: 0, hand: 'point' }, legs: { spread: 6 }, lean: 3 },
   crossed: { L: { sh: 16, el: 128, wr: 0, hand: 'fist' }, R: { sh: 16, el: 118, wr: 0, hand: 'fist' }, legs: { spread: 5 }, head: { tilt: 2 } },
   hips: { L: { sh: 42, el: 118, wr: 40, hand: 'fist' }, R: { sh: 42, el: 118, wr: 40, hand: 'fist' }, legs: { spread: 7 } },

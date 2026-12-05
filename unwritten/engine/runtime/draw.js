@@ -116,6 +116,12 @@ function outside(path) {          // everything except path (use with evenodd)
 // ---------- cel shading ----------
 // The lighting rig for the whole show: key light from upper-left, cool rim from upper-right/behind.
 export const LIGHT = { key: [-0.55, -0.83], rim: [0.86, -0.5] };
+const LIGHT0 = { key: [...LIGHT.key], rim: [...LIGHT.rim] };
+// a mirrored figure (facing left) flips its local x; flip the light too so the scene keeps one key-light direction
+export function mirrorLight(m) {
+  LIGHT.key[0] = LIGHT0.key[0] * (m ? -1 : 1);
+  LIGHT.rim[0] = LIGHT0.rim[0] * (m ? -1 : 1);
+}
 
 // region of `path` NOT covered by `path` shifted by (dx,dy): a hard-edged crescent on the far side
 function crescent(ctx, path, dx, dy, color, alpha = 1) {
@@ -156,8 +162,12 @@ export function castShadow(ctx, receiver, caster, dx, dy, color, alpha = 1) {
  * Variable-weight outline: a thick pass only OUTSIDE the shape, offset to the shadow side, then a thin
  * pass on the edge. Lines are thin on the lit side and heavy on the shadow side, like inked cels.
  */
+// line weight compensation: the camera zooms the drawing, but inked cels keep similar pen widths on screen,
+// so close-ups get relatively thinner lines (set per frame by the scene renderer; 1 on sheets / wide shots)
+export const INK = { k: 1 };
 export function ink(ctx, path, color, w = 3, heavy = 1.9) {
   const c = rgba(color);
+  w *= INK.k;
   ctx.save();
   ctx.clip(outside(path), 'evenodd');
   ctx.strokeStyle = c;

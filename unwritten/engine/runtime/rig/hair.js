@@ -2,7 +2,7 @@
 // hard-edged shadow under the bangs, an "angel ring" highlight band, streaks, buns and beards.
 // Each lock sways around its root (secondary motion) driven by time and head motion.
 import { cel, ink, ribbon, rgba, mix, shadow1, shadow2, lineOf, smoothPath, castShadow, taper, clamp,
-  ellipsePath, TAPER_BOTH, lighten } from '../draw.js';
+  ellipsePath, TAPER_BOTH, lighten, LIGHT } from '../draw.js';
 import { fx } from './face.js';
 import { noise1 } from '../rand.js';
 
@@ -36,8 +36,8 @@ const STYLES = {
     const cap = [[-56, -4], [-60, -46], [-48, -80], [-26, -100], [0, -106], [26, -102], [48, -84], [60, -48], [56, -4],
       [40, -38], [0, -50], [-40, -38]];
     const crown = [
-      { p: [[-20, -80], [-46, -98], [-66, -96]], w: 30 }, { p: [[-8, -86], [-22, -112], [-34, -124]], w: 30 },
-      { p: [[4, -88], [10, -114], [8, -130]], w: 28 }, { p: [[14, -84], [34, -106], [46, -116]], w: 30 },
+      { p: [[-20, -80], [-46, -98], [-66, -96]], w: 30 }, { p: [[-8, -90], [-26, -108], [-46, -112]], w: 30 },
+      { p: [[2, -94], [12, -112], [26, -118]], w: 26 }, { p: [[14, -88], [36, -104], [52, -108]], w: 30 },
       { p: [[22, -76], [50, -88], [68, -86]], w: 28 },
     ];
     const bangs = [
@@ -194,7 +194,7 @@ export function drawHairFront(ctx, D, st, headPath) {
   const caster = new Path2D();
   caster.addPath(cap);
   for (const b of bangs) caster.addPath(b);
-  castShadow(ctx, headPath, caster, 2, 6, shadow1(D.skin));
+  castShadow(ctx, headPath, caster, -LIGHT.key[0] * 3.6, 6, shadow1(D.skin));
 
   for (const p of crown) { cel(ctx, p, C, { size: 7, rim }); ink(ctx, p, line, 2.6, 1.6); }
   cel(ctx, cap, C, { size: 9, rim });
@@ -234,15 +234,15 @@ export function drawHairFront(ctx, D, st, headPath) {
   ring.moveTo(fx(xs[0], y0, t), y0 + 4);
   xs.forEach((x, i) => {
     const arc = Math.pow(x / 64, 2) * 10;
-    ring.lineTo(fx(x, y0, t), y0 - 6 + arc + (i % 2 ? -3 : 1));
+    ring.lineTo(fx(x, y0, t), y0 - 4 + arc + (i % 2 ? -2 : 1));
   });
   for (let i = xs.length - 1; i >= 0; i--) {
     const x = xs[i];
     const arc = Math.pow(x / 64, 2) * 10;
-    ring.lineTo(fx(x + 4, y0, t), y0 + 6 + arc + (i % 2 ? 9 : 3));
+    ring.lineTo(fx(x + 4, y0, t), y0 + 3 + arc + (i % 2 ? 6 : 2));
   }
   ring.closePath();
-  ctx.fillStyle = rgba(D.hair.hi, 0.95);
+  ctx.fillStyle = rgba(mix(D.hair.color, D.hair.hi, 0.8), 0.85);
   ctx.fill(ring);
   ctx.restore();
 }

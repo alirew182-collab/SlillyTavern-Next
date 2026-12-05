@@ -9,7 +9,6 @@
     "preview": "node engine/node/cli.js preview",
     "sheet": "node engine/node/cli.js sheet",
     "still": "node engine/node/cli.js still",
-    "audio": "node engine/node/cli.js audio",
     "srt": "node engine/node/cli.js srt"
   },
   "dependencies": {
