@@ -41,6 +41,12 @@
    "music": "tension_pulse"
   },
   {
+   "scene": "s04b_elsa",
+   "title": "Day 111: the head maid's kitchen",
+   "ambience": "manor_day",
+   "music": "dark_pad"
+  },
+  {
    "scene": "s05_council",
    "title": "Night 111: why somebody has to go",
    "ambience": "manor_night",
@@ -117,6 +123,12 @@
    "title": "Inside: chapter four hundred and ten",
    "ambience": "archive",
    "music": "climax"
+  },
+  {
+   "scene": "s15b_wait",
+   "title": "Inside: the longest hour",
+   "ambience": "archive",
+   "music": "dark_pad"
   },
   {
    "scene": "s16_tom",
@@ -1244,6 +1256,165 @@
   },
   {
    "id": "L107",
+   "scene": "s04b_elsa",
+   "speaker": "Kai_inner",
+   "text": "After that, I went looking for Elsa.",
+   "emotion": "quiet",
+   "sfx": [
+    "cup"
+   ],
+   "visual": "kitchen | elsa:angry closeup"
+  },
+  {
+   "id": "L108",
+   "scene": "s04b_elsa",
+   "speaker": "Kai_inner",
+   "text": "I found her in the kitchen, scrubbing a pot that was already clean. Scrubbing it very hard.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "kitchen | elsa:angry closeup"
+  },
+  {
+   "id": "L109",
+   "scene": "s04b_elsa",
+   "speaker": "Elsa",
+   "text": "Don't. Whatever you're going to say, don't.",
+   "emotion": "cold",
+   "sfx": [],
+   "visual": "kitchen | elsa:angry closeup"
+  },
+  {
+   "id": "L110",
+   "scene": "s04b_elsa",
+   "speaker": "Elsa",
+   "text": "I've got eleven pots to do, and I'm not doing them while somebody's kind to me.",
+   "emotion": "cold",
+   "sfx": [],
+   "visual": "kitchen | elsa:angry closeup"
+  },
+  {
+   "id": "L111",
+   "scene": "s04b_elsa",
+   "speaker": "Kai_inner",
+   "text": "So I picked up a cloth, and I dried. We did six pots in silence. Elsa's silences have chapters.",
+   "emotion": "quiet",
+   "sfx": [
+    "cutlery"
+   ],
+   "visual": "kitchen | kai:serious closeup flags0"
+  },
+  {
+   "id": "L112",
+   "scene": "s04b_elsa",
+   "speaker": "Elsa",
+   "text": "I was nineteen when they brought him here. Seven years old.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "kitchen | elsa:calm closeup"
+  },
+  {
+   "id": "L113",
+   "scene": "s04b_elsa",
+   "speaker": "Elsa",
+   "text": "A prince with a cold and a wooden sword. He bit the royal physician.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "kitchen | elsa:calm closeup"
+  },
+  {
+   "id": "L114",
+   "scene": "s04b_elsa",
+   "speaker": "Elsa",
+   "text": "I taught him to tie his shoes. I taught him which fork.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "kitchen | elsa:sad closeup"
+  },
+  {
+   "id": "L115",
+   "scene": "s04b_elsa",
+   "speaker": "Elsa",
+   "text": "I sat outside his door every night of the fever, and I never once told him.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "kitchen | elsa:sad closeup"
+  },
+  {
+   "id": "L116",
+   "scene": "s04b_elsa",
+   "speaker": "Elsa",
+   "text": "He doesn't know. And if that book walks him down those stairs, he'll never know.",
+   "emotion": "sad",
+   "sfx": [],
+   "visual": "kitchen | elsa:sad closeup"
+  },
+  {
+   "id": "L117",
+   "scene": "s04b_elsa",
+   "speaker": "Elsa",
+   "text": "That's the bit I can't scrub off.",
+   "emotion": "sad",
+   "sfx": [],
+   "visual": "kitchen | elsa:sad closeup"
+  },
+  {
+   "id": "L118",
+   "scene": "s04b_elsa",
+   "speaker": "Kai",
+   "text": "Then tell him, Elsa.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "kitchen | kai:calm closeup flags0"
+  },
+  {
+   "id": "L119",
+   "scene": "s04b_elsa",
+   "speaker": "Elsa",
+   "text": "Don't be ridiculous. I'm the head maid. Head maids don't tell. Head maids move cups.",
+   "emotion": "dry",
+   "sfx": [],
+   "visual": "kitchen | elsa:deadpan closeup"
+  },
+  {
+   "id": "L120",
+   "scene": "s04b_elsa",
+   "speaker": "Kai_inner",
+   "text": "Then she took the prince's breakfast cup off the tray, and moved it two centimetres to the left.",
+   "emotion": "warm",
+   "sfx": [
+    "cup"
+   ],
+   "visual": "kitchen | elsa:calm closeup | gold_light"
+  },
+  {
+   "id": "L121",
+   "scene": "s04b_elsa",
+   "speaker": "Kai_inner",
+   "text": "Then another two. Then another. Until it was in her hands.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "kitchen | elsa:calm closeup | gold_light"
+  },
+  {
+   "id": "L122",
+   "scene": "s04b_elsa",
+   "speaker": "Kai_inner",
+   "text": "She held it for a long time.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "kitchen | elsa:sad closeup"
+  },
+  {
+   "id": "L123",
+   "scene": "s04b_elsa",
+   "speaker": "Kai_inner",
+   "text": "Then she put it back, exactly where it had been, and went to find a cleaner pot.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "kitchen | elsa:sad closeup"
+  },
+  {
+   "id": "L124",
    "scene": "s05_council",
    "speaker": "Kai_inner",
    "text": "That night, everyone in the great hall. Again.",
@@ -1255,7 +1426,7 @@
    "visual": "great_hall | elsa:deadpan closeup"
   },
   {
-   "id": "L108",
+   "id": "L125",
    "scene": "s05_council",
    "speaker": "Kai_inner",
    "text": "We were getting very good at emergency meetings. Elsa had started bringing biscuits.",
@@ -1264,7 +1435,7 @@
    "visual": "great_hall | elsa:deadpan closeup"
   },
   {
-   "id": "L109",
+   "id": "L126",
    "scene": "s05_council",
    "speaker": "Corvin",
    "text": "The Unwritten Chapter. Where everything she ever left unfinished goes. Deleted heroes. Crossed-out lines. Half sentences.",
@@ -1273,7 +1444,7 @@
    "visual": "great_hall | corvin:serious closeup"
   },
   {
-   "id": "L110",
+   "id": "L127",
    "scene": "s05_council",
    "speaker": "Corvin",
    "text": "A book can't end while that room is full.",
@@ -1282,7 +1453,7 @@
    "visual": "great_hall | corvin:serious closeup"
   },
   {
-   "id": "L111",
+   "id": "L128",
    "scene": "s05_council",
    "speaker": "Corvin",
    "text": "Every unfinished thing in it is a door left open. And a door left open lets the ending leak.",
@@ -1291,7 +1462,7 @@
    "visual": "great_hall | corvin:serious closeup"
   },
   {
-   "id": "L112",
+   "id": "L129",
    "scene": "s05_council",
    "speaker": "Vesper",
    "text": "So someone walks in and closes it from the inside. That's the rule.",
@@ -1302,7 +1473,7 @@
    "visual": "great_hall | vesper:serious closeup"
   },
   {
-   "id": "L113",
+   "id": "L130",
    "scene": "s05_council",
    "speaker": "Vesper",
    "text": "It's always been the rule. I should know. I hold the keys.",
@@ -1311,7 +1482,7 @@
    "visual": "great_hall | vesper:serious closeup"
   },
   {
-   "id": "L114",
+   "id": "L131",
    "scene": "s05_council",
    "speaker": "Hal",
    "text": "And whoever closes it from inside?",
@@ -1320,7 +1491,7 @@
    "visual": "great_hall | hal:serious closeup"
   },
   {
-   "id": "L115",
+   "id": "L132",
    "scene": "s05_council",
    "speaker": "Vesper",
    "text": "Stays inside. With the unfinished things. Forever. It's not a door you come back through, swordsman.",
@@ -1329,7 +1500,7 @@
    "visual": "great_hall | vesper:calm closeup"
   },
   {
-   "id": "L116",
+   "id": "L133",
    "scene": "s05_council",
    "speaker": "Kai_inner",
    "text": "Everyone looked at the prince. The prince looked at the biscuits. He took one. He said it was very good.",
@@ -1340,7 +1511,7 @@
    "visual": "great_hall | lucien:calm closeup flags3"
   },
   {
-   "id": "L117",
+   "id": "L134",
    "scene": "s05_council",
    "speaker": "Kai",
    "text": "Then I'll write it out. Pencils. Small true sentences. We saved four thousand things that way.",
@@ -1349,7 +1520,7 @@
    "visual": "great_hall | kai:determined closeup flags0"
   },
   {
-   "id": "L118",
+   "id": "L135",
    "scene": "s05_council",
    "speaker": "Seren",
    "text": "Pencils hold objects, Kai. A fountain. A gate. They can't hold a plot.",
@@ -1358,7 +1529,7 @@
    "visual": "great_hall | seren:serious closeup"
   },
   {
-   "id": "L119",
+   "id": "L136",
    "scene": "s05_council",
    "speaker": "Seren",
    "text": "You can't write on a chapter. It isn't a thing. It's her hand.",
@@ -1367,7 +1538,7 @@
    "visual": "great_hall | seren:serious closeup"
   },
   {
-   "id": "L120",
+   "id": "L137",
    "scene": "s05_council",
    "speaker": "Kai",
    "text": "And the quill broke. I know. Thank you. I was there.",
@@ -1376,7 +1547,7 @@
    "visual": "great_hall | kai:angry closeup flags0"
   },
   {
-   "id": "L121",
+   "id": "L138",
    "scene": "s05_council",
    "speaker": "Kai_inner",
    "text": "Then I remembered something. Something someone had asked me. At the bottom of the world, on day ninety-five.",
@@ -1387,7 +1558,7 @@
    "visual": "ink_throne | king:calm closeup"
   },
   {
-   "id": "L122",
+   "id": "L139",
    "scene": "s05_council",
    "speaker": "HollowKing",
    "text": "Tell her. If you ever meet her. Tell her I wasn't angry. I was only unfinished.",
@@ -1398,7 +1569,7 @@
    "visual": "ink_throne | king:calm closeup"
   },
   {
-   "id": "L123",
+   "id": "L140",
    "scene": "s05_council",
    "speaker": "Kai_inner",
    "text": "If you ever meet her. Characters can't argue with the Author.",
@@ -1409,7 +1580,7 @@
    "visual": "great_hall | kai:shock closeup flags0 | gold_light"
   },
   {
-   "id": "L124",
+   "id": "L141",
    "scene": "s05_council",
    "speaker": "Kai_inner",
    "text": "But a reader can. A reader can knock on her door.",
@@ -1418,7 +1589,7 @@
    "visual": "great_hall | kai:shock closeup flags0 | gold_light"
   },
   {
-   "id": "L125",
+   "id": "L142",
    "scene": "s05_council",
    "speaker": "Kai",
    "text": "Vesper. Is there a way out of the book? A real one.",
@@ -1427,7 +1598,7 @@
    "visual": "great_hall | kai:serious closeup flags0"
   },
   {
-   "id": "L126",
+   "id": "L143",
    "scene": "s05_council",
    "speaker": "Kai",
    "text": "Not the tear. A way home that doesn't rip anything.",
@@ -1436,7 +1607,7 @@
    "visual": "great_hall | kai:serious closeup flags0"
   },
   {
-   "id": "L127",
+   "id": "L144",
    "scene": "s05_council",
    "speaker": "Vesper",
    "text": "There's the way you came in, boy. Every reader comes in the same way. Asleep. On the last train.",
@@ -1445,7 +1616,7 @@
    "visual": "great_hall | vesper:serious closeup"
   },
   {
-   "id": "L128",
+   "id": "L145",
    "scene": "s05_council",
    "speaker": "Vesper",
    "text": "When a book begins its final chapter, the train comes back.",
@@ -1456,7 +1627,7 @@
    "visual": "archive | vesper:calm closeup"
   },
   {
-   "id": "L129",
+   "id": "L146",
    "scene": "s05_council",
    "speaker": "Vesper",
    "text": "Once. For its passengers. It stops at the bottom of my Archive.",
@@ -1465,7 +1636,7 @@
    "visual": "archive | vesper:calm closeup"
   },
   {
-   "id": "L130",
+   "id": "L147",
    "scene": "s05_council",
    "speaker": "Vesper",
    "text": "One ticket. One way. A reader who leaves can't come back. Unless someone on the outside writes him back in.",
@@ -1474,7 +1645,7 @@
    "visual": "archive | vesper:serious closeup"
   },
   {
-   "id": "L131",
+   "id": "L148",
    "scene": "s05_council",
    "speaker": "Kai_inner",
    "text": "Nobody said anything for a long time. The fire said something. It wasn't helpful.",
@@ -1485,7 +1656,7 @@
    "visual": "great_hall | kai:serious closeup flags0"
   },
   {
-   "id": "L132",
+   "id": "L149",
    "scene": "s05_council",
    "speaker": "Kai",
    "text": "When does the train come?",
@@ -1494,7 +1665,7 @@
    "visual": "great_hall | kai:calm closeup flags0"
   },
   {
-   "id": "L133",
+   "id": "L150",
    "scene": "s05_council",
    "speaker": "Vesper",
    "text": "The day after tomorrow. Midnight. It doesn't wait. It's a train.",
@@ -1505,7 +1676,7 @@
    "visual": "great_hall | vesper:smirk closeup"
   },
   {
-   "id": "L134",
+   "id": "L151",
    "scene": "s06_plan",
    "speaker": "Kai_inner",
    "text": "Day one hundred and twelve. The ink was up to the second step of the front door.",
@@ -1516,7 +1687,7 @@
    "visual": "ink_storm | elsa:angry closeup"
   },
   {
-   "id": "L135",
+   "id": "L152",
    "scene": "s06_plan",
    "speaker": "Kai_inner",
    "text": "Elsa was fighting it with a mop. The mop was losing.",
@@ -1525,7 +1696,7 @@
    "visual": "ink_storm | elsa:angry closeup"
   },
   {
-   "id": "L136",
+   "id": "L153",
    "scene": "s06_plan",
    "speaker": "Kai_inner",
    "text": "I told them the plan at breakfast. It was a short plan.",
@@ -1536,7 +1707,7 @@
    "visual": "great_hall | kai:smirk closeup flags0"
   },
   {
-   "id": "L137",
+   "id": "L154",
    "scene": "s06_plan",
    "speaker": "Kai_inner",
    "text": "Most of my plans are short. It saves time when they go wrong.",
@@ -1545,7 +1716,7 @@
    "visual": "great_hall | kai:smirk closeup flags0"
   },
   {
-   "id": "L138",
+   "id": "L155",
    "scene": "s06_plan",
    "speaker": "Kai",
    "text": "I take the train. I find her. I tell her what the Hollow King said.",
@@ -1554,7 +1725,7 @@
    "visual": "great_hall | kai:determined closeup flags0"
   },
   {
-   "id": "L139",
+   "id": "L156",
    "scene": "s06_plan",
    "speaker": "Kai",
    "text": "I tell her what's really happening in here. And I ask her not to write chapter four ten.",
@@ -1563,7 +1734,7 @@
    "visual": "great_hall | kai:determined closeup flags0"
   },
   {
-   "id": "L140",
+   "id": "L157",
    "scene": "s06_plan",
    "speaker": "Lucien",
    "text": "No.",
@@ -1572,7 +1743,7 @@
    "visual": "great_hall | lucien:angry closeup flags3"
   },
   {
-   "id": "L141",
+   "id": "L158",
    "scene": "s06_plan",
    "speaker": "Lucien",
    "text": "You're not going home because of me. You told her you'd stay. I heard you. Everyone heard you. It's framed.",
@@ -1581,7 +1752,7 @@
    "visual": "great_hall | lucien:angry closeup flags3"
   },
   {
-   "id": "L142",
+   "id": "L159",
    "scene": "s06_plan",
    "speaker": "Kai",
    "text": "I'm not going home. I'm going to work. Butlers deliver messages.",
@@ -1590,7 +1761,7 @@
    "visual": "great_hall | kai:smirk closeup flags0"
   },
   {
-   "id": "L143",
+   "id": "L160",
    "scene": "s06_plan",
    "speaker": "Kai",
    "text": "That's literally the job. It's in the contract. Elsa wrote the contract.",
@@ -1599,7 +1770,7 @@
    "visual": "great_hall | kai:smirk closeup flags0"
   },
   {
-   "id": "L144",
+   "id": "L161",
    "scene": "s06_plan",
    "speaker": "Elsa",
    "text": "It is. Clause four. Deliver messages, polish silver, do not die in the corridors. I'm very proud of clause four.",
@@ -1608,7 +1779,7 @@
    "visual": "great_hall | elsa:smirk closeup"
   },
   {
-   "id": "L145",
+   "id": "L162",
    "scene": "s06_plan",
    "speaker": "Seren",
    "text": "Then I'm coming too. I know that world. I know the trains. I know where the soup is.",
@@ -1617,7 +1788,7 @@
    "visual": "great_hall | seren:determined closeup"
   },
   {
-   "id": "L146",
+   "id": "L163",
    "scene": "s06_plan",
    "speaker": "Vesper",
    "text": "One ticket, girl. The door lets one reader through per ending.",
@@ -1626,7 +1797,7 @@
    "visual": "great_hall | vesper:deadpan closeup"
   },
   {
-   "id": "L147",
+   "id": "L164",
    "scene": "s06_plan",
    "speaker": "Vesper",
    "text": "It's very strict. I've tried to argue with it. For about three hundred years.",
@@ -1635,7 +1806,7 @@
    "visual": "great_hall | vesper:deadpan closeup"
   },
   {
-   "id": "L148",
+   "id": "L165",
    "scene": "s06_plan",
    "speaker": "Kai_inner",
    "text": "Seren looked at me for a very long time. Then she nodded once. Like signing something.",
@@ -1644,7 +1815,7 @@
    "visual": "great_hall | seren:serious closeup"
   },
   {
-   "id": "L149",
+   "id": "L166",
    "scene": "s06_plan",
    "speaker": "Seren",
    "text": "Fine. Then I hold the inside. Somebody has to read over everyone's shoulder while you're gone.",
@@ -1653,7 +1824,7 @@
    "visual": "great_hall | seren:serious closeup"
   },
   {
-   "id": "L150",
+   "id": "L167",
    "scene": "s06_plan",
    "speaker": "Hal",
    "text": "And nobody goes alone. Not into any chapter. Not on my yard.",
@@ -1664,7 +1835,7 @@
    "visual": "great_hall | hal:determined closeup"
   },
   {
-   "id": "L151",
+   "id": "L168",
    "scene": "s06_plan",
    "speaker": "Hal",
    "text": "If the prince walks anywhere, I walk with him. I'll tie myself to him if I have to.",
@@ -1673,7 +1844,7 @@
    "visual": "great_hall | hal:determined closeup"
   },
   {
-   "id": "L152",
+   "id": "L169",
    "scene": "s06_plan",
    "speaker": "Lucien",
    "text": "Please don't tie yourself to me, Hal.",
@@ -1682,7 +1853,7 @@
    "visual": "great_hall | lucien:deadpan closeup flags3"
   },
   {
-   "id": "L153",
+   "id": "L170",
    "scene": "s06_plan",
    "speaker": "Hal",
    "text": "I've already bought the rope.",
@@ -1693,7 +1864,7 @@
    "visual": "great_hall | hal:deadpan closeup"
   },
   {
-   "id": "L154",
+   "id": "L171",
    "scene": "s06_plan",
    "speaker": "Kai_inner",
    "text": "Pip slid a piece of paper across the table. An invoice. For the sky.",
@@ -1704,7 +1875,7 @@
    "visual": "letter | text:TO: THE SKY / Ink damage, roses, one goat (emotional). — Pip"
   },
   {
-   "id": "L155",
+   "id": "L172",
    "scene": "s06_plan",
    "speaker": "Kai_inner",
    "text": "She said she'd send it to the Author too, if I could find a postbox.",
@@ -1713,7 +1884,7 @@
    "visual": "letter | text:TO: THE SKY / Ink damage, roses, one goat (emotional). — Pip"
   },
   {
-   "id": "L156",
+   "id": "L173",
    "scene": "s06_plan",
    "speaker": "Rook",
    "text": "Odds that this works, butler? Honestly?",
@@ -1724,7 +1895,7 @@
    "visual": "great_hall | rook:serious closeup"
   },
   {
-   "id": "L157",
+   "id": "L174",
    "scene": "s06_plan",
    "speaker": "Kai",
    "text": "Terrible. Worse than the Last Hand.",
@@ -1733,7 +1904,7 @@
    "visual": "great_hall | kai:smirk closeup flags0"
   },
   {
-   "id": "L158",
+   "id": "L175",
    "scene": "s06_plan",
    "speaker": "Rook",
    "text": "Good. I've never once won a hand I had good odds on. It's bad luck.",
@@ -1744,7 +1915,7 @@
    "visual": "great_hall | rook:smirk closeup"
   },
   {
-   "id": "L159",
+   "id": "L176",
    "scene": "s07_coffee",
    "speaker": "Kai_inner",
    "text": "That night I found Lucien in the kitchen. At the stove.",
@@ -1755,7 +1926,7 @@
    "visual": "kitchen | lucien:nervous closeup flags3"
   },
   {
-   "id": "L160",
+   "id": "L177",
    "scene": "s07_coffee",
    "speaker": "Kai_inner",
    "text": "Holding a coffee pot the way most people hold a snake.",
@@ -1764,7 +1935,7 @@
    "visual": "kitchen | lucien:nervous closeup flags3"
   },
   {
-   "id": "L161",
+   "id": "L178",
    "scene": "s07_coffee",
    "speaker": "Lucien",
    "text": "Sit down. I'm making you coffee.",
@@ -1775,7 +1946,7 @@
    "visual": "kitchen | lucien:determined closeup flags3"
   },
   {
-   "id": "L162",
+   "id": "L179",
    "scene": "s07_coffee",
    "speaker": "Lucien",
    "text": "I've watched you do it a hundred and eleven times. How hard can it be?",
@@ -1784,7 +1955,7 @@
    "visual": "kitchen | lucien:determined closeup flags3"
   },
   {
-   "id": "L163",
+   "id": "L180",
    "scene": "s07_coffee",
    "speaker": "Kai_inner",
    "text": "It was very hard. It was the worst coffee I've ever had.",
@@ -1796,7 +1967,7 @@
    "visual": "kitchen | kai:deadpan closeup flags0"
   },
   {
-   "id": "L164",
+   "id": "L181",
    "scene": "s07_coffee",
    "speaker": "Kai_inner",
    "text": "It tasted like a fireplace had an argument with a puddle.",
@@ -1805,7 +1976,7 @@
    "visual": "kitchen | kai:deadpan closeup flags0"
   },
   {
-   "id": "L165",
+   "id": "L182",
    "scene": "s07_coffee",
    "speaker": "Kai",
    "text": "It's perfect.",
@@ -1814,7 +1985,7 @@
    "visual": "kitchen | kai:smile closeup flags0"
   },
   {
-   "id": "L166",
+   "id": "L183",
    "scene": "s07_coffee",
    "speaker": "Lucien",
    "text": "You're a terrible liar, Kai. It's the best thing about you.",
@@ -1823,7 +1994,7 @@
    "visual": "kitchen | lucien:smirk closeup flags3"
   },
   {
-   "id": "L167",
+   "id": "L184",
    "scene": "s07_coffee",
    "speaker": "Kai_inner",
    "text": "Then he sat down across from me, and he did the window thing.",
@@ -1834,7 +2005,7 @@
    "visual": "kitchen | lucien:sad closeup flags3"
   },
   {
-   "id": "L168",
+   "id": "L185",
    "scene": "s07_coffee",
    "speaker": "Kai_inner",
    "text": "He looked at the dark glass, so I wouldn't see his face.",
@@ -1843,7 +2014,7 @@
    "visual": "kitchen | lucien:sad closeup flags3"
   },
   {
-   "id": "L169",
+   "id": "L186",
    "scene": "s07_coffee",
    "speaker": "Lucien",
    "text": "I'm not scared of dying, Kai. I've done that. In three hundred drafts. I'm scared of something else.",
@@ -1852,7 +2023,7 @@
    "visual": "kitchen | lucien:serious closeup flags3"
   },
   {
-   "id": "L170",
+   "id": "L187",
    "scene": "s07_coffee",
    "speaker": "Lucien",
    "text": "If she writes me walking in alone, I'll walk. And I'll want to. I'll think it's brave.",
@@ -1861,7 +2032,7 @@
    "visual": "kitchen | lucien:sad closeup flags3"
   },
   {
-   "id": "L171",
+   "id": "L188",
    "scene": "s07_coffee",
    "speaker": "Lucien",
    "text": "That's the trouble with being a character. When it's written, it's what you want.",
@@ -1870,7 +2041,7 @@
    "visual": "kitchen | lucien:sad closeup flags3"
   },
   {
-   "id": "L172",
+   "id": "L189",
    "scene": "s07_coffee",
    "speaker": "Kai",
    "text": "Then I'll make sure it isn't written.",
@@ -1879,7 +2050,7 @@
    "visual": "kitchen | kai:determined closeup flags0"
   },
   {
-   "id": "L173",
+   "id": "L190",
    "scene": "s07_coffee",
    "speaker": "Lucien",
    "text": "And if you can't come back?",
@@ -1888,7 +2059,7 @@
    "visual": "kitchen | lucien:calm closeup flags3"
   },
   {
-   "id": "L174",
+   "id": "L191",
    "scene": "s07_coffee",
    "speaker": "Kai_inner",
    "text": "I didn't have an answer. So I drank the rest of the terrible coffee.",
@@ -1899,7 +2070,7 @@
    "visual": "kitchen | kai:warm closeup flags0 | gold_light"
   },
   {
-   "id": "L175",
+   "id": "L192",
    "scene": "s07_coffee",
    "speaker": "Kai_inner",
    "text": "All of it. Which, between two men like us, is an answer.",
@@ -1908,7 +2079,7 @@
    "visual": "kitchen | kai:warm closeup flags0 | gold_light"
   },
   {
-   "id": "L176",
+   "id": "L193",
    "scene": "s07_coffee",
    "speaker": "Lucien",
    "text": "Take the card. The one from the hall.",
@@ -1917,7 +2088,7 @@
    "visual": "card | text:THE READER / (send him a friend.)"
   },
   {
-   "id": "L177",
+   "id": "L194",
    "scene": "s07_coffee",
    "speaker": "Lucien",
    "text": "So she knows who you are. Bring it back. It's mine. I'm lending it.",
@@ -1926,7 +2097,7 @@
    "visual": "card | text:THE READER / (send him a friend.)"
   },
   {
-   "id": "L178",
+   "id": "L195",
    "scene": "s07_coffee",
    "speaker": "Lucien",
    "text": "Coffee at seven, Kai. Whatever day it is. Don't be late. I'll fine you myself.",
@@ -1935,7 +2106,7 @@
    "visual": "kitchen | lucien:smile closeup flags3 | gold_light"
   },
   {
-   "id": "L179",
+   "id": "L196",
    "scene": "s07b_walk",
    "speaker": "Kai_inner",
    "text": "After the coffee, I couldn't sleep. So I did what you do on the last night somewhere you love.",
@@ -1946,7 +2117,7 @@
    "visual": "corridor_night | kai:calm closeup flags0"
   },
   {
-   "id": "L180",
+   "id": "L197",
    "scene": "s07b_walk",
    "speaker": "Kai_inner",
    "text": "I walked through it. All of it. Like rereading a book you already know by heart.",
@@ -1955,7 +2126,7 @@
    "visual": "corridor_night | kai:calm closeup flags0"
   },
   {
-   "id": "L181",
+   "id": "L198",
    "scene": "s07b_walk",
    "speaker": "Kai_inner",
    "text": "The east corridor. Where I was supposed to die in chapter three.",
@@ -1966,7 +2137,7 @@
    "visual": "east_wing_corridor | kai:serious closeup flags0"
   },
   {
-   "id": "L182",
+   "id": "L199",
    "scene": "s07b_walk",
    "speaker": "Kai_inner",
    "text": "A falling chandelier, a background butler, one line. I still walk round that spot. I always will.",
@@ -1975,7 +2146,7 @@
    "visual": "east_wing_corridor | kai:serious closeup flags0"
   },
   {
-   "id": "L183",
+   "id": "L200",
    "scene": "s07b_walk",
    "speaker": "Kai_inner",
    "text": "The servants' wing. Where I wrote my name on doors, and plates, and sleeves.",
@@ -1984,7 +2155,7 @@
    "visual": "name_tag | text:KAI"
   },
   {
-   "id": "L184",
+   "id": "L201",
    "scene": "s07b_walk",
    "speaker": "Kai_inner",
    "text": "So the book wouldn't forget me. Some of the plates still say Kai. Elsa never washed it off.",
@@ -1993,7 +2164,7 @@
    "visual": "name_tag | text:KAI"
   },
   {
-   "id": "L185",
+   "id": "L202",
    "scene": "s07b_walk",
    "speaker": "Kai_inner",
    "text": "The bell tower. Sunset.",
@@ -2004,7 +2175,7 @@
    "visual": "bell_tower_sunset | lucien:calm closeup"
   },
   {
-   "id": "L186",
+   "id": "L203",
    "scene": "s07b_walk",
    "speaker": "Kai_inner",
    "text": "The first time I saw his flags, and climbed four hundred steps to stand between a prince and a bell.",
@@ -2013,7 +2184,7 @@
    "visual": "bell_tower_sunset | lucien:calm closeup"
   },
   {
-   "id": "L187",
+   "id": "L204",
    "scene": "s07b_walk",
    "speaker": "Kai_inner",
    "text": "The North. Snow up to the knees. A wall, a siege, and an old captain.",
@@ -2024,7 +2195,7 @@
    "visual": "north_camp | hal:serious closeup"
   },
   {
-   "id": "L188",
+   "id": "L205",
    "scene": "s07b_walk",
    "speaker": "Kai_inner",
    "text": "He taught me you hold a teacup the way you hold a line.",
@@ -2033,7 +2204,7 @@
    "visual": "north_camp | hal:serious closeup"
   },
   {
-   "id": "L189",
+   "id": "L206",
    "scene": "s07b_walk",
    "speaker": "Kai_inner",
    "text": "The House of Lark. A card game that couldn't be won, so we didn't win it. We tied it.",
@@ -2045,7 +2216,7 @@
    "visual": "casino | rook:smirk closeup"
   },
   {
-   "id": "L190",
+   "id": "L207",
    "scene": "s07b_walk",
    "speaker": "Kai_inner",
    "text": "Rook still says that was the best night of his life. Pip says it was the most expensive.",
@@ -2054,7 +2225,7 @@
    "visual": "casino | rook:smirk closeup"
   },
   {
-   "id": "L191",
+   "id": "L208",
    "scene": "s07b_walk",
    "speaker": "Kai_inner",
    "text": "The Tower of Drafts. Two Luciens. One written, one real. I chose the real one.",
@@ -2065,7 +2236,7 @@
    "visual": "drafts_tower | lucien:smirk closeup"
   },
   {
-   "id": "L192",
+   "id": "L209",
    "scene": "s07b_walk",
    "speaker": "Kai_inner",
    "text": "He still brings it up when he wants to win an argument.",
@@ -2074,7 +2245,7 @@
    "visual": "drafts_tower | lucien:smirk closeup"
   },
   {
-   "id": "L193",
+   "id": "L210",
    "scene": "s07b_walk",
    "speaker": "Kai_inner",
    "text": "The Archive. A witch. A quill with one sentence left.",
@@ -2085,7 +2256,7 @@
    "visual": "witch_archive | vesper:calm closeup"
   },
   {
-   "id": "L194",
+   "id": "L211",
    "scene": "s07b_walk",
    "speaker": "Kai_inner",
    "text": "A king at the bottom of the world who only wanted someone to tell him how his story ended.",
@@ -2094,7 +2265,7 @@
    "visual": "witch_archive | vesper:calm closeup"
   },
   {
-   "id": "L195",
+   "id": "L212",
    "scene": "s07b_walk",
    "speaker": "Kai_inner",
    "text": "A hundred and twelve days. I'd been counting them since the first morning.",
@@ -2105,7 +2276,7 @@
    "visual": "great_hall | kai:sad closeup flags0"
   },
   {
-   "id": "L196",
+   "id": "L213",
    "scene": "s07b_walk",
    "speaker": "Kai_inner",
    "text": "I'd never once counted them because I was happy. I counted them because I was scared.",
@@ -2114,7 +2285,7 @@
    "visual": "great_hall | kai:sad closeup flags0"
   },
   {
-   "id": "L197",
+   "id": "L214",
    "scene": "s07b_walk",
    "speaker": "Kai_inner",
    "text": "That night, for the first time, I counted them the other way. Not how many I had left.",
@@ -2123,7 +2294,7 @@
    "visual": "great_hall | kai:warm closeup flags0 | gold_light"
   },
   {
-   "id": "L198",
+   "id": "L215",
    "scene": "s07b_walk",
    "speaker": "Kai_inner",
    "text": "How many I'd had. It's a very different number. It's the same number.",
@@ -2132,7 +2303,7 @@
    "visual": "great_hall | kai:warm closeup flags0 | gold_light"
   },
   {
-   "id": "L199",
+   "id": "L216",
    "scene": "s07b_walk",
    "speaker": "Kai_inner",
    "text": "At the end, I stood under the framed card in the great hall. And I said goodbye to the house.",
@@ -2143,7 +2314,7 @@
    "visual": "great_hall | kai:smile closeup flags0 | gold_light"
   },
   {
-   "id": "L200",
+   "id": "L217",
    "scene": "s07b_walk",
    "speaker": "Kai_inner",
    "text": "Out loud. The house didn't answer. Houses are like that. But the fire crackled. I took it as a yes.",
@@ -2152,7 +2323,7 @@
    "visual": "great_hall | kai:smile closeup flags0 | gold_light"
   },
   {
-   "id": "L201",
+   "id": "L218",
    "scene": "s08_hana",
    "speaker": "Kai_inner",
    "text": "Day one hundred and thirteen. Seren found me on the roof at dawn.",
@@ -2163,7 +2334,7 @@
    "visual": "roof_dawn | seren:calm closeup"
   },
   {
-   "id": "L202",
+   "id": "L219",
    "scene": "s08_hana",
    "speaker": "Kai_inner",
    "text": "The ink had turned the sunrise grey. She'd brought two coffees anyway.",
@@ -2172,7 +2343,7 @@
    "visual": "roof_dawn | seren:calm closeup"
   },
   {
-   "id": "L203",
+   "id": "L220",
    "scene": "s08_hana",
    "speaker": "Seren",
    "text": "One for drinking. One for putting out fires. You'll need the second one more out there.",
@@ -2183,7 +2354,7 @@
    "visual": "roof_dawn | seren:smirk closeup"
   },
   {
-   "id": "L204",
+   "id": "L221",
    "scene": "s08_hana",
    "speaker": "Kai",
    "text": "Is there anything you want me to tell them? On the other side?",
@@ -2192,7 +2363,7 @@
    "visual": "roof_dawn | kai:calm closeup flags0"
   },
   {
-   "id": "L205",
+   "id": "L222",
    "scene": "s08_hana",
    "speaker": "Kai_inner",
    "text": "She'd been waiting for me to ask. I could tell.",
@@ -2203,7 +2374,7 @@
    "visual": "roof_dawn | seren:sad closeup"
   },
   {
-   "id": "L206",
+   "id": "L223",
    "scene": "s08_hana",
    "speaker": "Kai_inner",
    "text": "She already had the letter in her pocket. Folded very small. Like something she was embarrassed by.",
@@ -2212,7 +2383,7 @@
    "visual": "roof_dawn | seren:sad closeup"
   },
   {
-   "id": "L207",
+   "id": "L224",
    "scene": "s08_hana",
    "speaker": "Seren",
    "text": "My mum runs a soup shop. Hana's. Near the river, by the bus stop.",
@@ -2221,7 +2392,7 @@
    "visual": "roof_dawn | seren:calm closeup"
   },
   {
-   "id": "L208",
+   "id": "L225",
    "scene": "s08_hana",
    "speaker": "Seren",
    "text": "Line seventeen. Red door. You can't miss it, it's the only thing open after midnight.",
@@ -2230,7 +2401,7 @@
    "visual": "roof_dawn | seren:calm closeup"
   },
   {
-   "id": "L209",
+   "id": "L226",
    "scene": "s08_hana",
    "speaker": "Seren",
    "text": "Tell her I'm okay. Tell her I'm happy.",
@@ -2239,7 +2410,7 @@
    "visual": "roof_dawn | seren:warm closeup | gold_light"
   },
   {
-   "id": "L210",
+   "id": "L227",
    "scene": "s08_hana",
    "speaker": "Seren",
    "text": "Tell her I'm reading the best book in the world from the inside.",
@@ -2248,7 +2419,7 @@
    "visual": "roof_dawn | seren:warm closeup | gold_light"
   },
   {
-   "id": "L211",
+   "id": "L228",
    "scene": "s08_hana",
    "speaker": "Seren",
    "text": "And tell her the soup was always too salty. She'll know it's really me.",
@@ -2257,7 +2428,7 @@
    "visual": "roof_dawn | seren:smile closeup"
   },
   {
-   "id": "L212",
+   "id": "L229",
    "scene": "s08_hana",
    "speaker": "Kai_inner",
    "text": "Then she gave me a sentence. Not written. Spoken. The way Corvin taught us. Slowly, one word at a time.",
@@ -2268,7 +2439,7 @@
    "visual": "roof_dawn | seren:serious closeup"
   },
   {
-   "id": "L213",
+   "id": "L230",
    "scene": "s08_hana",
    "speaker": "Seren",
    "text": "Kai comes back.",
@@ -2279,7 +2450,7 @@
    "visual": "roof_dawn | seren:determined closeup | gold_light"
   },
   {
-   "id": "L214",
+   "id": "L231",
    "scene": "s08_hana",
    "speaker": "System",
    "text": "Sentence rejected. Speaker is a character. Characters cannot schedule readers.",
@@ -2291,7 +2462,7 @@
    "visual": "roof_dawn | ui:exp"
   },
   {
-   "id": "L215",
+   "id": "L232",
    "scene": "s08_hana",
    "speaker": "Seren",
    "text": "Worth a try. I'll keep saying it. It's like a song. Eventually the book learns the words.",
@@ -2300,7 +2471,7 @@
    "visual": "roof_dawn | seren:smirk closeup"
   },
   {
-   "id": "L216",
+   "id": "L233",
    "scene": "s08b_stairs",
    "speaker": "Kai_inner",
    "text": "Evening. The Archive stairs. Corvin and Vesper walked ahead of us, side by side.",
@@ -2311,7 +2482,7 @@
    "visual": "witch_archive | corvin:calm closeup"
   },
   {
-   "id": "L217",
+   "id": "L234",
    "scene": "s08b_stairs",
    "speaker": "Kai_inner",
    "text": "Like two people who've argued for three hundred years and plan to continue.",
@@ -2320,7 +2491,7 @@
    "visual": "witch_archive | corvin:calm closeup"
   },
   {
-   "id": "L218",
+   "id": "L235",
    "scene": "s08b_stairs",
    "speaker": "Corvin",
    "text": "You never told me why you took the keys, Vesper. All those years ago.",
@@ -2329,7 +2500,7 @@
    "visual": "witch_archive | corvin:serious closeup"
   },
   {
-   "id": "L219",
+   "id": "L236",
    "scene": "s08b_stairs",
    "speaker": "Corvin",
    "text": "You were top of the class. You could have had any tower you wanted.",
@@ -2338,7 +2509,7 @@
    "visual": "witch_archive | corvin:serious closeup"
   },
   {
-   "id": "L220",
+   "id": "L237",
    "scene": "s08b_stairs",
    "speaker": "Vesper",
    "text": "Because somebody had to look after the things nobody finished, Corvin.",
@@ -2347,7 +2518,7 @@
    "visual": "witch_archive | vesper:deadpan closeup"
   },
   {
-   "id": "L221",
+   "id": "L238",
    "scene": "s08b_stairs",
    "speaker": "Vesper",
    "text": "And you were busy being finished. Brilliantly. Loudly. Every day.",
@@ -2356,7 +2527,7 @@
    "visual": "witch_archive | vesper:deadpan closeup"
   },
   {
-   "id": "L222",
+   "id": "L239",
    "scene": "s08b_stairs",
    "speaker": "Vesper",
    "text": "I went down to file one deleted chapter. Just one. A little boy who was going to be a hero.",
@@ -2365,7 +2536,7 @@
    "visual": "witch_archive | vesper:calm closeup"
   },
   {
-   "id": "L223",
+   "id": "L240",
    "scene": "s08b_stairs",
    "speaker": "Vesper",
    "text": "He was crying. So I stayed until he stopped. That took three hundred years.",
@@ -2374,7 +2545,7 @@
    "visual": "witch_archive | vesper:calm closeup"
   },
   {
-   "id": "L224",
+   "id": "L241",
    "scene": "s08b_stairs",
    "speaker": "Kai_inner",
    "text": "Corvin stopped on the stairs. Everyone behind him stopped too.",
@@ -2385,7 +2556,7 @@
    "visual": "witch_archive | corvin:shock closeup"
   },
   {
-   "id": "L225",
+   "id": "L242",
    "scene": "s08b_stairs",
    "speaker": "Kai_inner",
    "text": "It's very hard to overtake a headmaster on a spiral staircase.",
@@ -2394,7 +2565,7 @@
    "visual": "witch_archive | corvin:shock closeup"
   },
   {
-   "id": "L226",
+   "id": "L243",
    "scene": "s08b_stairs",
    "speaker": "Corvin",
    "text": "You could have asked me to come down with you.",
@@ -2403,7 +2574,7 @@
    "visual": "witch_archive | corvin:calm closeup"
   },
   {
-   "id": "L227",
+   "id": "L244",
    "scene": "s08b_stairs",
    "speaker": "Vesper",
    "text": "You'd have lectured them, Corvin. The unfinished don't need a lecture.",
@@ -2412,7 +2583,7 @@
    "visual": "witch_archive | vesper:smile closeup"
   },
   {
-   "id": "L228",
+   "id": "L245",
    "scene": "s08b_stairs",
    "speaker": "Vesper",
    "text": "They need somebody to sit with them in the dark and say, yes, that was unfair.",
@@ -2421,7 +2592,7 @@
    "visual": "witch_archive | vesper:smile closeup"
   },
   {
-   "id": "L229",
+   "id": "L246",
    "scene": "s08b_stairs",
    "speaker": "Corvin",
    "text": "Then when this is over, I'm coming down. With a chair. And I won't say a word.",
@@ -2430,7 +2601,7 @@
    "visual": "witch_archive | corvin:smile closeup | gold_light"
   },
   {
-   "id": "L230",
+   "id": "L247",
    "scene": "s08b_stairs",
    "speaker": "Vesper",
    "text": "You've never not said a word in your life.",
@@ -2439,7 +2610,7 @@
    "visual": "witch_archive | vesper:smirk closeup"
   },
   {
-   "id": "L231",
+   "id": "L248",
    "scene": "s08b_stairs",
    "speaker": "Corvin",
    "text": "Then it'll be a very interesting experiment.",
@@ -2448,7 +2619,7 @@
    "visual": "witch_archive | corvin:smirk closeup"
   },
   {
-   "id": "L232",
+   "id": "L249",
    "scene": "s08b_stairs",
    "speaker": "Kai_inner",
    "text": "And the Witch of the Archive did something I'd only seen once before.",
@@ -2457,7 +2628,7 @@
    "visual": "witch_archive | vesper:smile closeup | gold_light"
   },
   {
-   "id": "L233",
+   "id": "L250",
    "scene": "s08b_stairs",
    "speaker": "Kai_inner",
    "text": "At dinner. Over bread. She smiled. Twice in one month. A record.",
@@ -2466,7 +2637,7 @@
    "visual": "witch_archive | vesper:smile closeup | gold_light"
   },
   {
-   "id": "L234",
+   "id": "L251",
    "scene": "s09_platform",
    "speaker": "Kai_inner",
    "text": "Night one hundred and thirteen. Eleven thirty. We went down. Past the Archive.",
@@ -2478,7 +2649,7 @@
    "visual": "archive | vesper:serious closeup"
   },
   {
-   "id": "L235",
+   "id": "L252",
    "scene": "s09_platform",
    "speaker": "Kai_inner",
    "text": "Past the Restricted Section. Past the door where the Hollow King used to wait.",
@@ -2487,7 +2658,7 @@
    "visual": "archive | vesper:serious closeup"
   },
   {
-   "id": "L236",
+   "id": "L253",
    "scene": "s09_platform",
    "speaker": "Kai_inner",
    "text": "At the very bottom of the book, under every deleted page, there was a train platform.",
@@ -2499,7 +2670,7 @@
    "visual": "ink_throne | kai:shock closeup flags0"
   },
   {
-   "id": "L237",
+   "id": "L254",
    "scene": "s09_platform",
    "speaker": "Kai_inner",
    "text": "With a bench. And a timetable. And a clock that only had one number on it.",
@@ -2508,7 +2679,7 @@
    "visual": "ink_throne | kai:shock closeup flags0"
   },
   {
-   "id": "L238",
+   "id": "L255",
    "scene": "s09_platform",
    "speaker": "Kai_inner",
    "text": "And on the bench, wearing a stationmaster's cap made of crossed-out pages, sat the Hollow King.",
@@ -2519,7 +2690,7 @@
    "visual": "ink_throne | king:calm closeup"
   },
   {
-   "id": "L239",
+   "id": "L256",
    "scene": "s09_platform",
    "speaker": "HollowKing",
    "text": "Ah. The little butler. You're early. Nobody's ever early. I've been resting. I've taken up timetables. Very soothing.",
@@ -2528,7 +2699,7 @@
    "visual": "ink_throne | king:smirk closeup"
   },
   {
-   "id": "L240",
+   "id": "L257",
    "scene": "s09_platform",
    "speaker": "Kai",
    "text": "You're the stationmaster?",
@@ -2537,7 +2708,7 @@
    "visual": "ink_throne | kai:shock closeup flags0"
   },
   {
-   "id": "L241",
+   "id": "L258",
    "scene": "s09_platform",
    "speaker": "HollowKing",
    "text": "Someone has to be. The unfinished things wait here for a train that never comes for them.",
@@ -2546,7 +2717,7 @@
    "visual": "ink_throne | king:calm closeup"
   },
   {
-   "id": "L242",
+   "id": "L259",
    "scene": "s09_platform",
    "speaker": "HollowKing",
    "text": "I make sure they wait politely.",
@@ -2555,7 +2726,7 @@
    "visual": "ink_throne | king:calm closeup"
   },
   {
-   "id": "L243",
+   "id": "L260",
    "scene": "s09_platform",
    "speaker": "HollowKing",
    "text": "You're going to see her. Aren't you. Tell her what I told you. Please.",
@@ -2564,7 +2735,7 @@
    "visual": "ink_throne | king:calm closeup | gold_light"
   },
   {
-   "id": "L244",
+   "id": "L261",
    "scene": "s09_platform",
    "speaker": "HollowKing",
    "text": "Word for word. I've been practising it for a year, the way you'd practise a toast.",
@@ -2573,7 +2744,7 @@
    "visual": "ink_throne | king:calm closeup | gold_light"
   },
   {
-   "id": "L245",
+   "id": "L262",
    "scene": "s09_platform",
    "speaker": "Kai_inner",
    "text": "Then they said goodbye to me. All of them.",
@@ -2584,7 +2755,7 @@
    "visual": "archive | kai:serious closeup flags0"
   },
   {
-   "id": "L246",
+   "id": "L263",
    "scene": "s09_platform",
    "speaker": "Kai_inner",
    "text": "On a platform at the bottom of a book. I'll try to tell it properly.",
@@ -2593,7 +2764,7 @@
    "visual": "archive | kai:serious closeup flags0"
   },
   {
-   "id": "L247",
+   "id": "L264",
    "scene": "s09_platform",
    "speaker": "Elsa",
    "text": "Lunch. Again. Last time you didn't even leave. Eat it anyway.",
@@ -2604,7 +2775,7 @@
    "visual": "archive | elsa:deadpan closeup"
   },
   {
-   "id": "L248",
+   "id": "L265",
    "scene": "s09_platform",
    "speaker": "Elsa",
    "text": "And wear the scarf. I don't care what world it is, it's cold.",
@@ -2613,7 +2784,7 @@
    "visual": "archive | elsa:deadpan closeup"
   },
   {
-   "id": "L249",
+   "id": "L266",
    "scene": "s09_platform",
    "speaker": "Pip",
    "text": "If you see the Author, give her the invoice.",
@@ -2622,7 +2793,7 @@
    "visual": "archive | pip:smirk closeup"
   },
   {
-   "id": "L250",
+   "id": "L267",
    "scene": "s09_platform",
    "speaker": "Pip",
    "text": "And tell her the goat's still a little bit sketchy round the ears.",
@@ -2631,7 +2802,7 @@
    "visual": "archive | pip:smirk closeup"
   },
   {
-   "id": "L251",
+   "id": "L268",
    "scene": "s09_platform",
    "speaker": "Rook",
    "text": "One card. Ace of hearts. In case you need luck in a world without magic.",
@@ -2642,7 +2813,7 @@
    "visual": "archive | rook:smirk closeup"
   },
   {
-   "id": "L252",
+   "id": "L269",
    "scene": "s09_platform",
    "speaker": "Rook",
    "text": "I hear it's mostly luck out there anyway.",
@@ -2651,7 +2822,7 @@
    "visual": "archive | rook:smirk closeup"
   },
   {
-   "id": "L253",
+   "id": "L270",
    "scene": "s09_platform",
    "speaker": "Corvin",
    "text": "Speak slowly. Say true things. And if she offers you tea, accept. Authors are kinder when they're holding something warm.",
@@ -2660,7 +2831,7 @@
    "visual": "archive | corvin:calm closeup"
   },
   {
-   "id": "L254",
+   "id": "L271",
    "scene": "s09_platform",
    "speaker": "Hal",
    "text": "Left foot, boy.",
@@ -2669,7 +2840,7 @@
    "visual": "archive | hal:smirk closeup"
   },
   {
-   "id": "L255",
+   "id": "L272",
    "scene": "s09_platform",
    "speaker": "Kai",
    "text": "Left foot, sir.",
@@ -2678,7 +2849,7 @@
    "visual": "archive | kai:smirk closeup flags0"
   },
   {
-   "id": "L256",
+   "id": "L273",
    "scene": "s09_platform",
    "speaker": "Vesper",
    "text": "Don't make me write you back in, boy. My handwriting's dreadful. You'd come back with three elbows.",
@@ -2687,7 +2858,7 @@
    "visual": "archive | vesper:smirk closeup"
   },
   {
-   "id": "L257",
+   "id": "L274",
    "scene": "s09_platform",
    "speaker": "Kai_inner",
    "text": "Seren didn't say anything. She'd said her sentence.",
@@ -2696,7 +2867,7 @@
    "visual": "archive | seren:sad closeup"
   },
   {
-   "id": "L258",
+   "id": "L275",
    "scene": "s09_platform",
    "speaker": "Kai_inner",
    "text": "She just kept mouthing it, over and over. Kai comes back. Kai comes back.",
@@ -2705,7 +2876,7 @@
    "visual": "archive | seren:sad closeup"
   },
   {
-   "id": "L259",
+   "id": "L276",
    "scene": "s09_platform",
    "speaker": "Kai_inner",
    "text": "Lucien was last. Of course he was last. Princes always arrive late and leave last.",
@@ -2716,7 +2887,7 @@
    "visual": "archive | lucien:calm closeup flags3"
   },
   {
-   "id": "L260",
+   "id": "L277",
    "scene": "s09_platform",
    "speaker": "Lucien",
    "text": "I'm not saying goodbye. I've read what happens to people who say goodbye in this book.",
@@ -2725,7 +2896,7 @@
    "visual": "archive | lucien:smirk closeup flags3"
   },
   {
-   "id": "L261",
+   "id": "L278",
    "scene": "s09_platform",
    "speaker": "Lucien",
    "text": "Seven o'clock, butler.",
@@ -2734,7 +2905,7 @@
    "visual": "archive | lucien:smile closeup flags3 | gold_light"
   },
   {
-   "id": "L262",
+   "id": "L279",
    "scene": "s09_platform",
    "speaker": "Kai_inner",
    "text": "Then the clock with one number struck it.",
@@ -2747,7 +2918,7 @@
    "visual": "train_night"
   },
   {
-   "id": "L263",
+   "id": "L280",
    "scene": "s09_platform",
    "speaker": "Kai_inner",
    "text": "And out of the dark, with its lights on, came the last train.",
@@ -2756,7 +2927,7 @@
    "visual": "train_night"
   },
   {
-   "id": "L264",
+   "id": "L281",
    "scene": "s09_platform",
    "speaker": "System",
    "text": "Reader departing. Warning. A reader who leaves the book cannot return unless he is written.",
@@ -2768,7 +2939,7 @@
    "visual": "ink_throne | ui:timer 0.01 midnight"
   },
   {
-   "id": "L265",
+   "id": "L282",
    "scene": "s09_platform",
    "speaker": "Kai_inner",
    "text": "I got on. I sat down. The doors closed.",
@@ -2780,7 +2951,7 @@
    "visual": "train_night | kai:sad closeup flags0"
   },
   {
-   "id": "L266",
+   "id": "L283",
    "scene": "s09_platform",
    "speaker": "Kai_inner",
    "text": "And through the window, I watched the whole house wave at me until the dark ate them.",
@@ -2789,7 +2960,7 @@
    "visual": "train_night | kai:sad closeup flags0"
   },
   {
-   "id": "L267",
+   "id": "L284",
    "scene": "s09_platform",
    "speaker": "Kai_inner",
    "text": "I didn't mean to fall asleep.",
@@ -2800,7 +2971,7 @@
    "visual": "fade_black"
   },
   {
-   "id": "L268",
+   "id": "L285",
    "scene": "s09_platform",
    "speaker": "Kai_inner",
    "text": "Nobody ever means to fall asleep on the last train. That's how all of this started.",
@@ -2809,7 +2980,7 @@
    "visual": "fade_black"
   },
   {
-   "id": "L269",
+   "id": "L286",
    "scene": "s10_wake",
    "speaker": "Kai_inner",
    "text": "Last stop, said the tired man on the speaker.",
@@ -2821,7 +2992,7 @@
    "visual": "train_night | kai:shock closeup flags0"
   },
   {
-   "id": "L270",
+   "id": "L287",
    "scene": "s10_wake",
    "speaker": "Kai_inner",
    "text": "The train sighed and opened its doors onto a platform that smelled of rain and chips.",
@@ -2830,7 +3001,7 @@
    "visual": "train_night | kai:shock closeup flags0"
   },
   {
-   "id": "L271",
+   "id": "L288",
    "scene": "s10_wake",
    "speaker": "Kai_inner",
    "text": "A hundred and thirteen days. That's how long I'd been gone.",
@@ -2841,7 +3012,7 @@
    "visual": "train_night | kai:deadpan closeup flags0"
   },
   {
-   "id": "L272",
+   "id": "L289",
    "scene": "s10_wake",
    "speaker": "Kai_inner",
    "text": "I checked my phone. Missed calls: zero. Messages: one. From my landlord.",
@@ -2850,7 +3021,7 @@
    "visual": "train_night | kai:deadpan closeup flags0"
   },
   {
-   "id": "L273",
+   "id": "L290",
    "scene": "s10_wake",
    "speaker": "Kai_inner",
    "text": "It said, the rent. That was the whole message. He wasn't a man who wasted words.",
@@ -2861,7 +3032,7 @@
    "visual": "train_night | kai:smirk closeup flags0"
   },
   {
-   "id": "L274",
+   "id": "L291",
    "scene": "s10_wake",
    "speaker": "Kai_inner",
    "text": "In the book, he'd have been a very powerful wizard.",
@@ -2870,7 +3041,7 @@
    "visual": "train_night | kai:smirk closeup flags0"
   },
   {
-   "id": "L275",
+   "id": "L292",
    "scene": "s10_wake",
    "speaker": "Kai_inner",
    "text": "Nobody had noticed I was gone. I'd known that. I'd known it on the first day.",
@@ -2879,7 +3050,7 @@
    "visual": "train_night | kai:sad closeup flags0"
   },
   {
-   "id": "L276",
+   "id": "L293",
    "scene": "s10_wake",
    "speaker": "Kai_inner",
    "text": "I woke up as butler number two, and nobody missed butler number one either.",
@@ -2888,7 +3059,7 @@
    "visual": "train_night | kai:sad closeup flags0"
   },
   {
-   "id": "L277",
+   "id": "L294",
    "scene": "s10_wake",
    "speaker": "Kai_inner",
    "text": "But it's different when the world tells you out loud.",
@@ -2899,7 +3070,7 @@
    "visual": "city_rain | kai:sad closeup flags0"
   },
   {
-   "id": "L278",
+   "id": "L295",
    "scene": "s10_wake",
    "speaker": "Kai_inner",
    "text": "With a phone at one hundred percent, so you can't even blame the battery.",
@@ -2908,7 +3079,67 @@
    "visual": "city_rain | kai:sad closeup flags0"
   },
   {
-   "id": "L279",
+   "id": "L296",
+   "scene": "s10_wake",
+   "speaker": "Kai_inner",
+   "text": "I tried to buy a coffee at the station kiosk. I held out a silver coin.",
+   "emotion": "smirk",
+   "sfx": [
+    "chips"
+   ],
+   "visual": "train_night | kai:nervous closeup flags0"
+  },
+  {
+   "id": "L297",
+   "scene": "s10_wake",
+   "speaker": "Kai_inner",
+   "text": "It had a king's face on it. The man behind the counter looked at it for a long time.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "train_night | kai:nervous closeup flags0"
+  },
+  {
+   "id": "L298",
+   "scene": "s10_wake",
+   "speaker": "Kai_inner",
+   "text": "Then he said, that's a lovely prop, mate, it's still three pounds. I didn't have three pounds.",
+   "emotion": "deadpan",
+   "sfx": [
+    "comedic_sting"
+   ],
+   "visual": "train_night | kai:deadpan closeup flags0"
+  },
+  {
+   "id": "L299",
+   "scene": "s10_wake",
+   "speaker": "Kai_inner",
+   "text": "I had an ace of hearts and a lunch made by a maid.",
+   "emotion": "deadpan",
+   "sfx": [],
+   "visual": "train_night | kai:deadpan closeup flags0"
+  },
+  {
+   "id": "L300",
+   "scene": "s10_wake",
+   "speaker": "Kai_inner",
+   "text": "He gave me the coffee anyway. He said I looked like I'd had a long night.",
+   "emotion": "warm",
+   "sfx": [
+    "cup"
+   ],
+   "visual": "train_night | kai:smile closeup flags0"
+  },
+  {
+   "id": "L301",
+   "scene": "s10_wake",
+   "speaker": "Kai_inner",
+   "text": "I said, four months. He said, same.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "train_night | kai:smile closeup flags0"
+  },
+  {
+   "id": "L302",
    "scene": "s10_wake",
    "speaker": "Kai_inner",
    "text": "No System. No flags. No name over anyone's head.",
@@ -2919,7 +3150,7 @@
    "visual": "city_rain"
   },
   {
-   "id": "L280",
+   "id": "L303",
    "scene": "s10_wake",
    "speaker": "Kai_inner",
    "text": "Just rain, and a street, and a bus stop with a timetable glowing in the dark.",
@@ -2928,7 +3159,7 @@
    "visual": "city_rain"
   },
   {
-   "id": "L281",
+   "id": "L304",
    "scene": "s10_wake",
    "speaker": "Kai_inner",
    "text": "Line seventeen. Night service. Next bus: two minutes.",
@@ -2939,7 +3170,7 @@
    "visual": "city_rain | kai:smirk closeup flags0"
   },
   {
-   "id": "L282",
+   "id": "L305",
    "scene": "s10_wake",
    "speaker": "Kai_inner",
    "text": "I had Elsa's lunch, Rook's card, Pip's invoice and a prince's framed index card. I felt ready for anything.",
@@ -2948,7 +3179,7 @@
    "visual": "city_rain | kai:smirk closeup flags0"
   },
   {
-   "id": "L283",
+   "id": "L306",
    "scene": "s11_bus",
    "speaker": "Kai_inner",
    "text": "The bus pulled up. The doors hissed. And the driver looked up from his little cabin, and smirked.",
@@ -2960,7 +3191,7 @@
    "visual": "night_bus | cassius:smirk closeup"
   },
   {
-   "id": "L284",
+   "id": "L307",
    "scene": "s11_bus",
    "speaker": "Kai_inner",
    "text": "He was older than Cassius. Greyer. Tireder.",
@@ -2969,7 +3200,7 @@
    "visual": "night_bus | cassius:calm closeup"
   },
   {
-   "id": "L285",
+   "id": "L308",
    "scene": "s11_bus",
    "speaker": "Kai_inner",
    "text": "His uniform had a coffee stain shaped like a country. But the smirk was exactly the same.",
@@ -2978,7 +3209,7 @@
    "visual": "night_bus | cassius:calm closeup"
   },
   {
-   "id": "L286",
+   "id": "L309",
    "scene": "s11_bus",
    "speaker": "Cassius",
    "text": "Well. The butler. In the suit and everything. You do know it's a two-pound fare? They don't take silver.",
@@ -2987,7 +3218,7 @@
    "visual": "night_bus | cassius:smirk closeup"
   },
   {
-   "id": "L287",
+   "id": "L310",
    "scene": "s11_bus",
    "speaker": "Kai",
    "text": "Night reader seventeen. Line seventeen. You weren't hiding very hard.",
@@ -2996,7 +3227,7 @@
    "visual": "night_bus | kai:smirk closeup flags0"
   },
   {
-   "id": "L288",
+   "id": "L311",
    "scene": "s11_bus",
    "speaker": "Cassius",
    "text": "Nobody looks at the bus driver, Kai. I've been driving this route for seventeen years.",
@@ -3005,7 +3236,7 @@
    "visual": "night_bus | cassius:deadpan closeup"
   },
   {
-   "id": "L289",
+   "id": "L312",
    "scene": "s11_bus",
    "speaker": "Cassius",
    "text": "You've been on this bus. Twice. You didn't look.",
@@ -3014,7 +3245,7 @@
    "visual": "night_bus | cassius:deadpan closeup"
   },
   {
-   "id": "L290",
+   "id": "L313",
    "scene": "s11_bus",
    "speaker": "Kai_inner",
    "text": "He was right. I hadn't. I sat on the front seat with the framed card on my knees.",
@@ -3025,7 +3256,7 @@
    "visual": "night_bus | kai:serious closeup flags0"
   },
   {
-   "id": "L291",
+   "id": "L314",
    "scene": "s11_bus",
    "speaker": "Kai_inner",
    "text": "The bus pulled out into the rain.",
@@ -3034,7 +3265,7 @@
    "visual": "night_bus | kai:serious closeup flags0"
   },
   {
-   "id": "L292",
+   "id": "L315",
    "scene": "s11_bus",
    "speaker": "Kai",
    "text": "Why, Cassius? You stood on the roof. You looked back at the manor.",
@@ -3043,7 +3274,7 @@
    "visual": "night_bus | kai:serious closeup flags0"
   },
   {
-   "id": "L293",
+   "id": "L316",
    "scene": "s11_bus",
    "speaker": "Kai",
    "text": "I saw you. Why do you want him to go alone?",
@@ -3052,7 +3283,7 @@
    "visual": "night_bus | kai:serious closeup flags0"
   },
   {
-   "id": "L294",
+   "id": "L317",
    "scene": "s11_bus",
    "speaker": "Cassius",
    "text": "Tom. My name's Tom. Cassius was the one in the book. Out here I'm Tom, and Tom drives a bus.",
@@ -3061,7 +3292,7 @@
    "visual": "night_bus | cassius:serious closeup"
   },
   {
-   "id": "L295",
+   "id": "L318",
    "scene": "s11_bus",
    "speaker": "Cassius",
    "text": "Because it's honest. Out here, Kai, people don't get a co-author bonus.",
@@ -3070,7 +3301,7 @@
    "visual": "night_bus | cassius:serious closeup | red_light"
   },
   {
-   "id": "L296",
+   "id": "L319",
    "scene": "s11_bus",
    "speaker": "Cassius",
    "text": "They get a phone call at three in the morning. And then they get quiet.",
@@ -3079,7 +3310,7 @@
    "visual": "night_bus | cassius:serious closeup | red_light"
   },
   {
-   "id": "L297",
+   "id": "L320",
    "scene": "s11_bus",
    "speaker": "Cassius",
    "text": "My wife read that book with me. Chapters one to two hundred. Then she stopped. Not because she got bored.",
@@ -3090,7 +3321,7 @@
    "visual": "night_bus | cassius:calm closeup"
   },
   {
-   "id": "L298",
+   "id": "L321",
    "scene": "s11_bus",
    "speaker": "Kai_inner",
    "text": "He didn't say anything else about it. He didn't need to.",
@@ -3101,7 +3332,7 @@
    "visual": "night_bus | kai:sad closeup flags0"
   },
   {
-   "id": "L299",
+   "id": "L322",
    "scene": "s11_bus",
    "speaker": "Kai_inner",
    "text": "The windscreen wipers said it for him. Back and forth. Back and forth.",
@@ -3110,7 +3341,7 @@
    "visual": "night_bus | kai:sad closeup flags0"
   },
   {
-   "id": "L300",
+   "id": "L323",
    "scene": "s11_bus",
    "speaker": "Cassius",
    "text": "A story where nobody pays is a lie, butler. I'm too old to be lied to by books I love.",
@@ -3119,7 +3350,7 @@
    "visual": "night_bus | cassius:serious closeup"
   },
   {
-   "id": "L301",
+   "id": "L324",
    "scene": "s11_bus",
    "speaker": "Cassius",
    "text": "If somebody has to go, let it be written. Let it count.",
@@ -3128,7 +3359,7 @@
    "visual": "night_bus | cassius:serious closeup"
   },
   {
-   "id": "L302",
+   "id": "L325",
    "scene": "s11_bus",
    "speaker": "Kai",
    "text": "And if nobody has to go? If that's the true version, and you're the one writing the lie?",
@@ -3137,7 +3368,7 @@
    "visual": "night_bus | kai:calm closeup flags0"
   },
   {
-   "id": "L303",
+   "id": "L326",
    "scene": "s11_bus",
    "speaker": "Kai_inner",
    "text": "He didn't answer. He drove.",
@@ -3149,7 +3380,7 @@
    "visual": "night_bus | cassius:calm closeup"
   },
   {
-   "id": "L304",
+   "id": "L327",
    "scene": "s11_bus",
    "speaker": "Kai_inner",
    "text": "Then, at a stop by the river, under a flickering street light, he opened the doors.",
@@ -3158,7 +3389,7 @@
    "visual": "night_bus | cassius:calm closeup"
   },
   {
-   "id": "L305",
+   "id": "L328",
    "scene": "s11_bus",
    "speaker": "Cassius",
    "text": "Her window's above the soup shop. Third floor. The light that's on.",
@@ -3167,7 +3398,7 @@
    "visual": "night_bus | cassius:serious closeup"
   },
   {
-   "id": "L306",
+   "id": "L329",
    "scene": "s11_bus",
    "speaker": "Cassius",
    "text": "I saw my own bus stop through the tear, Kai. I've driven past her window every night for six years.",
@@ -3176,7 +3407,7 @@
    "visual": "night_bus | cassius:serious closeup"
   },
   {
-   "id": "L307",
+   "id": "L330",
    "scene": "s11_bus",
    "speaker": "Cassius",
    "text": "Go on. Somebody has to read the next part from the inside. Don't be a hero. It's a terrible job.",
@@ -3185,7 +3416,7 @@
    "visual": "night_bus | cassius:smirk closeup"
   },
   {
-   "id": "L308",
+   "id": "L331",
    "scene": "s11_bus",
    "speaker": "Kai",
    "text": "Thanks, Tom.",
@@ -3194,7 +3425,7 @@
    "visual": "night_bus | kai:warm closeup flags0"
   },
   {
-   "id": "L309",
+   "id": "L332",
    "scene": "s11_bus",
    "speaker": "Kai_inner",
    "text": "And he blinked. Just once. The way people do when somebody says their name and they weren't ready for it.",
@@ -3203,7 +3434,7 @@
    "visual": "night_bus | cassius:shock closeup"
   },
   {
-   "id": "L310",
+   "id": "L333",
    "scene": "s11_bus",
    "speaker": "Kai_inner",
    "text": "I know that blink. I invented that blink.",
@@ -3212,7 +3443,7 @@
    "visual": "night_bus | cassius:shock closeup"
   },
   {
-   "id": "L311",
+   "id": "L334",
    "scene": "s11_bus",
    "speaker": "Kai_inner",
    "text": "Then he pulled away, into the rain. Bus seventeen.",
@@ -3224,7 +3455,7 @@
    "visual": "city_rain | kai:calm closeup flags0"
   },
   {
-   "id": "L312",
+   "id": "L335",
    "scene": "s11_bus",
    "speaker": "Kai_inner",
    "text": "Not in service. The sign changed while I watched. It said, sorry.",
@@ -3233,7 +3464,7 @@
    "visual": "city_rain | kai:calm closeup flags0"
   },
   {
-   "id": "L313",
+   "id": "L336",
    "scene": "s12_soup",
    "speaker": "Kai_inner",
    "text": "Red door. Steam on the window. A hand-painted sign that just said Hana's.",
@@ -3245,7 +3476,7 @@
    "visual": "soup_shop"
   },
   {
-   "id": "L314",
+   "id": "L337",
    "scene": "s12_soup",
    "speaker": "Kai_inner",
    "text": "The only thing open after midnight, like she'd said.",
@@ -3254,7 +3485,7 @@
    "visual": "soup_shop"
   },
   {
-   "id": "L315",
+   "id": "L338",
    "scene": "s12_soup",
    "speaker": "Kai_inner",
    "text": "Inside, a small woman in an apron was wiping a counter that was already clean.",
@@ -3265,7 +3496,7 @@
    "visual": "soup_shop"
   },
   {
-   "id": "L316",
+   "id": "L339",
    "scene": "s12_soup",
    "speaker": "Kai_inner",
    "text": "She'd been wiping it for a while. You could tell.",
@@ -3274,7 +3505,7 @@
    "visual": "soup_shop"
   },
   {
-   "id": "L317",
+   "id": "L340",
    "scene": "s12_soup",
    "speaker": "Mum",
    "text": "We're about to close, love. There's one bowl left if you want it.",
@@ -3283,7 +3514,7 @@
    "visual": "soup_shop"
   },
   {
-   "id": "L318",
+   "id": "L341",
    "scene": "s12_soup",
    "speaker": "Mum",
    "text": "It's the end of the pot, so it's the best bit.",
@@ -3292,7 +3523,7 @@
    "visual": "soup_shop"
   },
   {
-   "id": "L319",
+   "id": "L342",
    "scene": "s12_soup",
    "speaker": "Kai_inner",
    "text": "I sat down. She put a bowl in front of me. And I didn't know how to start.",
@@ -3303,7 +3534,7 @@
    "visual": "soup_shop | kai:nervous closeup flags0"
   },
   {
-   "id": "L320",
+   "id": "L343",
    "scene": "s12_soup",
    "speaker": "Kai_inner",
    "text": "I'd planned a whole speech on the train. I'd slept through it.",
@@ -3312,7 +3543,7 @@
    "visual": "soup_shop | kai:nervous closeup flags0"
   },
   {
-   "id": "L321",
+   "id": "L344",
    "scene": "s12_soup",
    "speaker": "Kai",
    "text": "I know Hana. Your daughter. I've seen her. She's okay. She's more than okay.",
@@ -3321,7 +3552,7 @@
    "visual": "soup_shop | kai:serious closeup flags0"
   },
   {
-   "id": "L322",
+   "id": "L345",
    "scene": "s12_soup",
    "speaker": "Kai_inner",
    "text": "She stopped wiping. She didn't turn around. For a moment, the only sound in the shop was the pot.",
@@ -3332,7 +3563,7 @@
    "visual": "soup_shop"
   },
   {
-   "id": "L323",
+   "id": "L346",
    "scene": "s12_soup",
    "speaker": "Mum",
    "text": "She's been missing for two years. The police said she probably just left.",
@@ -3341,7 +3572,7 @@
    "visual": "soup_shop"
   },
   {
-   "id": "L324",
+   "id": "L347",
    "scene": "s12_soup",
    "speaker": "Mum",
    "text": "Hana never just left anything. She finished every book she ever started.",
@@ -3350,7 +3581,7 @@
    "visual": "soup_shop"
   },
   {
-   "id": "L325",
+   "id": "L348",
    "scene": "s12_soup",
    "speaker": "Kai",
    "text": "She's still finishing one. She's reading it from the inside.",
@@ -3359,7 +3590,7 @@
    "visual": "soup_shop | kai:warm closeup flags0"
   },
   {
-   "id": "L326",
+   "id": "L349",
    "scene": "s12_soup",
    "speaker": "Kai",
    "text": "She says it's the best book in the world. She says she's happy. And she says to tell you...",
@@ -3368,7 +3599,7 @@
    "visual": "soup_shop | kai:warm closeup flags0"
   },
   {
-   "id": "L327",
+   "id": "L350",
    "scene": "s12_soup",
    "speaker": "Kai",
    "text": "The soup was always too salty.",
@@ -3377,7 +3608,7 @@
    "visual": "soup_shop | kai:smirk closeup flags0"
   },
   {
-   "id": "L328",
+   "id": "L351",
    "scene": "s12_soup",
    "speaker": "Kai_inner",
    "text": "And the small woman in the apron laughed. And then she cried.",
@@ -3388,7 +3619,7 @@
    "visual": "soup_shop | gold_light"
   },
   {
-   "id": "L329",
+   "id": "L352",
    "scene": "s12_soup",
    "speaker": "Kai_inner",
    "text": "And then she did both at once, which I've learned is the most honest thing a face can do.",
@@ -3397,7 +3628,7 @@
    "visual": "soup_shop | gold_light"
   },
   {
-   "id": "L330",
+   "id": "L353",
    "scene": "s12_soup",
    "speaker": "Mum",
    "text": "It is not too salty. It has never once been too salty. That girl.",
@@ -3406,7 +3637,7 @@
    "visual": "soup_shop | gold_light"
   },
   {
-   "id": "L331",
+   "id": "L354",
    "scene": "s12_soup",
    "speaker": "Mum",
    "text": "Tell her she can stay. Wherever she is.",
@@ -3415,7 +3646,7 @@
    "visual": "soup_shop | gold_light"
   },
   {
-   "id": "L332",
+   "id": "L355",
    "scene": "s12_soup",
    "speaker": "Mum",
    "text": "If the words matter there, tell her she can stay. Tell her mum said so.",
@@ -3424,7 +3655,7 @@
    "visual": "soup_shop | gold_light"
   },
   {
-   "id": "L333",
+   "id": "L356",
    "scene": "s12_soup",
    "speaker": "Kai_inner",
    "text": "Then she filled a flask with the last of the soup.",
@@ -3435,7 +3666,7 @@
    "visual": "soup_shop | kai:warm closeup flags0 | gold_light"
   },
   {
-   "id": "L334",
+   "id": "L357",
    "scene": "s12_soup",
    "speaker": "Kai_inner",
    "text": "She pushed it across the counter, and refused my money twice. Once in each world.",
@@ -3444,7 +3675,7 @@
    "visual": "soup_shop | kai:warm closeup flags0 | gold_light"
   },
   {
-   "id": "L335",
+   "id": "L358",
    "scene": "s12_soup",
    "speaker": "Mum",
    "text": "The girl upstairs never sleeps either. Third floor. Take her a bowl, if you're going up.",
@@ -3453,7 +3684,7 @@
    "visual": "soup_shop"
   },
   {
-   "id": "L336",
+   "id": "L359",
    "scene": "s12_soup",
    "speaker": "Mum",
    "text": "She types all night. She looks like she's losing a fight.",
@@ -3462,7 +3693,7 @@
    "visual": "soup_shop"
   },
   {
-   "id": "L337",
+   "id": "L360",
    "scene": "s13_door",
    "speaker": "Kai_inner",
    "text": "Three floors. Forty-two steps. I counted.",
@@ -3474,7 +3705,7 @@
    "visual": "city_rain | kai:serious closeup flags0"
   },
   {
-   "id": "L338",
+   "id": "L361",
    "scene": "s13_door",
    "speaker": "Kai_inner",
    "text": "When you've lived in a world where everything has a number, it's hard to stop.",
@@ -3483,7 +3714,7 @@
    "visual": "city_rain | kai:serious closeup flags0"
   },
   {
-   "id": "L339",
+   "id": "L362",
    "scene": "s13_door",
    "speaker": "Kai_inner",
    "text": "A door with a sticky note on it. The note said, do not disturb, writing.",
@@ -3494,7 +3725,7 @@
    "visual": "letter | text:DO NOT DISTURB. WRITING. / (not really.)"
   },
   {
-   "id": "L340",
+   "id": "L363",
    "scene": "s13_door",
    "speaker": "Kai_inner",
    "text": "Under it, in different ink, someone had added, not really.",
@@ -3503,7 +3734,7 @@
    "visual": "letter | text:DO NOT DISTURB. WRITING. / (not really.)"
   },
   {
-   "id": "L341",
+   "id": "L364",
    "scene": "s13_door",
    "speaker": "Kai_inner",
    "text": "I knocked. Three times. The way Elsa knocks. Polite, but you know you're going to open the door.",
@@ -3514,7 +3745,7 @@
    "visual": "city_rain | kai:smirk closeup flags0"
   },
   {
-   "id": "L342",
+   "id": "L365",
    "scene": "s13_door",
    "speaker": "Kai_inner",
    "text": "And the door opened, and there she was. Two blankets. Cold tea. Ink on her fingers.",
@@ -3526,7 +3757,7 @@
    "visual": "author_room"
   },
   {
-   "id": "L343",
+   "id": "L366",
    "scene": "s13_door",
    "speaker": "Kai_inner",
    "text": "The person who wrote my whole world. She was about my age. She looked terrified.",
@@ -3535,7 +3766,7 @@
    "visual": "author_room"
   },
   {
-   "id": "L344",
+   "id": "L367",
    "scene": "s13_door",
    "speaker": "Author",
    "text": "You're... no. No, you're not. You're the butler. The second butler. You were background. I wrote you in one line.",
@@ -3544,7 +3775,7 @@
    "visual": "author_room"
   },
   {
-   "id": "L345",
+   "id": "L368",
    "scene": "s13_door",
    "speaker": "Kai",
    "text": "I got promoted. Good evening. I'm sorry about the hour. I've brought soup.",
@@ -3555,7 +3786,7 @@
    "visual": "author_room | kai:smirk closeup flags0"
   },
   {
-   "id": "L346",
+   "id": "L369",
    "scene": "s13_door",
    "speaker": "Author",
    "text": "I haven't slept. That's it. I haven't slept in three days, and now my characters are bringing me soup.",
@@ -3564,7 +3795,7 @@
    "visual": "author_room"
   },
   {
-   "id": "L347",
+   "id": "L370",
    "scene": "s13_door",
    "speaker": "Kai",
    "text": "You haven't slept in two years, I think. You fell asleep once.",
@@ -3573,7 +3804,7 @@
    "visual": "author_room | kai:calm closeup flags0"
   },
   {
-   "id": "L348",
+   "id": "L371",
    "scene": "s13_door",
    "speaker": "Kai",
    "text": "In the middle of chapter four hundred. I watched you. Through the sky.",
@@ -3582,7 +3813,7 @@
    "visual": "author_room | kai:calm closeup flags0"
   },
   {
-   "id": "L349",
+   "id": "L372",
    "scene": "s13_door",
    "speaker": "Kai_inner",
    "text": "She looked at me for a long time. Then she looked at the framed card in my hands.",
@@ -3593,7 +3824,7 @@
    "visual": "card | text:THE READER / (send him a friend.)"
   },
   {
-   "id": "L350",
+   "id": "L373",
    "scene": "s13_door",
    "speaker": "Kai_inner",
    "text": "Then she sat down on the floor, very suddenly, the way people do when their legs vote without them.",
@@ -3602,7 +3833,7 @@
    "visual": "card | text:THE READER / (send him a friend.)"
   },
   {
-   "id": "L351",
+   "id": "L374",
    "scene": "s13_door",
    "speaker": "Author",
    "text": "That's not my handwriting. Two hands. This one leans right. That's the hand that wrote coffee in my margin.",
@@ -3611,7 +3842,7 @@
    "visual": "author_room"
   },
   {
-   "id": "L352",
+   "id": "L375",
    "scene": "s13_door",
    "speaker": "Author",
    "text": "And this one... I know this one. Hana.",
@@ -3620,7 +3851,7 @@
    "visual": "author_room"
   },
   {
-   "id": "L353",
+   "id": "L376",
    "scene": "s13_door",
    "speaker": "Author",
    "text": "She commented on every chapter for two years. Then she stopped. I thought I'd bored her.",
@@ -3629,7 +3860,7 @@
    "visual": "author_room"
   },
   {
-   "id": "L354",
+   "id": "L377",
    "scene": "s13_door",
    "speaker": "Kai",
    "text": "You didn't bore her. She moved in.",
@@ -3638,7 +3869,7 @@
    "visual": "author_room | kai:smile closeup flags0"
   },
   {
-   "id": "L355",
+   "id": "L378",
    "scene": "s13_door",
    "speaker": "Kai",
    "text": "It found its way. Things do, in your book. May I come in?",
@@ -3647,7 +3878,7 @@
    "visual": "author_room | kai:warm closeup flags0 | gold_light"
   },
   {
-   "id": "L356",
+   "id": "L379",
    "scene": "s13_door",
    "speaker": "Kai",
    "text": "I'll make the coffee. I'm told I'm very good at it.",
@@ -3656,7 +3887,7 @@
    "visual": "author_room | kai:warm closeup flags0 | gold_light"
   },
   {
-   "id": "L357",
+   "id": "L380",
    "scene": "s14_author",
    "speaker": "Kai_inner",
    "text": "Her kitchen was the size of a wardrobe. Her coffee was the cheap kind.",
@@ -3668,7 +3899,7 @@
    "visual": "author_room | kai:smile closeup flags0"
   },
   {
-   "id": "L358",
+   "id": "L381",
    "scene": "s14_author",
    "speaker": "Kai_inner",
    "text": "I made it anyway. At seven minutes past four. Close enough.",
@@ -3677,7 +3908,7 @@
    "visual": "author_room | kai:smile closeup flags0"
   },
   {
-   "id": "L359",
+   "id": "L382",
    "scene": "s14_author",
    "speaker": "Author",
    "text": "Okay. Okay. If I'm dreaming, it's a very specific dream.",
@@ -3686,7 +3917,7 @@
    "visual": "author_room"
   },
   {
-   "id": "L360",
+   "id": "L383",
    "scene": "s14_author",
    "speaker": "Author",
    "text": "Tell me something only the book knows. Something I never wrote down.",
@@ -3695,7 +3926,7 @@
    "visual": "author_room"
   },
   {
-   "id": "L361",
+   "id": "L384",
    "scene": "s14_author",
    "speaker": "Kai",
    "text": "Elsa moves cups two centimetres to the left when she's proud of you.",
@@ -3704,7 +3935,7 @@
    "visual": "author_room | kai:warm closeup flags0"
   },
   {
-   "id": "L362",
+   "id": "L385",
    "scene": "s14_author",
    "speaker": "Kai",
    "text": "You never wrote that. She does it anyway.",
@@ -3713,7 +3944,7 @@
    "visual": "author_room | kai:warm closeup flags0"
   },
   {
-   "id": "L363",
+   "id": "L386",
    "scene": "s14_author",
    "speaker": "Kai",
    "text": "Hal loses at cards on purpose to people he loves. Pip hides lemon cake for people who sold her out.",
@@ -3722,7 +3953,7 @@
    "visual": "author_room | kai:warm closeup flags0 | gold_light"
   },
   {
-   "id": "L364",
+   "id": "L387",
    "scene": "s14_author",
    "speaker": "Kai",
    "text": "Lucien looks out of windows when he's about to be honest.",
@@ -3731,7 +3962,7 @@
    "visual": "author_room | kai:warm closeup flags0 | gold_light"
   },
   {
-   "id": "L365",
+   "id": "L388",
    "scene": "s14_author",
    "speaker": "Author",
    "text": "I didn't write any of that.",
@@ -3740,7 +3971,7 @@
    "visual": "author_room"
   },
   {
-   "id": "L366",
+   "id": "L389",
    "scene": "s14_author",
    "speaker": "Kai",
    "text": "I know. They did it themselves. You gave them enough room.",
@@ -3749,7 +3980,7 @@
    "visual": "author_room | kai:smirk closeup flags0"
   },
   {
-   "id": "L367",
+   "id": "L390",
    "scene": "s14_author",
    "speaker": "Kai",
    "text": "That's what happens when you write people properly. They start furnishing the place.",
@@ -3758,7 +3989,7 @@
    "visual": "author_room | kai:smirk closeup flags0"
   },
   {
-   "id": "L368",
+   "id": "L391",
    "scene": "s14_author",
    "speaker": "Kai_inner",
    "text": "She held her cup with both hands. Corvin was right. Authors are kinder when they're holding something warm.",
@@ -3769,7 +4000,7 @@
    "visual": "author_room"
   },
   {
-   "id": "L369",
+   "id": "L392",
    "scene": "s14_author",
    "speaker": "Author",
    "text": "You're here about chapter four ten. About Lucien. Seventeen said you'd come.",
@@ -3778,7 +4009,7 @@
    "visual": "author_room"
   },
   {
-   "id": "L370",
+   "id": "L393",
    "scene": "s14_author",
    "speaker": "Author",
    "text": "He said if a character ever turned up, it meant I was being a coward.",
@@ -3787,7 +4018,7 @@
    "visual": "author_room"
   },
   {
-   "id": "L371",
+   "id": "L394",
    "scene": "s14_author",
    "speaker": "Author",
    "text": "I planned it in chapter one. Lucien goes alone. The whole book leans on it.",
@@ -3796,7 +4027,7 @@
    "visual": "manuscript"
   },
   {
-   "id": "L372",
+   "id": "L395",
    "scene": "s14_author",
    "speaker": "Author",
    "text": "If I take it out, it's like taking a beam out of a house.",
@@ -3805,7 +4036,7 @@
    "visual": "manuscript"
   },
   {
-   "id": "L373",
+   "id": "L396",
    "scene": "s14_author",
    "speaker": "Kai_inner",
    "text": "She pointed at the wall. The whole wall was sticky notes. Hundreds.",
@@ -3816,7 +4047,7 @@
    "visual": "author_room"
   },
   {
-   "id": "L374",
+   "id": "L397",
    "scene": "s14_author",
    "speaker": "Kai_inner",
    "text": "Yellow for plot, pink for deaths, blue for things she'd forgotten to explain.",
@@ -3825,7 +4056,7 @@
    "visual": "author_room"
   },
   {
-   "id": "L375",
+   "id": "L398",
    "scene": "s14_author",
    "speaker": "Kai_inner",
    "text": "There was a pink one in the bottom corner. Very old.",
@@ -3834,7 +4065,7 @@
    "visual": "letter | text:BUTLER #2 / dies ch. 3. nobody notices."
   },
   {
-   "id": "L376",
+   "id": "L399",
    "scene": "s14_author",
    "speaker": "Kai_inner",
    "text": "Faded. It said, butler number two, dies in chapter three, nobody notices.",
@@ -3843,7 +4074,7 @@
    "visual": "letter | text:BUTLER #2 / dies ch. 3. nobody notices."
   },
   {
-   "id": "L377",
+   "id": "L400",
    "scene": "s14_author",
    "speaker": "Kai",
    "text": "I noticed.",
@@ -3854,7 +4085,7 @@
    "visual": "author_room | kai:deadpan closeup flags0"
   },
   {
-   "id": "L378",
+   "id": "L401",
    "scene": "s14_author",
    "speaker": "Author",
    "text": "I'm so sorry. That's... in my defence, I wrote that note when you were a background character.",
@@ -3863,7 +4094,7 @@
    "visual": "author_room"
   },
   {
-   "id": "L379",
+   "id": "L402",
    "scene": "s14_author",
    "speaker": "Kai",
    "text": "Everybody's a background character, until somebody bothers to look at them. Tom drives a bus. You never wrote him either.",
@@ -3872,7 +4103,7 @@
    "visual": "author_room | kai:serious closeup flags0"
   },
   {
-   "id": "L380",
+   "id": "L403",
    "scene": "s14_author",
    "speaker": "Kai_inner",
    "text": "She peeled the pink note off the wall. She looked at it for a moment.",
@@ -3883,7 +4114,7 @@
    "visual": "author_room"
   },
   {
-   "id": "L381",
+   "id": "L404",
    "scene": "s14_author",
    "speaker": "Kai_inner",
    "text": "Then she stuck it on the inside of the bin lid, face down, like it was in disgrace.",
@@ -3892,7 +4123,7 @@
    "visual": "author_room"
   },
   {
-   "id": "L382",
+   "id": "L405",
    "scene": "s14_author",
    "speaker": "Author",
    "text": "Do you know why I stopped? Two years ago? I got to chapter four hundred.",
@@ -3901,7 +4132,7 @@
    "visual": "author_room"
   },
   {
-   "id": "L383",
+   "id": "L406",
    "scene": "s14_author",
    "speaker": "Author",
    "text": "I knew what came next. I couldn't type it. I just sat here. For two years. Pretending I was busy.",
@@ -3910,7 +4141,7 @@
    "visual": "author_room"
   },
   {
-   "id": "L384",
+   "id": "L407",
    "scene": "s14_author",
    "speaker": "Kai",
    "text": "You fell asleep at the desk. We saw you. Through the sky. In two blankets.",
@@ -3919,7 +4150,7 @@
    "visual": "author_room | kai:calm closeup flags0"
   },
   {
-   "id": "L385",
+   "id": "L408",
    "scene": "s14_author",
    "speaker": "Author",
    "text": "That's so embarrassing. My characters have seen me asleep in a blanket. Two blankets. It was cold. The heating's broken.",
@@ -3928,7 +4159,7 @@
    "visual": "author_room"
   },
   {
-   "id": "L386",
+   "id": "L409",
    "scene": "s14_author",
    "speaker": "Kai",
    "text": "Then let me tell you who's in the house.",
@@ -3937,7 +4168,7 @@
    "visual": "author_room | kai:serious closeup flags0"
   },
   {
-   "id": "L387",
+   "id": "L410",
    "scene": "s14_author",
    "speaker": "Kai",
    "text": "Before you take the beam out. And then I've got a message. It's not mine.",
@@ -3946,7 +4177,7 @@
    "visual": "author_room | kai:serious closeup flags0"
   },
   {
-   "id": "L388",
+   "id": "L411",
    "scene": "s14_author",
    "speaker": "Kai_inner",
    "text": "So I told her. Everything. A hundred and thirteen days.",
@@ -3957,7 +4188,7 @@
    "visual": "manuscript"
   },
   {
-   "id": "L389",
+   "id": "L412",
    "scene": "s14_author",
    "speaker": "Kai_inner",
    "text": "I told it like a reader tells a book on a train. Too fast. Out of order. With my hands.",
@@ -3966,7 +4197,7 @@
    "visual": "manuscript"
   },
   {
-   "id": "L390",
+   "id": "L413",
    "scene": "s14_author",
    "speaker": "Kai_inner",
    "text": "And then I told her about the bottom of the Archive.",
@@ -3977,7 +4208,7 @@
    "visual": "ink_throne | king:calm closeup"
   },
   {
-   "id": "L391",
+   "id": "L414",
    "scene": "s14_author",
    "speaker": "Kai_inner",
    "text": "About a king made of torn paper. About the first hero she ever wrote.",
@@ -3986,7 +4217,7 @@
    "visual": "ink_throne | king:calm closeup"
   },
   {
-   "id": "L392",
+   "id": "L415",
    "scene": "s14_author",
    "speaker": "Kai",
    "text": "He said, tell her. If you ever meet her. Tell her I wasn't angry. I was only unfinished.",
@@ -3995,7 +4226,7 @@
    "visual": "author_room | kai:sad closeup flags0"
   },
   {
-   "id": "L393",
+   "id": "L416",
    "scene": "s14_author",
    "speaker": "Kai_inner",
    "text": "She put the cup down. Very carefully. The way you put down something you're about to drop.",
@@ -4006,7 +4237,7 @@
    "visual": "author_room"
   },
   {
-   "id": "L394",
+   "id": "L417",
    "scene": "s14_author",
    "speaker": "Author",
    "text": "Aren. His name was Aren. I wrote him when I was fifteen.",
@@ -4015,7 +4246,7 @@
    "visual": "author_room"
   },
   {
-   "id": "L395",
+   "id": "L418",
    "scene": "s14_author",
    "speaker": "Author",
    "text": "A whole year. Every night, under the covers, with a torch.",
@@ -4024,7 +4255,7 @@
    "visual": "author_room"
   },
   {
-   "id": "L396",
+   "id": "L419",
    "scene": "s14_author",
    "speaker": "Author",
    "text": "And then I got to the end, and I didn't know how to end him. So I deleted him.",
@@ -4033,7 +4264,7 @@
    "visual": "author_room"
   },
   {
-   "id": "L397",
+   "id": "L420",
    "scene": "s14_author",
    "speaker": "Author",
    "text": "And I wrote Lucien on top. And I promised myself I'd never get stuck like that again.",
@@ -4042,7 +4273,7 @@
    "visual": "author_room"
   },
   {
-   "id": "L398",
+   "id": "L421",
    "scene": "s14_author",
    "speaker": "Author",
    "text": "That's why Lucien goes alone. If he dies, it ends.",
@@ -4053,7 +4284,7 @@
    "visual": "author_room"
   },
   {
-   "id": "L399",
+   "id": "L422",
    "scene": "s14_author",
    "speaker": "Author",
    "text": "You don't have to know how to say goodbye to someone who's dead. You just stop typing.",
@@ -4062,7 +4293,7 @@
    "visual": "author_room"
   },
   {
-   "id": "L400",
+   "id": "L423",
    "scene": "s14_author",
    "speaker": "Kai_inner",
    "text": "There it was. The real reason. Not bravery. Not Seventeen.",
@@ -4071,7 +4302,7 @@
    "visual": "author_room | kai:serious closeup flags0"
   },
   {
-   "id": "L401",
+   "id": "L424",
    "scene": "s14_author",
    "speaker": "Kai_inner",
    "text": "Just a fifteen-year-old with a torch, who never learned how to finish a story without killing it.",
@@ -4080,7 +4311,7 @@
    "visual": "author_room | kai:serious closeup flags0"
   },
   {
-   "id": "L402",
+   "id": "L425",
    "scene": "s14_author",
    "speaker": "Kai",
    "text": "Everything you can't end, you delete, or you kill. And it all goes downstairs.",
@@ -4089,7 +4320,7 @@
    "visual": "author_room | kai:serious closeup flags0"
   },
   {
-   "id": "L403",
+   "id": "L426",
    "scene": "s14_author",
    "speaker": "Kai",
    "text": "Into the Unwritten Chapter. And it waits there. Politely. With a timetable.",
@@ -4098,7 +4329,7 @@
    "visual": "author_room | kai:serious closeup flags0"
   },
   {
-   "id": "L404",
+   "id": "L427",
    "scene": "s14_author",
    "speaker": "Author",
    "text": "Then tell me how, butler. You've got all the answers.",
@@ -4107,7 +4338,7 @@
    "visual": "author_room"
   },
   {
-   "id": "L405",
+   "id": "L428",
    "scene": "s14_author",
    "speaker": "Author",
    "text": "How do I end a book that's this full of people without somebody paying?",
@@ -4116,7 +4347,7 @@
    "visual": "author_room"
   },
   {
-   "id": "L406",
+   "id": "L429",
    "scene": "s14_author",
    "speaker": "Kai",
    "text": "I don't know. It's your book. But I know one thing. It doesn't listen to brave. It listens to true.",
@@ -4125,7 +4356,7 @@
    "visual": "author_room | kai:determined closeup flags0"
   },
   {
-   "id": "L407",
+   "id": "L430",
    "scene": "s14_author",
    "speaker": "Kai_inner",
    "text": "Then her laptop pinged. And on the screen, in the corner, in tiny letters, the clock ran past five.",
@@ -4138,7 +4369,7 @@
    "visual": "phone_comment | ch399 | author_reply | text:Chapter 410. The Last Chapter. Lucien walked down the stairs alone."
   },
   {
-   "id": "L408",
+   "id": "L431",
    "scene": "s14_author",
    "speaker": "Kai_inner",
    "text": "And the chapter she'd half written started writing itself.",
@@ -4147,7 +4378,7 @@
    "visual": "phone_comment | ch399 | author_reply | text:Chapter 410. The Last Chapter. Lucien walked down the stairs alone."
   },
   {
-   "id": "L409",
+   "id": "L432",
    "scene": "s14_author",
    "speaker": "Author",
    "text": "I didn't type that. I didn't... it's the outline. It's following the outline.",
@@ -4158,7 +4389,7 @@
    "visual": "author_room | red_light"
   },
   {
-   "id": "L410",
+   "id": "L433",
    "scene": "s14_author",
    "speaker": "Author",
    "text": "It's been following it for days. I can't stop it.",
@@ -4167,7 +4398,7 @@
    "visual": "author_room | red_light"
   },
   {
-   "id": "L411",
+   "id": "L434",
    "scene": "s15_inside",
    "speaker": "Kai_inner",
    "text": "Seren told me later what happened inside, while I sat in a kitchen in another world.",
@@ -4178,7 +4409,7 @@
    "visual": "ink_storm | seren:determined closeup"
   },
   {
-   "id": "L412",
+   "id": "L435",
    "scene": "s15_inside",
    "speaker": "Kai_inner",
    "text": "I'm going to tell it the way she told it. Fast, and furious, and with her hands.",
@@ -4187,7 +4418,7 @@
    "visual": "ink_storm | seren:determined closeup"
   },
   {
-   "id": "L413",
+   "id": "L436",
    "scene": "s15_inside",
    "speaker": "Kai_inner",
    "text": "Day one hundred and fourteen. The ink came up through the floor.",
@@ -4199,7 +4430,7 @@
    "visual": "ink_storm | red_light"
   },
   {
-   "id": "L414",
+   "id": "L437",
    "scene": "s15_inside",
    "speaker": "Kai_inner",
    "text": "The manor's lights went out one by one, from the top down. Like someone closing a book.",
@@ -4208,7 +4439,7 @@
    "visual": "ink_storm | red_light"
   },
   {
-   "id": "L415",
+   "id": "L438",
    "scene": "s15_inside",
    "speaker": "Kai_inner",
    "text": "And Lucien woke up, got dressed, put on his best coat, and walked towards the Archive stairs.",
@@ -4219,7 +4450,7 @@
    "visual": "corridor_night | lucien:calm closeup flags3"
   },
   {
-   "id": "L416",
+   "id": "L439",
    "scene": "s15_inside",
    "speaker": "Kai_inner",
    "text": "Calm. Smiling. Like he was going to a ball.",
@@ -4228,7 +4459,7 @@
    "visual": "corridor_night | lucien:calm closeup flags3"
   },
   {
-   "id": "L417",
+   "id": "L440",
    "scene": "s15_inside",
    "speaker": "Lucien",
    "text": "Good morning, Elsa. Lovely day for it.",
@@ -4237,7 +4468,7 @@
    "visual": "corridor_night | lucien:smile closeup flags3"
   },
   {
-   "id": "L418",
+   "id": "L441",
    "scene": "s15_inside",
    "speaker": "Elsa",
    "text": "It's pitch black and raining ink, Your Highness.",
@@ -4246,7 +4477,7 @@
    "visual": "corridor_night | elsa:angry closeup"
   },
   {
-   "id": "L419",
+   "id": "L442",
    "scene": "s15_inside",
    "speaker": "Lucien",
    "text": "Is it? I hadn't noticed. I have somewhere to be.",
@@ -4255,7 +4486,7 @@
    "visual": "corridor_night | lucien:calm closeup flags3"
   },
   {
-   "id": "L420",
+   "id": "L443",
    "scene": "s15_inside",
    "speaker": "Seren",
    "text": "It's the outline. He's being written. Everybody, don't let him reach the stairs!",
@@ -4266,7 +4497,7 @@
    "visual": "corridor_night | seren:angry closeup | speed_lines"
   },
   {
-   "id": "L421",
+   "id": "L444",
    "scene": "s15_inside",
    "speaker": "Kai_inner",
    "text": "Hal got there first. With the rope. One end round his own waist, the other round the prince.",
@@ -4278,7 +4509,7 @@
    "visual": "corridor_night | hal:determined closeup"
   },
   {
-   "id": "L422",
+   "id": "L445",
    "scene": "s15_inside",
    "speaker": "Kai_inner",
    "text": "A knot he learned in the war, and refused to explain.",
@@ -4287,7 +4518,7 @@
    "visual": "corridor_night | hal:determined closeup"
   },
   {
-   "id": "L423",
+   "id": "L446",
    "scene": "s15_inside",
    "speaker": "Hal",
    "text": "You want to walk alone, boy, you'll have to drag an old man down four hundred steps.",
@@ -4296,7 +4527,7 @@
    "visual": "corridor_night | hal:determined closeup"
   },
   {
-   "id": "L424",
+   "id": "L447",
    "scene": "s15_inside",
    "speaker": "Hal",
    "text": "I'm told I'm very heavy.",
@@ -4305,7 +4536,7 @@
    "visual": "corridor_night | hal:determined closeup"
   },
   {
-   "id": "L425",
+   "id": "L448",
    "scene": "s15_inside",
    "speaker": "Kai_inner",
    "text": "The book didn't care. The rope went pencil. Then paper. Then it simply wasn't there anymore. Lucien kept walking.",
@@ -4317,7 +4548,7 @@
    "visual": "corridor_night | hal:shock closeup"
   },
   {
-   "id": "L426",
+   "id": "L449",
    "scene": "s15_inside",
    "speaker": "Elsa",
    "text": "Lucien does not go alone. There. I've written it on his sleeve.",
@@ -4328,7 +4559,7 @@
    "visual": "corridor_night | elsa:determined closeup"
   },
   {
-   "id": "L427",
+   "id": "L450",
    "scene": "s15_inside",
    "speaker": "Elsa",
    "text": "In laundry pen. That never comes out of anything.",
@@ -4337,7 +4568,7 @@
    "visual": "corridor_night | elsa:determined closeup"
   },
   {
-   "id": "L428",
+   "id": "L451",
    "scene": "s15_inside",
    "speaker": "System",
    "text": "Sentence rejected. Contradicts chapter outline.",
@@ -4349,7 +4580,7 @@
    "visual": "system_world | ui:flags 3"
   },
   {
-   "id": "L429",
+   "id": "L452",
    "scene": "s15_inside",
    "speaker": "Kai_inner",
    "text": "Then they all tried. Every single one of them. And they all tried the same stupid, brave, wrong thing.",
@@ -4360,7 +4591,7 @@
    "visual": "archive | seren:shock closeup"
   },
   {
-   "id": "L430",
+   "id": "L453",
    "scene": "s15_inside",
    "speaker": "Vesper",
    "text": "Let me go instead. I've kept that door three hundred years.",
@@ -4369,7 +4600,7 @@
    "visual": "archive | vesper:serious closeup"
   },
   {
-   "id": "L431",
+   "id": "L454",
    "scene": "s15_inside",
    "speaker": "Vesper",
    "text": "Let me close it from inside. I'm old. I know the furniture.",
@@ -4378,7 +4609,7 @@
    "visual": "archive | vesper:serious closeup"
   },
   {
-   "id": "L432",
+   "id": "L455",
    "scene": "s15_inside",
    "speaker": "Corvin",
    "text": "Absolutely not, Vesper. I'll go. I'm older. I'm a headmaster. Closing things is half the job.",
@@ -4387,7 +4618,7 @@
    "visual": "archive | corvin:determined closeup"
   },
   {
-   "id": "L433",
+   "id": "L456",
    "scene": "s15_inside",
    "speaker": "Finn",
    "text": "No, me! A knight goes first!",
@@ -4398,7 +4629,7 @@
    "visual": "archive | finn:shock closeup"
   },
   {
-   "id": "L434",
+   "id": "L457",
    "scene": "s15_inside",
    "speaker": "Finn",
    "text": "Mum says I talk too much to be a knight. I'll talk the door shut!",
@@ -4407,7 +4638,7 @@
    "visual": "archive | finn:shock closeup"
   },
   {
-   "id": "L435",
+   "id": "L458",
    "scene": "s15_inside",
    "speaker": "Celia",
    "text": "The Church of the First Page offers its Saintess.",
@@ -4416,7 +4647,7 @@
    "visual": "archive | celia:calm closeup | gold_light"
   },
   {
-   "id": "L436",
+   "id": "L459",
    "scene": "s15_inside",
    "speaker": "Celia",
    "text": "I've always wanted to see what the first page looks like from behind.",
@@ -4425,7 +4656,7 @@
    "visual": "archive | celia:calm closeup | gold_light"
   },
   {
-   "id": "L437",
+   "id": "L460",
    "scene": "s15_inside",
    "speaker": "Kai_inner",
    "text": "And Seren stood on the bottom step with her arms out, and she shouted at them.",
@@ -4436,7 +4667,7 @@
    "visual": "archive | seren:angry closeup | speed_lines"
   },
   {
-   "id": "L438",
+   "id": "L461",
    "scene": "s15_inside",
    "speaker": "Kai_inner",
    "text": "All of them. Seren never shouts. She says shouting is for people who can't spell.",
@@ -4445,7 +4676,7 @@
    "visual": "archive | seren:angry closeup | speed_lines"
   },
   {
-   "id": "L439",
+   "id": "L462",
    "scene": "s15_inside",
    "speaker": "Seren",
    "text": "Stop it! All of you! That's the same sentence!",
@@ -4454,7 +4685,7 @@
    "visual": "archive | seren:angry closeup | red_light"
   },
   {
-   "id": "L440",
+   "id": "L463",
    "scene": "s15_inside",
    "speaker": "Seren",
    "text": "If anybody goes alone, she wins! It doesn't matter whose name is on it!",
@@ -4463,7 +4694,7 @@
    "visual": "archive | seren:angry closeup | red_light"
   },
   {
-   "id": "L441",
+   "id": "L464",
    "scene": "s15_inside",
    "speaker": "Seren",
    "text": "Nobody goes down there to close anything! We hold him. We hold each other. And we wait for Kai.",
@@ -4472,7 +4703,7 @@
    "visual": "archive | seren:determined closeup"
   },
   {
-   "id": "L442",
+   "id": "L465",
    "scene": "s15_inside",
    "speaker": "Kai_inner",
    "text": "And then the stairs did the thing stairs do in a book that wants you to arrive somewhere.",
@@ -4484,7 +4715,7 @@
    "visual": "archive | red_light | speed_lines"
   },
   {
-   "id": "L443",
+   "id": "L466",
    "scene": "s15_inside",
    "speaker": "Kai_inner",
    "text": "They got longer. Four hundred steps became four thousand.",
@@ -4493,7 +4724,7 @@
    "visual": "archive | red_light | speed_lines"
   },
   {
-   "id": "L444",
+   "id": "L467",
    "scene": "s15_inside",
    "speaker": "Pip",
    "text": "Oh, that's cheating. That's proper cheating. I know cheating, and that is cheating.",
@@ -4502,7 +4733,7 @@
    "visual": "archive | pip:angry closeup"
   },
   {
-   "id": "L445",
+   "id": "L468",
    "scene": "s15_inside",
    "speaker": "Kai_inner",
    "text": "So Pip took her pencil and wrote on the banister.",
@@ -4513,7 +4744,7 @@
    "visual": "letter | text:These stairs have 400 steps exactly. / I counted. Twice. — Pip"
   },
   {
-   "id": "L446",
+   "id": "L469",
    "scene": "s15_inside",
    "speaker": "Kai_inner",
    "text": "These stairs have four hundred steps exactly. I counted. Twice. Pip.",
@@ -4522,7 +4753,7 @@
    "visual": "letter | text:These stairs have 400 steps exactly. / I counted. Twice. — Pip"
   },
   {
-   "id": "L447",
+   "id": "L470",
    "scene": "s15_inside",
    "speaker": "System",
    "text": "Sentence verified. True. Object retained. Steps: four hundred.",
@@ -4534,7 +4765,7 @@
    "visual": "archive | ui:exp"
   },
   {
-   "id": "L448",
+   "id": "L471",
    "scene": "s15_inside",
    "speaker": "Kai_inner",
    "text": "The stairs shrank back to four hundred, sulking. Pencils can't hold a plot.",
@@ -4545,7 +4776,7 @@
    "visual": "archive | pip:smirk closeup | gold_light"
   },
   {
-   "id": "L449",
+   "id": "L472",
    "scene": "s15_inside",
    "speaker": "Kai_inner",
    "text": "But they can hold a staircase. And a staircase is where a plot has to walk.",
@@ -4554,7 +4785,7 @@
    "visual": "archive | pip:smirk closeup | gold_light"
   },
   {
-   "id": "L450",
+   "id": "L473",
    "scene": "s15_inside",
    "speaker": "Rook",
    "text": "Every step, I write something on. Go on, all of you.",
@@ -4566,7 +4797,7 @@
    "visual": "archive | rook:determined closeup"
   },
   {
-   "id": "L451",
+   "id": "L474",
    "scene": "s15_inside",
    "speaker": "Rook",
    "text": "Slow him down one sentence at a time. This step is ours. This step is ours.",
@@ -4575,7 +4806,7 @@
    "visual": "archive | rook:determined closeup"
   },
   {
-   "id": "L452",
+   "id": "L475",
    "scene": "s15_inside",
    "speaker": "Kai_inner",
    "text": "So the whole house went down those stairs behind their prince, writing on every single step.",
@@ -4587,7 +4818,7 @@
    "visual": "archive | seren:determined closeup | gold_light"
   },
   {
-   "id": "L453",
+   "id": "L476",
    "scene": "s15_inside",
    "speaker": "Kai_inner",
    "text": "This step is ours. This step is ours. Four hundred times.",
@@ -4596,7 +4827,7 @@
    "visual": "archive | seren:determined closeup | gold_light"
   },
   {
-   "id": "L454",
+   "id": "L477",
    "scene": "s15_inside",
    "speaker": "Kai_inner",
    "text": "At the bottom, a stationmaster in a cap of crossed-out pages stood up.",
@@ -4607,7 +4838,7 @@
    "visual": "ink_throne | king:angry closeup"
   },
   {
-   "id": "L455",
+   "id": "L478",
    "scene": "s15_inside",
    "speaker": "Kai_inner",
    "text": "He planted himself in front of the door.",
@@ -4616,7 +4847,7 @@
    "visual": "ink_throne | king:angry closeup"
   },
   {
-   "id": "L456",
+   "id": "L479",
    "scene": "s15_inside",
    "speaker": "HollowKing",
    "text": "Not you, little prince. Go back upstairs. I took endings for a thousand years. I'm not taking yours. I've retired.",
@@ -4625,7 +4856,7 @@
    "visual": "ink_throne | king:angry closeup"
   },
   {
-   "id": "L457",
+   "id": "L480",
    "scene": "s15_inside",
    "speaker": "Lucien",
    "text": "It's written, sir. I'm sorry. I have to.",
@@ -4634,7 +4865,7 @@
    "visual": "ink_throne | lucien:calm closeup flags3"
   },
   {
-   "id": "L458",
+   "id": "L481",
    "scene": "s15_inside",
    "speaker": "HollowKing",
    "text": "So was I, boy. Written. For a whole year. It's not the same thing as true.",
@@ -4643,7 +4874,7 @@
    "visual": "ink_throne | king:calm closeup"
   },
   {
-   "id": "L459",
+   "id": "L482",
    "scene": "s15_inside",
    "speaker": "Kai_inner",
    "text": "So they held him. All of them.",
@@ -4655,7 +4886,7 @@
    "visual": "archive | lucien:shock closeup flags3 | gold_light"
   },
   {
-   "id": "L460",
+   "id": "L483",
    "scene": "s15_inside",
    "speaker": "Kai_inner",
    "text": "Arms round the prince, round each other, on the very last step. Like a very badly organised hug.",
@@ -4664,7 +4895,7 @@
    "visual": "archive | lucien:shock closeup flags3 | gold_light"
   },
   {
-   "id": "L461",
+   "id": "L484",
    "scene": "s15_inside",
    "speaker": "Kai_inner",
    "text": "And Lucien, being written, smiling, walking, slowed down. Not because the book let him.",
@@ -4676,7 +4907,7 @@
    "visual": "archive | lucien:calm closeup flags3"
   },
   {
-   "id": "L462",
+   "id": "L485",
    "scene": "s15_inside",
    "speaker": "Kai_inner",
    "text": "Because there were eleven people standing on his feet.",
@@ -4685,7 +4916,7 @@
    "visual": "archive | lucien:calm closeup flags3"
   },
   {
-   "id": "L463",
+   "id": "L486",
    "scene": "s15_inside",
    "speaker": "System",
    "text": "Outline delayed. Character resisting. Estimated time to end of book: one hour.",
@@ -4697,7 +4928,149 @@
    "visual": "archive | ui:timer 1 midnight"
   },
   {
-   "id": "L464",
+   "id": "L487",
+   "scene": "s15b_wait",
+   "speaker": "Kai_inner",
+   "text": "And then they waited. On the last step. Eleven people and a prince, holding on, for an hour.",
+   "emotion": "quiet",
+   "sfx": [
+    "clock",
+    "wind"
+   ],
+   "visual": "archive | seren:serious closeup"
+  },
+  {
+   "id": "L488",
+   "scene": "s15b_wait",
+   "speaker": "Kai_inner",
+   "text": "Seren says it was the longest hour in the book.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "archive | seren:serious closeup"
+  },
+  {
+   "id": "L489",
+   "scene": "s15b_wait",
+   "speaker": "Kai_inner",
+   "text": "So they did what you do in a hospital corridor. Or a stuck lift.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "archive | rook:smirk closeup"
+  },
+  {
+   "id": "L490",
+   "scene": "s15b_wait",
+   "speaker": "Kai_inner",
+   "text": "Or at the end of the world. They told stories. About me, mostly. Rude ones.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "archive | rook:smirk closeup"
+  },
+  {
+   "id": "L491",
+   "scene": "s15b_wait",
+   "speaker": "Hal",
+   "text": "Day one. The boy walks into my yard and holds a sword like it owes him money.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "archive | hal:smirk closeup"
+  },
+  {
+   "id": "L492",
+   "scene": "s15b_wait",
+   "speaker": "Hal",
+   "text": "Left foot pointing at the moon. I nearly retired on the spot.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "archive | hal:smirk closeup"
+  },
+  {
+   "id": "L493",
+   "scene": "s15b_wait",
+   "speaker": "Pip",
+   "text": "He tried to pay me back in compliments once. Compliments!",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "archive | pip:smirk closeup"
+  },
+  {
+   "id": "L494",
+   "scene": "s15b_wait",
+   "speaker": "Pip",
+   "text": "I've got them all written down. He still owes me for nine of them.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "archive | pip:smirk closeup"
+  },
+  {
+   "id": "L495",
+   "scene": "s15b_wait",
+   "speaker": "Vesper",
+   "text": "He came into my Archive and said, nice place.",
+   "emotion": "dry",
+   "sfx": [],
+   "visual": "archive | vesper:smirk closeup"
+  },
+  {
+   "id": "L496",
+   "scene": "s15b_wait",
+   "speaker": "Vesper",
+   "text": "Nobody has said nice place to me in three hundred years. I nearly turned him into a footnote.",
+   "emotion": "dry",
+   "sfx": [],
+   "visual": "archive | vesper:smirk closeup"
+  },
+  {
+   "id": "L497",
+   "scene": "s15b_wait",
+   "speaker": "Lucien",
+   "text": "He told me he preferred coffee. On day one.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "archive | lucien:smile closeup flags3 | gold_light"
+  },
+  {
+   "id": "L498",
+   "scene": "s15b_wait",
+   "speaker": "Lucien",
+   "text": "And then, for a hundred days, he never once said it again. He just made it.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "archive | lucien:smile closeup flags3 | gold_light"
+  },
+  {
+   "id": "L499",
+   "scene": "s15b_wait",
+   "speaker": "Kai_inner",
+   "text": "And the book, which was busy trying to walk a prince down the last step, kept getting interrupted.",
+   "emotion": "smirk",
+   "sfx": [
+    "comedic_sting"
+   ],
+   "visual": "archive | seren:smirk closeup"
+  },
+  {
+   "id": "L500",
+   "scene": "s15b_wait",
+   "speaker": "Kai_inner",
+   "text": "By laughing. Seren says you can't write a sacrifice while people are laughing. The tone's all wrong.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "archive | seren:smirk closeup"
+  },
+  {
+   "id": "L501",
+   "scene": "s15b_wait",
+   "speaker": "System",
+   "text": "Outline delayed further. Reason: tone.",
+   "emotion": "cold",
+   "sfx": [
+    "system_chime"
+   ],
+   "visual": "archive | ui:timer 0.5 midnight"
+  },
+  {
+   "id": "L502",
    "scene": "s16_tom",
    "speaker": "Kai_inner",
    "text": "And across town, at the end of line seventeen, a bus driver called Tom sat in his empty bus.",
@@ -4709,7 +5082,7 @@
    "visual": "night_bus | cassius:serious closeup"
   },
   {
-   "id": "L465",
+   "id": "L503",
    "scene": "s16_tom",
    "speaker": "Kai_inner",
    "text": "Engine off. Reading chapter four hundred and ten on his phone.",
@@ -4718,7 +5091,7 @@
    "visual": "night_bus | cassius:serious closeup"
   },
   {
-   "id": "L466",
+   "id": "L504",
    "scene": "s16_tom",
    "speaker": "Kai_inner",
    "text": "He told me later he didn't mean to read it live.",
@@ -4727,7 +5100,7 @@
    "visual": "night_bus | cassius:calm closeup"
   },
   {
-   "id": "L467",
+   "id": "L505",
    "scene": "s16_tom",
    "speaker": "Kai_inner",
    "text": "He just couldn't sleep. Readers never can, on the last night of a book.",
@@ -4736,7 +5109,7 @@
    "visual": "night_bus | cassius:calm closeup"
   },
   {
-   "id": "L468",
+   "id": "L506",
    "scene": "s16_tom",
    "speaker": "Kai_inner",
    "text": "He read about the rope. About the laundry pen.",
@@ -4747,7 +5120,7 @@
    "visual": "archive | hal:determined closeup"
   },
   {
-   "id": "L469",
+   "id": "L507",
    "scene": "s16_tom",
    "speaker": "Kai_inner",
    "text": "About eleven people standing on a prince's feet so he couldn't go anywhere alone.",
@@ -4756,7 +5129,7 @@
    "visual": "archive | hal:determined closeup"
   },
   {
-   "id": "L470",
+   "id": "L508",
    "scene": "s16_tom",
    "speaker": "Cassius",
    "text": "Stupid. Stupid, stupid people. Holding on. That's not how it works. You can't just... hold on.",
@@ -4765,7 +5138,7 @@
    "visual": "night_bus | cassius:angry closeup | red_light"
   },
   {
-   "id": "L471",
+   "id": "L509",
    "scene": "s16_tom",
    "speaker": "Kai_inner",
    "text": "And then he stopped talking. Because he remembered that you can.",
@@ -4776,7 +5149,7 @@
    "visual": "night_bus | cassius:calm closeup"
   },
   {
-   "id": "L472",
+   "id": "L510",
    "scene": "s16_tom",
    "speaker": "Kai_inner",
    "text": "That he had. For two hundred chapters. On this bus. With her.",
@@ -4785,7 +5158,7 @@
    "visual": "night_bus | cassius:calm closeup"
   },
   {
-   "id": "L473",
+   "id": "L511",
    "scene": "s16_tom",
    "speaker": "Kai_inner",
    "text": "Holding on doesn't stop the ending. He knew that better than anyone.",
@@ -4794,7 +5167,7 @@
    "visual": "night_bus | cassius:calm closeup | gold_light"
   },
   {
-   "id": "L474",
+   "id": "L512",
    "scene": "s16_tom",
    "speaker": "Kai_inner",
    "text": "But it means nobody goes alone. And that's not the same as a lie. That's the opposite.",
@@ -4803,7 +5176,7 @@
    "visual": "night_bus | cassius:calm closeup | gold_light"
   },
   {
-   "id": "L475",
+   "id": "L513",
    "scene": "s16_tom",
    "speaker": "Kai_inner",
    "text": "He opened the comments. He wrote something. He deleted it. He wrote it again.",
@@ -4814,7 +5187,7 @@
    "visual": "night_bus | cassius:serious closeup"
   },
   {
-   "id": "L476",
+   "id": "L514",
    "scene": "s16_tom",
    "speaker": "Kai_inner",
    "text": "For the first time in six years, night reader seventeen typed slowly.",
@@ -4823,7 +5196,7 @@
    "visual": "night_bus | cassius:serious closeup"
   },
   {
-   "id": "L477",
+   "id": "L515",
    "scene": "s16_tom",
    "speaker": "Kai_inner",
    "text": "Eleven thousand people saw it. One of them was sitting on her kitchen floor next to a butler.",
@@ -4835,7 +5208,7 @@
    "visual": "phone_comment | reader | ch:410 | text:i was wrong. don't make him go alone. i've done the alone part. it isn't brave. it's just quiet."
   },
   {
-   "id": "L478",
+   "id": "L516",
    "scene": "s17_write",
    "speaker": "Kai_inner",
    "text": "She read Tom's comment three times. Then she read it out loud, once, in a very small voice.",
@@ -4846,7 +5219,7 @@
    "visual": "author_room"
   },
   {
-   "id": "L479",
+   "id": "L517",
    "scene": "s17_write",
    "speaker": "Kai_inner",
    "text": "Then she wiped her face on one of the blankets.",
@@ -4855,7 +5228,7 @@
    "visual": "author_room"
   },
   {
-   "id": "L480",
+   "id": "L518",
    "scene": "s17_write",
    "speaker": "Author",
    "text": "He's never been wrong before. Not once in four hundred chapters. That was the whole reason I listened to him.",
@@ -4864,7 +5237,7 @@
    "visual": "author_room"
   },
   {
-   "id": "L481",
+   "id": "L519",
    "scene": "s17_write",
    "speaker": "Kai",
    "text": "He's not wrong now. He's just finished. He finally got to the end of something.",
@@ -4873,7 +5246,7 @@
    "visual": "author_room | kai:warm closeup flags0"
   },
   {
-   "id": "L482",
+   "id": "L520",
    "scene": "s17_write",
    "speaker": "Author",
    "text": "One hour, the outline says. One hour, and he's at the bottom of the stairs.",
@@ -4884,7 +5257,7 @@
    "visual": "author_room | red_light"
   },
   {
-   "id": "L483",
+   "id": "L521",
    "scene": "s17_write",
    "speaker": "Author",
    "text": "I can't write it out. It's load-bearing. If I pull Lucien out, the whole chapter collapses.",
@@ -4893,7 +5266,7 @@
    "visual": "author_room | red_light"
   },
   {
-   "id": "L484",
+   "id": "L522",
    "scene": "s17_write",
    "speaker": "Kai",
    "text": "Then don't pull him out. Why does somebody have to close the door from the inside?",
@@ -4902,7 +5275,7 @@
    "visual": "author_room | kai:serious closeup flags0"
   },
   {
-   "id": "L485",
+   "id": "L523",
    "scene": "s17_write",
    "speaker": "Author",
    "text": "Because the room is full. Everything I never finished. A book can't end with that many open doors in it.",
@@ -4911,7 +5284,7 @@
    "visual": "author_room"
   },
   {
-   "id": "L486",
+   "id": "L524",
    "scene": "s17_write",
    "speaker": "Kai_inner",
    "text": "And there it was. Small. Boring. True. Like coffee at seven.",
@@ -4923,7 +5296,7 @@
    "visual": "author_room | kai:shock closeup flags0 | gold_light"
   },
   {
-   "id": "L487",
+   "id": "L525",
    "scene": "s17_write",
    "speaker": "Kai",
    "text": "Then empty it. Don't close the room. Finish everything in it.",
@@ -4932,7 +5305,7 @@
    "visual": "author_room | kai:determined closeup flags0 | gold_light"
   },
   {
-   "id": "L488",
+   "id": "L526",
    "scene": "s17_write",
    "speaker": "Kai",
    "text": "One sentence each. An empty room doesn't need a door.",
@@ -4941,7 +5314,7 @@
    "visual": "author_room | kai:determined closeup flags0 | gold_light"
   },
   {
-   "id": "L489",
+   "id": "L527",
    "scene": "s17_write",
    "speaker": "Author",
    "text": "There are hundreds of them in there. Thousands. Every half-chapter since I was fifteen.",
@@ -4950,7 +5323,7 @@
    "visual": "author_room"
   },
   {
-   "id": "L490",
+   "id": "L528",
    "scene": "s17_write",
    "speaker": "Kai",
    "text": "Then we'd better make more coffee.",
@@ -4961,7 +5334,7 @@
    "visual": "author_room | kai:smirk closeup flags0"
   },
   {
-   "id": "L491",
+   "id": "L529",
    "scene": "s17_write",
    "speaker": "Kai_inner",
    "text": "So we did. She typed. I made coffee. Five of them. She drank all five.",
@@ -4973,7 +5346,7 @@
    "visual": "author_room | gold_light"
   },
   {
-   "id": "L492",
+   "id": "L530",
    "scene": "s17_write",
    "speaker": "Kai_inner",
    "text": "I think, in a hundred days, she's the only person who's ever out-drunk Seren.",
@@ -4982,7 +5355,7 @@
    "visual": "author_room | gold_light"
   },
   {
-   "id": "L493",
+   "id": "L531",
    "scene": "s17_write",
    "speaker": "Kai_inner",
    "text": "And she started at the bottom of the Archive. With the oldest thing down there.",
@@ -4993,7 +5366,7 @@
    "visual": "quill_write | text:Aren, the first hero, put down his sword at last, and he was not angry."
   },
   {
-   "id": "L494",
+   "id": "L532",
    "scene": "s17_write",
    "speaker": "Kai_inner",
    "text": "With a boy she wrote under the covers with a torch.",
@@ -5002,7 +5375,7 @@
    "visual": "quill_write | text:Aren, the first hero, put down his sword at last, and he was not angry."
   },
   {
-   "id": "L495",
+   "id": "L533",
    "scene": "s17_write",
    "speaker": "Kai_inner",
    "text": "Seren told me what that looked like from inside. The bench on the platform.",
@@ -5014,7 +5387,7 @@
    "visual": "ink_throne | king:shock closeup | gold_light"
   },
   {
-   "id": "L496",
+   "id": "L534",
    "scene": "s17_write",
    "speaker": "Kai_inner",
    "text": "The stationmaster's cap. The tall dark king made of torn paper.",
@@ -5023,7 +5396,7 @@
    "visual": "ink_throne | king:shock closeup | gold_light"
   },
   {
-   "id": "L497",
+   "id": "L535",
    "scene": "s17_write",
    "speaker": "HollowKing",
    "text": "Oh. Oh, she's... she's writing me. She remembered my name.",
@@ -5032,7 +5405,7 @@
    "visual": "ink_throne | king:calm closeup | gold_light"
   },
   {
-   "id": "L498",
+   "id": "L536",
    "scene": "s17_write",
    "speaker": "Kai_inner",
    "text": "The crown of torn paper turned into an ordinary hat. The black cloak turned into a coat.",
@@ -5044,7 +5417,7 @@
    "visual": "archive_blank | gold_light"
   },
   {
-   "id": "L499",
+   "id": "L537",
    "scene": "s17_write",
    "speaker": "Kai_inner",
    "text": "And the hole in the middle of him, the hungry one, closed. Like a page being turned the right way.",
@@ -5053,7 +5426,7 @@
    "visual": "archive_blank | gold_light"
   },
   {
-   "id": "L500",
+   "id": "L538",
    "scene": "s17_write",
    "speaker": "HollowKing",
    "text": "Tell her thank you. And tell her... I think I'd like to go fishing.",
@@ -5062,7 +5435,7 @@
    "visual": "archive_blank | king:smirk closeup | gold_light"
   },
   {
-   "id": "L501",
+   "id": "L539",
    "scene": "s17_write",
    "speaker": "HollowKing",
    "text": "I never got to. She always had me fighting.",
@@ -5071,7 +5444,7 @@
    "visual": "archive_blank | king:smirk closeup | gold_light"
   },
   {
-   "id": "L502",
+   "id": "L540",
    "scene": "s17_write",
    "speaker": "Kai_inner",
    "text": "Then the next one. A knight with no name, from a draft when she was seventeen.",
@@ -5082,7 +5455,7 @@
    "visual": "archive_blank | gold_light"
   },
   {
-   "id": "L503",
+   "id": "L541",
    "scene": "s17_write",
    "speaker": "Kai_inner",
    "text": "She gave him a name and a farm.",
@@ -5091,7 +5464,7 @@
    "visual": "archive_blank | gold_light"
   },
   {
-   "id": "L504",
+   "id": "L542",
    "scene": "s17_write",
    "speaker": "Kai_inner",
    "text": "A girl who was supposed to be the villain in chapter ninety, and wasn't.",
@@ -5102,7 +5475,7 @@
    "visual": "archive_blank | gold_light"
   },
   {
-   "id": "L505",
+   "id": "L543",
    "scene": "s17_write",
    "speaker": "Kai_inner",
    "text": "She gave her a bakery and a very good rival.",
@@ -5111,7 +5484,7 @@
    "visual": "archive_blank | gold_light"
   },
   {
-   "id": "L506",
+   "id": "L544",
    "scene": "s17_write",
    "speaker": "Kai_inner",
    "text": "A whole city she'd deleted because the map didn't fit. She gave it back its river.",
@@ -5123,7 +5496,117 @@
    "visual": "archive_blank | gold_light"
   },
   {
-   "id": "L507",
+   "id": "L545",
+   "scene": "s17_write",
+   "speaker": "Author",
+   "text": "Odile. The House of Lark. I always meant to give her a holiday.",
+   "emotion": "warm",
+   "sfx": [
+    "keyboard"
+   ],
+   "visual": "casino | gold_light"
+  },
+  {
+   "id": "L546",
+   "scene": "s17_write",
+   "speaker": "Author",
+   "text": "She's never once had a day off in four hundred chapters.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "casino | gold_light"
+  },
+  {
+   "id": "L547",
+   "scene": "s17_write",
+   "speaker": "Kai_inner",
+   "text": "So Madame Odile closed the House of Lark for a week. The first time in a hundred years.",
+   "emotion": "smirk",
+   "sfx": [
+    "cards",
+    "comedic_sting"
+   ],
+   "visual": "lark_bridge | gold_light"
+  },
+  {
+   "id": "L548",
+   "scene": "s17_write",
+   "speaker": "Kai_inner",
+   "text": "She went to the seaside, and lost at cards to a fisherman. She said it was marvellous.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "lark_bridge | gold_light"
+  },
+  {
+   "id": "L549",
+   "scene": "s17_write",
+   "speaker": "Author",
+   "text": "Dorian. The rival. I left him in chapter two hundred, sulking at a window. That's no way to leave anyone.",
+   "emotion": "quiet",
+   "sfx": [
+    "keyboard"
+   ],
+   "visual": "author_room"
+  },
+  {
+   "id": "L550",
+   "scene": "s17_write",
+   "speaker": "Kai_inner",
+   "text": "Dorian stopped sulking, walked down to the lower town, and opened a fencing school.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "lower_town | gold_light"
+  },
+  {
+   "id": "L551",
+   "scene": "s17_write",
+   "speaker": "Kai_inner",
+   "text": "For people who'd always come second. It was very popular.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "lower_town | gold_light"
+  },
+  {
+   "id": "L552",
+   "scene": "s17_write",
+   "speaker": "Author",
+   "text": "And the Saintess. And the maid in the north. And the boy with the sticky boots.",
+   "emotion": "warm",
+   "sfx": [
+    "keyboard"
+   ],
+   "visual": "author_room | gold_light"
+  },
+  {
+   "id": "L553",
+   "scene": "s17_write",
+   "speaker": "Author",
+   "text": "Oh, the boy with the sticky boots. He keeps asking to go fishing.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "author_room | gold_light"
+  },
+  {
+   "id": "L554",
+   "scene": "s17_write",
+   "speaker": "Kai",
+   "text": "He does. Every single chapter. Write him a Saturday.",
+   "emotion": "smile",
+   "sfx": [],
+   "visual": "author_room | kai:smile closeup flags0 | gold_light"
+  },
+  {
+   "id": "L555",
+   "scene": "s17_write",
+   "speaker": "Author",
+   "text": "I'll write him all the Saturdays.",
+   "emotion": "warm",
+   "sfx": [
+    "keyboard"
+   ],
+   "visual": "author_room | gold_light"
+  },
+  {
+   "id": "L556",
    "scene": "s17_write",
    "speaker": "Kai_inner",
    "text": "One sentence each. True ones. Small ones. Hundreds of them.",
@@ -5135,7 +5618,7 @@
    "visual": "archive_blank | gold_light | speed_lines"
   },
   {
-   "id": "L508",
+   "id": "L557",
    "scene": "s17_write",
    "speaker": "Kai_inner",
    "text": "Every unfinished thing at the bottom of the book got up off the platform, and went home.",
@@ -5144,7 +5627,7 @@
    "visual": "archive_blank | gold_light | speed_lines"
   },
   {
-   "id": "L509",
+   "id": "L558",
    "scene": "s17_write",
    "speaker": "System",
    "text": "Unwritten Chapter: emptying. Unfinished objects: four hundred. Two hundred. Forty. Four.",
@@ -5156,7 +5639,7 @@
    "visual": "archive_blank | ui:exp"
   },
   {
-   "id": "L510",
+   "id": "L559",
    "scene": "s17_write",
    "speaker": "Kai_inner",
    "text": "And inside, at the bottom of the stairs, eleven people holding a prince felt the floor go warm.",
@@ -5167,7 +5650,7 @@
    "visual": "archive | seren:shock closeup | gold_light"
   },
   {
-   "id": "L511",
+   "id": "L560",
    "scene": "s17_write",
    "speaker": "Lucien",
    "text": "Seren. The door. It's... it's empty. There's nothing to close.",
@@ -5176,7 +5659,7 @@
    "visual": "archive | lucien:shock closeup flags3 | gold_light"
   },
   {
-   "id": "L512",
+   "id": "L561",
    "scene": "s17_write",
    "speaker": "Seren",
    "text": "Then don't close it. Leave it open. Let the light in. That's what you do with an empty room.",
@@ -5185,7 +5668,7 @@
    "visual": "archive | seren:warm closeup | gold_light"
   },
   {
-   "id": "L513",
+   "id": "L562",
    "scene": "s17_write",
    "speaker": "System",
    "text": "Outline overwritten by Author. Chapter four hundred and ten, revised.",
@@ -5198,7 +5681,7 @@
    "visual": "book_page | head:CHAPTER_410 | text:Lucien does not go alone."
   },
   {
-   "id": "L514",
+   "id": "L563",
    "scene": "s17_write",
    "speaker": "System",
    "text": "Death flags removed: three. Remaining: zero. The Unwritten Chapter is empty.",
@@ -5210,7 +5693,7 @@
    "visual": "archive | lucien:smile closeup flags0 | gold_light | levelup"
   },
   {
-   "id": "L515",
+   "id": "L564",
    "scene": "s17_write",
    "speaker": "Kai_inner",
    "text": "Elsa's laundry pen sentence, the one on his sleeve, the one the book had refused, lit up gold.",
@@ -5222,7 +5705,7 @@
    "visual": "archive | elsa:smirk closeup | gold_light"
   },
   {
-   "id": "L516",
+   "id": "L565",
    "scene": "s17_write",
    "speaker": "Kai_inner",
    "text": "Seren said Elsa pretended not to be smug about it. She failed.",
@@ -5231,7 +5714,7 @@
    "visual": "archive | elsa:smirk closeup | gold_light"
   },
   {
-   "id": "L517",
+   "id": "L566",
    "scene": "s17_write",
    "speaker": "Vesper",
    "text": "Three hundred years. Three hundred years I kept that door.",
@@ -5240,7 +5723,7 @@
    "visual": "archive | vesper:deadpan closeup | gold_light"
   },
   {
-   "id": "L518",
+   "id": "L567",
    "scene": "s17_write",
    "speaker": "Vesper",
    "text": "And she emptied it in an hour with a butler making coffee.",
@@ -5249,7 +5732,7 @@
    "visual": "archive | vesper:deadpan closeup | gold_light"
   },
   {
-   "id": "L519",
+   "id": "L568",
    "scene": "s17_write",
    "speaker": "Vesper",
    "text": "I'd like to go upstairs now, please. Permanently. I hear there are windows.",
@@ -5258,7 +5741,7 @@
    "visual": "archive | vesper:smile closeup | gold_light"
   },
   {
-   "id": "L520",
+   "id": "L569",
    "scene": "s18_last_thing",
    "speaker": "Kai_inner",
    "text": "The System counted down to zero. Almost. The number in the corner of the screen stopped at one.",
@@ -5270,7 +5753,7 @@
    "visual": "system_world | ui:collapse 1"
   },
   {
-   "id": "L521",
+   "id": "L570",
    "scene": "s18_last_thing",
    "speaker": "System",
    "text": "Unfinished objects remaining: one. A reader who left the book.",
@@ -5281,7 +5764,7 @@
    "visual": "system_world | ui:exp"
   },
   {
-   "id": "L522",
+   "id": "L571",
    "scene": "s18_last_thing",
    "speaker": "Kai_inner",
    "text": "Oh. Of course. It was me. I was the last unfinished thing.",
@@ -5292,7 +5775,7 @@
    "visual": "author_room | kai:sad closeup flags0"
   },
   {
-   "id": "L523",
+   "id": "L572",
    "scene": "s18_last_thing",
    "speaker": "Kai_inner",
    "text": "Half in the book and half out. A man with a framed card and nowhere to sit.",
@@ -5301,7 +5784,7 @@
    "visual": "author_room | kai:sad closeup flags0"
   },
   {
-   "id": "L524",
+   "id": "L573",
    "scene": "s18_last_thing",
    "speaker": "Author",
    "text": "I can write you back in. One sentence. I know exactly which one. But you should know what it means.",
@@ -5310,7 +5793,7 @@
    "visual": "author_room"
   },
   {
-   "id": "L525",
+   "id": "L574",
    "scene": "s18_last_thing",
    "speaker": "Author",
    "text": "You'd be a character. For good. You'd grow old when I write you old.",
@@ -5319,7 +5802,7 @@
    "visual": "author_room"
   },
   {
-   "id": "L526",
+   "id": "L575",
    "scene": "s18_last_thing",
    "speaker": "Author",
    "text": "You'd never see this world again. Your flat. Your train. Your phone at a hundred percent.",
@@ -5328,7 +5811,7 @@
    "visual": "author_room"
   },
   {
-   "id": "L527",
+   "id": "L576",
    "scene": "s18_last_thing",
    "speaker": "Author",
    "text": "Or I write, the reader went home, and he was fine. And you stay here.",
@@ -5337,7 +5820,7 @@
    "visual": "author_room"
   },
   {
-   "id": "L528",
+   "id": "L577",
    "scene": "s18_last_thing",
    "speaker": "Author",
    "text": "And you're fine. And I close the book, and it's a good ending, and nobody pays.",
@@ -5346,7 +5829,7 @@
    "visual": "author_room"
   },
   {
-   "id": "L529",
+   "id": "L578",
    "scene": "s18_last_thing",
    "speaker": "Kai_inner",
    "text": "It was a good offer. Honestly. A safe one. The kind of ending you put a ribbon on.",
@@ -5355,7 +5838,7 @@
    "visual": "city_rain | kai:serious closeup flags0"
   },
   {
-   "id": "L530",
+   "id": "L579",
    "scene": "s18_last_thing",
    "speaker": "Kai",
    "text": "Can I have an hour? I need to go home first. There's something I left there.",
@@ -5364,7 +5847,7 @@
    "visual": "author_room | kai:calm closeup flags0"
   },
   {
-   "id": "L531",
+   "id": "L580",
    "scene": "s18_last_thing",
    "speaker": "Kai_inner",
    "text": "I walked down the forty-two steps. Past the soup shop, closed now, with its chairs on the tables.",
@@ -5376,7 +5859,7 @@
    "visual": "city_rain | kai:serious closeup flags0"
   },
   {
-   "id": "L532",
+   "id": "L581",
    "scene": "s18_last_thing",
    "speaker": "Kai_inner",
    "text": "Along the river. The sky was going grey at the edges. Not ink grey. Morning grey.",
@@ -5385,7 +5868,7 @@
    "visual": "city_rain | kai:serious closeup flags0"
   },
   {
-   "id": "L533",
+   "id": "L582",
    "scene": "s18_last_thing",
    "speaker": "Kai_inner",
    "text": "Nobody looked at me. A man in a butler's suit, at five in the morning, holding a framed index card.",
@@ -5394,7 +5877,7 @@
    "visual": "city_rain | kai:calm closeup flags0"
   },
   {
-   "id": "L534",
+   "id": "L583",
    "scene": "s18_last_thing",
    "speaker": "Kai_inner",
    "text": "Nobody looked. That's the thing about this world. You can be anything. Nobody checks.",
@@ -5403,7 +5886,7 @@
    "visual": "city_rain | kai:calm closeup flags0"
   },
   {
-   "id": "L535",
+   "id": "L584",
    "scene": "s19_plant",
    "speaker": "Kai_inner",
    "text": "My flat was exactly as I'd left it. One room. One bed.",
@@ -5415,7 +5898,7 @@
    "visual": "kai_flat"
   },
   {
-   "id": "L536",
+   "id": "L585",
    "scene": "s19_plant",
    "speaker": "Kai_inner",
    "text": "One pile of books. And on the windowsill, one plant, which had given up.",
@@ -5424,7 +5907,7 @@
    "visual": "kai_flat"
   },
   {
-   "id": "L537",
+   "id": "L586",
    "scene": "s19_plant",
    "speaker": "Kai_inner",
    "text": "A hundred and thirteen days without water. Brown leaves. Grey soil.",
@@ -5433,7 +5916,7 @@
    "visual": "kai_flat | kai:deadpan closeup flags0"
   },
   {
-   "id": "L538",
+   "id": "L587",
    "scene": "s19_plant",
    "speaker": "Kai_inner",
    "text": "It looked like a death flag that had learned to sit in a pot.",
@@ -5442,7 +5925,7 @@
    "visual": "kai_flat | kai:deadpan closeup flags0"
   },
   {
-   "id": "L539",
+   "id": "L588",
    "scene": "s19_plant",
    "speaker": "Kai_inner",
    "text": "I'd lived here for three years. I tried to think of one thing that had happened in this room.",
@@ -5451,7 +5934,7 @@
    "visual": "kai_flat | kai:sad closeup flags0"
   },
   {
-   "id": "L540",
+   "id": "L589",
    "scene": "s19_plant",
    "speaker": "Kai_inner",
    "text": "One sentence. And I couldn't think of a single one.",
@@ -5460,7 +5943,7 @@
    "visual": "kai_flat | kai:sad closeup flags0"
   },
   {
-   "id": "L541",
+   "id": "L590",
    "scene": "s19_plant",
    "speaker": "Kai_inner",
    "text": "Not because my life was bad. It wasn't. It was just quiet.",
@@ -5471,7 +5954,7 @@
    "visual": "kai_flat | kai:serious closeup flags0"
   },
   {
-   "id": "L542",
+   "id": "L591",
    "scene": "s19_plant",
    "speaker": "Kai_inner",
    "text": "Tom was right about that. Alone isn't brave. It's just quiet.",
@@ -5480,7 +5963,7 @@
    "visual": "kai_flat | kai:serious closeup flags0"
   },
   {
-   "id": "L543",
+   "id": "L592",
    "scene": "s19_plant",
    "speaker": "Kai_inner",
    "text": "I watered the plant anyway. Out of habit. Butlers water things.",
@@ -5491,7 +5974,7 @@
    "visual": "kai_flat | kai:calm closeup flags0"
   },
   {
-   "id": "L544",
+   "id": "L593",
    "scene": "s19_plant",
    "speaker": "Kai_inner",
    "text": "And I sat there and watched the soil drink, for a long time.",
@@ -5500,7 +5983,7 @@
    "visual": "kai_flat | kai:calm closeup flags0"
   },
   {
-   "id": "L545",
+   "id": "L594",
    "scene": "s19_plant",
    "speaker": "Kai_inner",
    "text": "And at the very bottom of the stem, under all the brown, there was one green leaf.",
@@ -5511,7 +5994,7 @@
    "visual": "kai_flat | kai:shock closeup flags0 | gold_light"
   },
   {
-   "id": "L546",
+   "id": "L595",
    "scene": "s19_plant",
    "speaker": "Kai_inner",
    "text": "Tiny. Stubborn. Like a very stubborn plant.",
@@ -5520,7 +6003,7 @@
    "visual": "kai_flat | kai:shock closeup flags0 | gold_light"
   },
   {
-   "id": "L547",
+   "id": "L596",
    "scene": "s19_plant",
    "speaker": "Kai_inner",
    "text": "It hadn't given up. It was just waiting for somebody to come back.",
@@ -5529,7 +6012,7 @@
    "visual": "kai_flat | kai:warm closeup flags0 | gold_light"
   },
   {
-   "id": "L548",
+   "id": "L597",
    "scene": "s19_plant",
    "speaker": "Kai_inner",
    "text": "I wrote a note for the landlord. Three lines. Here's the rent. Here's the key.",
@@ -5540,7 +6023,7 @@
    "visual": "letter | text:Rent enclosed. Key on the table. / Thank you. It was very quiet. — Kai"
   },
   {
-   "id": "L549",
+   "id": "L598",
    "scene": "s19_plant",
    "speaker": "Kai_inner",
    "text": "Thank you for the flat, it was very quiet. Then I signed it. Kai. In a hand that leaned right.",
@@ -5549,7 +6032,7 @@
    "visual": "letter | text:Rent enclosed. Key on the table. / Thank you. It was very quiet. — Kai"
   },
   {
-   "id": "L550",
+   "id": "L599",
    "scene": "s19_plant",
    "speaker": "Kai_inner",
    "text": "I sat there until the sun came up. Then I took the pot, the card and Elsa's scarf.",
@@ -5561,7 +6044,7 @@
    "visual": "city_rain | kai:warm closeup flags0 | gold_light"
   },
   {
-   "id": "L551",
+   "id": "L600",
    "scene": "s19_plant",
    "speaker": "Kai_inner",
    "text": "And I walked back across town. I didn't take the bus. I wanted to remember the way.",
@@ -5570,7 +6053,7 @@
    "visual": "city_rain | kai:warm closeup flags0 | gold_light"
   },
   {
-   "id": "L552",
+   "id": "L601",
    "scene": "s19b_tom",
    "speaker": "Kai_inner",
    "text": "Outside her building, there was a bus. A whole bus. Line seventeen.",
@@ -5581,7 +6064,7 @@
    "visual": "city_rain | kai:smirk closeup flags0"
   },
   {
-   "id": "L553",
+   "id": "L602",
    "scene": "s19b_tom",
    "speaker": "Kai_inner",
    "text": "Parked on the pavement, which I'm fairly sure is illegal in both worlds.",
@@ -5590,7 +6073,7 @@
    "visual": "city_rain | kai:smirk closeup flags0"
   },
   {
-   "id": "L554",
+   "id": "L603",
    "scene": "s19b_tom",
    "speaker": "Kai_inner",
    "text": "And outside the sticky-note door stood a bus driver called Tom.",
@@ -5601,7 +6084,7 @@
    "visual": "author_dawn | cassius:calm closeup"
   },
   {
-   "id": "L555",
+   "id": "L604",
    "scene": "s19b_tom",
    "speaker": "Kai_inner",
    "text": "Three coffees from the soup shop, in a cardboard tray.",
@@ -5610,7 +6093,7 @@
    "visual": "author_dawn | cassius:calm closeup"
   },
   {
-   "id": "L556",
+   "id": "L605",
    "scene": "s19b_tom",
    "speaker": "Cassius",
    "text": "Morning, butler. Hana's mum gave me these. She said the girl upstairs drinks five a night.",
@@ -5621,7 +6104,7 @@
    "visual": "author_dawn | cassius:deadpan closeup"
   },
   {
-   "id": "L557",
+   "id": "L606",
    "scene": "s19b_tom",
    "speaker": "Cassius",
    "text": "I should stop being a coward and bring her a sixth.",
@@ -5630,7 +6113,7 @@
    "visual": "author_dawn | cassius:deadpan closeup"
   },
   {
-   "id": "L558",
+   "id": "L607",
    "scene": "s19b_tom",
    "speaker": "Kai_inner",
    "text": "The Author opened the door.",
@@ -5641,7 +6124,7 @@
    "visual": "author_dawn"
   },
   {
-   "id": "L559",
+   "id": "L608",
    "scene": "s19b_tom",
    "speaker": "Kai_inner",
    "text": "The most famous commenter in the world, and the woman he'd commented at for six years. Over a cardboard tray.",
@@ -5650,7 +6133,7 @@
    "visual": "author_dawn"
   },
   {
-   "id": "L560",
+   "id": "L609",
    "scene": "s19b_tom",
    "speaker": "Author",
    "text": "You're Seventeen.",
@@ -5659,7 +6142,7 @@
    "visual": "author_dawn"
   },
   {
-   "id": "L561",
+   "id": "L610",
    "scene": "s19b_tom",
    "speaker": "Cassius",
    "text": "Tom. I was wrong. I came to say it out loud.",
@@ -5668,7 +6151,7 @@
    "visual": "author_dawn | cassius:serious closeup"
   },
   {
-   "id": "L562",
+   "id": "L611",
    "scene": "s19b_tom",
    "speaker": "Cassius",
    "text": "Comments don't count. Seren taught him that, and he taught me.",
@@ -5677,7 +6160,7 @@
    "visual": "author_dawn | cassius:serious closeup"
   },
   {
-   "id": "L563",
+   "id": "L612",
    "scene": "s19b_tom",
    "speaker": "Author",
    "text": "You weren't wrong about everything. You were right that it had to cost something.",
@@ -5686,7 +6169,7 @@
    "visual": "author_dawn"
   },
   {
-   "id": "L564",
+   "id": "L613",
    "scene": "s19b_tom",
    "speaker": "Cassius",
    "text": "It did cost something. It cost you a night's sleep and a butler five coffees.",
@@ -5695,7 +6178,7 @@
    "visual": "author_dawn | cassius:smile closeup | gold_light"
   },
   {
-   "id": "L565",
+   "id": "L614",
    "scene": "s19b_tom",
    "speaker": "Cassius",
    "text": "That's the right price for a happy ending. I just didn't know it was for sale.",
@@ -5704,7 +6187,7 @@
    "visual": "author_dawn | cassius:smile closeup | gold_light"
   },
   {
-   "id": "L566",
+   "id": "L615",
    "scene": "s19b_tom",
    "speaker": "Kai_inner",
    "text": "And then nobody knew what to say. So we drank the coffee.",
@@ -5716,7 +6199,7 @@
    "visual": "author_dawn | gold_light"
   },
   {
-   "id": "L567",
+   "id": "L616",
    "scene": "s19b_tom",
    "speaker": "Kai_inner",
    "text": "Three people in a doorway at seven in the morning. No System at all. The nicest silence I've ever heard.",
@@ -5725,7 +6208,7 @@
    "visual": "author_dawn | gold_light"
   },
   {
-   "id": "L568",
+   "id": "L617",
    "scene": "s20_choice",
    "speaker": "Kai_inner",
    "text": "When I got back, the sun was coming through her window.",
@@ -5736,7 +6219,7 @@
    "visual": "author_dawn"
   },
   {
-   "id": "L569",
+   "id": "L618",
    "scene": "s20_choice",
    "speaker": "Kai_inner",
    "text": "The rain had stopped. The tea was still cold. Some things are canon.",
@@ -5745,7 +6228,7 @@
    "visual": "author_dawn"
   },
   {
-   "id": "L570",
+   "id": "L619",
    "scene": "s20_choice",
    "speaker": "Kai",
    "text": "This is for you. Water it on Tuesdays. It's very stubborn. You'll get on.",
@@ -5754,7 +6237,7 @@
    "visual": "author_dawn | kai:smile closeup flags0"
   },
   {
-   "id": "L571",
+   "id": "L620",
    "scene": "s20_choice",
    "speaker": "Author",
    "text": "You're going back.",
@@ -5763,7 +6246,7 @@
    "visual": "author_dawn"
   },
   {
-   "id": "L572",
+   "id": "L621",
    "scene": "s20_choice",
    "speaker": "Kai",
    "text": "I'm going back.",
@@ -5772,7 +6255,7 @@
    "visual": "author_dawn | kai:warm closeup flags0 | gold_light"
   },
   {
-   "id": "L573",
+   "id": "L622",
    "scene": "s20_choice",
    "speaker": "Kai",
    "text": "Not because this world is bad. It's not. It's got soup, and buses, and Tom, and you.",
@@ -5781,7 +6264,7 @@
    "visual": "author_dawn | kai:calm closeup flags0"
   },
   {
-   "id": "L574",
+   "id": "L623",
    "scene": "s20_choice",
    "speaker": "Kai",
    "text": "But I spent three years in that room, and nothing happened.",
@@ -5790,7 +6273,7 @@
    "visual": "author_dawn | kai:calm closeup flags0"
   },
   {
-   "id": "L575",
+   "id": "L624",
    "scene": "s20_choice",
    "speaker": "Kai",
    "text": "And I spent a hundred days in your book, and people said my name.",
@@ -5799,7 +6282,7 @@
    "visual": "author_dawn | kai:warm closeup flags0 | gold_light"
   },
   {
-   "id": "L576",
+   "id": "L625",
    "scene": "s20_choice",
    "speaker": "Kai",
    "text": "Every day. Out loud. Even when they were angry. Especially when they were angry.",
@@ -5808,7 +6291,7 @@
    "visual": "author_dawn | kai:warm closeup flags0 | gold_light"
   },
   {
-   "id": "L577",
+   "id": "L626",
    "scene": "s20_choice",
    "speaker": "Kai",
    "text": "And somebody in there is waiting for coffee. I promised.",
@@ -5817,7 +6300,7 @@
    "visual": "author_dawn | kai:smirk closeup flags0"
   },
   {
-   "id": "L578",
+   "id": "L627",
    "scene": "s20_choice",
    "speaker": "Kai",
    "text": "It's in the house charter. In gold ink. Under fire safety.",
@@ -5826,7 +6309,7 @@
    "visual": "author_dawn | kai:smirk closeup flags0"
   },
   {
-   "id": "L579",
+   "id": "L628",
    "scene": "s20_choice",
    "speaker": "Author",
    "text": "What do I write? What's the sentence? You're the one who's good at them.",
@@ -5835,7 +6318,7 @@
    "visual": "author_dawn"
   },
   {
-   "id": "L580",
+   "id": "L629",
    "scene": "s20_choice",
    "speaker": "Kai",
    "text": "You know it. You already wrote it once. In chapter four hundred. Just take out the word tomorrow.",
@@ -5844,7 +6327,7 @@
    "visual": "author_dawn | kai:warm closeup flags0"
   },
   {
-   "id": "L581",
+   "id": "L630",
    "scene": "s20_choice",
    "speaker": "Author",
    "text": "Will I ever see you again?",
@@ -5853,7 +6336,7 @@
    "visual": "author_dawn"
   },
   {
-   "id": "L582",
+   "id": "L631",
    "scene": "s20_choice",
    "speaker": "Kai",
    "text": "Every time somebody opens the book. Chapter three. I'm the butler in the corridor.",
@@ -5862,7 +6345,7 @@
    "visual": "author_dawn | kai:smile closeup flags0"
   },
   {
-   "id": "L583",
+   "id": "L632",
    "scene": "s20_choice",
    "speaker": "Kai",
    "text": "Look for me. I'll be the one walking round the chandelier.",
@@ -5871,7 +6354,7 @@
    "visual": "author_dawn | kai:smile closeup flags0"
   },
   {
-   "id": "L584",
+   "id": "L633",
    "scene": "s20_choice",
    "speaker": "Kai_inner",
    "text": "She looked at me for a long time. Then she laughed, the way Hana's mother laughed.",
@@ -5883,7 +6366,7 @@
    "visual": "author_dawn | gold_light"
   },
   {
-   "id": "L585",
+   "id": "L634",
    "scene": "s20_choice",
    "speaker": "Kai_inner",
    "text": "And she typed it. Slowly. One word at a time. The way Corvin taught us.",
@@ -5892,7 +6375,7 @@
    "visual": "author_dawn | gold_light"
   },
   {
-   "id": "L586",
+   "id": "L635",
    "scene": "s20_choice",
    "speaker": "Kai_inner",
    "text": "At seven, Kai makes Lucien coffee.",
@@ -5904,7 +6387,7 @@
    "visual": "quill_write | text:At seven, Kai makes Lucien coffee."
   },
   {
-   "id": "L587",
+   "id": "L636",
    "scene": "s20_choice",
    "speaker": "Author",
    "text": "There's no date on it. No tomorrow. It just keeps being true. Every day. Forever. Is that... is that alright?",
@@ -5913,7 +6396,7 @@
    "visual": "author_dawn"
   },
   {
-   "id": "L588",
+   "id": "L637",
    "scene": "s20_choice",
    "speaker": "Kai",
    "text": "That's the best job I've ever had.",
@@ -5922,7 +6405,7 @@
    "visual": "author_dawn | kai:smile closeup flags0 | gold_light"
   },
   {
-   "id": "L589",
+   "id": "L638",
    "scene": "s20_choice",
    "speaker": "Kai_inner",
    "text": "And then, because she's an Author, and she'd waited two years to do it, she added one more line.",
@@ -5933,7 +6416,7 @@
    "visual": "author_dawn | gold_light"
   },
   {
-   "id": "L590",
+   "id": "L639",
    "scene": "s20_choice",
    "speaker": "Kai_inner",
    "text": "Just for me.",
@@ -5942,7 +6425,7 @@
    "visual": "author_dawn | gold_light"
   },
   {
-   "id": "L591",
+   "id": "L640",
    "scene": "s20_choice",
    "speaker": "Author",
    "text": "And in his hands, he carried a flask of soup, which was not too salty.",
@@ -5953,7 +6436,7 @@
    "visual": "quill_write | text:And in his hands, a flask of soup. (Not too salty.)"
   },
   {
-   "id": "L592",
+   "id": "L641",
    "scene": "s20_choice",
    "speaker": "Kai_inner",
    "text": "The room went bright. Brighter than morning. I heard a train.",
@@ -5966,7 +6449,7 @@
    "visual": "author_dawn | kai:shock closeup flags0 | gold_light"
   },
   {
-   "id": "L593",
+   "id": "L642",
    "scene": "s20_choice",
    "speaker": "Kai_inner",
    "text": "I heard a bell. I heard, very far away, somebody saying my name.",
@@ -5975,7 +6458,7 @@
    "visual": "author_dawn | kai:shock closeup flags0 | gold_light"
   },
   {
-   "id": "L594",
+   "id": "L643",
    "scene": "s20_choice",
    "speaker": "Author",
    "text": "Kai. Thank you. For the coffee.",
@@ -5984,7 +6467,7 @@
    "visual": "author_dawn | gold_light"
   },
   {
-   "id": "L595",
+   "id": "L644",
    "scene": "s20_choice",
    "speaker": "Kai_inner",
    "text": "She didn't mean the coffee. We both knew. Neither of us said it.",
@@ -5996,7 +6479,7 @@
    "visual": "fade_black"
   },
   {
-   "id": "L596",
+   "id": "L645",
    "scene": "s20_choice",
    "speaker": "Kai_inner",
    "text": "That's how butlers and authors work, it turns out.",
@@ -6005,7 +6488,7 @@
    "visual": "fade_black"
   },
   {
-   "id": "L597",
+   "id": "L646",
    "scene": "s21_seven",
    "speaker": "Kai_inner",
    "text": "I woke up in the servants' wing. Narrow bed. Cold floor.",
@@ -6017,7 +6500,7 @@
    "visual": "servant_room | kai:shock closeup flags0"
   },
   {
-   "id": "L598",
+   "id": "L647",
    "scene": "s21_seven",
    "speaker": "Kai_inner",
    "text": "A name tag on the chair that said Kai. A clock that said six fifty-eight.",
@@ -6026,7 +6509,7 @@
    "visual": "servant_room | kai:shock closeup flags0"
   },
   {
-   "id": "L599",
+   "id": "L648",
    "scene": "s21_seven",
    "speaker": "Kai_inner",
    "text": "And I ran. Down the corridor. Past the laundry.",
@@ -6037,7 +6520,7 @@
    "visual": "corridor_day | kai:panic closeup flags0 | speed_lines"
   },
   {
-   "id": "L600",
+   "id": "L649",
    "scene": "s21_seven",
    "speaker": "Kai_inner",
    "text": "Past Elsa, who said, don't run, without even turning round. Into the kitchen.",
@@ -6046,7 +6529,7 @@
    "visual": "corridor_day | kai:panic closeup flags0 | speed_lines"
   },
   {
-   "id": "L601",
+   "id": "L650",
    "scene": "s21_seven",
    "speaker": "Kai_inner",
    "text": "Everyone was there. All of them. Ink on their sleeves. Tired. Alive.",
@@ -6057,7 +6540,7 @@
    "visual": "kitchen | elsa:smile closeup | gold_light"
   },
   {
-   "id": "L602",
+   "id": "L651",
    "scene": "s21_seven",
    "speaker": "Kai_inner",
    "text": "Elsa had made breakfast for fourteen, because she'd decided to be optimistic.",
@@ -6066,7 +6549,7 @@
    "visual": "kitchen | elsa:smile closeup | gold_light"
   },
   {
-   "id": "L603",
+   "id": "L652",
    "scene": "s21_seven",
    "speaker": "Hal",
    "text": "Left foot, boy?",
@@ -6075,7 +6558,7 @@
    "visual": "kitchen | hal:smirk closeup"
   },
   {
-   "id": "L604",
+   "id": "L653",
    "scene": "s21_seven",
    "speaker": "Kai",
    "text": "Left foot, sir.",
@@ -6084,7 +6567,7 @@
    "visual": "kitchen | kai:smirk closeup flags0"
   },
   {
-   "id": "L605",
+   "id": "L654",
    "scene": "s21_seven",
    "speaker": "Pip",
    "text": "Did you give her the invoice? Did she pay? Kai. Did she pay?",
@@ -6093,7 +6576,7 @@
    "visual": "kitchen | pip:shock closeup"
   },
   {
-   "id": "L606",
+   "id": "L655",
    "scene": "s21_seven",
    "speaker": "Kai",
    "text": "She said she'd write the goat a happy ending instead. The goat's a millionaire now. Check the epilogue.",
@@ -6102,7 +6585,7 @@
    "visual": "kitchen | kai:smirk closeup flags0"
   },
   {
-   "id": "L607",
+   "id": "L656",
    "scene": "s21_seven",
    "speaker": "Pip",
    "text": "That's... acceptable. That's actually very acceptable.",
@@ -6113,7 +6596,7 @@
    "visual": "kitchen | pip:smile closeup"
   },
   {
-   "id": "L608",
+   "id": "L657",
    "scene": "s21_seven",
    "speaker": "Rook",
    "text": "Told you. Terrible odds. Never lose on terrible odds.",
@@ -6124,7 +6607,7 @@
    "visual": "kitchen | rook:smirk closeup"
   },
   {
-   "id": "L609",
+   "id": "L658",
    "scene": "s21_seven",
    "speaker": "Vesper",
    "text": "Three elbows, boy?",
@@ -6133,7 +6616,7 @@
    "visual": "kitchen | vesper:smirk closeup"
   },
   {
-   "id": "L610",
+   "id": "L659",
    "scene": "s21_seven",
    "speaker": "Kai",
    "text": "Two. I counted.",
@@ -6142,7 +6625,7 @@
    "visual": "kitchen | kai:smile closeup flags0"
   },
   {
-   "id": "L611",
+   "id": "L660",
    "scene": "s21_seven",
    "speaker": "Corvin",
    "text": "Welcome back, Kai. Did you speak slowly? Did you say true things? Did she offer you tea?",
@@ -6151,7 +6634,7 @@
    "visual": "kitchen | corvin:smile closeup"
   },
   {
-   "id": "L612",
+   "id": "L661",
    "scene": "s21_seven",
    "speaker": "Kai",
    "text": "I made the coffee, sir. But yes. All three.",
@@ -6160,7 +6643,56 @@
    "visual": "kitchen | kai:warm closeup flags0"
   },
   {
-   "id": "L613",
+   "id": "L662",
+   "scene": "s21_seven",
+   "speaker": "Finn",
+   "text": "Kai! You're back! Is it Saturday? It feels like a Saturday. Everything feels like a Saturday now!",
+   "emotion": "smile",
+   "sfx": [
+    "footsteps_run"
+   ],
+   "visual": "kitchen | finn:smile closeup"
+  },
+  {
+   "id": "L663",
+   "scene": "s21_seven",
+   "speaker": "Celia",
+   "text": "The Church would like it recorded that the Co-Author returned on the third day.",
+   "emotion": "smile",
+   "sfx": [],
+   "visual": "kitchen | celia:smile closeup"
+  },
+  {
+   "id": "L664",
+   "scene": "s21_seven",
+   "speaker": "Celia",
+   "text": "We're going to make a very big deal of that.",
+   "emotion": "smile",
+   "sfx": [],
+   "visual": "kitchen | celia:smile closeup"
+  },
+  {
+   "id": "L665",
+   "scene": "s21_seven",
+   "speaker": "Kai",
+   "text": "It was one night, Celia.",
+   "emotion": "deadpan",
+   "sfx": [],
+   "visual": "kitchen | kai:deadpan closeup flags0"
+  },
+  {
+   "id": "L666",
+   "scene": "s21_seven",
+   "speaker": "Celia",
+   "text": "Not in the Church's version.",
+   "emotion": "smirk",
+   "sfx": [
+    "comedic_sting"
+   ],
+   "visual": "kitchen | celia:smirk closeup"
+  },
+  {
+   "id": "L667",
    "scene": "s21_seven",
    "speaker": "Kai_inner",
    "text": "I made the coffee. My hands were shaking so badly I spilled half of it.",
@@ -6171,7 +6703,7 @@
    "visual": "kitchen | elsa:smirk closeup"
   },
   {
-   "id": "L614",
+   "id": "L668",
    "scene": "s21_seven",
    "speaker": "Kai_inner",
    "text": "Elsa moved a cup two centimetres to the left. Then another one. Then all of them.",
@@ -6180,7 +6712,7 @@
    "visual": "kitchen | elsa:smirk closeup"
   },
   {
-   "id": "L615",
+   "id": "L669",
    "scene": "s21_seven",
    "speaker": "Kai_inner",
    "text": "I carried it up to the roof. He was already there.",
@@ -6192,7 +6724,7 @@
    "visual": "roof_dawn | lucien:calm closeup flags0"
   },
   {
-   "id": "L616",
+   "id": "L670",
    "scene": "s21_seven",
    "speaker": "Kai_inner",
    "text": "Of course he was. Princes always arrive first when it matters.",
@@ -6201,7 +6733,7 @@
    "visual": "roof_dawn | lucien:calm closeup flags0"
   },
   {
-   "id": "L617",
+   "id": "L671",
    "scene": "s21_seven",
    "speaker": "Lucien",
    "text": "You're late.",
@@ -6210,7 +6742,7 @@
    "visual": "roof_dawn | lucien:smirk closeup flags0"
   },
   {
-   "id": "L618",
+   "id": "L672",
    "scene": "s21_seven",
    "speaker": "Kai",
    "text": "It's six fifty-nine.",
@@ -6219,7 +6751,7 @@
    "visual": "roof_dawn | kai:smirk closeup flags0"
   },
   {
-   "id": "L619",
+   "id": "L673",
    "scene": "s21_seven",
    "speaker": "Lucien",
    "text": "Exactly. Usually you're early. I was worried.",
@@ -6228,7 +6760,7 @@
    "visual": "roof_dawn | lucien:smile closeup flags0 | gold_light"
   },
   {
-   "id": "L620",
+   "id": "L674",
    "scene": "s21_seven",
    "speaker": "Kai_inner",
    "text": "He took the cup. He drank it. He said it was too bitter. He finished it.",
@@ -6239,7 +6771,7 @@
    "visual": "roof_dawn | lucien:warm closeup flags0 | gold_light"
   },
   {
-   "id": "L621",
+   "id": "L675",
    "scene": "s21_seven",
    "speaker": "Kai_inner",
    "text": "And then, for the first time since I've known him, he didn't look out of the window.",
@@ -6248,7 +6780,7 @@
    "visual": "roof_dawn | lucien:warm closeup flags0 | gold_light"
   },
   {
-   "id": "L622",
+   "id": "L676",
    "scene": "s21_seven",
    "speaker": "Lucien",
    "text": "Welcome home, Kai.",
@@ -6257,7 +6789,7 @@
    "visual": "roof_dawn | lucien:smile closeup flags0 | gold_light"
   },
   {
-   "id": "L623",
+   "id": "L677",
    "scene": "s21_seven",
    "speaker": "Kai_inner",
    "text": "Then Seren came up the stairs. And I held out the flask.",
@@ -6268,7 +6800,7 @@
    "visual": "roof_dawn | seren:shock closeup"
   },
   {
-   "id": "L624",
+   "id": "L678",
    "scene": "s21_seven",
    "speaker": "Kai_inner",
    "text": "And she knew. Before she even opened it, she knew.",
@@ -6277,7 +6809,7 @@
    "visual": "roof_dawn | seren:shock closeup"
   },
   {
-   "id": "L625",
+   "id": "L679",
    "scene": "s21_seven",
    "speaker": "Kai",
    "text": "She says it's not too salty. She says it has never once been too salty.",
@@ -6286,7 +6818,7 @@
    "visual": "roof_dawn | kai:warm closeup flags0 | gold_light"
   },
   {
-   "id": "L626",
+   "id": "L680",
    "scene": "s21_seven",
    "speaker": "Kai",
    "text": "And she says you can stay. Wherever the words matter. Mum said so.",
@@ -6295,7 +6827,7 @@
    "visual": "roof_dawn | kai:warm closeup flags0 | gold_light"
   },
   {
-   "id": "L627",
+   "id": "L681",
    "scene": "s21_seven",
    "speaker": "Kai_inner",
    "text": "Seren drank the whole flask on the roof, crying into it.",
@@ -6306,7 +6838,7 @@
    "visual": "roof_dawn | seren:warm closeup | gold_light"
   },
   {
-   "id": "L628",
+   "id": "L682",
    "scene": "s21_seven",
    "speaker": "Kai_inner",
    "text": "She says that made it saltier. She says that proves her point.",
@@ -6315,7 +6847,7 @@
    "visual": "roof_dawn | seren:warm closeup | gold_light"
   },
   {
-   "id": "L629",
+   "id": "L683",
    "scene": "s21_seven",
    "speaker": "Seren",
    "text": "I told you. Kai comes back. The book learned the words.",
@@ -6324,7 +6856,7 @@
    "visual": "roof_dawn | seren:smile closeup | gold_light"
   },
   {
-   "id": "L630",
+   "id": "L684",
    "scene": "s22_system",
    "speaker": "Kai_inner",
    "text": "And at seven fifteen, a blue window opened in the air in front of me.",
@@ -6335,7 +6867,7 @@
    "visual": "roof_dawn | kai:shock closeup flags0"
   },
   {
-   "id": "L631",
+   "id": "L685",
    "scene": "s22_system",
    "speaker": "Kai_inner",
    "text": "The way it had a thousand times. I flinched out of habit.",
@@ -6344,7 +6876,7 @@
    "visual": "roof_dawn | kai:shock closeup flags0"
   },
   {
-   "id": "L632",
+   "id": "L686",
    "scene": "s22_system",
    "speaker": "System",
    "text": "Book status: complete. Death flags in the world: zero. Difficulty: none.",
@@ -6355,7 +6887,7 @@
    "visual": "roof_dawn | ui:flags 0"
   },
   {
-   "id": "L633",
+   "id": "L687",
    "scene": "s22_system",
    "speaker": "System",
    "text": "The System is no longer required. A finished story does not need anyone to keep score.",
@@ -6366,7 +6898,7 @@
    "visual": "system_world | ui:exp"
   },
   {
-   "id": "L634",
+   "id": "L688",
    "scene": "s22_system",
    "speaker": "Kai",
    "text": "You're leaving?",
@@ -6375,7 +6907,7 @@
    "visual": "roof_dawn | kai:shock closeup flags0"
   },
   {
-   "id": "L635",
+   "id": "L689",
    "scene": "s22_system",
    "speaker": "System",
    "text": "Affirmative. Final report follows. Days survived: one hundred and fifteen.",
@@ -6388,7 +6920,7 @@
    "visual": "system_world | ui:level 50"
   },
   {
-   "id": "L636",
+   "id": "L690",
    "scene": "s22_system",
    "speaker": "System",
    "text": "Deaths avoided: all of them. Coffees made: one hundred and twelve.",
@@ -6397,7 +6929,7 @@
    "visual": "system_world | ui:level 50"
   },
   {
-   "id": "L637",
+   "id": "L691",
    "scene": "s22_system",
    "speaker": "System",
    "text": "Experience gained in total: one. It was, statistically, a very good one.",
@@ -6408,7 +6940,7 @@
    "visual": "system_world | ui:exp"
   },
   {
-   "id": "L638",
+   "id": "L692",
    "scene": "s22_system",
    "speaker": "System",
    "text": "Personal note. Not required by protocol. It has been an honour to annoy you, Kai.",
@@ -6420,7 +6952,7 @@
    "visual": "system_world | gold_light"
   },
   {
-   "id": "L639",
+   "id": "L693",
    "scene": "s22_system",
    "speaker": "Kai",
    "text": "You too. Really. Thank you. For every countdown. I hated all of them.",
@@ -6429,7 +6961,7 @@
    "visual": "roof_dawn | kai:smile closeup flags0 | gold_light"
   },
   {
-   "id": "L640",
+   "id": "L694",
    "scene": "s22_system",
    "speaker": "System",
    "text": "Noted. Logging off. Difficulty: life. Good luck. You will not need it.",
@@ -6441,7 +6973,7 @@
    "visual": "roof_dawn | gold_light"
   },
   {
-   "id": "L641",
+   "id": "L695",
    "scene": "s22_system",
    "speaker": "Kai_inner",
    "text": "And the blue window folded itself up like a letter, and flew away over the roofs.",
@@ -6453,7 +6985,7 @@
    "visual": "roof_dawn | kai:warm closeup flags0 | gold_light"
   },
   {
-   "id": "L642",
+   "id": "L696",
    "scene": "s22_system",
    "speaker": "Kai_inner",
    "text": "Nothing ever told me how many days I had left again.",
@@ -6462,7 +6994,7 @@
    "visual": "roof_dawn | kai:warm closeup flags0 | gold_light"
   },
   {
-   "id": "L643",
+   "id": "L697",
    "scene": "s23_epilogue",
    "speaker": "Kai_inner",
    "text": "That's the end of the story, really. But books have epilogues.",
@@ -6473,7 +7005,7 @@
    "visual": "page_turn | title:EPILOGUE"
   },
   {
-   "id": "L644",
+   "id": "L698",
    "scene": "s23_epilogue",
    "speaker": "Kai_inner",
    "text": "And she wrote us a good one. So here it is. Fast. Out of order. With my hands.",
@@ -6482,7 +7014,7 @@
    "visual": "page_turn | title:EPILOGUE"
   },
   {
-   "id": "L645",
+   "id": "L699",
    "scene": "s23_epilogue",
    "speaker": "Kai_inner",
    "text": "Three years later, Lucien was crowned in the great cathedral.",
@@ -6494,7 +7026,7 @@
    "visual": "coronation | lucien:smile closeup | gold_light"
   },
   {
-   "id": "L646",
+   "id": "L700",
    "scene": "s23_epilogue",
    "speaker": "Kai_inner",
    "text": "In a coat Elsa had been sewing in secret since day sixty.",
@@ -6503,7 +7035,7 @@
    "visual": "coronation | lucien:smile closeup | gold_light"
   },
   {
-   "id": "L647",
+   "id": "L701",
    "scene": "s23_epilogue",
    "speaker": "Kai_inner",
    "text": "His first law as king was coffee at seven. For everyone. Nationwide. The farmers complained. Then they tried it.",
@@ -6514,7 +7046,7 @@
    "visual": "coronation | lucien:smirk closeup | gold_light"
   },
   {
-   "id": "L648",
+   "id": "L702",
    "scene": "s23_epilogue",
    "speaker": "Lucien",
    "text": "And my second law. Nobody in this kingdom goes anywhere alone.",
@@ -6523,7 +7055,7 @@
    "visual": "coronation | lucien:determined closeup | gold_light"
   },
   {
-   "id": "L649",
+   "id": "L703",
    "scene": "s23_epilogue",
    "speaker": "Lucien",
    "text": "Not to war. Not to the doctor. Not down any stairs. Ever.",
@@ -6532,7 +7064,7 @@
    "visual": "coronation | lucien:determined closeup | gold_light"
   },
   {
-   "id": "L650",
+   "id": "L704",
    "scene": "s23_epilogue",
    "speaker": "Kai_inner",
    "text": "After the ceremony, he found me in the kitchen. Still in the crown.",
@@ -6543,7 +7075,7 @@
    "visual": "kitchen | lucien:smile closeup | gold_light"
   },
   {
-   "id": "L651",
+   "id": "L705",
    "scene": "s23_epilogue",
    "speaker": "Kai_inner",
    "text": "He took it off and put it on the table next to the coffee pot, like a hat.",
@@ -6552,7 +7084,7 @@
    "visual": "kitchen | lucien:smile closeup | gold_light"
   },
   {
-   "id": "L652",
+   "id": "L706",
    "scene": "s23_epilogue",
    "speaker": "Lucien",
    "text": "It's heavy, Kai. Nobody tells you. It's made of the same gold as that charter.",
@@ -6561,7 +7093,7 @@
    "visual": "kitchen | lucien:warm closeup | gold_light"
   },
   {
-   "id": "L653",
+   "id": "L707",
    "scene": "s23_epilogue",
    "speaker": "Lucien",
    "text": "Coffee at seven, and a kingdom. Same ink.",
@@ -6570,7 +7102,7 @@
    "visual": "kitchen | lucien:warm closeup | gold_light"
   },
   {
-   "id": "L654",
+   "id": "L708",
    "scene": "s23_epilogue",
    "speaker": "Kai",
    "text": "You'll be good at it. You've got a terrible butler to keep you humble.",
@@ -6579,7 +7111,7 @@
    "visual": "kitchen | kai:smirk closeup"
   },
   {
-   "id": "L655",
+   "id": "L709",
    "scene": "s23_epilogue",
    "speaker": "Kai_inner",
    "text": "I stayed a butler. Head butler, eventually. With a name tag. It said Kai.",
@@ -6588,7 +7120,7 @@
    "visual": "name_tag | text:KAI"
   },
   {
-   "id": "L656",
+   "id": "L710",
    "scene": "s23_epilogue",
    "speaker": "Kai_inner",
    "text": "Nobody ever called me butler number two again. Elsa made sure of it. She had a list.",
@@ -6597,7 +7129,45 @@
    "visual": "name_tag | text:KAI"
   },
   {
-   "id": "L657",
+   "id": "L711",
+   "scene": "s23_epilogue",
+   "speaker": "Kai_inner",
+   "text": "Oh. And on the morning of the coronation, Elsa finally told him. The fever. The door. Seven years old.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "coronation | elsa:calm closeup | gold_light"
+  },
+  {
+   "id": "L712",
+   "scene": "s23_epilogue",
+   "speaker": "Kai_inner",
+   "text": "She told him in one sentence, very fast, while fixing his collar, and then left the room.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "coronation | elsa:calm closeup | gold_light"
+  },
+  {
+   "id": "L713",
+   "scene": "s23_epilogue",
+   "speaker": "Kai_inner",
+   "text": "Lucien stood very still. Then he went and found her. He moved her teacup two centimetres to the left.",
+   "emotion": "warm",
+   "sfx": [
+    "cup"
+   ],
+   "visual": "coronation | lucien:warm closeup | gold_light"
+  },
+  {
+   "id": "L714",
+   "scene": "s23_epilogue",
+   "speaker": "Kai_inner",
+   "text": "She cried for the whole ceremony. She says it was the incense.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "coronation | lucien:warm closeup | gold_light"
+  },
+  {
+   "id": "L715",
    "scene": "s23_epilogue",
    "speaker": "Kai_inner",
    "text": "Elsa ran the palace for thirty more years. She never once said she was proud of anybody.",
@@ -6608,7 +7178,7 @@
    "visual": "great_hall | elsa:smirk closeup | gold_light"
   },
   {
-   "id": "L658",
+   "id": "L716",
    "scene": "s23_epilogue",
    "speaker": "Kai_inner",
    "text": "The palace has the tidiest cups in the history of the world.",
@@ -6617,7 +7187,7 @@
    "visual": "great_hall | elsa:smirk closeup | gold_light"
   },
   {
-   "id": "L659",
+   "id": "L717",
    "scene": "s23_epilogue",
    "speaker": "Elsa",
    "text": "Kai. The new king's coffee. Seven o'clock.",
@@ -6626,7 +7196,7 @@
    "visual": "great_hall | elsa:deadpan closeup"
   },
   {
-   "id": "L660",
+   "id": "L718",
    "scene": "s23_epilogue",
    "speaker": "Elsa",
    "text": "You're the head butler now, which means if you're late, the fine is two silver.",
@@ -6635,7 +7205,7 @@
    "visual": "great_hall | elsa:deadpan closeup"
   },
   {
-   "id": "L661",
+   "id": "L719",
    "scene": "s23_epilogue",
    "speaker": "Kai",
    "text": "Elsa, it's six fifty-nine.",
@@ -6644,7 +7214,7 @@
    "visual": "great_hall | kai:smirk closeup"
   },
   {
-   "id": "L662",
+   "id": "L720",
    "scene": "s23_epilogue",
    "speaker": "Elsa",
    "text": "Then why are you still talking to me?",
@@ -6655,7 +7225,7 @@
    "visual": "great_hall | elsa:smile closeup | gold_light"
   },
   {
-   "id": "L663",
+   "id": "L721",
    "scene": "s23_epilogue",
    "speaker": "Kai_inner",
    "text": "Hal finally retired. Then un-retired. Then retired again.",
@@ -6666,7 +7236,7 @@
    "visual": "training_yard | hal:smile closeup"
   },
   {
-   "id": "L664",
+   "id": "L722",
    "scene": "s23_epilogue",
    "speaker": "Kai_inner",
    "text": "He spends his mornings teaching knights to stop writing poetry with their left foot.",
@@ -6675,7 +7245,7 @@
    "visual": "training_yard | hal:smile closeup"
   },
   {
-   "id": "L665",
+   "id": "L723",
    "scene": "s23_epilogue",
    "speaker": "Kai_inner",
    "text": "His best student talks too much. He's the best knight in the kingdom.",
@@ -6686,7 +7256,7 @@
    "visual": "training_yard | finn:smile closeup | gold_light"
   },
   {
-   "id": "L666",
+   "id": "L724",
    "scene": "s23_epilogue",
    "speaker": "Kai_inner",
    "text": "His name is Finn. His mum came to the ceremony and cried the whole way through.",
@@ -6695,7 +7265,7 @@
    "visual": "training_yard | finn:smile closeup | gold_light"
   },
   {
-   "id": "L667",
+   "id": "L725",
    "scene": "s23_epilogue",
    "speaker": "Kai_inner",
    "text": "Pip's bank is the biggest in the country. The goat is still its first customer.",
@@ -6706,7 +7276,7 @@
    "visual": "manor_spring | pip:smirk closeup"
   },
   {
-   "id": "L668",
+   "id": "L726",
    "scene": "s23_epilogue",
    "speaker": "Kai_inner",
    "text": "The loan has never been repaid. Pip says it's a matter of principle now.",
@@ -6715,7 +7285,7 @@
    "visual": "manor_spring | pip:smirk closeup"
   },
   {
-   "id": "L669",
+   "id": "L727",
    "scene": "s23_epilogue",
    "speaker": "Kai_inner",
    "text": "Rook opened a card school for orphans. He loses every game to the children.",
@@ -6726,7 +7296,7 @@
    "visual": "manor_spring | rook:smile closeup"
   },
   {
-   "id": "L670",
+   "id": "L728",
    "scene": "s23_epilogue",
    "speaker": "Kai_inner",
    "text": "On purpose. They know. They let him think they don't.",
@@ -6735,7 +7305,7 @@
    "visual": "manor_spring | rook:smile closeup"
   },
   {
-   "id": "L671",
+   "id": "L729",
    "scene": "s23_epilogue",
    "speaker": "Kai_inner",
    "text": "Corvin and Vesper run the Academy together. They argue every single day.",
@@ -6744,7 +7314,7 @@
    "visual": "library | corvin:smirk closeup"
   },
   {
-   "id": "L672",
+   "id": "L730",
    "scene": "s23_epilogue",
    "speaker": "Kai_inner",
    "text": "The students run a betting pool on who wins. Rook runs the betting pool.",
@@ -6753,7 +7323,7 @@
    "visual": "library | corvin:smirk closeup"
   },
   {
-   "id": "L673",
+   "id": "L731",
    "scene": "s23_epilogue",
    "speaker": "Vesper",
    "text": "We moved the Archive upstairs, boy. It has windows.",
@@ -6762,7 +7332,7 @@
    "visual": "library | vesper:smile closeup | gold_light"
   },
   {
-   "id": "L674",
+   "id": "L732",
    "scene": "s23_epilogue",
    "speaker": "Vesper",
    "text": "I complain about the light every morning. It's the best part of my day.",
@@ -6771,7 +7341,7 @@
    "visual": "library | vesper:smile closeup | gold_light"
   },
   {
-   "id": "L675",
+   "id": "L733",
    "scene": "s23_epilogue",
    "speaker": "Kai_inner",
    "text": "Celia's church changed its one prayer. It used to be, may the Author be merciful.",
@@ -6782,7 +7352,7 @@
    "visual": "cathedral | celia:smile closeup | gold_light"
   },
   {
-   "id": "L676",
+   "id": "L734",
    "scene": "s23_epilogue",
    "speaker": "Kai_inner",
    "text": "Now it's four words long. Thank you for reading.",
@@ -6791,7 +7361,7 @@
    "visual": "cathedral | celia:smile closeup | gold_light"
   },
   {
-   "id": "L677",
+   "id": "L735",
    "scene": "s23_epilogue",
    "speaker": "Kai_inner",
    "text": "And Seren. Hana. She teaches literature at the Academy.",
@@ -6800,7 +7370,7 @@
    "visual": "manor_spring | seren:smile closeup | gold_light"
   },
   {
-   "id": "L678",
+   "id": "L736",
    "scene": "s23_epilogue",
    "speaker": "Kai_inner",
    "text": "Her students say she's terrifying and fair. She writes books now. Her own ones.",
@@ -6809,7 +7379,7 @@
    "visual": "manor_spring | seren:smile closeup | gold_light"
   },
   {
-   "id": "L679",
+   "id": "L737",
    "scene": "s23_epilogue",
    "speaker": "Kai_inner",
    "text": "In her books, when people say a sentence, things happen. Every single time.",
@@ -6818,7 +7388,7 @@
    "visual": "manor_spring | seren:warm closeup | gold_light"
   },
   {
-   "id": "L680",
+   "id": "L738",
    "scene": "s23_epilogue",
    "speaker": "Kai_inner",
    "text": "She says that's not fantasy. She says that's just good writing.",
@@ -6827,7 +7397,7 @@
    "visual": "manor_spring | seren:warm closeup | gold_light"
   },
   {
-   "id": "L681",
+   "id": "L739",
    "scene": "s23_epilogue",
    "speaker": "Kai_inner",
    "text": "Oh, and on a Saturday in the first summer, Finn finally dug the worms.",
@@ -6838,7 +7408,7 @@
    "visual": "lake | finn:smile closeup | gold_light"
   },
   {
-   "id": "L682",
+   "id": "L740",
    "scene": "s23_epilogue",
    "speaker": "Kai_inner",
    "text": "I finally brought the sandwiches. We went fishing.",
@@ -6847,7 +7417,7 @@
    "visual": "lake | finn:smile closeup | gold_light"
   },
   {
-   "id": "L683",
+   "id": "L741",
    "scene": "s23_epilogue",
    "speaker": "Finn",
    "text": "Kai! It's over! It's actually over! I told you we'd go fishing when it was over!",
@@ -6856,7 +7426,7 @@
    "visual": "lake | finn:smile closeup | gold_light"
   },
   {
-   "id": "L684",
+   "id": "L742",
    "scene": "s23_epilogue",
    "speaker": "Kai_inner",
    "text": "A tall man in an ordinary hat was already sitting at the end of the pier.",
@@ -6867,7 +7437,7 @@
    "visual": "lake | king:smirk closeup | gold_light"
   },
   {
-   "id": "L685",
+   "id": "L743",
    "scene": "s23_epilogue",
    "speaker": "Kai_inner",
    "text": "He was very bad at fishing. He said it was the happiest he'd ever been.",
@@ -6876,7 +7446,7 @@
    "visual": "lake | king:smirk closeup | gold_light"
   },
   {
-   "id": "L686",
+   "id": "L744",
    "scene": "s23_epilogue",
    "speaker": "HollowKing",
    "text": "I've caught nothing for three hours, little butler. It's wonderful. Nobody needs me to win.",
@@ -6885,7 +7455,84 @@
    "visual": "lake | king:smirk closeup | gold_light"
   },
   {
-   "id": "L687",
+   "id": "L745",
+   "scene": "s23_epilogue",
+   "speaker": "Kai_inner",
+   "text": "One evening, years in, Seren and I sat on the roof with two coffees.",
+   "emotion": "quiet",
+   "sfx": [
+    "wind"
+   ],
+   "visual": "rooftop_night | kai:calm closeup"
+  },
+  {
+   "id": "L746",
+   "scene": "s23_epilogue",
+   "speaker": "Kai_inner",
+   "text": "I finally asked what she'd written on the back of the page. The two words.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "rooftop_night | kai:calm closeup"
+  },
+  {
+   "id": "L747",
+   "scene": "s23_epilogue",
+   "speaker": "Seren",
+   "text": "You know what they were. A friend. Send him a friend. I'd worked it out on day ninety-one.",
+   "emotion": "smirk",
+   "sfx": [],
+   "visual": "rooftop_night | seren:smirk closeup"
+  },
+  {
+   "id": "L748",
+   "scene": "s23_epilogue",
+   "speaker": "Kai",
+   "text": "And you sat on them for nine days.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "rooftop_night | kai:calm closeup"
+  },
+  {
+   "id": "L749",
+   "scene": "s23_epilogue",
+   "speaker": "Kai",
+   "text": "Because you were scared it would mean I was only sent for somebody else.",
+   "emotion": "quiet",
+   "sfx": [],
+   "visual": "rooftop_night | kai:calm closeup"
+  },
+  {
+   "id": "L750",
+   "scene": "s23_epilogue",
+   "speaker": "Seren",
+   "text": "I was wrong about that. Nobody's only sent for somebody else.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "rooftop_night | seren:warm closeup | gold_light"
+  },
+  {
+   "id": "L751",
+   "scene": "s23_epilogue",
+   "speaker": "Seren",
+   "text": "Being someone's friend isn't a job you do instead of being you. It's how you find out who you are.",
+   "emotion": "warm",
+   "sfx": [],
+   "visual": "rooftop_night | seren:warm closeup | gold_light"
+  },
+  {
+   "id": "L752",
+   "scene": "s23_epilogue",
+   "speaker": "Kai_inner",
+   "text": "Then she drank both coffees. Including the one for fires. Some things never change. Thank goodness.",
+   "emotion": "warm",
+   "sfx": [
+    "cup",
+    "comedic_sting"
+   ],
+   "visual": "rooftop_night | seren:smile closeup | gold_light"
+  },
+  {
+   "id": "L753",
    "scene": "s24_outside",
    "speaker": "Kai_inner",
    "text": "On the other side of the page, in a world with buses and soup, a book came out.",
@@ -6896,7 +7543,7 @@
    "visual": "bookshop"
   },
   {
-   "id": "L688",
+   "id": "L754",
    "scene": "s24_outside",
    "speaker": "Kai_inner",
    "text": "Crown of Ash. Complete. Four hundred and twelve chapters. Seven hundred pages.",
@@ -6907,7 +7554,7 @@
    "visual": "manuscript"
   },
   {
-   "id": "L689",
+   "id": "L755",
    "scene": "s24_outside",
    "speaker": "Kai_inner",
    "text": "It's in the window of a small bookshop by the river. Next to a red door.",
@@ -6916,7 +7563,7 @@
    "visual": "manuscript"
   },
   {
-   "id": "L690",
+   "id": "L756",
    "scene": "s24_outside",
    "speaker": "Kai_inner",
    "text": "On the first page, there's a dedication. It's three lines long. Hana's mother has it framed above the soup pots.",
@@ -6925,7 +7572,7 @@
    "visual": "letter | text:For the two readers who stayed. / And for Seventeen, who came back."
   },
   {
-   "id": "L691",
+   "id": "L757",
    "scene": "s24_outside",
    "speaker": "Kai_inner",
    "text": "Tom drives the night bus. Line seventeen. He keeps the book on the dashboard.",
@@ -6936,7 +7583,7 @@
    "visual": "night_bus | cassius:smile closeup | gold_light"
   },
   {
-   "id": "L692",
+   "id": "L758",
    "scene": "s24_outside",
    "speaker": "Kai_inner",
    "text": "He reads it on his breaks. From the beginning again. Slowly, this time.",
@@ -6945,7 +7592,7 @@
    "visual": "night_bus | cassius:smile closeup | gold_light"
   },
   {
-   "id": "L693",
+   "id": "L759",
    "scene": "s24_outside",
    "speaker": "Kai_inner",
    "text": "Sometimes a passenger falls asleep on the front seat with a book in their lap.",
@@ -6954,7 +7601,7 @@
    "visual": "night_bus | cassius:calm closeup | gold_light"
   },
   {
-   "id": "L694",
+   "id": "L760",
    "scene": "s24_outside",
    "speaker": "Kai_inner",
    "text": "He doesn't wake them at the last stop. He lets them finish the chapter.",
@@ -6963,7 +7610,7 @@
    "visual": "night_bus | cassius:calm closeup | gold_light"
   },
   {
-   "id": "L695",
+   "id": "L761",
    "scene": "s24_outside",
    "speaker": "Kai_inner",
    "text": "The Author sleeps now. Eight hours. Most nights. There's a plant on her desk.",
@@ -6974,7 +7621,7 @@
    "visual": "author_dawn | gold_light"
   },
   {
-   "id": "L696",
+   "id": "L762",
    "scene": "s24_outside",
    "speaker": "Kai_inner",
    "text": "It's enormous. It's taken over a whole shelf. She waters it on Tuesdays.",
@@ -6983,7 +7630,7 @@
    "visual": "author_dawn | gold_light"
   },
   {
-   "id": "L697",
+   "id": "L763",
    "scene": "s24_outside",
    "speaker": "Kai_inner",
    "text": "Sometimes readers write to her. Long messages. About the prince who didn't go alone.",
@@ -6995,7 +7642,7 @@
    "visual": "author_dawn | gold_light"
   },
   {
-   "id": "L698",
+   "id": "L764",
    "scene": "s24_outside",
    "speaker": "Kai_inner",
    "text": "About the butler. About the goat, mostly. The goat is very popular.",
@@ -7004,7 +7651,7 @@
    "visual": "author_dawn | gold_light"
   },
   {
-   "id": "L699",
+   "id": "L765",
    "scene": "s24_outside",
    "speaker": "Kai_inner",
    "text": "She answers all of them. Every single one. Slowly. In a hand that leans left.",
@@ -7015,7 +7662,7 @@
    "visual": "author_dawn | gold_light"
   },
   {
-   "id": "L700",
+   "id": "L766",
    "scene": "s24_outside",
    "speaker": "Kai_inner",
    "text": "She says that's the least an Author can do. She says readers are the other half of the sentence.",
@@ -7024,7 +7671,7 @@
    "visual": "author_dawn | gold_light"
   },
   {
-   "id": "L701",
+   "id": "L767",
    "scene": "s24_outside",
    "speaker": "Kai_inner",
    "text": "She's writing something new. A different book. Different people. She doesn't write about us anymore.",
@@ -7035,7 +7682,7 @@
    "visual": "author_dawn"
   },
   {
-   "id": "L702",
+   "id": "L768",
    "scene": "s24_outside",
    "speaker": "Kai_inner",
    "text": "She doesn't need to. We're finished. And I've learned that's the nicest thing you can say about a story.",
@@ -7044,7 +7691,7 @@
    "visual": "author_dawn | gold_light"
   },
   {
-   "id": "L703",
+   "id": "L769",
    "scene": "s24_outside",
    "speaker": "Kai_inner",
    "text": "Not that it ended. That it was finished.",
@@ -7053,7 +7700,7 @@
    "visual": "author_dawn | gold_light"
   },
   {
-   "id": "L704",
+   "id": "L770",
    "scene": "s25_end",
    "speaker": "Kai_inner",
    "text": "Years later. A roof. Sunset. Two old men with two cups. One for drinking.",
@@ -7065,7 +7712,7 @@
    "visual": "roof_dawn | lucien:smile closeup | gold_light"
   },
   {
-   "id": "L705",
+   "id": "L771",
    "scene": "s25_end",
    "speaker": "Kai_inner",
    "text": "One for putting out fires. We've never needed the second one. We bring it anyway.",
@@ -7074,7 +7721,7 @@
    "visual": "roof_dawn | lucien:smile closeup | gold_light"
   },
   {
-   "id": "L706",
+   "id": "L772",
    "scene": "s25_end",
    "speaker": "Lucien",
    "text": "Coffee or tea, Kai?",
@@ -7083,7 +7730,7 @@
    "visual": "roof_dawn | lucien:smile closeup | gold_light"
   },
   {
-   "id": "L707",
+   "id": "L773",
    "scene": "s25_end",
    "speaker": "Kai",
    "text": "Coffee, Lucien. It was always coffee.",
@@ -7092,7 +7739,7 @@
    "visual": "roof_dawn | kai:smile closeup | gold_light"
   },
   {
-   "id": "L708",
+   "id": "L774",
    "scene": "s25_end",
    "speaker": "Kai_inner",
    "text": "My name is Kai. I was butler number two in a book I read on the last train.",
@@ -7101,7 +7748,7 @@
    "visual": "roof_dawn | kai:warm closeup | gold_light"
   },
   {
-   "id": "L709",
+   "id": "L775",
    "scene": "s25_end",
    "speaker": "Kai_inner",
    "text": "I was supposed to die in chapter three.",
@@ -7110,7 +7757,7 @@
    "visual": "roof_dawn | kai:warm closeup | gold_light"
   },
   {
-   "id": "L710",
+   "id": "L776",
    "scene": "s25_end",
    "speaker": "Kai_inner",
    "text": "I didn't. I made coffee instead. Every morning. At seven.",
@@ -7119,7 +7766,7 @@
    "visual": "roof_dawn | lucien:warm closeup | gold_light"
   },
   {
-   "id": "L711",
+   "id": "L777",
    "scene": "s25_end",
    "speaker": "Kai_inner",
    "text": "For a prince who was supposed to go alone, and never did.",
@@ -7128,7 +7775,7 @@
    "visual": "roof_dawn | lucien:warm closeup | gold_light"
   },
   {
-   "id": "L712",
+   "id": "L778",
    "scene": "s25_end",
    "speaker": "Kai_inner",
    "text": "This is the last page. There's nothing written after it. I checked. Nothing unfinished. Nothing waiting. Nothing left unwritten.",
@@ -7139,7 +7786,7 @@
    "visual": "manuscript"
   },
   {
-   "id": "L713",
+   "id": "L779",
    "scene": "s25_end",
    "speaker": "Kai_inner",
    "text": "Thank you for reading.",
@@ -7150,7 +7797,7 @@
    "visual": "roof_dawn | kai:smile closeup | gold_light"
   },
   {
-   "id": "L714",
+   "id": "L780",
    "scene": "s25_end",
    "speaker": "none",
    "text": "",
@@ -7163,5 +7810,5 @@
    "dur": 4.5
   }
  ],
- "word_count": 9249
+ "word_count": 10135
 }

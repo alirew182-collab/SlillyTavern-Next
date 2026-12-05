@@ -130,6 +130,24 @@ L("System", "Outline delayed. Character resisting. Estimated time to end of book
   ["system_chime", "glitch"], "archive | ui:timer 1 midnight")
 
 # ---------------------------------------------------------------------------
+scene("s15b_wait", "Inside: the longest hour", "archive", "dark_pad")
+L("Kai_inner", "And then they waited. On the last step. Eleven people and a prince, holding on, for an hour. Seren says it was the longest hour in the book.", "quiet",
+  ["clock", "wind"], "archive | seren:serious closeup")
+L("Kai_inner", "So they did what you do in a hospital corridor. Or a stuck lift. Or at the end of the world. They told stories. About me, mostly. Rude ones.", "smirk",
+  [], "archive | rook:smirk closeup")
+L("Hal", "Day one. The boy walks into my yard and holds a sword like it owes him money. Left foot pointing at the moon. I nearly retired on the spot.", "smirk",
+  [], "archive | hal:smirk closeup")
+L("Pip", "He tried to pay me back in compliments once. Compliments! I've got them all written down. He still owes me for nine of them.", "smirk",
+  [], "archive | pip:smirk closeup")
+L("Vesper", "He came into my Archive and said, nice place. Nobody has said nice place to me in three hundred years. I nearly turned him into a footnote.", "dry",
+  [], "archive | vesper:smirk closeup")
+L("Lucien", "He told me he preferred coffee. On day one. And then, for a hundred days, he never once said it again. He just made it.", "warm",
+  [], "archive | lucien:smile closeup flags3 | gold_light")
+L("Kai_inner", "And the book, which was busy trying to walk a prince down the last step, kept getting interrupted. By laughing. Seren says you can't write a sacrifice while people are laughing. The tone's all wrong.", "smirk",
+  ["comedic_sting"], "archive | seren:smirk closeup")
+L("System", "Outline delayed further. Reason: tone.", "cold", ["system_chime"], "archive | ui:timer 0.5 midnight")
+
+# ---------------------------------------------------------------------------
 scene("s16_tom", "Line seventeen, five a.m.", "train", "dark_pad")
 L("Kai_inner", "And across town, at the end of line seventeen, a bus driver called Tom sat in his empty bus. Engine off. Reading chapter four hundred and ten on his phone.", "quiet",
   ["wind", "ui_tick"], "night_bus | cassius:serious closeup")

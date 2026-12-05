@@ -12,6 +12,12 @@ L("Kai_inner", "Nobody had noticed I was gone. I'd known that. I'd known it on t
   [], "train_night | kai:sad closeup flags0")
 L("Kai_inner", "But it's different when the world tells you out loud. With a phone at one hundred percent, so you can't even blame the battery.", "quiet",
   ["wind"], "city_rain | kai:sad closeup flags0")
+L("Kai_inner", "I tried to buy a coffee at the station kiosk. I held out a silver coin. It had a king's face on it. The man behind the counter looked at it for a long time.", "smirk",
+  ["chips"], "train_night | kai:nervous closeup flags0")
+L("Kai_inner", "Then he said, that's a lovely prop, mate, it's still three pounds. I didn't have three pounds. I had an ace of hearts and a lunch made by a maid.", "deadpan",
+  ["comedic_sting"], "train_night | kai:deadpan closeup flags0")
+L("Kai_inner", "He gave me the coffee anyway. He said I looked like I'd had a long night. I said, four months. He said, same.", "warm",
+  ["cup"], "train_night | kai:smile closeup flags0")
 L("Kai_inner", "No System. No flags. No name over anyone's head. Just rain, and a street, and a bus stop with a timetable glowing in the dark.", "quiet",
   ["wind"], "city_rain")
 L("Kai_inner", "Line seventeen. Night service. Next bus: two minutes. I had Elsa's lunch, Rook's card, Pip's invoice and a prince's framed index card. I felt ready for anything.", "dry",

@@ -1,6 +1,6 @@
 # UNWRITTEN · Ep. 16 — Written
 
-Words: 9249 · Lines: 714
+Words: 10135 · Lines: 780
 
 ## s01_hook — Hook: last stop
 
@@ -125,6 +125,26 @@ Words: 9249 · Lines: 714
 - **Kai (thinks)** _(dread)_: And outside, the sky started to rain. Not water. Ink.
 - **Kai (thinks)** _(dread)_: Black, slow, heavy ink, falling on the roses like the end of a sentence.
 - **Elsa** _(angry)_: My roses. My washing. Somebody tell the sky I've only just got the tea stains out of the tablecloths.
+
+## s04b_elsa — Day 111: the head maid's kitchen
+
+- **Kai (thinks)** _(quiet)_: After that, I went looking for Elsa.
+- **Kai (thinks)** _(quiet)_: I found her in the kitchen, scrubbing a pot that was already clean. Scrubbing it very hard.
+- **Elsa** _(cold)_: Don't. Whatever you're going to say, don't.
+- **Elsa** _(cold)_: I've got eleven pots to do, and I'm not doing them while somebody's kind to me.
+- **Kai (thinks)** _(quiet)_: So I picked up a cloth, and I dried. We did six pots in silence. Elsa's silences have chapters.
+- **Elsa** _(quiet)_: I was nineteen when they brought him here. Seven years old.
+- **Elsa** _(quiet)_: A prince with a cold and a wooden sword. He bit the royal physician.
+- **Elsa** _(quiet)_: I taught him to tie his shoes. I taught him which fork.
+- **Elsa** _(quiet)_: I sat outside his door every night of the fever, and I never once told him.
+- **Elsa** _(sad)_: He doesn't know. And if that book walks him down those stairs, he'll never know.
+- **Elsa** _(sad)_: That's the bit I can't scrub off.
+- **Kai** _(quiet)_: Then tell him, Elsa.
+- **Elsa** _(dry)_: Don't be ridiculous. I'm the head maid. Head maids don't tell. Head maids move cups.
+- **Kai (thinks)** _(warm)_: Then she took the prince's breakfast cup off the tray, and moved it two centimetres to the left.
+- **Kai (thinks)** _(warm)_: Then another two. Then another. Until it was in her hands.
+- **Kai (thinks)** _(quiet)_: She held it for a long time.
+- **Kai (thinks)** _(quiet)_: Then she put it back, exactly where it had been, and went to find a cleaner pot.
 
 ## s05_council — Night 111: why somebody has to go
 
@@ -321,6 +341,12 @@ Words: 9249 · Lines: 714
 - **Kai (thinks)** _(quiet)_: I woke up as butler number two, and nobody missed butler number one either.
 - **Kai (thinks)** _(quiet)_: But it's different when the world tells you out loud.
 - **Kai (thinks)** _(quiet)_: With a phone at one hundred percent, so you can't even blame the battery.
+- **Kai (thinks)** _(smirk)_: I tried to buy a coffee at the station kiosk. I held out a silver coin.
+- **Kai (thinks)** _(smirk)_: It had a king's face on it. The man behind the counter looked at it for a long time.
+- **Kai (thinks)** _(deadpan)_: Then he said, that's a lovely prop, mate, it's still three pounds. I didn't have three pounds.
+- **Kai (thinks)** _(deadpan)_: I had an ace of hearts and a lunch made by a maid.
+- **Kai (thinks)** _(warm)_: He gave me the coffee anyway. He said I looked like I'd had a long night.
+- **Kai (thinks)** _(warm)_: I said, four months. He said, same.
 - **Kai (thinks)** _(quiet)_: No System. No flags. No name over anyone's head.
 - **Kai (thinks)** _(quiet)_: Just rain, and a street, and a bus stop with a timetable glowing in the dark.
 - **Kai (thinks)** _(dry)_: Line seventeen. Night service. Next bus: two minutes.
@@ -522,6 +548,24 @@ Words: 9249 · Lines: 714
 - **Kai (thinks)** _(smirk)_: Because there were eleven people standing on his feet.
 - **System** _(cold)_: Outline delayed. Character resisting. Estimated time to end of book: one hour.
 
+## s15b_wait — Inside: the longest hour
+
+- **Kai (thinks)** _(quiet)_: And then they waited. On the last step. Eleven people and a prince, holding on, for an hour.
+- **Kai (thinks)** _(quiet)_: Seren says it was the longest hour in the book.
+- **Kai (thinks)** _(smirk)_: So they did what you do in a hospital corridor. Or a stuck lift.
+- **Kai (thinks)** _(smirk)_: Or at the end of the world. They told stories. About me, mostly. Rude ones.
+- **Hal** _(smirk)_: Day one. The boy walks into my yard and holds a sword like it owes him money.
+- **Hal** _(smirk)_: Left foot pointing at the moon. I nearly retired on the spot.
+- **Pip** _(smirk)_: He tried to pay me back in compliments once. Compliments!
+- **Pip** _(smirk)_: I've got them all written down. He still owes me for nine of them.
+- **Vesper** _(dry)_: He came into my Archive and said, nice place.
+- **Vesper** _(dry)_: Nobody has said nice place to me in three hundred years. I nearly turned him into a footnote.
+- **Lucien** _(warm)_: He told me he preferred coffee. On day one.
+- **Lucien** _(warm)_: And then, for a hundred days, he never once said it again. He just made it.
+- **Kai (thinks)** _(smirk)_: And the book, which was busy trying to walk a prince down the last step, kept getting interrupted.
+- **Kai (thinks)** _(smirk)_: By laughing. Seren says you can't write a sacrifice while people are laughing. The tone's all wrong.
+- **System** _(cold)_: Outline delayed further. Reason: tone.
+
 ## s16_tom — Line seventeen, five a.m.
 
 - **Kai (thinks)** _(quiet)_: And across town, at the end of line seventeen, a bus driver called Tom sat in his empty bus.
@@ -570,6 +614,17 @@ Words: 9249 · Lines: 714
 - **Kai (thinks)** _(warm)_: A girl who was supposed to be the villain in chapter ninety, and wasn't.
 - **Kai (thinks)** _(warm)_: She gave her a bakery and a very good rival.
 - **Kai (thinks)** _(awed)_: A whole city she'd deleted because the map didn't fit. She gave it back its river.
+- **Author** _(warm)_: Odile. The House of Lark. I always meant to give her a holiday.
+- **Author** _(warm)_: She's never once had a day off in four hundred chapters.
+- **Kai (thinks)** _(smirk)_: So Madame Odile closed the House of Lark for a week. The first time in a hundred years.
+- **Kai (thinks)** _(smirk)_: She went to the seaside, and lost at cards to a fisherman. She said it was marvellous.
+- **Author** _(quiet)_: Dorian. The rival. I left him in chapter two hundred, sulking at a window. That's no way to leave anyone.
+- **Kai (thinks)** _(warm)_: Dorian stopped sulking, walked down to the lower town, and opened a fencing school.
+- **Kai (thinks)** _(warm)_: For people who'd always come second. It was very popular.
+- **Author** _(warm)_: And the Saintess. And the maid in the north. And the boy with the sticky boots.
+- **Author** _(warm)_: Oh, the boy with the sticky boots. He keeps asking to go fishing.
+- **Kai** _(smile)_: He does. Every single chapter. Write him a Saturday.
+- **Author** _(warm)_: I'll write him all the Saturdays.
 - **Kai (thinks)** _(awed)_: One sentence each. True ones. Small ones. Hundreds of them.
 - **Kai (thinks)** _(awed)_: Every unfinished thing at the bottom of the book got up off the platform, and went home.
 - **System** _(cold)_: Unwritten Chapter: emptying. Unfinished objects: four hundred. Two hundred. Forty. Four.
@@ -691,6 +746,11 @@ Words: 9249 · Lines: 714
 - **Kai** _(smirk)_: Two. I counted.
 - **Corvin** _(warm)_: Welcome back, Kai. Did you speak slowly? Did you say true things? Did she offer you tea?
 - **Kai** _(warm)_: I made the coffee, sir. But yes. All three.
+- **Finn** _(smile)_: Kai! You're back! Is it Saturday? It feels like a Saturday. Everything feels like a Saturday now!
+- **Celia** _(smile)_: The Church would like it recorded that the Co-Author returned on the third day.
+- **Celia** _(smile)_: We're going to make a very big deal of that.
+- **Kai** _(deadpan)_: It was one night, Celia.
+- **Celia** _(smirk)_: Not in the Church's version.
 - **Kai (thinks)** _(warm)_: I made the coffee. My hands were shaking so badly I spilled half of it.
 - **Kai (thinks)** _(warm)_: Elsa moved a cup two centimetres to the left. Then another one. Then all of them.
 - **Kai (thinks)** _(warm)_: I carried it up to the roof. He was already there.
@@ -741,6 +801,10 @@ Words: 9249 · Lines: 714
 - **Kai** _(smirk)_: You'll be good at it. You've got a terrible butler to keep you humble.
 - **Kai (thinks)** _(warm)_: I stayed a butler. Head butler, eventually. With a name tag. It said Kai.
 - **Kai (thinks)** _(warm)_: Nobody ever called me butler number two again. Elsa made sure of it. She had a list.
+- **Kai (thinks)** _(warm)_: Oh. And on the morning of the coronation, Elsa finally told him. The fever. The door. Seven years old.
+- **Kai (thinks)** _(warm)_: She told him in one sentence, very fast, while fixing his collar, and then left the room.
+- **Kai (thinks)** _(warm)_: Lucien stood very still. Then he went and found her. He moved her teacup two centimetres to the left.
+- **Kai (thinks)** _(warm)_: She cried for the whole ceremony. She says it was the incense.
 - **Kai (thinks)** _(smirk)_: Elsa ran the palace for thirty more years. She never once said she was proud of anybody.
 - **Kai (thinks)** _(smirk)_: The palace has the tidiest cups in the history of the world.
 - **Elsa** _(dry)_: Kai. The new king's coffee. Seven o'clock.
@@ -771,6 +835,14 @@ Words: 9249 · Lines: 714
 - **Kai (thinks)** _(warm)_: A tall man in an ordinary hat was already sitting at the end of the pier.
 - **Kai (thinks)** _(warm)_: He was very bad at fishing. He said it was the happiest he'd ever been.
 - **HollowKing** _(warm)_: I've caught nothing for three hours, little butler. It's wonderful. Nobody needs me to win.
+- **Kai (thinks)** _(quiet)_: One evening, years in, Seren and I sat on the roof with two coffees.
+- **Kai (thinks)** _(quiet)_: I finally asked what she'd written on the back of the page. The two words.
+- **Seren** _(smirk)_: You know what they were. A friend. Send him a friend. I'd worked it out on day ninety-one.
+- **Kai** _(quiet)_: And you sat on them for nine days.
+- **Kai** _(quiet)_: Because you were scared it would mean I was only sent for somebody else.
+- **Seren** _(warm)_: I was wrong about that. Nobody's only sent for somebody else.
+- **Seren** _(warm)_: Being someone's friend isn't a job you do instead of being you. It's how you find out who you are.
+- **Kai (thinks)** _(warm)_: Then she drank both coffees. Including the one for fires. Some things never change. Thank goodness.
 
 ## s24_outside — Epilogue: the other side
 

@@ -143,7 +143,7 @@ def cmd_style():
     R = _renderer()
     d = OUT / "style_frames"
     d.mkdir(exist_ok=True)
-    picks = [("01_bus", "night_bus | cassius:smirk closeup"), ("02_ink", "ink_storm | lucien:calm closeup flags3 | red_light"),
+    picks = [("01_bus", "night_bus | cassius:smirk closeup"), ("02_ink", "ink_storm | elsa:angry closeup"),
              ("03_blank", "archive_blank | king:smirk closeup | gold_light"), ("04_soup", "soup_shop | kai:warm closeup flags0 | gold_light"),
              ("05_page", "book_page | head:CHAPTER_410 | text:Lucien does not go alone."),
              ("06_lake", "lake | finn:smile closeup | gold_light"), ("07_coronation", "coronation | lucien:smile closeup | gold_light"),

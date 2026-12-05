@@ -37,6 +37,18 @@ L("Kai_inner", "A girl who was supposed to be the villain in chapter ninety, and
   ["keyboard"], "archive_blank | gold_light")
 L("Kai_inner", "A whole city she'd deleted because the map didn't fit. She gave it back its river.", "awed",
   ["keyboard", "wind"], "archive_blank | gold_light")
+L("Author", "Odile. The House of Lark. I always meant to give her a holiday. She's never once had a day off in four hundred chapters.", "warm",
+  ["keyboard"], "casino | gold_light")
+L("Kai_inner", "So Madame Odile closed the House of Lark for a week. The first time in a hundred years. She went to the seaside, and lost at cards to a fisherman. She said it was marvellous.", "smirk",
+  ["cards", "comedic_sting"], "lark_bridge | gold_light")
+L("Author", "Dorian. The rival. I left him in chapter two hundred, sulking at a window. That's no way to leave anyone.", "quiet",
+  ["keyboard"], "author_room")
+L("Kai_inner", "Dorian stopped sulking, walked down to the lower town, and opened a fencing school. For people who'd always come second. It was very popular.", "warm",
+  [], "lower_town | gold_light")
+L("Author", "And the Saintess. And the maid in the north. And the boy with the sticky boots. Oh, the boy with the sticky boots. He keeps asking to go fishing.", "warm",
+  ["keyboard"], "author_room | gold_light")
+L("Kai", "He does. Every single chapter. Write him a Saturday.", "smile", [], "author_room | kai:smile closeup flags0 | gold_light")
+L("Author", "I'll write him all the Saturdays.", "warm", ["keyboard"], "author_room | gold_light")
 L("Kai_inner", "One sentence each. True ones. Small ones. Hundreds of them. Every unfinished thing at the bottom of the book got up off the platform, and went home.", "awed",
   ["magic_flare", "riser_long"], "archive_blank | gold_light | speed_lines")
 L("System", "Unwritten Chapter: emptying. Unfinished objects: four hundred. Two hundred. Forty. Four.", "cold",

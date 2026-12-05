@@ -151,6 +151,28 @@ L("Elsa", "My roses. My washing. Somebody tell the sky I've only just got the te
   ["wind"], "ink_storm | elsa:angry closeup")
 
 # ---------------------------------------------------------------------------
+scene("s04b_elsa", "Day 111: the head maid's kitchen", "manor_day", "dark_pad")
+L("Kai_inner", "After that, I went looking for Elsa. I found her in the kitchen, scrubbing a pot that was already clean. Scrubbing it very hard.", "quiet",
+  ["cup"], "kitchen | elsa:angry closeup")
+L("Elsa", "Don't. Whatever you're going to say, don't. I've got eleven pots to do, and I'm not doing them while somebody's kind to me.", "cold",
+  [], "kitchen | elsa:angry closeup")
+L("Kai_inner", "So I picked up a cloth, and I dried. We did six pots in silence. Elsa's silences have chapters.", "quiet",
+  ["cutlery"], "kitchen | kai:serious closeup flags0")
+L("Elsa", "I was nineteen when they brought him here. Seven years old. A prince with a cold and a wooden sword. He bit the royal physician.", "quiet",
+  [], "kitchen | elsa:calm closeup")
+L("Elsa", "I taught him to tie his shoes. I taught him which fork. I sat outside his door every night of the fever, and I never once told him.", "quiet",
+  [], "kitchen | elsa:sad closeup")
+L("Elsa", "He doesn't know. And if that book walks him down those stairs, he'll never know. That's the bit I can't scrub off.", "sad",
+  [], "kitchen | elsa:sad closeup")
+L("Kai", "Then tell him, Elsa.", "quiet", [], "kitchen | kai:calm closeup flags0")
+L("Elsa", "Don't be ridiculous. I'm the head maid. Head maids don't tell. Head maids move cups.", "dry",
+  [], "kitchen | elsa:deadpan closeup")
+L("Kai_inner", "Then she took the prince's breakfast cup off the tray, and moved it two centimetres to the left. Then another two. Then another. Until it was in her hands.", "warm",
+  ["cup"], "kitchen | elsa:calm closeup | gold_light")
+L("Kai_inner", "She held it for a long time. Then she put it back, exactly where it had been, and went to find a cleaner pot.", "quiet",
+  [], "kitchen | elsa:sad closeup")
+
+# ---------------------------------------------------------------------------
 scene("s05_council", "Night 111: why somebody has to go", "manor_night", "investigation")
 L("Kai_inner", "That night, everyone in the great hall. Again. We were getting very good at emergency meetings. Elsa had started bringing biscuits.", "dry",
   ["fire_crackle", "cutlery"], "great_hall | elsa:deadpan closeup")

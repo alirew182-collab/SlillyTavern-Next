@@ -20,6 +20,12 @@ L("Kai", "Two. I counted.", "smirk", [], "kitchen | kai:smile closeup flags0")
 L("Corvin", "Welcome back, Kai. Did you speak slowly? Did you say true things? Did she offer you tea?", "warm",
   [], "kitchen | corvin:smile closeup")
 L("Kai", "I made the coffee, sir. But yes. All three.", "warm", [], "kitchen | kai:warm closeup flags0")
+L("Finn", "Kai! You're back! Is it Saturday? It feels like a Saturday. Everything feels like a Saturday now!", "smile",
+  ["footsteps_run"], "kitchen | finn:smile closeup")
+L("Celia", "The Church would like it recorded that the Co-Author returned on the third day. We're going to make a very big deal of that.", "smile",
+  [], "kitchen | celia:smile closeup")
+L("Kai", "It was one night, Celia.", "deadpan", [], "kitchen | kai:deadpan closeup flags0")
+L("Celia", "Not in the Church's version.", "smirk", ["comedic_sting"], "kitchen | celia:smirk closeup")
 L("Kai_inner", "I made the coffee. My hands were shaking so badly I spilled half of it. Elsa moved a cup two centimetres to the left. Then another one. Then all of them.", "warm",
   ["cup"], "kitchen | elsa:smirk closeup")
 L("Kai_inner", "I carried it up to the roof. He was already there. Of course he was. Princes always arrive first when it matters.", "warm",
@@ -77,6 +83,10 @@ L("Lucien", "It's heavy, Kai. Nobody tells you. It's made of the same gold as th
 L("Kai", "You'll be good at it. You've got a terrible butler to keep you humble.", "smirk", [], "kitchen | kai:smirk closeup")
 L("Kai_inner", "I stayed a butler. Head butler, eventually. With a name tag. It said Kai. Nobody ever called me butler number two again. Elsa made sure of it. She had a list.", "warm",
   [], "name_tag | text:KAI")
+L("Kai_inner", "Oh. And on the morning of the coronation, Elsa finally told him. The fever. The door. Seven years old. She told him in one sentence, very fast, while fixing his collar, and then left the room.", "warm",
+  [], "coronation | elsa:calm closeup | gold_light")
+L("Kai_inner", "Lucien stood very still. Then he went and found her. He moved her teacup two centimetres to the left. She cried for the whole ceremony. She says it was the incense.", "warm",
+  ["cup"], "coronation | lucien:warm closeup | gold_light")
 L("Kai_inner", "Elsa ran the palace for thirty more years. She never once said she was proud of anybody. The palace has the tidiest cups in the history of the world.", "smirk",
   ["cup"], "great_hall | elsa:smirk closeup | gold_light")
 L("Elsa", "Kai. The new king's coffee. Seven o'clock. You're the head butler now, which means if you're late, the fine is two silver.", "dry",
@@ -109,6 +119,17 @@ L("Kai_inner", "A tall man in an ordinary hat was already sitting at the end of 
   ["birds"], "lake | king:smirk closeup | gold_light")
 L("HollowKing", "I've caught nothing for three hours, little butler. It's wonderful. Nobody needs me to win.", "warm",
   [], "lake | king:smirk closeup | gold_light")
+
+L("Kai_inner", "One evening, years in, Seren and I sat on the roof with two coffees. I finally asked what she'd written on the back of the page. The two words.", "quiet",
+  ["wind"], "rooftop_night | kai:calm closeup")
+L("Seren", "You know what they were. A friend. Send him a friend. I'd worked it out on day ninety-one.", "smirk",
+  [], "rooftop_night | seren:smirk closeup")
+L("Kai", "And you sat on them for nine days. Because you were scared it would mean I was only sent for somebody else.", "quiet",
+  [], "rooftop_night | kai:calm closeup")
+L("Seren", "I was wrong about that. Nobody's only sent for somebody else. Being someone's friend isn't a job you do instead of being you. It's how you find out who you are.", "warm",
+  [], "rooftop_night | seren:warm closeup | gold_light")
+L("Kai_inner", "Then she drank both coffees. Including the one for fires. Some things never change. Thank goodness.", "warm",
+  ["cup", "comedic_sting"], "rooftop_night | seren:smile closeup | gold_light")
 
 # ---------------------------------------------------------------------------
 scene("s24_outside", "Epilogue: the other side", "city_rain", "resolve")
