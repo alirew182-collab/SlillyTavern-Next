@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""HQ anime plates with Animagine XL 4.0 (SDXL) + LCM-LoRA, bf16 on CPU (AMX).
+"""HQ anime plates with Animagine XL 4.0 (SDXL) (Euler a, 24 steps), UNet bf16 on CPU (AMX), VAE fp32.
 
 Replaces the SD1.5 background pass for the series from episode 14 on: 1344x768 plates written to
 build/cache/bg_ai/{kind}_{variant}.png, picked up by backgrounds.layers() like any AI plate.
@@ -32,26 +32,30 @@ def pipe():
     global _P
     if _P is None:
         import torch
-        from diffusers import LCMScheduler, StableDiffusionXLPipeline
+        from diffusers import EulerAncestralDiscreteScheduler, StableDiffusionXLPipeline
         torch.set_num_threads(os.cpu_count() or 4)
         p = StableDiffusionXLPipeline.from_single_file(MODEL, torch_dtype=torch.bfloat16)
-        p.load_lora_weights(LORA)
-        p.fuse_lora()
-        p.scheduler = LCMScheduler.from_config(p.scheduler.config)
+        p.vae.to(torch.float32)               # bf16 VAE decode gives grain / washed colours
+        p.vae.config.force_upcast = False
+        p.scheduler = EulerAncestralDiscreteScheduler.from_config(p.scheduler.config)
         p.set_progress_bar_config(disable=True)
         _P = p
     return _P
 
 
-def plate(key, prompt, seed=7, force=False, steps=8, cfg=1.5):
+def plate(key, prompt, seed=7, force=False, steps=24, cfg=5.0):
     import torch
     out = CACHE / "bg_ai" / f"{key}.png"
     if out.exists() and not out.is_symlink() and not force:
         return out
     out.parent.mkdir(parents=True, exist_ok=True)
     t0 = time.time()
-    im = pipe()(prompt=f"{prompt}, {POS}", negative_prompt=NEG, width=W, height=H, num_inference_steps=steps,
-                guidance_scale=cfg, generator=torch.Generator().manual_seed(seed)).images[0]
+    p = pipe()
+    lat = p(prompt=f"{prompt}, {POS}", negative_prompt=NEG, width=W, height=H, num_inference_steps=steps,
+            guidance_scale=cfg, generator=torch.Generator().manual_seed(seed), output_type="latent").images
+    with torch.no_grad():
+        img = p.vae.decode(lat.to(torch.float32) / p.vae.config.scaling_factor).sample
+    im = p.image_processor.postprocess(img, output_type="pil")[0]
     if out.is_symlink():
         out.unlink()
     tmp = out.with_suffix(".tmp.png")
