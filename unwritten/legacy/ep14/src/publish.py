@@ -199,7 +199,7 @@ if __name__ == "__main__":
     for v in ("A", "B"):
         print(thumbnail(v))
     import shutil
-    shutil.copyfile(OUT.parents[1] / "unwritten_ep2" / "output" / "playlist_cover.png", OUT / "playlist_cover.png")
+    shutil.copyfile(OUT.parents[1] / "ep13" / "output" / "playlist_cover.png", OUT / "playlist_cover.png")
     youtube_md(tl)
     for m in trailer_moments(tl):
         print(m["timecode"], m["text"][:50])
