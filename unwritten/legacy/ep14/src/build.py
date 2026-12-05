@@ -97,7 +97,7 @@ def cmd_render(only_until=None):
     print(f"render: {len(jobs)} jobs, {total} frames")
     done = 0
     t0 = time.time()
-    with Pool(3, maxtasksperchild=2) as pool:
+    with Pool(int(os.environ.get("RENDER_WORKERS", "2")), maxtasksperchild=2) as pool:
         for path, dt in pool.imap_unordered(render_range, jobs):
             done += 1
             print(f"  [{done}/{len(jobs)}] {Path(path).name}  {dt:.0f}s  elapsed {time.time() - t0:.0f}s",
