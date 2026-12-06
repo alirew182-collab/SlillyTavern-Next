@@ -1,0 +1,814 @@
+{
+ "h_lamps": {
+  "prompt": "no humans, countless soul lamps on stone shelves half sunk in black sea water, flames going out, smoke, storm night, moonlight, cinematic",
+  "seed": 707,
+  "ref": null,
+  "scale": 0.35,
+  "neg": ""
+ },
+ "h_altar": {
+  "prompt": "2boys, tiny figures on a round stone altar in a stormy black sea, giant full moon, huge waves, rain, lightning, wide shot, epic scale",
+  "seed": 714,
+  "ref": null,
+  "scale": 0.35,
+  "neg": ""
+ },
+ "h_yanshu": {
+  "prompt": "{yanshu}, standing in rain, black sea behind, giant moon, silver light, looking down, cowboy shot, night, dramatic",
+  "seed": 721,
+  "ref": "yanshu",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "h_oldren": {
+  "prompt": "{oldren}, kneeling on wet stone altar, rain, blood, glaring up, white flame in clenched hand, night",
+  "seed": 728,
+  "ref": "oldren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "h_nova": {
+  "prompt": "no humans, blinding white and amber explosion of light on a stone altar over a black sea, shockwave, rain evaporating, god rays, epic",
+  "seed": 735,
+  "ref": null,
+  "scale": 0.35,
+  "neg": ""
+ },
+ "w_floor": {
+  "prompt": "{ren}, lying on wooden floor, eyes open, holding a cloth rag, surrounded by oil lamps, dawn light, from above",
+  "seed": 742,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": ""
+ },
+ "w_reflect": {
+  "prompt": "{ren}, kneeling, looking at his reflection in a bronze basin of oil, shocked, lamplight, dawn, side view",
+  "seed": 749,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": ""
+ },
+ "w_hall": {
+  "prompt": "no humans, enormous ancient chinese hall, endless rows of small oil lamps on tiered wooden shelves, all lit, dawn light rays through windows, dust, symmetrical",
+  "seed": 756,
+  "ref": null,
+  "scale": 0.35,
+  "neg": ""
+ },
+ "w_ren_look": {
+  "prompt": "{ren}, sitting up on floor, looking up in shock, warm golden glow on face, oil lamps behind, dawn, upper body",
+  "seed": 763,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "w_ren_side": {
+  "prompt": "{ren}, standing in a hall of oil lamps, profile, side view, calm serious face, warm lamplight, dawn, upper body",
+  "seed": 770,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "l_lan_door": {
+  "prompt": "{lan}, standing in open sliding door, hands on hips, backlit by morning sun, annoyed, full body",
+  "seed": 777,
+  "ref": "lan",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "l_ren_frozen": {
+  "prompt": "{ren}, close-up, tears welling in eyes, trembling lips, stunned, morning light, lamps blurred behind",
+  "seed": 784,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "l_hug": {
+  "prompt": "1boy, 1woman, teenage boy with black hair and white streak hugging tall woman with crimson ponytail, red and black hanfu, surprised woman, morning light, hall of lamps",
+  "seed": 791,
+  "ref": null,
+  "scale": 0.35,
+  "neg": ""
+ },
+ "l_lan_smile": {
+  "prompt": "{lan}, smiling warmly, ruffling hair of someone off screen, morning light, upper body, hall of oil lamps",
+  "seed": 798,
+  "ref": "lan",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "l_flash_ditch": {
+  "prompt": "1girl, 1boy, small crying boy in a muddy ditch in rain, tall woman with crimson hair holding red paper umbrella over him, night, flashback",
+  "seed": 805,
+  "ref": null,
+  "scale": 0.35,
+  "neg": ""
+ },
+ "l_cup": {
+  "prompt": "no humans, close-up of a small porcelain wine cup filled with red wine on a lavish banquet table, candles, gold, ominous shadows",
+  "seed": 812,
+  "ref": null,
+  "scale": 0.35,
+  "neg": ""
+ },
+ "j_burst": {
+  "prompt": "{jun}, bursting through a sliding door, panicking, paper talismans flying, motion blur, dynamic angle",
+  "seed": 819,
+  "ref": "jun",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "j_sheepish": {
+  "prompt": "{jun}, sheepish grin, scratching back of head, sweat drop, standing in hall of oil lamps, upper body, morning",
+  "seed": 826,
+  "ref": "jun",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "f_gate": {
+  "prompt": "no humans, grand mountain sect gate, stone stairs, wooden pillars, crowd of disciples in grey, white silk banners, spring day, petals, wide shot",
+  "seed": 833,
+  "ref": null,
+  "scale": 0.35,
+  "neg": ""
+ },
+ "f_feng": {
+  "prompt": "{feng}, standing at mountain gate, white feather cloak blowing, holding scroll, looking down, servants behind, day, cowboy shot",
+  "seed": 840,
+  "ref": "feng",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "f_feng_laugh": {
+  "prompt": "{feng}, laughing mockingly, hand on face, head tilted back, day, upper body, petals",
+  "seed": 847,
+  "ref": "feng",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "f_lan": {
+  "prompt": "{lan}, standing stern, arms crossed, cold glare, sect courtyard, day, cowboy shot",
+  "seed": 854,
+  "ref": "lan",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "f_tao": {
+  "prompt": "{tao}, bowing politely with fists together, gentle smile, sect courtyard, day, upper body",
+  "seed": 861,
+  "ref": "tao",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "f_ren_step": {
+  "prompt": "{ren}, stepping forward out of a crowd, calm cold eyes, wind in hair, courtyard, day, cowboy shot",
+  "seed": 868,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "x_feng_wings": {
+  "prompt": "{feng}, leaping into the air, huge wings of white steel wind qi spreading behind him, palm strike, dynamic angle, day",
+  "seed": 875,
+  "ref": "feng",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "x_ren_pillar": {
+  "prompt": "{ren}, slammed against a cracked wooden pillar, blood from mouth, debris, wind, pain, day",
+  "seed": 882,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "x_jun": {
+  "prompt": "{jun}, in a crowd, screaming, hands on head, shocked, day, upper body",
+  "seed": 889,
+  "ref": "jun",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "x_memory": {
+  "prompt": "{feng}, kneeling in tournament arena, injured bleeding leg, crowd, defeat, sepia, flashback",
+  "seed": 896,
+  "ref": "feng",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "x_ren_wipe": {
+  "prompt": "{ren}, wiping blood from lip with thumb, cold half-lidded eyes, slight smirk, wind, day, upper body",
+  "seed": 903,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "x_feng_freeze": {
+  "prompt": "{feng}, close-up, eyes wide in shock, sweat, gritted teeth, rage, day",
+  "seed": 910,
+  "ref": "feng",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "x_wickstep": {
+  "prompt": "{ren}, sidestepping a strike, amber afterimages of himself, pale amber flame trails, speed lines, dynamic pose, day",
+  "seed": 917,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "x_snuff": {
+  "prompt": "close-up of two fingers pinching a wrist, bright amber and blue spark, white wind qi shattering, dynamic, impact",
+  "seed": 924,
+  "ref": null,
+  "scale": 0.35,
+  "neg": ""
+ },
+ "x_trough": {
+  "prompt": "{feng}, falling face first into a wooden water trough, huge splash, white feather cloak, comedic, day",
+  "seed": 931,
+  "ref": "feng",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "x_letter": {
+  "prompt": "no humans, opened letter on muddy stone ground, red wax seal, golden coin emblem, scattered petals, close-up",
+  "seed": 938,
+  "ref": null,
+  "scale": 0.35,
+  "neg": ""
+ },
+ "x_feng_bow": {
+  "prompt": "{feng}, bowing deeply, soaked and muddy, humiliated, trembling, dripping hair, day",
+  "seed": 945,
+  "ref": "feng",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "fb_feng": {
+  "prompt": "{feng}, sitting in a dark carriage, muddy face, cold furious eyes, holding a letter, dim light",
+  "seed": 952,
+  "ref": "feng",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "fb_carriage": {
+  "prompt": "no humans, ornate white carriage with silver crane banners on a mountain road at dusk, wide shot",
+  "seed": 959,
+  "ref": null,
+  "scale": 0.35,
+  "neg": ""
+ },
+ "b_bandage": {
+  "prompt": "1boy, 1woman, woman with crimson ponytail bandaging the wrist of a teenage boy with black hair and white streak, sitting, room, afternoon light",
+  "seed": 966,
+  "ref": null,
+  "scale": 0.35,
+  "neg": ""
+ },
+ "b_ren_down": {
+  "prompt": "{ren}, sitting, looking down, quiet sad smile, bandaged wrist, afternoon light, room, upper body",
+  "seed": 973,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "n_rows": {
+  "prompt": "{ren}, from behind, walking slowly between tall shelves of oil lamps, hall, afternoon light rays, dust",
+  "seed": 980,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "n_lamp_close": {
+  "prompt": "no humans, close-up of small clay oil lamps with paper name tags, flames, warm, shallow depth of field",
+  "seed": 987,
+  "ref": null,
+  "scale": 0.35,
+  "neg": ""
+ },
+ "n_girl": {
+  "prompt": "1girl, little girl, hiding behind rice barrels in a kitchen, peeking, frightened eyes, night, lamplight",
+  "seed": 994,
+  "ref": null,
+  "scale": 0.35,
+  "neg": "multiple girls"
+ },
+ "t_tao_door": {
+  "prompt": "{tao}, standing in doorway holding a bowl of medicine, gentle smile, sunset light, upper body",
+  "seed": 1001,
+  "ref": "tao",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "t_glove_hand": {
+  "prompt": "close-up, black leather gloved hand held out palm up, white and teal sleeve, sunset light",
+  "seed": 1008,
+  "ref": null,
+  "scale": 0.35,
+  "neg": ""
+ },
+ "t_ren_window": {
+  "prompt": "{ren}, sitting on a bed, looking at glowing amber light in front of him, dusk, room, bandaged wrist",
+  "seed": 1015,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "t_well": {
+  "prompt": "no humans, ancient stone well in a moonlit courtyard, full moon reflected in water, mist, night, chinese sect buildings",
+  "seed": 1022,
+  "ref": null,
+  "scale": 0.35,
+  "neg": ""
+ },
+ "r_jun_talisman": {
+  "prompt": "{jun}, on a tiled roof at night, proudly holding up a yellow paper talisman, grin, moon, upper body",
+  "seed": 1029,
+  "ref": "jun",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "r_wide": {
+  "prompt": "2boys, from behind, two boys sitting on a curved tiled roof, giant full moon, night sky, fireflies, wide shot",
+  "seed": 1036,
+  "ref": null,
+  "scale": 0.35,
+  "neg": ""
+ },
+ "r_ren_moon": {
+  "prompt": "{ren}, sitting on a roof at night, looking at the moon, profile, moonlight, upper body",
+  "seed": 1043,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "r_jun_moon": {
+  "prompt": "{jun}, lying on a tiled roof, hands behind head, looking at stars, dreamy smile, night",
+  "seed": 1050,
+  "ref": "jun",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "y_yinyu": {
+  "prompt": "{yinyu}, sitting on the rim of an ancient stone well, swinging legs, moonlight, mist, night",
+  "seed": 1057,
+  "ref": "yinyu",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "y_yinyu_close": {
+  "prompt": "{yinyu}, close-up, fox mask, glowing violet eyes, head tilt, moonlight, mist",
+  "seed": 1064,
+  "ref": "yinyu",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "y_ren": {
+  "prompt": "{ren}, standing in a misty courtyard at night, wary, guarded stance, moonlight, upper body",
+  "seed": 1071,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "y_rope": {
+  "prompt": "{ren}, tying a rope, looking down into a deep stone well, moonlight, night",
+  "seed": 1078,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "e_descend": {
+  "prompt": "{ren}, climbing down a rope in a deep narrow stone shaft, holding a small oil lamp, darkness, from above",
+  "seed": 1085,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "e_cave": {
+  "prompt": "no humans, underground grotto with dark water, ancient stone altar with a glowing lamp and a scroll, old oil lamps on cave walls, caustics",
+  "seed": 1092,
+  "ref": null,
+  "scale": 0.35,
+  "neg": ""
+ },
+ "e_eel_rise": {
+  "prompt": "{eel}, rising from black water, black cloth mask, glaring eyes, silver foam, dark cave",
+  "seed": 1099,
+  "ref": "eel",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "e_ren_stance": {
+  "prompt": "{ren}, fighting stance, knee-deep in dark water, cave, small lamp light, determined",
+  "seed": 1106,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "e_undertow": {
+  "prompt": "1boy, black water tendrils wrapping around a teenage boy with black hair, dragging him down, silver foam, dark cave, splash",
+  "seed": 1113,
+  "ref": null,
+  "scale": 0.35,
+  "neg": ""
+ },
+ "e_underwater": {
+  "prompt": "{ren}, underwater, holding breath, bubbles, dark water, faint light above, desperate",
+  "seed": 1120,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "e_oil": {
+  "prompt": "no humans, golden oil film spreading across dark still water in a cave, glowing iridescent, reflections",
+  "seed": 1127,
+  "ref": null,
+  "scale": 0.35,
+  "neg": ""
+ },
+ "e_ren_lamp": {
+  "prompt": "{ren}, holding a small burning oil lamp above dark water, face lit from below, cold eyes, cave, wet",
+  "seed": 1134,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "e_fire": {
+  "prompt": "no humans, entire surface of underground water bursting into flames, fire on water, cave lit orange, explosion",
+  "seed": 1141,
+  "ref": null,
+  "scale": 0.35,
+  "neg": ""
+ },
+ "e_grab": {
+  "prompt": "{ren}, soaked, grabbing an ancient scroll from a stone altar, firelight, panting, cave",
+  "seed": 1148,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "v_temple": {
+  "prompt": "no humans, vast dark temple with a floor of black water, huge round window with silver moon, pillars, mist, symmetrical, ominous",
+  "seed": 1155,
+  "ref": null,
+  "scale": 0.35,
+  "neg": ""
+ },
+ "v_eel_kneel": {
+  "prompt": "{eel}, kneeling on black water floor, burned, bowing head, dark temple, silver moonlight",
+  "seed": 1162,
+  "ref": "eel",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "v_yanshu": {
+  "prompt": "{yanshu}, sitting on a throne above black water, chin on hand, moonlight behind, dark temple, calm",
+  "seed": 1169,
+  "ref": "yanshu",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "v_wushen": {
+  "prompt": "{wushen}, standing in a dark temple, oar on shoulder, rain cape dripping, silver moonlight, cowboy shot",
+  "seed": 1176,
+  "ref": "wushen",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "v_moon_eye": {
+  "prompt": "extreme close-up of a calm grey eye with white eyelashes, full moon reflected in the iris, silver light",
+  "seed": 1183,
+  "ref": null,
+  "scale": 0.35,
+  "neg": ""
+ },
+ "k_climb": {
+  "prompt": "{ren}, climbing out of a stone well at night, soaked, scroll in mouth, moonlight, grinning",
+  "seed": 1190,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "k_tao": {
+  "prompt": "{tao}, walking in a night corridor with paper lanterns, gentle smile, shadows",
+  "seed": 1197,
+  "ref": "tao",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "k_glove": {
+  "prompt": "close-up, black leather glove dripping water onto dry stone floor, white and teal sleeve, night, lantern light",
+  "seed": 1204,
+  "ref": null,
+  "scale": 0.35,
+  "neg": ""
+ },
+ "k_flicker": {
+  "prompt": "no humans, dark hall of oil lamps at night, all flames flickering wildly, wind, shadows, ominous",
+  "seed": 1211,
+  "ref": null,
+  "scale": 0.35,
+  "neg": ""
+ },
+ "k_ren_realize": {
+  "prompt": "{ren}, horrified, eyes wide, lit by flickering lamps from below, night, close-up",
+  "seed": 1218,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "k_ren_run": {
+  "prompt": "{ren}, running through a night corridor, motion blur, urgent, lanterns",
+  "seed": 1225,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "k_lan_wake": {
+  "prompt": "{lan}, opening a door at night, white sleeping robe, sword in hand, crimson hair down, alarmed",
+  "seed": 1232,
+  "ref": "lan",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "d_flood": {
+  "prompt": "no humans, black sea water with silver foam rushing up long stone mountain stairs, night, rain, temple above, apocalyptic",
+  "seed": 1239,
+  "ref": null,
+  "scale": 0.35,
+  "neg": ""
+ },
+ "d_cultists": {
+  "prompt": "6+boys, cultists in black robes and silver crescent masks rising out of black water, rain, night, eerie",
+  "seed": 1246,
+  "ref": null,
+  "scale": 0.35,
+  "neg": ""
+ },
+ "d_lan": {
+  "prompt": "{lan}, standing on courtyard stairs in rain, sword drawn, crimson aura, fierce, night",
+  "seed": 1253,
+  "ref": "lan",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "d_jun_kids": {
+  "prompt": "{jun}, leading a group of small children through rain at night, scared, bell tower behind",
+  "seed": 1260,
+  "ref": "jun",
+  "scale": 0.35,
+  "neg": ""
+ },
+ "d_lan_dive": {
+  "prompt": "{lan}, leaping high, diving sword strike, crimson kite-shaped qi wings, rain, night, dynamic angle",
+  "seed": 1267,
+  "ref": "lan",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "d_lan_slash": {
+  "prompt": "no humans, giant crimson sword arc slicing a wall of black water in half, rain, night, sparks, explosion",
+  "seed": 1274,
+  "ref": null,
+  "scale": 0.35,
+  "neg": ""
+ },
+ "d_wushen": {
+  "prompt": "{wushen}, swinging a giant wooden oar, black water and silver foam, rain, night, dynamic",
+  "seed": 1281,
+  "ref": "wushen",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "d_ren_scream": {
+  "prompt": "{ren}, screaming, reaching out, rain, night, anguish, upper body",
+  "seed": 1288,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "d_lan_down": {
+  "prompt": "{lan}, lying in rubble of a broken stone pillar, wounded, blood, rain, night, gritting teeth",
+  "seed": 1295,
+  "ref": "lan",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "d_hall_door": {
+  "prompt": "{wushen}, from behind, walking toward huge doors of a lamp hall, black water following him, rain, night",
+  "seed": 1302,
+  "ref": "wushen",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "w3_enter": {
+  "prompt": "{wushen}, standing in the doorway of a hall of lamps, dripping water, oar on shoulder, sad eyes, night",
+  "seed": 1309,
+  "ref": "wushen",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "w3_ren_stance": {
+  "prompt": "{ren}, fighting stance in a hall of oil lamps, low angle, bandaged wrist, determined glare, night",
+  "seed": 1316,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "w3_lowtide": {
+  "prompt": "no humans, wave of black water with silver foam sweeping across the floor of a hall of lamps, lamps toppling, night",
+  "seed": 1323,
+  "ref": null,
+  "scale": 0.35,
+  "neg": ""
+ },
+ "w3_dodge": {
+  "prompt": "{ren}, leaping across the top of tall lamp shelves, dynamic, flames trailing, night, hall",
+  "seed": 1330,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "w3_smash": {
+  "prompt": "giant wooden oar smashing through wooden shelves, oil lamps flying, splinters, black water, night, impact",
+  "seed": 1337,
+  "ref": null,
+  "scale": 0.35,
+  "neg": ""
+ },
+ "w3_lamps_out": {
+  "prompt": "no humans, row of small oil lamps going out under black water, smoke trails, dark hall, sad",
+  "seed": 1344,
+  "ref": null,
+  "scale": 0.35,
+  "neg": ""
+ },
+ "w3_wushen_close": {
+  "prompt": "{wushen}, close-up, sad tired eyes, water dripping from hair, dim lamplight",
+  "seed": 1351,
+  "ref": "wushen",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "w3_ren_wall": {
+  "prompt": "{ren}, collapsed against broken lamp shelves, coughing blood, wet, night, defiant smile",
+  "seed": 1358,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "w3_blind": {
+  "prompt": "{wushen}, eyes turned blank white, blind, black water falling around him, silver foam, night",
+  "seed": 1365,
+  "ref": "wushen",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "w3_charge": {
+  "prompt": "{wushen}, raising giant oar overhead, enormous spiral of black water and silver foam, hall shaking, night",
+  "seed": 1372,
+  "ref": "wushen",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "w3_jun_run": {
+  "prompt": "{jun}, running through a doorway, holding up a yellow paper talisman, screaming, brave, night",
+  "seed": 1379,
+  "ref": "jun",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "w3_jun_slap": {
+  "prompt": "{jun}, slapping a yellow paper talisman onto a giant wooden oar, eyes shut, night, hall",
+  "seed": 1386,
+  "ref": "jun",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "w3_lastcross": {
+  "prompt": "no humans, colossal blade of black water slicing a hall of lamps in half, floor splitting, explosion of water, night, epic",
+  "seed": 1393,
+  "ref": null,
+  "scale": 0.35,
+  "neg": ""
+ },
+ "w3_kindle": {
+  "prompt": "{ren}, raising one palm, hundreds of lamp flames streaming toward his hand like rivers of fire, hall of lamps, night",
+  "seed": 1400,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "w3_arm": {
+  "prompt": "{ren}, arm engulfed in amber and blue fire, glowing veins, gritted teeth, pain, night, close-up",
+  "seed": 1407,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "w3_strike": {
+  "prompt": "{ren}, lunging, two fingers striking the center of a giant wooden oar, amber blue shockwave, cracks, night",
+  "seed": 1414,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "w3_standoff": {
+  "prompt": "1boy, 1man, teenage boy holding palm against chest of a kneeling grey haired man with rain cape, steam, hall of lamps, night",
+  "seed": 1421,
+  "ref": null,
+  "scale": 0.35,
+  "neg": ""
+ },
+ "w3_lamp_lift": {
+  "prompt": "{ren}, holding up a small clay oil lamp in both hands, soft flame lighting his face, quiet, hall, night",
+  "seed": 1428,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "w3_kneel": {
+  "prompt": "{wushen}, kneeling, oar lying on the floor, head bowed, water dripping, hall of lamps, night",
+  "seed": 1435,
+  "ref": "wushen",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "w3_collapse_ren": {
+  "prompt": "2boys, freckled boy with red headband catching a collapsing black haired boy, hall of lamps, dawn light, smiling",
+  "seed": 1442,
+  "ref": null,
+  "scale": 0.35,
+  "neg": ""
+ },
+ "a_dawn": {
+  "prompt": "no humans, mountain sect at dawn after a battle, broken pillars, wet stones, smoke, soft golden light",
+  "seed": 1449,
+  "ref": null,
+  "scale": 0.35,
+  "neg": ""
+ },
+ "a_jun": {
+  "prompt": "{jun}, bandaged head, lying in infirmary bed, weak grin, thumbs up, morning",
+  "seed": 1456,
+  "ref": "jun",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "a_lan_bed": {
+  "prompt": "{lan}, lying in bed, bandaged, pale, eyes half open, faint smile, morning light",
+  "seed": 1463,
+  "ref": "lan",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "a_bedside": {
+  "prompt": "{ren}, sitting at a bedside, head bowed, right arm bandaged and burned black, morning light",
+  "seed": 1470,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "a_letter": {
+  "prompt": "close-up, hands holding a red envelope with golden crane emblem, morning light",
+  "seed": 1477,
+  "ref": null,
+  "scale": 0.35,
+  "neg": ""
+ },
+ "a_ren_freeze": {
+  "prompt": "{ren}, eyes wide, frozen, shocked, glitching red light on face, close-up",
+  "seed": 1484,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "c_plinth": {
+  "prompt": "no humans, end of a long hall of oil lamps, a single small lamp burning on an empty stone plinth, light rays, dust, mysterious",
+  "seed": 1491,
+  "ref": null,
+  "scale": 0.35,
+  "neg": ""
+ },
+ "c_newlamp": {
+  "prompt": "no humans, close-up of a single small clay oil lamp with a paper label tied on, flame, dark background, warm",
+  "seed": 1498,
+  "ref": null,
+  "scale": 0.35,
+  "neg": ""
+ },
+ "c_face": {
+  "prompt": "{ren}, face lit from below by a small flame, shocked, dark background, close-up",
+  "seed": 1505,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "c_flame": {
+  "prompt": "no humans, macro close-up of a single lamp flame, amber with blue core, black background, smoke",
+  "seed": 1512,
+  "ref": null,
+  "scale": 0.35,
+  "neg": ""
+ }
+}
