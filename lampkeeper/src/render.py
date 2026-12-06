@@ -761,7 +761,7 @@ def endcard_img():
     d.text((1380 - tw / 2, 660), "SUBSCRIBE", font=f2, fill=(255, 220, 170, 230))
     s = "Mind the flame, Keeper."
     tw = d.textlength(s, font=font("brush", 52))
-    d.text((W / 2 - tw / 2, 950), s, font=font("brush", 52), fill=(255, 190, 110, 255))
+    d.text((W / 2 - tw / 2, 375), s, font=font("brush", 52), fill=(255, 190, 110, 255))
     return np.asarray(add_glow_img(im, 10))
 
 
