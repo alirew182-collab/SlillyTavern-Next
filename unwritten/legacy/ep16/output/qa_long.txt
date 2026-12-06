@@ -17,3 +17,5 @@ Summary:
 black segments (>0.5s): []
 
 silences (>1s, < -50 dB): []
+
+final deliverable (UNWRITTEN_ep16_full_1080p.mp4, after alimiter): I -14.1 LUFS, true peak -0.5 dBFS, 58:59

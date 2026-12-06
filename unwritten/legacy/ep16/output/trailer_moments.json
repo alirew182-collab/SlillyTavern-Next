@@ -1,0 +1,101 @@
+[
+ {
+  "id": "L009",
+  "start": 34.516,
+  "end": 38.609,
+  "timecode": "0:34",
+  "speaker": "Kai",
+  "text": "My name is Kai. I'm a butler. And I've come to deliver a message.",
+  "why": "Cold open"
+ },
+ {
+  "id": "L057",
+  "start": 240.547,
+  "end": 242.13,
+  "timecode": "4:00",
+  "speaker": "Finn",
+  "text": "Then I'd talk faster!",
+  "why": "Finn's knight exam"
+ },
+ {
+  "id": "L092",
+  "start": 400.106,
+  "end": 404.6,
+  "timecode": "6:40",
+  "speaker": "Kai_inner",
+  "text": "Over Lucien's head, for the first time in sixty days, there was a death flag.",
+  "why": "The flags return"
+ },
+ {
+  "id": "L181",
+  "start": 805.826,
+  "end": 809.267,
+  "timecode": "13:25",
+  "speaker": "Kai_inner",
+  "text": "It tasted like a fireplace had an argument with a puddle.",
+  "why": "The prince makes coffee"
+ },
+ {
+  "id": "L309",
+  "start": 1393.156,
+  "end": 1398.558,
+  "timecode": "23:13",
+  "speaker": "Cassius",
+  "text": "Well. The butler. In the suit and everything. You do know it's a two-pound fare? They don't take silver.",
+  "why": "Line seventeen"
+ },
+ {
+  "id": "L350",
+  "start": 1578.958,
+  "end": 1580.758,
+  "timecode": "26:18",
+  "speaker": "Kai",
+  "text": "The soup was always too salty.",
+  "why": "Hana's mum"
+ },
+ {
+  "id": "L368",
+  "start": 1660.078,
+  "end": 1664.332,
+  "timecode": "27:40",
+  "speaker": "Kai",
+  "text": "I got promoted. Good evening. I'm sorry about the hour. I've brought soup.",
+  "why": "The Author"
+ },
+ {
+  "id": "L400",
+  "start": 1804.127,
+  "end": 1804.897,
+  "timecode": "30:04",
+  "speaker": "Kai",
+  "text": "I noticed.",
+  "why": "Butler number two"
+ },
+ {
+  "id": "L479",
+  "start": 2169.016,
+  "end": 2178.427,
+  "timecode": "36:09",
+  "speaker": "HollowKing",
+  "text": "Not you, little prince. Go back upstairs. I took endings for a thousand years. I'm not taking yours. I've retired.",
+  "why": "The stationmaster"
+ },
+ {
+  "id": "L692",
+  "start": 3109.311,
+  "end": 3114.242,
+  "timecode": "51:49",
+  "speaker": "System",
+  "text": "Personal note. Not required by protocol. It has been an honour to annoy you, Kai.",
+  "why": "The System says goodbye"
+ },
+ {
+  "id": "L773",
+  "start": 3486.603,
+  "end": 3488.958,
+  "timecode": "58:06",
+  "speaker": "Kai",
+  "text": "Coffee, Lucien. It was always coffee.",
+  "why": "The last page"
+ }
+]
