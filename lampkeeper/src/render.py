@@ -303,7 +303,7 @@ def vignette():
 @lru_cache(maxsize=1)
 def grain():
     r = np.random.default_rng(11)
-    return [(r.standard_normal((H // 2, W // 2)).astype(np.float32) * 0.022) for _ in range(6)]
+    return [(r.standard_normal((H // 2, W // 2)).astype(np.float32) * 0.006) for _ in range(6)]
 
 
 @lru_cache(maxsize=4)
@@ -380,7 +380,7 @@ def post(img, fx, t, lt, line_dur, seg_t):
 
 def finish(img, t):
     img *= vignette()
-    g = grain()[int(t * FPS) % 6]
+    g = grain()[int(t * FPS) // 3 % 6]
     img += cv2.resize(g, (W, H), interpolation=cv2.INTER_NEAREST)[..., None]
     return np.clip(img, 0, 1)
 
@@ -907,7 +907,7 @@ def render_frame(seg, t, subs, freeze_cache=None):
 
 def encode_segment(path, frames_iter, nframes):
     cmd = ["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS),
-           "-i", "-", "-c:v", "libx264", "-preset", "veryfast", "-crf", "16", "-pix_fmt", "yuv420p", str(path)]
+           "-i", "-", "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-tune", "animation", "-pix_fmt", "yuv420p", str(path)]
     p = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     for f in frames_iter:
         p.stdin.write((f * 255).astype(np.uint8).tobytes())
