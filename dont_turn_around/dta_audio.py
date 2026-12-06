@@ -19,7 +19,7 @@ import wave
 import numpy as np
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-sys.path.insert(0, os.path.join(HERE, "..", "manhua_extra"))
+sys.path.insert(0, os.path.join(HERE, "..", "shared_audio"))
 sys.path.insert(0, os.path.join(HERE, "..", "nightmare"))
 import audio_pipeline as AP  # noqa: E402
 import nightmare_audio as NA  # noqa: E402  (whisper vocoder, writer, pause segmentation)
@@ -27,7 +27,7 @@ import nightmare_audio as NA  # noqa: E402  (whisper vocoder, writer, pause segm
 AUDIO = os.path.join(HERE, "audio")
 VOICES_JSON = os.path.join(HERE, "voices.json")
 TIMINGS_JSON = os.path.join(HERE, "timings.json")
-PIPER_MODEL = os.path.join(HERE, "..", "manhua_extra", ".cache", "piper", "en_US-amy-medium.onnx")
+PIPER_MODEL = os.path.join(HERE, "..", "shared_audio", "piper", "en_US-amy-medium.onnx")
 OLD = [os.path.join(HERE, "..", "horror_useless", "audio"), os.path.join(HERE, "..", "nightmare", "audio")]
 SR = AP.SR
 TARGET = 88.0

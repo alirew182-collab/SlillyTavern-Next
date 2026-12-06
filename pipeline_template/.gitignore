@@ -1,0 +1,6 @@
+__pycache__/
+assets/models/
+build/
+output/
+script/script.json
+script/script.md

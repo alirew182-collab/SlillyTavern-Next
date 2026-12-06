@@ -21,14 +21,14 @@ import wave
 import numpy as np
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-sys.path.insert(0, os.path.join(HERE, "..", "manhua_extra"))
+sys.path.insert(0, os.path.join(HERE, "..", "shared_audio"))
 import audio_pipeline as AP  # noqa: E402  (series helpers: client, decode, filters, TTS caching)
 
 AUDIO = os.path.join(HERE, "audio")
 VOICES_JSON = os.path.join(HERE, "voices.json")
 TIMINGS_JSON = os.path.join(HERE, "timings.json")
 USAGE_JSON = os.path.join(AUDIO, "elevenlabs_usage.json")
-PIPER_MODEL = os.path.join(HERE, "..", "manhua_extra", ".cache", "piper", "en_US-bryce-medium.onnx")
+PIPER_MODEL = os.path.join(HERE, "..", "shared_audio", "piper", "en_US-bryce-medium.onnx")
 HORROR_SFX = os.path.join(HERE, "..", "horror_useless", "audio")
 SR = AP.SR
 

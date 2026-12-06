@@ -29,7 +29,7 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 from story import CONCEPTS, LINES, PICK_REASON  # noqa: E402
 
-PIPER_DIR = HERE.parent / "manhua_extra" / ".cache" / "piper"
+PIPER_DIR = HERE.parent / "shared_audio" / "piper"
 SR = 48000
 LEAD = 0.10
 GAP_SENT = 0.24                    # between sentences inside a line

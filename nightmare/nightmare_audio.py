@@ -20,14 +20,14 @@ import wave
 import numpy as np
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-sys.path.insert(0, os.path.join(HERE, "..", "manhua_extra"))
+sys.path.insert(0, os.path.join(HERE, "..", "shared_audio"))
 import audio_pipeline as AP  # noqa: E402
 
 AUDIO = os.path.join(HERE, "audio")
 VOICES_JSON = os.path.join(HERE, "voices.json")
 TIMINGS_JSON = os.path.join(HERE, "timings.json")
-PIPER = os.path.join(HERE, "..", "manhua_extra", ".cache", "piper")
-OLD = [os.path.join(HERE, "..", "horror_useless", "audio"), os.path.join(HERE, "..", "manhua_extra", "audio", "part3")]
+PIPER = os.path.join(HERE, "..", "shared_audio", "piper")
+OLD = [os.path.join(HERE, "..", "horror_useless", "audio"), os.path.join(HERE, "..", "shared_audio", "sfx")]
 SR = AP.SR
 TARGET = 142.0                      # final length (2:22), inside 2:12-2:30
 
