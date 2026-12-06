@@ -52,12 +52,12 @@ img("w_reflect", "{ren}, close-up, looking down into a bronze basin of water, sh
 img("w_hall", "no humans, scenery, indoors, ancient chinese hall, many candles, rows of candles on tiered wooden shelves, "
     "candlelight, dawn light rays, symmetrical")
 view("w_rules", "w_hall", 0.5, 0.5, 1.3, grade="dark")
-img("w_ren_look", "{ren}, sitting up on floor, looking up in shock, warm golden glow on face, oil lamps behind, "
+img("w_ren_look", "{ren}, sitting up on floor, looking up in shock, warm golden glow on face, candles behind, "
     "dawn, upper body", ref="ren", neg=N1)
 view("w_eye", "w_ren_look", 0.52, 0.3, 3.2)
 view("w_ren_window", "w_ren_look", 0.4, 0.45, 1.15)
 view("w_window_close", "w_ren_look", 0.5, 0.35, 2.0)
-img("w_ren_side", "{ren}, standing in a hall of oil lamps, profile, side view, calm serious face, warm lamplight, "
+img("w_ren_side", "{ren}, standing in a hall of candles, profile, side view, calm serious face, warm lamplight, "
     "dawn, upper body", ref="ren", neg=N1)
 
 # ── S04 Lan
@@ -68,17 +68,17 @@ view("l_lan_puzzled", "l_lan_door", 0.5, 0.28, 2.3)
 img("l_ren_frozen", "{ren}, close-up, tears welling in eyes, trembling lips, stunned, morning light, lamps blurred "
     "behind", ref="ren", neg=N1)
 view("l_rag", "w_floor", 0.5, 0.62, 2.4)
-img("l_hug", "1boy, 1woman, teenage boy with black hair and white streak hugging tall woman with crimson ponytail, "
-    "red and black hanfu, surprised woman, morning light, hall of lamps")
+img("l_hug", "{lan}, hug, being hugged by a black-haired boy seen from behind, surprised, wide eyes, upper body, "
+    "morning light", ref="lan", scale=0.3, seed=5151, neg="multiple girls")
 img("l_lan_smile", "{lan}, smiling warmly, ruffling hair of someone off screen, morning light, upper body, "
-    "hall of oil lamps", ref="lan", neg=N1)
-img("l_flash_ditch", "1girl, 1boy, small crying boy in a muddy ditch in rain, tall woman with crimson hair holding "
-    "red paper umbrella over him, night, flashback")
+    "hall of candles", ref="lan", neg=N1)
+img("l_flash_ditch", "1woman, 1boy, small child crying in the rain in a muddy ditch, tall woman with long crimson "
+    "ponytail and red hanfu holding a red umbrella over him, night, rain", ref="lan", scale=0.25, seed=5252)
 img("l_cup", "no humans, close-up of a small porcelain wine cup filled with red wine on a lavish banquet table, "
     "candles, gold, ominous shadows")
 img("j_burst", "{jun}, bursting through a sliding door, panicking, paper talismans flying, motion blur, dynamic angle",
     ref="jun", neg=N1)
-img("j_sheepish", "{jun}, sheepish grin, scratching back of head, sweat drop, standing in hall of oil lamps, "
+img("j_sheepish", "{jun}, sheepish grin, scratching back of head, sweat drop, standing in hall of candles, "
     "upper body, morning", ref="jun", neg=N1)
 view("l_sword_grip", "f_lan", 0.6, 0.35, 2.0)
 
@@ -133,8 +133,8 @@ view("fb_feng_close", "fb_feng", 0.5, 0.32, 1.9)
 img("fb_carriage", "no humans, ornate white carriage with silver crane banners on a mountain road at dusk, wide shot")
 
 # ── S07 bandages / names
-img("b_bandage", "1boy, 1woman, woman with crimson ponytail bandaging the wrist of a teenage boy with black hair and "
-    "white streak, sitting, room, afternoon light")
+img("b_bandage", "{lan}, sitting, wrapping a bandage around a boy's wrist, focused gentle face, the boy's "
+    "grey sleeve, afternoon light, room", ref="lan", scale=0.3, seed=5353, neg="multiple girls")
 view("b_lan_look", "b_bandage", 0.35, 0.35, 1.9)
 view("b_hands", "b_bandage", 0.5, 0.65, 2.0)
 img("b_ren_down", "{ren}, sitting, looking down, quiet sad smile, bandaged wrist, afternoon light, room, upper body",
@@ -167,8 +167,8 @@ view("y_well", "t_well", 0.5, 0.55, 1.2)
 img("r_jun_talisman", "{jun}, on a tiled roof at night, proudly holding up a yellow paper talisman, grin, moon, "
     "upper body", ref="jun", neg=N1)
 prog("r_talisman", "talisman")
-img("r_wide", "2boys, from behind, two boys sitting on a curved tiled roof, giant full moon, night sky, fireflies, "
-    "wide shot")
+img("r_wide", "2boys, from behind, two boys sitting on a curved tiled roof, one with black hair, one with brown "
+    "hair and red headband, giant full moon, night, wide shot", seed=5454)
 img("r_ren_moon", "{ren}, sitting on a roof at night, looking at the moon, profile, moonlight, upper body", ref="ren",
     neg=N1)
 img("r_jun_moon", "{jun}, lying on a tiled roof, hands behind head, looking at stars, dreamy smile, night", ref="jun",
@@ -281,7 +281,7 @@ img("w3_enter", "{wushen}, standing in the doorway of a hall of lamps, dripping 
     ref="wushen", neg=N1)
 view("w3_bow", "w3_enter", 0.5, 0.35, 1.6)
 view("w3_call", "w3_enter", 0.5, 0.5, 1.2, flip=True)
-img("w3_ren_stance", "{ren}, fighting stance in a hall of oil lamps, low angle, bandaged wrist, determined glare, night",
+img("w3_ren_stance", "{ren}, fighting stance in a hall of candles, low angle, bandaged wrist, determined glare, night",
     ref="ren", neg=N1)
 view("d_ren_doorway", "w3_ren_stance", 0.5, 0.5, 1.0)
 view("w3_ren_rise", "w3_ren_stance", 0.5, 0.35, 1.7)
@@ -324,8 +324,8 @@ img("w3_arm", "{ren}, arm engulfed in amber and blue fire, glowing veins, gritte
 img("w3_strike", "{ren}, lunging, two fingers striking the center of a giant wooden oar, amber blue shockwave, "
     "cracks, night", ref="ren", neg=N1)
 view("w3_snuff", "w3_strike", 0.5, 0.5, 1.5, grade="impact")
-img("w3_standoff", "1boy, 1man, teenage boy holding palm against chest of a kneeling grey haired man with rain cape, "
-    "steam, hall of lamps, night")
+img("w3_standoff", "{ren}, palm pressed against the chest of a kneeling grey-haired man in a straw rain cape, "
+    "steam, hall of candles, night", ref="ren", scale=0.3, seed=5555)
 view("w3_collapse", "w3_standoff", 0.5, 0.5, 1.15, grade="dark")
 img("w3_lamp_lift", "{ren}, holding up a small clay oil lamp in both hands, soft flame lighting his face, quiet, "
     "hall, night", ref="ren", neg=N1)
@@ -333,8 +333,8 @@ view("w3_ren_close", "w3_lamp_lift", 0.5, 0.35, 1.7)
 img("w3_kneel", "{wushen}, kneeling, oar lying on the floor, head bowed, water dripping, hall of lamps, night",
     ref="wushen", neg=N1)
 view("w3_shock", "w3_kneel", 0.5, 0.3, 1.9)
-img("w3_collapse_ren", "2boys, freckled boy with red headband catching a collapsing black haired boy, hall of lamps, "
-    "dawn light, smiling")
+img("w3_collapse_ren", "{jun}, catching a collapsing black-haired boy in his arms, grinning, tired, dawn "
+    "light, candlelit hall", ref="jun", scale=0.3, seed=5656)
 
 # ── S16 aftermath
 img("a_dawn", "no humans, mountain sect at dawn after a battle, broken pillars, wet stones, smoke, soft golden light")

@@ -56,14 +56,14 @@
   "neg": ""
  },
  "w_ren_look": {
-  "prompt": "{ren}, sitting up on floor, looking up in shock, warm golden glow on face, oil lamps behind, dawn, upper body",
+  "prompt": "{ren}, sitting up on floor, looking up in shock, warm golden glow on face, candles behind, dawn, upper body",
   "seed": 763,
   "ref": "ren",
   "scale": 0.35,
   "neg": "multiple girls, multiple boys"
  },
  "w_ren_side": {
-  "prompt": "{ren}, standing in a hall of oil lamps, profile, side view, calm serious face, warm lamplight, dawn, upper body",
+  "prompt": "{ren}, standing in a hall of candles, profile, side view, calm serious face, warm lamplight, dawn, upper body",
   "seed": 770,
   "ref": "ren",
   "scale": 0.35,
@@ -84,24 +84,24 @@
   "neg": "multiple girls, multiple boys"
  },
  "l_hug": {
-  "prompt": "1boy, 1woman, teenage boy with black hair and white streak hugging tall woman with crimson ponytail, red and black hanfu, surprised woman, morning light, hall of lamps",
-  "seed": 791,
-  "ref": null,
-  "scale": 0.35,
-  "neg": ""
+  "prompt": "{lan}, hug, being hugged by a black-haired boy seen from behind, surprised, wide eyes, upper body, morning light",
+  "seed": 5151,
+  "ref": "lan",
+  "scale": 0.3,
+  "neg": "multiple girls"
  },
  "l_lan_smile": {
-  "prompt": "{lan}, smiling warmly, ruffling hair of someone off screen, morning light, upper body, hall of oil lamps",
+  "prompt": "{lan}, smiling warmly, ruffling hair of someone off screen, morning light, upper body, hall of candles",
   "seed": 798,
   "ref": "lan",
   "scale": 0.35,
   "neg": "multiple girls, multiple boys"
  },
  "l_flash_ditch": {
-  "prompt": "1girl, 1boy, small crying boy in a muddy ditch in rain, tall woman with crimson hair holding red paper umbrella over him, night, flashback",
-  "seed": 805,
-  "ref": null,
-  "scale": 0.35,
+  "prompt": "1woman, 1boy, small child crying in the rain in a muddy ditch, tall woman with long crimson ponytail and red hanfu holding a red umbrella over him, night, rain",
+  "seed": 5252,
+  "ref": "lan",
+  "scale": 0.25,
   "neg": ""
  },
  "l_cup": {
@@ -119,7 +119,7 @@
   "neg": "multiple girls, multiple boys"
  },
  "j_sheepish": {
-  "prompt": "{jun}, sheepish grin, scratching back of head, sweat drop, standing in hall of oil lamps, upper body, morning",
+  "prompt": "{jun}, sheepish grin, scratching back of head, sweat drop, standing in hall of candles, upper body, morning",
   "seed": 826,
   "ref": "jun",
   "scale": 0.35,
@@ -259,11 +259,11 @@
   "neg": ""
  },
  "b_bandage": {
-  "prompt": "1boy, 1woman, woman with crimson ponytail bandaging the wrist of a teenage boy with black hair and white streak, sitting, room, afternoon light",
-  "seed": 966,
-  "ref": null,
-  "scale": 0.35,
-  "neg": ""
+  "prompt": "{lan}, sitting, wrapping a bandage around a boy's wrist, focused gentle face, the boy's grey sleeve, afternoon light, room",
+  "seed": 5353,
+  "ref": "lan",
+  "scale": 0.3,
+  "neg": "multiple girls"
  },
  "b_ren_down": {
   "prompt": "{ren}, sitting, looking down, quiet sad smile, bandaged wrist, afternoon light, room, upper body",
@@ -329,8 +329,8 @@
   "neg": "multiple girls, multiple boys"
  },
  "r_wide": {
-  "prompt": "2boys, from behind, two boys sitting on a curved tiled roof, giant full moon, night sky, fireflies, wide shot",
-  "seed": 1036,
+  "prompt": "2boys, from behind, two boys sitting on a curved tiled roof, one with black hair, one with brown hair and red headband, giant full moon, night, wide shot",
+  "seed": 5454,
   "ref": null,
   "scale": 0.35,
   "neg": ""
@@ -609,7 +609,7 @@
   "neg": "multiple girls, multiple boys"
  },
  "w3_ren_stance": {
-  "prompt": "{ren}, fighting stance in a hall of oil lamps, low angle, bandaged wrist, determined glare, night",
+  "prompt": "{ren}, fighting stance in a hall of candles, low angle, bandaged wrist, determined glare, night",
   "seed": 1316,
   "ref": "ren",
   "scale": 0.35,
@@ -714,10 +714,10 @@
   "neg": "multiple girls, multiple boys"
  },
  "w3_standoff": {
-  "prompt": "1boy, 1man, teenage boy holding palm against chest of a kneeling grey haired man with rain cape, steam, hall of lamps, night",
-  "seed": 1421,
-  "ref": null,
-  "scale": 0.35,
+  "prompt": "{ren}, palm pressed against the chest of a kneeling grey-haired man in a straw rain cape, steam, hall of candles, night",
+  "seed": 5555,
+  "ref": "ren",
+  "scale": 0.3,
   "neg": ""
  },
  "w3_lamp_lift": {
@@ -735,10 +735,10 @@
   "neg": "multiple girls, multiple boys"
  },
  "w3_collapse_ren": {
-  "prompt": "2boys, freckled boy with red headband catching a collapsing black haired boy, hall of lamps, dawn light, smiling",
-  "seed": 1442,
-  "ref": null,
-  "scale": 0.35,
+  "prompt": "{jun}, catching a collapsing black-haired boy in his arms, grinning, tired, dawn light, candlelit hall",
+  "seed": 5656,
+  "ref": "jun",
+  "scale": 0.3,
   "neg": ""
  },
  "a_dawn": {
