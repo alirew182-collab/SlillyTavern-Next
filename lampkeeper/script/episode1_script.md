@@ -10,10 +10,10 @@ Format per scene: timecode · visuals · music/SFX · lines with emotion tags ·
 
 **Shots**
 - `h_lamps` @ 0:00
-  - IMAGE: no humans, countless soul lamps on stone shelves half sunk in black sea water, flames going out, smoke, storm night, moonlight, cinematic
+  - IMAGE: no humans, hundreds of small clay oil lamps with tiny candle flames on wooden shelves, flooded dark hall, black water reflections, smoke, night
   - ANIMATION: slow push-in with 2.5D depth parallax; FX: embers, flicker
 - `h_lamp_drown` @ 0:03
-  - IMAGE: no humans, countless soul lamps on stone shelves half sunk in black sea water, flames going out, smoke, storm night, moonlight, cinematic — framing: crop of `h_lamps` at center (0.55, 0.62), zoom 1.9
+  - IMAGE: no humans, hundreds of small clay oil lamps with tiny candle flames on wooden shelves, flooded dark hall, black water reflections, smoke, night — framing: crop of `h_lamps` at center (0.55, 0.62), zoom 1.9
   - ANIMATION: slow push-in with 2.5D depth parallax; FX: water
 - `h_altar` @ 0:09
   - IMAGE: 2boys, tiny figures on a round stone altar in a stormy black sea, giant full moon, huge waves, rain, lightning, wide shot, epic scale
@@ -67,7 +67,7 @@ Format per scene: timecode · visuals · music/SFX · lines with emotion tags ·
 
 **Shots**
 - `w_eye` @ 0:46
-  - IMAGE: [Bai Ren, 16: slim teenage boy, black hair in a short low ponytail with a single white streak in the bangs, amber eyes that look far older than his face, plain grey servant robe with a rope belt, cloth shoes, ink-stained fingers; qi = pale amber flame with a blue core], sitting up on floor, looking up in shock, warm golden glow on face, oil lamps behind, dawn, upper body — framing: crop of `w_ren_look` at center (0.52, 0.30), zoom 3.2
+  - IMAGE: [Bai Ren, 16: slim teenage boy, black hair in a short low ponytail with a single white streak in the bangs, amber eyes that look far older than his face, plain grey servant robe with a rope belt, cloth shoes, ink-stained fingers; qi = pale amber flame with a blue core], sitting up on floor, looking up in shock, warm golden glow on face, candles behind, dawn, upper body — framing: crop of `w_ren_look` at center (0.52, 0.30), zoom 3.2
   - ANIMATION: slow push-in with 2.5D depth parallax; FX: flicker
 - `w_floor` @ 0:48
   - IMAGE: [Bai Ren, 16: slim teenage boy, black hair in a short low ponytail with a single white streak in the bangs, amber eyes that look far older than his face, plain grey servant robe with a rope belt, cloth shoes, ink-stained fingers; qi = pale amber flame with a blue core], lying on wooden floor, eyes open, holding a cloth rag, surrounded by oil lamps, dawn light, from above
@@ -76,25 +76,25 @@ Format per scene: timecode · visuals · music/SFX · lines with emotion tags ·
   - IMAGE: [Bai Ren, 16: slim teenage boy, black hair in a short low ponytail with a single white streak in the bangs, amber eyes that look far older than his face, plain grey servant robe with a rope belt, cloth shoes, ink-stained fingers; qi = pale amber flame with a blue core], lying on wooden floor, eyes open, holding a cloth rag, surrounded by oil lamps, dawn light, from above — framing: crop of `w_floor` at center (0.50, 0.60), zoom 2.0
   - ANIMATION: slow push-in with 2.5D depth parallax; FX: dust
 - `w_reflect` @ 0:56
-  - IMAGE: [Bai Ren, 16: slim teenage boy, black hair in a short low ponytail with a single white streak in the bangs, amber eyes that look far older than his face, plain grey servant robe with a rope belt, cloth shoes, ink-stained fingers; qi = pale amber flame with a blue core], kneeling, looking at his reflection in a bronze basin of oil, shocked, lamplight, dawn, side view
+  - IMAGE: [Bai Ren, 16: slim teenage boy, black hair in a short low ponytail with a single white streak in the bangs, amber eyes that look far older than his face, plain grey servant robe with a rope belt, cloth shoes, ink-stained fingers; qi = pale amber flame with a blue core], close-up, looking down into a bronze basin of water, shocked, trembling, dawn light, from side
   - ANIMATION: slow push-in with 2.5D depth parallax; FX: ripple
 - `w_hall` @ 0:58
-  - IMAGE: no humans, enormous ancient chinese hall, endless rows of small oil lamps on tiered wooden shelves, all lit, dawn light rays through windows, dust, symmetrical
+  - IMAGE: no humans, scenery, indoors, ancient chinese hall, many candles, rows of candles on tiered wooden shelves, candlelight, dawn light rays, symmetrical
   - ANIMATION: slow pull-out with 2.5D depth parallax; FX: dust, flicker
 - `w_ren_look` @ 1:10
-  - IMAGE: [Bai Ren, 16: slim teenage boy, black hair in a short low ponytail with a single white streak in the bangs, amber eyes that look far older than his face, plain grey servant robe with a rope belt, cloth shoes, ink-stained fingers; qi = pale amber flame with a blue core], sitting up on floor, looking up in shock, warm golden glow on face, oil lamps behind, dawn, upper body
+  - IMAGE: [Bai Ren, 16: slim teenage boy, black hair in a short low ponytail with a single white streak in the bangs, amber eyes that look far older than his face, plain grey servant robe with a rope belt, cloth shoes, ink-stained fingers; qi = pale amber flame with a blue core], sitting up on floor, looking up in shock, warm golden glow on face, candles behind, dawn, upper body
   - ANIMATION: slow push-in with 2.5D depth parallax; FX: glow
 - `w_ren_window` @ 1:24
-  - IMAGE: [Bai Ren, 16: slim teenage boy, black hair in a short low ponytail with a single white streak in the bangs, amber eyes that look far older than his face, plain grey servant robe with a rope belt, cloth shoes, ink-stained fingers; qi = pale amber flame with a blue core], sitting up on floor, looking up in shock, warm golden glow on face, oil lamps behind, dawn, upper body — framing: crop of `w_ren_look` at center (0.40, 0.45), zoom 1.15
+  - IMAGE: [Bai Ren, 16: slim teenage boy, black hair in a short low ponytail with a single white streak in the bangs, amber eyes that look far older than his face, plain grey servant robe with a rope belt, cloth shoes, ink-stained fingers; qi = pale amber flame with a blue core], sitting up on floor, looking up in shock, warm golden glow on face, candles behind, dawn, upper body — framing: crop of `w_ren_look` at center (0.40, 0.45), zoom 1.15
   - ANIMATION: gentle drift with 2.5D depth parallax
 - `w_window_close` @ 1:37
-  - IMAGE: [Bai Ren, 16: slim teenage boy, black hair in a short low ponytail with a single white streak in the bangs, amber eyes that look far older than his face, plain grey servant robe with a rope belt, cloth shoes, ink-stained fingers; qi = pale amber flame with a blue core], sitting up on floor, looking up in shock, warm golden glow on face, oil lamps behind, dawn, upper body — framing: crop of `w_ren_look` at center (0.50, 0.35), zoom 2.0
+  - IMAGE: [Bai Ren, 16: slim teenage boy, black hair in a short low ponytail with a single white streak in the bangs, amber eyes that look far older than his face, plain grey servant robe with a rope belt, cloth shoes, ink-stained fingers; qi = pale amber flame with a blue core], sitting up on floor, looking up in shock, warm golden glow on face, candles behind, dawn, upper body — framing: crop of `w_ren_look` at center (0.50, 0.35), zoom 2.0
   - ANIMATION: slow push-in with 2.5D depth parallax
 - `w_rules` @ 2:00
-  - IMAGE: no humans, enormous ancient chinese hall, endless rows of small oil lamps on tiered wooden shelves, all lit, dawn light rays through windows, dust, symmetrical — framing: crop of `w_hall` at center (0.50, 0.50), zoom 1.3, grade dark
+  - IMAGE: no humans, scenery, indoors, ancient chinese hall, many candles, rows of candles on tiered wooden shelves, candlelight, dawn light rays, symmetrical — framing: crop of `w_hall` at center (0.50, 0.50), zoom 1.3, grade dark
   - ANIMATION: gentle drift with 2.5D depth parallax; FX: glitch
 - `w_ren_side` @ 2:09
-  - IMAGE: [Bai Ren, 16: slim teenage boy, black hair in a short low ponytail with a single white streak in the bangs, amber eyes that look far older than his face, plain grey servant robe with a rope belt, cloth shoes, ink-stained fingers; qi = pale amber flame with a blue core], standing in a hall of oil lamps, profile, side view, calm serious face, warm lamplight, dawn, upper body
+  - IMAGE: [Bai Ren, 16: slim teenage boy, black hair in a short low ponytail with a single white streak in the bangs, amber eyes that look far older than his face, plain grey servant robe with a rope belt, cloth shoes, ink-stained fingers; qi = pale amber flame with a blue core], standing in a hall of candles, profile, side view, calm serious face, warm lamplight, dawn, upper body
   - ANIMATION: slow push-in with 2.5D depth parallax
 
 **Lines**
@@ -149,13 +149,13 @@ Format per scene: timecode · visuals · music/SFX · lines with emotion tags ·
   - IMAGE: [Bai Ren, 16: slim teenage boy, black hair in a short low ponytail with a single white streak in the bangs, amber eyes that look far older than his face, plain grey servant robe with a rope belt, cloth shoes, ink-stained fingers; qi = pale amber flame with a blue core], lying on wooden floor, eyes open, holding a cloth rag, surrounded by oil lamps, dawn light, from above — framing: crop of `w_floor` at center (0.50, 0.62), zoom 2.4
   - ANIMATION: tilt down with 2.5D depth parallax
 - `l_hug` @ 2:58
-  - IMAGE: 1boy, 1woman, teenage boy with black hair and white streak hugging tall woman with crimson ponytail, red and black hanfu, surprised woman, morning light, hall of lamps
+  - IMAGE: [Hu Lan, ~40: tall athletic woman, long crimson hair in a high ponytail, golden eyes, small scar on the left cheek, red-and-black hanfu with a black sash, the Red Kite sword on her back; qi = crimson-orange], hug, being hugged by a black-haired boy seen from behind, surprised, wide eyes, upper body, morning light
   - ANIMATION: slow push-in with 2.5D depth parallax; FX: dust, rays
 - `l_lan_smile` @ 3:06
-  - IMAGE: [Hu Lan, ~40: tall athletic woman, long crimson hair in a high ponytail, golden eyes, small scar on the left cheek, red-and-black hanfu with a black sash, the Red Kite sword on her back; qi = crimson-orange], smiling warmly, ruffling hair of someone off screen, morning light, upper body, hall of oil lamps
+  - IMAGE: [Hu Lan, ~40: tall athletic woman, long crimson hair in a high ponytail, golden eyes, small scar on the left cheek, red-and-black hanfu with a black sash, the Red Kite sword on her back; qi = crimson-orange], smiling warmly, ruffling hair of someone off screen, morning light, upper body, hall of candles
   - ANIMATION: slow push-in with 2.5D depth parallax; FX: dust, rays
 - `l_flash_ditch` @ 3:09
-  - IMAGE: 1girl, 1boy, small crying boy in a muddy ditch in rain, tall woman with crimson hair holding red paper umbrella over him, night, flashback
+  - IMAGE: 1woman, 1boy, small child crying in the rain in a muddy ditch, tall woman with long crimson ponytail and red hanfu holding a red umbrella over him, night, rain
   - ANIMATION: gentle drift with 2.5D depth parallax; FX: rain, sepia
 - `l_cup` @ 3:20
   - IMAGE: no humans, close-up of a small porcelain wine cup filled with red wine on a lavish banquet table, candles, gold, ominous shadows
@@ -164,7 +164,7 @@ Format per scene: timecode · visuals · music/SFX · lines with emotion tags ·
   - IMAGE: [Lu Jun, 17: lanky teenage boy, messy brown hair, red headband, freckles, green robe stuffed with yellow paper talismans; qi = green ink], bursting through a sliding door, panicking, paper talismans flying, motion blur, dynamic angle
   - ANIMATION: impact camera shake with 2.5D depth parallax; FX: speed
 - `j_sheepish` @ 3:33
-  - IMAGE: [Lu Jun, 17: lanky teenage boy, messy brown hair, red headband, freckles, green robe stuffed with yellow paper talismans; qi = green ink], sheepish grin, scratching back of head, sweat drop, standing in hall of oil lamps, upper body, morning
+  - IMAGE: [Lu Jun, 17: lanky teenage boy, messy brown hair, red headband, freckles, green robe stuffed with yellow paper talismans; qi = green ink], sheepish grin, scratching back of head, sweat drop, standing in hall of candles, upper body, morning
   - ANIMATION: gentle drift with 2.5D depth parallax
 - `l_sword_grip` @ 3:37
   - IMAGE: [Hu Lan, ~40: tall athletic woman, long crimson hair in a high ponytail, golden eyes, small scar on the left cheek, red-and-black hanfu with a black sash, the Red Kite sword on her back; qi = crimson-orange], standing stern, arms crossed, cold glare, sect courtyard, day, cowboy shot — framing: crop of `f_lan` at center (0.60, 0.35), zoom 2.0
@@ -204,10 +204,10 @@ Format per scene: timecode · visuals · music/SFX · lines with emotion tags ·
   - IMAGE: no humans, grand mountain sect gate, stone stairs, wooden pillars, crowd of disciples in grey, white silk banners, spring day, petals, wide shot
   - ANIMATION: slow pull-out with 2.5D depth parallax; FX: petals
 - `f_feng` @ 4:05
-  - IMAGE: [Feng Tai, 19: handsome young man, silver hair, cold blue eyes, white feather cloak over silver-trimmed white robes, jade pendant, arrogant smirk; qi = white steel wind], standing at mountain gate, white feather cloak blowing, holding scroll, looking down, servants behind, day, cowboy shot
+  - IMAGE: [Feng Tai, 19: handsome young man, silver hair, cold blue eyes, white fur-collared cloak over silver-trimmed white robes, jade pendant, arrogant smirk; qi = white steel wind], standing at mountain gate, white feather cloak blowing, holding scroll, looking down, servants behind, day, cowboy shot
   - ANIMATION: slow push-in with 2.5D depth parallax; FX: petals
 - `f_feng_scroll` @ 4:12
-  - IMAGE: [Feng Tai, 19: handsome young man, silver hair, cold blue eyes, white feather cloak over silver-trimmed white robes, jade pendant, arrogant smirk; qi = white steel wind], standing at mountain gate, white feather cloak blowing, holding scroll, looking down, servants behind, day, cowboy shot — framing: crop of `f_feng` at center (0.55, 0.50), zoom 1.4
+  - IMAGE: [Feng Tai, 19: handsome young man, silver hair, cold blue eyes, white fur-collared cloak over silver-trimmed white robes, jade pendant, arrogant smirk; qi = white steel wind], standing at mountain gate, white feather cloak blowing, holding scroll, looking down, servants behind, day, cowboy shot — framing: crop of `f_feng` at center (0.55, 0.50), zoom 1.4
   - ANIMATION: slow push-in with 2.5D depth parallax
 - `f_crowd` @ 4:17
   - IMAGE: no humans, grand mountain sect gate, stone stairs, wooden pillars, crowd of disciples in grey, white silk banners, spring day, petals, wide shot — framing: crop of `f_gate` at center (0.50, 0.62), zoom 1.6
@@ -219,7 +219,7 @@ Format per scene: timecode · visuals · music/SFX · lines with emotion tags ·
   - IMAGE: [Tao Ming, 24: handsome young man, long straight black hair with a jade hairpin, white-and-teal robe, black leather gloves, gentle smile; qi = jade green], bowing politely with fists together, gentle smile, sect courtyard, day, upper body
   - ANIMATION: slow push-in with 2.5D depth parallax
 - `f_feng_close` @ 4:35
-  - IMAGE: [Feng Tai, 19: handsome young man, silver hair, cold blue eyes, white feather cloak over silver-trimmed white robes, jade pendant, arrogant smirk; qi = white steel wind], standing at mountain gate, white feather cloak blowing, holding scroll, looking down, servants behind, day, cowboy shot — framing: crop of `f_feng` at center (0.50, 0.30), zoom 2.0
+  - IMAGE: [Feng Tai, 19: handsome young man, silver hair, cold blue eyes, white fur-collared cloak over silver-trimmed white robes, jade pendant, arrogant smirk; qi = white steel wind], standing at mountain gate, white feather cloak blowing, holding scroll, looking down, servants behind, day, cowboy shot — framing: crop of `f_feng` at center (0.50, 0.30), zoom 2.0
   - ANIMATION: slow push-in with 2.5D depth parallax
 - `f_lan_hand` @ 5:09
   - IMAGE: [Hu Lan, ~40: tall athletic woman, long crimson hair in a high ponytail, golden eyes, small scar on the left cheek, red-and-black hanfu with a black sash, the Red Kite sword on her back; qi = crimson-orange], standing stern, arms crossed, cold glare, sect courtyard, day, cowboy shot — framing: crop of `f_lan` at center (0.62, 0.30), zoom 2.4
@@ -228,7 +228,7 @@ Format per scene: timecode · visuals · music/SFX · lines with emotion tags ·
   - IMAGE: [Bai Ren, 16: slim teenage boy, black hair in a short low ponytail with a single white streak in the bangs, amber eyes that look far older than his face, plain grey servant robe with a rope belt, cloth shoes, ink-stained fingers; qi = pale amber flame with a blue core], stepping forward out of a crowd, calm cold eyes, wind in hair, courtyard, day, cowboy shot
   - ANIMATION: slow push-in with 2.5D depth parallax; FX: petals
 - `f_feng_laugh` @ 5:27
-  - IMAGE: [Feng Tai, 19: handsome young man, silver hair, cold blue eyes, white feather cloak over silver-trimmed white robes, jade pendant, arrogant smirk; qi = white steel wind], laughing mockingly, hand on face, head tilted back, day, upper body, petals
+  - IMAGE: [Feng Tai, 19: handsome young man, silver hair, cold blue eyes, white fur-collared cloak over silver-trimmed white robes, jade pendant, arrogant smirk; qi = white steel wind], laughing mockingly, hand on face, head tilted back, day, upper body, petals
   - ANIMATION: slow push-in with 2.5D depth parallax
 - `f_ren_close` @ 5:39
   - IMAGE: [Bai Ren, 16: slim teenage boy, black hair in a short low ponytail with a single white streak in the bangs, amber eyes that look far older than his face, plain grey servant robe with a rope belt, cloth shoes, ink-stained fingers; qi = pale amber flame with a blue core], stepping forward out of a crowd, calm cold eyes, wind in hair, courtyard, day, cowboy shot — framing: crop of `f_ren_step` at center (0.50, 0.30), zoom 2.0
@@ -268,10 +268,10 @@ Format per scene: timecode · visuals · music/SFX · lines with emotion tags ·
 
 **Shots**
 - `x_feng_wings` @ 5:54
-  - IMAGE: [Feng Tai, 19: handsome young man, silver hair, cold blue eyes, white feather cloak over silver-trimmed white robes, jade pendant, arrogant smirk; qi = white steel wind], leaping into the air, huge wings of white steel wind qi spreading behind him, palm strike, dynamic angle, day
+  - IMAGE: [Feng Tai, 19: handsome young man, silver hair, cold blue eyes, white fur-collared cloak over silver-trimmed white robes, jade pendant, arrogant smirk; qi = white steel wind], leaping into the air, huge wings of white steel wind qi spreading behind him, palm strike, dynamic angle, day
   - ANIMATION: slow pull-out with 2.5D depth parallax; FX: glow, wind
 - `x_feng_dive` @ 5:57
-  - IMAGE: [Feng Tai, 19: handsome young man, silver hair, cold blue eyes, white feather cloak over silver-trimmed white robes, jade pendant, arrogant smirk; qi = white steel wind], leaping into the air, huge wings of white steel wind qi spreading behind him, palm strike, dynamic angle, day — framing: crop of `x_feng_wings` at center (0.50, 0.45), zoom 1.7
+  - IMAGE: [Feng Tai, 19: handsome young man, silver hair, cold blue eyes, white fur-collared cloak over silver-trimmed white robes, jade pendant, arrogant smirk; qi = white steel wind], leaping into the air, huge wings of white steel wind qi spreading behind him, palm strike, dynamic angle, day — framing: crop of `x_feng_wings` at center (0.50, 0.45), zoom 1.7
   - ANIMATION: slow push-in with 2.5D depth parallax; FX: speed
 - `x_hit` @ 5:57
   - IMAGE: [Bai Ren, 16: slim teenage boy, black hair in a short low ponytail with a single white streak in the bangs, amber eyes that look far older than his face, plain grey servant robe with a rope belt, cloth shoes, ink-stained fingers; qi = pale amber flame with a blue core], slammed against a cracked wooden pillar, blood from mouth, debris, wind, pain, day — framing: crop of `x_ren_pillar` at center (0.50, 0.45), zoom 1.5, grade impact
@@ -286,28 +286,28 @@ Format per scene: timecode · visuals · music/SFX · lines with emotion tags ·
   - IMAGE: [Bai Ren, 16: slim teenage boy, black hair in a short low ponytail with a single white streak in the bangs, amber eyes that look far older than his face, plain grey servant robe with a rope belt, cloth shoes, ink-stained fingers; qi = pale amber flame with a blue core], slammed against a cracked wooden pillar, blood from mouth, debris, wind, pain, day — framing: crop of `x_ren_pillar` at center (0.50, 0.60), zoom 1.8, grade xray
   - ANIMATION: slow push-in with 2.5D depth parallax; FX: glow
 - `x_memory` @ 6:10
-  - IMAGE: [Feng Tai, 19: handsome young man, silver hair, cold blue eyes, white feather cloak over silver-trimmed white robes, jade pendant, arrogant smirk; qi = white steel wind], kneeling in tournament arena, injured bleeding leg, crowd, defeat, sepia, flashback
+  - IMAGE: [Feng Tai, 19: handsome young man, silver hair, cold blue eyes, white fur-collared cloak over silver-trimmed white robes, jade pendant, arrogant smirk; qi = white steel wind], kneeling in tournament arena, injured bleeding leg, crowd, defeat, sepia, flashback
   - ANIMATION: gentle drift with 2.5D depth parallax; FX: sepia
 - `x_ren_wipe` @ 6:30
   - IMAGE: [Bai Ren, 16: slim teenage boy, black hair in a short low ponytail with a single white streak in the bangs, amber eyes that look far older than his face, plain grey servant robe with a rope belt, cloth shoes, ink-stained fingers; qi = pale amber flame with a blue core], wiping blood from lip with thumb, cold half-lidded eyes, slight smirk, wind, day, upper body
   - ANIMATION: slow push-in with 2.5D depth parallax
 - `x_feng_freeze` @ 6:38
-  - IMAGE: [Feng Tai, 19: handsome young man, silver hair, cold blue eyes, white feather cloak over silver-trimmed white robes, jade pendant, arrogant smirk; qi = white steel wind], close-up, eyes wide in shock, sweat, gritted teeth, rage, day
+  - IMAGE: [Feng Tai, 19: handsome young man, silver hair, cold blue eyes, white fur-collared cloak over silver-trimmed white robes, jade pendant, arrogant smirk; qi = white steel wind], close-up, eyes wide in shock, sweat, gritted teeth, rage, day
   - ANIMATION: slow push-in with 2.5D depth parallax
 - `x_feng_wings2` @ 6:47
-  - IMAGE: [Feng Tai, 19: handsome young man, silver hair, cold blue eyes, white feather cloak over silver-trimmed white robes, jade pendant, arrogant smirk; qi = white steel wind], leaping into the air, huge wings of white steel wind qi spreading behind him, palm strike, dynamic angle, day — framing: crop of `x_feng_wings` at center (0.50, 0.50), zoom 1.2, mirrored
+  - IMAGE: [Feng Tai, 19: handsome young man, silver hair, cold blue eyes, white fur-collared cloak over silver-trimmed white robes, jade pendant, arrogant smirk; qi = white steel wind], leaping into the air, huge wings of white steel wind qi spreading behind him, palm strike, dynamic angle, day — framing: crop of `x_feng_wings` at center (0.50, 0.50), zoom 1.2, mirrored
   - ANIMATION: impact camera shake with 2.5D depth parallax; FX: speed, wind
 - `x_wickstep` @ 6:54
   - IMAGE: [Bai Ren, 16: slim teenage boy, black hair in a short low ponytail with a single white streak in the bangs, amber eyes that look far older than his face, plain grey servant robe with a rope belt, cloth shoes, ink-stained fingers; qi = pale amber flame with a blue core], sidestepping a strike, amber afterimages of himself, pale amber flame trails, speed lines, dynamic pose, day
   - ANIMATION: pan left with 2.5D depth parallax; FX: afterimage, flip, speed
 - `x_foot` @ 6:55
-  - IMAGE: [Feng Tai, 19: handsome young man, silver hair, cold blue eyes, white feather cloak over silver-trimmed white robes, jade pendant, arrogant smirk; qi = white steel wind], kneeling in tournament arena, injured bleeding leg, crowd, defeat, sepia, flashback — framing: crop of `x_memory` at center (0.50, 0.78), zoom 2.4
+  - IMAGE: [Feng Tai, 19: handsome young man, silver hair, cold blue eyes, white fur-collared cloak over silver-trimmed white robes, jade pendant, arrogant smirk; qi = white steel wind], kneeling in tournament arena, injured bleeding leg, crowd, defeat, sepia, flashback — framing: crop of `x_memory` at center (0.50, 0.78), zoom 2.4
   - ANIMATION: slow push-in with 2.5D depth parallax; FX: slowmo
 - `x_snuff` @ 6:56
   - IMAGE: close-up of two fingers pinching a wrist, bright amber and blue spark, white wind qi shattering, dynamic, impact
   - ANIMATION: slow push-in with 2.5D depth parallax; FX: glow
 - `x_trough` @ 6:57
-  - IMAGE: [Feng Tai, 19: handsome young man, silver hair, cold blue eyes, white feather cloak over silver-trimmed white robes, jade pendant, arrogant smirk; qi = white steel wind], falling face first into a wooden water trough, huge splash, white feather cloak, comedic, day
+  - IMAGE: [Feng Tai, 19: handsome young man, silver hair, cold blue eyes, white fur-collared cloak over silver-trimmed white robes, jade pendant, arrogant smirk; qi = white steel wind], falling face first into a wooden water trough, huge splash, white feather cloak, comedic, day
   - ANIMATION: impact camera shake with 2.5D depth parallax; FX: flash, freeze
 - `x_letter` @ 6:59
   - IMAGE: no humans, opened letter on muddy stone ground, red wax seal, golden coin emblem, scattered petals, close-up
@@ -319,7 +319,7 @@ Format per scene: timecode · visuals · music/SFX · lines with emotion tags ·
   - IMAGE: [Hu Lan, ~40: tall athletic woman, long crimson hair in a high ponytail, golden eyes, small scar on the left cheek, red-and-black hanfu with a black sash, the Red Kite sword on her back; qi = crimson-orange], standing stern, arms crossed, cold glare, sect courtyard, day, cowboy shot — framing: crop of `f_lan` at center (0.50, 0.28), zoom 2.0
   - ANIMATION: slow push-in with 2.5D depth parallax
 - `x_feng_bow` @ 7:11
-  - IMAGE: [Feng Tai, 19: handsome young man, silver hair, cold blue eyes, white feather cloak over silver-trimmed white robes, jade pendant, arrogant smirk; qi = white steel wind], bowing deeply, soaked and muddy, humiliated, trembling, dripping hair, day
+  - IMAGE: [Feng Tai, 19: handsome young man, silver hair, cold blue eyes, white fur-collared cloak over silver-trimmed white robes, jade pendant, arrogant smirk; qi = white steel wind], bowing deeply, soaked and muddy, humiliated, trembling, dripping hair, day
   - ANIMATION: slow push-in with 2.5D depth parallax
 - `x_ren_wrist` @ 7:23
   - IMAGE: [Bai Ren, 16: slim teenage boy, black hair in a short low ponytail with a single white streak in the bangs, amber eyes that look far older than his face, plain grey servant robe with a rope belt, cloth shoes, ink-stained fingers; qi = pale amber flame with a blue core], wiping blood from lip with thumb, cold half-lidded eyes, slight smirk, wind, day, upper body — framing: crop of `x_ren_wipe` at center (0.50, 0.55), zoom 1.4
@@ -371,10 +371,10 @@ Format per scene: timecode · visuals · music/SFX · lines with emotion tags ·
   - IMAGE: no humans, ornate white carriage with silver crane banners on a mountain road at dusk, wide shot
   - ANIMATION: gentle drift with 2.5D depth parallax
 - `fb_feng` @ 7:44
-  - IMAGE: [Feng Tai, 19: handsome young man, silver hair, cold blue eyes, white feather cloak over silver-trimmed white robes, jade pendant, arrogant smirk; qi = white steel wind], sitting in a dark carriage, muddy face, cold furious eyes, holding a letter, dim light
+  - IMAGE: [Feng Tai, 19: handsome young man, silver hair, cold blue eyes, white fur-collared cloak over silver-trimmed white robes, jade pendant, arrogant smirk; qi = white steel wind], sitting in a dark carriage, muddy face, cold furious eyes, holding a letter, dim light
   - ANIMATION: slow push-in with 2.5D depth parallax
 - `fb_feng_close` @ 7:49
-  - IMAGE: [Feng Tai, 19: handsome young man, silver hair, cold blue eyes, white feather cloak over silver-trimmed white robes, jade pendant, arrogant smirk; qi = white steel wind], sitting in a dark carriage, muddy face, cold furious eyes, holding a letter, dim light — framing: crop of `fb_feng` at center (0.50, 0.32), zoom 1.9
+  - IMAGE: [Feng Tai, 19: handsome young man, silver hair, cold blue eyes, white fur-collared cloak over silver-trimmed white robes, jade pendant, arrogant smirk; qi = white steel wind], sitting in a dark carriage, muddy face, cold furious eyes, holding a letter, dim light — framing: crop of `fb_feng` at center (0.50, 0.32), zoom 1.9
   - ANIMATION: slow push-in with 2.5D depth parallax
 
 **Lines**
@@ -392,19 +392,19 @@ Format per scene: timecode · visuals · music/SFX · lines with emotion tags ·
 
 **Shots**
 - `b_bandage` @ 8:14
-  - IMAGE: 1boy, 1woman, woman with crimson ponytail bandaging the wrist of a teenage boy with black hair and white streak, sitting, room, afternoon light
+  - IMAGE: [Hu Lan, ~40: tall athletic woman, long crimson hair in a high ponytail, golden eyes, small scar on the left cheek, red-and-black hanfu with a black sash, the Red Kite sword on her back; qi = crimson-orange], sitting, wrapping a bandage around a boy's wrist, focused gentle face, the boy's grey sleeve, afternoon light, room
   - ANIMATION: slow push-in with 2.5D depth parallax; FX: dust, rays
 - `b_lan_look` @ 8:19
-  - IMAGE: 1boy, 1woman, woman with crimson ponytail bandaging the wrist of a teenage boy with black hair and white streak, sitting, room, afternoon light — framing: crop of `b_bandage` at center (0.35, 0.35), zoom 1.9
+  - IMAGE: [Hu Lan, ~40: tall athletic woman, long crimson hair in a high ponytail, golden eyes, small scar on the left cheek, red-and-black hanfu with a black sash, the Red Kite sword on her back; qi = crimson-orange], sitting, wrapping a bandage around a boy's wrist, focused gentle face, the boy's grey sleeve, afternoon light, room — framing: crop of `b_bandage` at center (0.35, 0.35), zoom 1.9
   - ANIMATION: slow push-in with 2.5D depth parallax
 - `b_ren_down` @ 8:23
   - IMAGE: [Bai Ren, 16: slim teenage boy, black hair in a short low ponytail with a single white streak in the bangs, amber eyes that look far older than his face, plain grey servant robe with a rope belt, cloth shoes, ink-stained fingers; qi = pale amber flame with a blue core], sitting, looking down, quiet sad smile, bandaged wrist, afternoon light, room, upper body
   - ANIMATION: slow push-in with 2.5D depth parallax
 - `b_lan_smile` @ 8:29
-  - IMAGE: [Hu Lan, ~40: tall athletic woman, long crimson hair in a high ponytail, golden eyes, small scar on the left cheek, red-and-black hanfu with a black sash, the Red Kite sword on her back; qi = crimson-orange], smiling warmly, ruffling hair of someone off screen, morning light, upper body, hall of oil lamps — framing: crop of `l_lan_smile` at center (0.50, 0.40), zoom 1.3
+  - IMAGE: [Hu Lan, ~40: tall athletic woman, long crimson hair in a high ponytail, golden eyes, small scar on the left cheek, red-and-black hanfu with a black sash, the Red Kite sword on her back; qi = crimson-orange], smiling warmly, ruffling hair of someone off screen, morning light, upper body, hall of candles — framing: crop of `l_lan_smile` at center (0.50, 0.40), zoom 1.3
   - ANIMATION: gentle drift with 2.5D depth parallax
 - `b_hands` @ 9:03
-  - IMAGE: 1boy, 1woman, woman with crimson ponytail bandaging the wrist of a teenage boy with black hair and white streak, sitting, room, afternoon light — framing: crop of `b_bandage` at center (0.50, 0.65), zoom 2.0
+  - IMAGE: [Hu Lan, ~40: tall athletic woman, long crimson hair in a high ponytail, golden eyes, small scar on the left cheek, red-and-black hanfu with a black sash, the Red Kite sword on her back; qi = crimson-orange], sitting, wrapping a bandage around a boy's wrist, focused gentle face, the boy's grey sleeve, afternoon light, room — framing: crop of `b_bandage` at center (0.50, 0.65), zoom 2.0
   - ANIMATION: slow push-in with 2.5D depth parallax
 
 **Lines**
@@ -435,10 +435,10 @@ Format per scene: timecode · visuals · music/SFX · lines with emotion tags ·
   - IMAGE: [Bai Ren, 16: slim teenage boy, black hair in a short low ponytail with a single white streak in the bangs, amber eyes that look far older than his face, plain grey servant robe with a rope belt, cloth shoes, ink-stained fingers; qi = pale amber flame with a blue core], from behind, walking slowly between tall shelves of oil lamps, hall, afternoon light rays, dust
   - ANIMATION: pan right with 2.5D depth parallax; FX: dust, rays
 - `n_lamp_close` @ 9:24
-  - IMAGE: no humans, close-up of small clay oil lamps with paper name tags, flames, warm, shallow depth of field
+  - IMAGE: no humans, close-up, row of small candles in clay dishes, paper tags, candlelight, warm, depth of field
   - ANIMATION: slow push-in with 2.5D depth parallax; FX: flicker
 - `n_girl` @ 9:38
-  - IMAGE: 1girl, little girl, hiding behind rice barrels in a kitchen, peeking, frightened eyes, night, lamplight
+  - IMAGE: 1girl, little girl, peeking out from behind large wooden rice barrels, ancient chinese kitchen, clay stove, frightened eyes, night, lamplight
   - ANIMATION: slow push-in with 2.5D depth parallax
 
 **Lines**
@@ -517,7 +517,7 @@ Format per scene: timecode · visuals · music/SFX · lines with emotion tags ·
   - IMAGE: (designed frame: talisman)
   - ANIMATION: slow push-in with 2.5D depth parallax
 - `r_wide` @ 11:25
-  - IMAGE: 2boys, from behind, two boys sitting on a curved tiled roof, giant full moon, night sky, fireflies, wide shot
+  - IMAGE: 2boys, from behind, two boys sitting on a curved tiled roof, one with black hair, one with brown hair and red headband, giant full moon, night, wide shot
   - ANIMATION: gentle drift with 2.5D depth parallax; FX: fireflies
 - `r_ren_moon` @ 11:30
   - IMAGE: [Bai Ren, 16: slim teenage boy, black hair in a short low ponytail with a single white streak in the bangs, amber eyes that look far older than his face, plain grey servant robe with a rope belt, cloth shoes, ink-stained fingers; qi = pale amber flame with a blue core], sitting on a roof at night, looking at the moon, profile, moonlight, upper body
@@ -559,13 +559,13 @@ Format per scene: timecode · visuals · music/SFX · lines with emotion tags ·
   - IMAGE: no humans, ancient stone well in a moonlit courtyard, full moon reflected in water, mist, night, chinese sect buildings — framing: crop of `t_well` at center (0.50, 0.55), zoom 1.2
   - ANIMATION: slow push-in with 2.5D depth parallax; FX: mist
 - `y_yinyu` @ 12:43
-  - IMAGE: [Yin Yu, age unknown: slender girl, white fox mask with red markings, violet eyes, short black bob, black hooded courier coat, leather satchel of letters; qi = violet ink], sitting on the rim of an ancient stone well, swinging legs, moonlight, mist, night
+  - IMAGE: [Yin Yu, age unknown: slender girl, white fox mask with red markings worn pushed up on the side of her head, violet eyes, long straight black hair with a violet sheen, black hooded courier coat, leather satchel of letters; qi = violet ink], sitting on the rim of an ancient stone well, swinging legs, moonlight, mist, night
   - ANIMATION: slow push-in with 2.5D depth parallax; FX: glitch, mist
 - `y_ren` @ 12:46
   - IMAGE: [Bai Ren, 16: slim teenage boy, black hair in a short low ponytail with a single white streak in the bangs, amber eyes that look far older than his face, plain grey servant robe with a rope belt, cloth shoes, ink-stained fingers; qi = pale amber flame with a blue core], standing in a misty courtyard at night, wary, guarded stance, moonlight, upper body
   - ANIMATION: slow push-in with 2.5D depth parallax
 - `y_yinyu_close` @ 12:58
-  - IMAGE: [Yin Yu, age unknown: slender girl, white fox mask with red markings, violet eyes, short black bob, black hooded courier coat, leather satchel of letters; qi = violet ink], close-up, fox mask, glowing violet eyes, head tilt, moonlight, mist
+  - IMAGE: [Yin Yu, age unknown: slender girl, white fox mask with red markings worn pushed up on the side of her head, violet eyes, long straight black hair with a violet sheen, black hooded courier coat, leather satchel of letters; qi = violet ink], close-up, fox mask, glowing violet eyes, head tilt, moonlight, mist
   - ANIMATION: slow push-in with 2.5D depth parallax
 - `y_empty` @ 13:23
   - IMAGE: no humans, ancient stone well in a moonlit courtyard, full moon reflected in water, mist, night, chinese sect buildings — framing: crop of `t_well` at center (0.50, 0.50), zoom 1.4, grade violet
@@ -794,25 +794,25 @@ Format per scene: timecode · visuals · music/SFX · lines with emotion tags ·
   - IMAGE: [Bai Ren, 16: slim teenage boy, black hair in a short low ponytail with a single white streak in the bangs, amber eyes that look far older than his face, plain grey servant robe with a rope belt, cloth shoes, ink-stained fingers; qi = pale amber flame with a blue core], standing in a misty courtyard at night, wary, guarded stance, moonlight, upper body — framing: crop of `y_ren` at center (0.50, 0.35), zoom 1.5
   - ANIMATION: slow push-in with 2.5D depth parallax
 - `k_glove` @ 17:59
-  - IMAGE: close-up, black leather glove dripping water onto dry stone floor, white and teal sleeve, night, lantern light
+  - IMAGE: solo focus, close-up of a hand, black leather glove, water droplets dripping from gloved fingertips, teal sleeve cuff, dry stone floor, night, lantern light
   - ANIMATION: slow push-in with 2.5D depth parallax; FX: slowmo
 - `k_tao_back` @ 18:01
   - IMAGE: [Tao Ming, 24: handsome young man, long straight black hair with a jade hairpin, white-and-teal robe, black leather gloves, gentle smile; qi = jade green], walking in a night corridor with paper lanterns, gentle smile, shadows — framing: crop of `k_tao` at center (0.50, 0.50), zoom 1.15, mirrored, grade dark
   - ANIMATION: gentle drift with 2.5D depth parallax
 - `k_flicker` @ 18:03
-  - IMAGE: no humans, dark hall of oil lamps at night, all flames flickering wildly, wind, shadows, ominous
+  - IMAGE: no humans, scenery, indoors, dark chinese hall at night, many candles on shelves, flickering candlelight, wind, ominous
   - ANIMATION: slow push-in with 2.5D depth parallax; FX: flicker
 - `k_jun_zero` @ 18:09
   - IMAGE: [Lu Jun, 17: lanky teenage boy, messy brown hair, red headband, freckles, green robe stuffed with yellow paper talismans; qi = green ink], lying on a tiled roof, hands behind head, looking at stars, dreamy smile, night — framing: crop of `r_jun_moon` at center (0.50, 0.40), zoom 1.3, grade cold
   - ANIMATION: slow push-in with 2.5D depth parallax
 - `k_lamps_zero` @ 18:12
-  - IMAGE: no humans, dark hall of oil lamps at night, all flames flickering wildly, wind, shadows, ominous — framing: crop of `k_flicker` at center (0.50, 0.50), zoom 1.4, grade cold
+  - IMAGE: no humans, scenery, indoors, dark chinese hall at night, many candles on shelves, flickering candlelight, wind, ominous — framing: crop of `k_flicker` at center (0.50, 0.50), zoom 1.4, grade cold
   - ANIMATION: slow pull-out with 2.5D depth parallax; FX: flicker
 - `k_ren_realize` @ 18:18
   - IMAGE: [Bai Ren, 16: slim teenage boy, black hair in a short low ponytail with a single white streak in the bangs, amber eyes that look far older than his face, plain grey servant robe with a rope belt, cloth shoes, ink-stained fingers; qi = pale amber flame with a blue core], horrified, eyes wide, lit by flickering lamps from below, night, close-up
   - ANIMATION: slow push-in with 2.5D depth parallax; FX: flicker
 - `k_bell` @ 18:24
-  - IMAGE: no humans, dark hall of oil lamps at night, all flames flickering wildly, wind, shadows, ominous — framing: crop of `k_flicker` at center (0.50, 0.30), zoom 1.6, grade red
+  - IMAGE: no humans, scenery, indoors, dark chinese hall at night, many candles on shelves, flickering candlelight, wind, ominous — framing: crop of `k_flicker` at center (0.50, 0.30), zoom 1.6, grade red
   - ANIMATION: impact camera shake with 2.5D depth parallax
 - `k_ren_run` @ 18:26
   - IMAGE: [Bai Ren, 16: slim teenage boy, black hair in a short low ponytail with a single white streak in the bangs, amber eyes that look far older than his face, plain grey servant robe with a rope belt, cloth shoes, ink-stained fingers; qi = pale amber flame with a blue core], running through a night corridor, motion blur, urgent, lanterns
@@ -891,7 +891,7 @@ Format per scene: timecode · visuals · music/SFX · lines with emotion tags ·
   - IMAGE: [Wu Shen, ~45: broad weathered man, grey hair tied back, stubble, straw rain cape over a black robe, carries a huge wooden ferry oar with a steel edge; qi = black water with silver foam], from behind, walking toward huge doors of a lamp hall, black water following him, rain, night
   - ANIMATION: slow push-in with 2.5D depth parallax; FX: rain
 - `d_ren_doorway` @ 19:43
-  - IMAGE: [Bai Ren, 16: slim teenage boy, black hair in a short low ponytail with a single white streak in the bangs, amber eyes that look far older than his face, plain grey servant robe with a rope belt, cloth shoes, ink-stained fingers; qi = pale amber flame with a blue core], fighting stance in a hall of oil lamps, low angle, bandaged wrist, determined glare, night — framing: crop of `w3_ren_stance` at center (0.50, 0.50), zoom 1.0
+  - IMAGE: [Bai Ren, 16: slim teenage boy, black hair in a short low ponytail with a single white streak in the bangs, amber eyes that look far older than his face, plain grey servant robe with a rope belt, cloth shoes, ink-stained fingers; qi = pale amber flame with a blue core], fighting stance in a hall of candles, low angle, bandaged wrist, determined glare, night — framing: crop of `w3_ren_stance` at center (0.50, 0.50), zoom 1.0
   - ANIMATION: slow push-in with 2.5D depth parallax; FX: flicker
 
 **Lines**
@@ -929,7 +929,7 @@ Format per scene: timecode · visuals · music/SFX · lines with emotion tags ·
   - IMAGE: [Wu Shen, ~45: broad weathered man, grey hair tied back, stubble, straw rain cape over a black robe, carries a huge wooden ferry oar with a steel edge; qi = black water with silver foam], standing in the doorway of a hall of lamps, dripping water, oar on shoulder, sad eyes, night
   - ANIMATION: slow push-in with 2.5D depth parallax; FX: drips
 - `w3_ren_stance` @ 19:50
-  - IMAGE: [Bai Ren, 16: slim teenage boy, black hair in a short low ponytail with a single white streak in the bangs, amber eyes that look far older than his face, plain grey servant robe with a rope belt, cloth shoes, ink-stained fingers; qi = pale amber flame with a blue core], fighting stance in a hall of oil lamps, low angle, bandaged wrist, determined glare, night
+  - IMAGE: [Bai Ren, 16: slim teenage boy, black hair in a short low ponytail with a single white streak in the bangs, amber eyes that look far older than his face, plain grey servant robe with a rope belt, cloth shoes, ink-stained fingers; qi = pale amber flame with a blue core], fighting stance in a hall of candles, low angle, bandaged wrist, determined glare, night
   - ANIMATION: slow push-in with 2.5D depth parallax; FX: flicker
 - `w3_bow` @ 19:52
   - IMAGE: [Wu Shen, ~45: broad weathered man, grey hair tied back, stubble, straw rain cape over a black robe, carries a huge wooden ferry oar with a steel edge; qi = black water with silver foam], standing in the doorway of a hall of lamps, dripping water, oar on shoulder, sad eyes, night — framing: crop of `w3_enter` at center (0.50, 0.35), zoom 1.6
@@ -944,7 +944,7 @@ Format per scene: timecode · visuals · music/SFX · lines with emotion tags ·
   - IMAGE: giant wooden oar smashing through wooden shelves, oil lamps flying, splinters, black water, night, impact
   - ANIMATION: impact camera shake with 2.5D depth parallax; FX: debris, flash
 - `w3_lamps_out` @ 20:09
-  - IMAGE: no humans, row of small oil lamps going out under black water, smoke trails, dark hall, sad
+  - IMAGE: no humans, close-up, row of candles extinguished by dark water, smoke trails, dark hall, sad
   - ANIMATION: pan right with 2.5D depth parallax
 - `w3_wushen_close` @ 20:10
   - IMAGE: [Wu Shen, ~45: broad weathered man, grey hair tied back, stubble, straw rain cape over a black robe, carries a huge wooden ferry oar with a steel edge; qi = black water with silver foam], close-up, sad tired eyes, water dripping from hair, dim lamplight
@@ -983,7 +983,7 @@ Format per scene: timecode · visuals · music/SFX · lines with emotion tags ·
   - IMAGE: [Lu Jun, 17: lanky teenage boy, messy brown hair, red headband, freckles, green robe stuffed with yellow paper talismans; qi = green ink], slapping a yellow paper talisman onto a giant wooden oar, eyes shut, night, hall — framing: crop of `w3_jun_slap` at center (0.60, 0.40), zoom 1.5
   - ANIMATION: slow push-in with 2.5D depth parallax
 - `w3_ren_rise` @ 21:43
-  - IMAGE: [Bai Ren, 16: slim teenage boy, black hair in a short low ponytail with a single white streak in the bangs, amber eyes that look far older than his face, plain grey servant robe with a rope belt, cloth shoes, ink-stained fingers; qi = pale amber flame with a blue core], fighting stance in a hall of oil lamps, low angle, bandaged wrist, determined glare, night — framing: crop of `w3_ren_stance` at center (0.50, 0.35), zoom 1.7
+  - IMAGE: [Bai Ren, 16: slim teenage boy, black hair in a short low ponytail with a single white streak in the bangs, amber eyes that look far older than his face, plain grey servant robe with a rope belt, cloth shoes, ink-stained fingers; qi = pale amber flame with a blue core], fighting stance in a hall of candles, low angle, bandaged wrist, determined glare, night — framing: crop of `w3_ren_stance` at center (0.50, 0.35), zoom 1.7
   - ANIMATION: slow push-in with 2.5D depth parallax
 - `w3_swat` @ 21:58
   - IMAGE: giant wooden oar smashing through wooden shelves, oil lamps flying, splinters, black water, night, impact — framing: crop of `w3_smash` at center (0.40, 0.40), zoom 1.6, grade impact
@@ -1019,10 +1019,10 @@ Format per scene: timecode · visuals · music/SFX · lines with emotion tags ·
   - IMAGE: [Bai Ren, 16: slim teenage boy, black hair in a short low ponytail with a single white streak in the bangs, amber eyes that look far older than his face, plain grey servant robe with a rope belt, cloth shoes, ink-stained fingers; qi = pale amber flame with a blue core], lunging, two fingers striking the center of a giant wooden oar, amber blue shockwave, cracks, night — framing: crop of `w3_strike` at center (0.50, 0.50), zoom 1.5, grade impact
   - ANIMATION: impact camera shake with 2.5D depth parallax; FX: flash, freeze, impact
 - `w3_collapse` @ 22:21
-  - IMAGE: 1boy, 1man, teenage boy holding palm against chest of a kneeling grey haired man with rain cape, steam, hall of lamps, night — framing: crop of `w3_standoff` at center (0.50, 0.50), zoom 1.15, grade dark
+  - IMAGE: [Bai Ren, 16: slim teenage boy, black hair in a short low ponytail with a single white streak in the bangs, amber eyes that look far older than his face, plain grey servant robe with a rope belt, cloth shoes, ink-stained fingers; qi = pale amber flame with a blue core], palm pressed against the chest of a kneeling grey-haired man in a straw rain cape, steam, hall of candles, night — framing: crop of `w3_standoff` at center (0.50, 0.50), zoom 1.15, grade dark
   - ANIMATION: slow pull-out with 2.5D depth parallax; FX: drips
 - `w3_standoff` @ 22:23
-  - IMAGE: 1boy, 1man, teenage boy holding palm against chest of a kneeling grey haired man with rain cape, steam, hall of lamps, night
+  - IMAGE: [Bai Ren, 16: slim teenage boy, black hair in a short low ponytail with a single white streak in the bangs, amber eyes that look far older than his face, plain grey servant robe with a rope belt, cloth shoes, ink-stained fingers; qi = pale amber flame with a blue core], palm pressed against the chest of a kneeling grey-haired man in a straw rain cape, steam, hall of candles, night
   - ANIMATION: slow push-in with 2.5D depth parallax; FX: steam
 - `w3_lamp_lift` @ 22:31
   - IMAGE: [Bai Ren, 16: slim teenage boy, black hair in a short low ponytail with a single white streak in the bangs, amber eyes that look far older than his face, plain grey servant robe with a rope belt, cloth shoes, ink-stained fingers; qi = pale amber flame with a blue core], holding up a small clay oil lamp in both hands, soft flame lighting his face, quiet, hall, night
@@ -1043,7 +1043,7 @@ Format per scene: timecode · visuals · music/SFX · lines with emotion tags ·
   - IMAGE: no humans, black sea water with silver foam rushing up long stone mountain stairs, night, rain, temple above, apocalyptic — framing: crop of `d_flood` at center (0.50, 0.50), zoom 1.2, grade dawn
   - ANIMATION: slow pull-out with 2.5D depth parallax; FX: rain
 - `w3_collapse_ren` @ 23:07
-  - IMAGE: 2boys, freckled boy with red headband catching a collapsing black haired boy, hall of lamps, dawn light, smiling
+  - IMAGE: [Lu Jun, 17: lanky teenage boy, messy brown hair, red headband, freckles, green robe stuffed with yellow paper talismans; qi = green ink], catching a collapsing black-haired boy in his arms, grinning, tired, dawn light, candlelit hall
   - ANIMATION: slow push-in with 2.5D depth parallax
 
 **Lines**
@@ -1130,7 +1130,7 @@ Format per scene: timecode · visuals · music/SFX · lines with emotion tags ·
   - IMAGE: no humans, mountain sect at dawn after a battle, broken pillars, wet stones, smoke, soft golden light
   - ANIMATION: slow pull-out with 2.5D depth parallax; FX: smoke
 - `a_hall` @ 23:21
-  - IMAGE: no humans, enormous ancient chinese hall, endless rows of small oil lamps on tiered wooden shelves, all lit, dawn light rays through windows, dust, symmetrical — framing: crop of `w_hall` at center (0.50, 0.55), zoom 1.15, grade dawn
+  - IMAGE: no humans, scenery, indoors, ancient chinese hall, many candles, rows of candles on tiered wooden shelves, candlelight, dawn light rays, symmetrical — framing: crop of `w_hall` at center (0.50, 0.55), zoom 1.15, grade dawn
   - ANIMATION: slow push-in with 2.5D depth parallax; FX: dust
 - `a_jun` @ 23:24
   - IMAGE: [Lu Jun, 17: lanky teenage boy, messy brown hair, red headband, freckles, green robe stuffed with yellow paper talismans; qi = green ink], bandaged head, lying in infirmary bed, weak grin, thumbs up, morning
@@ -1148,7 +1148,7 @@ Format per scene: timecode · visuals · music/SFX · lines with emotion tags ·
   - IMAGE: close-up, hands holding a red envelope with golden crane emblem, morning light
   - ANIMATION: slow push-in with 2.5D depth parallax
 - `a_yinyu` @ 24:35
-  - IMAGE: [Yin Yu, age unknown: slender girl, white fox mask with red markings, violet eyes, short black bob, black hooded courier coat, leather satchel of letters; qi = violet ink], sitting on the rim of an ancient stone well, swinging legs, moonlight, mist, night — framing: crop of `y_yinyu` at center (0.50, 0.45), zoom 1.25, grade dawn
+  - IMAGE: [Yin Yu, age unknown: slender girl, white fox mask with red markings worn pushed up on the side of her head, violet eyes, long straight black hair with a violet sheen, black hooded courier coat, leather satchel of letters; qi = violet ink], sitting on the rim of an ancient stone well, swinging legs, moonlight, mist, night — framing: crop of `y_yinyu` at center (0.50, 0.45), zoom 1.25, grade dawn
   - ANIMATION: slow push-in with 2.5D depth parallax; FX: mist, violet
 - `a_ren_freeze` @ 24:54
   - IMAGE: [Bai Ren, 16: slim teenage boy, black hair in a short low ponytail with a single white streak in the bangs, amber eyes that look far older than his face, plain grey servant robe with a rope belt, cloth shoes, ink-stained fingers; qi = pale amber flame with a blue core], eyes wide, frozen, shocked, glitching red light on face, close-up
@@ -1196,13 +1196,13 @@ Format per scene: timecode · visuals · music/SFX · lines with emotion tags ·
   - IMAGE: [Bai Ren, 16: slim teenage boy, black hair in a short low ponytail with a single white streak in the bangs, amber eyes that look far older than his face, plain grey servant robe with a rope belt, cloth shoes, ink-stained fingers; qi = pale amber flame with a blue core], from behind, walking slowly between tall shelves of oil lamps, hall, afternoon light rays, dust — framing: crop of `n_rows` at center (0.50, 0.50), zoom 1.1, grade dawn
   - ANIMATION: slow push-in with 2.5D depth parallax; FX: dust, rays
 - `c_plinth` @ 25:12
-  - IMAGE: no humans, end of a long hall of oil lamps, a single small lamp burning on an empty stone plinth, light rays, dust, mysterious
+  - IMAGE: no humans, scenery, indoors, end of a long candlelit hall, a single candle on an empty stone pedestal, light rays, dust, mysterious
   - ANIMATION: slow push-in with 2.5D depth parallax; FX: dust
 - `c_newlamp` @ 25:15
-  - IMAGE: no humans, close-up of a single small clay oil lamp with a paper label tied on, flame, dark background, warm
+  - IMAGE: no humans, close-up, single small candle in a clay dish, paper tag tied on, candlelight, dark background, still life
   - ANIMATION: slow push-in with 2.5D depth parallax; FX: glow
 - `c_label` @ 25:21
-  - IMAGE: no humans, close-up of a single small clay oil lamp with a paper label tied on, flame, dark background, warm — framing: crop of `c_newlamp` at center (0.50, 0.65), zoom 1.8
+  - IMAGE: no humans, close-up, single small candle in a clay dish, paper tag tied on, candlelight, dark background, still life — framing: crop of `c_newlamp` at center (0.50, 0.65), zoom 1.8
   - ANIMATION: slow push-in with 2.5D depth parallax
 - `c_face` @ 25:25
   - IMAGE: [Bai Ren, 16: slim teenage boy, black hair in a short low ponytail with a single white streak in the bangs, amber eyes that look far older than his face, plain grey servant robe with a rope belt, cloth shoes, ink-stained fingers; qi = pale amber flame with a blue core], face lit from below by a small flame, shocked, dark background, close-up
