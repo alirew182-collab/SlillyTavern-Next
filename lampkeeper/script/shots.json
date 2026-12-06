@@ -1,7 +1,7 @@
 {
  "h_lamps": {
-  "prompt": "no humans, countless soul lamps on stone shelves half sunk in black sea water, flames going out, smoke, storm night, moonlight, cinematic",
-  "seed": 707,
+  "prompt": "no humans, hundreds of small clay oil lamps with tiny candle flames on wooden shelves, flooded dark hall, black water reflections, smoke, night",
+  "seed": 4242,
   "ref": null,
   "scale": 0.35,
   "neg": ""
@@ -42,14 +42,14 @@
   "neg": ""
  },
  "w_reflect": {
-  "prompt": "{ren}, kneeling, looking at his reflection in a bronze basin of oil, shocked, lamplight, dawn, side view",
-  "seed": 749,
+  "prompt": "{ren}, close-up, looking down into a bronze basin of water, shocked, trembling, dawn light, from side",
+  "seed": 9191,
   "ref": "ren",
   "scale": 0.35,
-  "neg": ""
+  "neg": "2boys, multiple boys, twins, mirror"
  },
  "w_hall": {
-  "prompt": "no humans, enormous ancient chinese hall, endless rows of small oil lamps on tiered wooden shelves, all lit, dawn light rays through windows, dust, symmetrical",
+  "prompt": "no humans, scenery, indoors, ancient chinese hall, many candles, rows of candles on tiered wooden shelves, candlelight, dawn light rays, symmetrical",
   "seed": 756,
   "ref": null,
   "scale": 0.35,
@@ -280,7 +280,7 @@
   "neg": "multiple girls, multiple boys"
  },
  "n_lamp_close": {
-  "prompt": "no humans, close-up of small clay oil lamps with paper name tags, flames, warm, shallow depth of field",
+  "prompt": "no humans, close-up, row of small candles in clay dishes, paper tags, candlelight, warm, depth of field",
   "seed": 987,
   "ref": null,
   "scale": 0.35,
@@ -504,7 +504,7 @@
   "neg": ""
  },
  "k_flicker": {
-  "prompt": "no humans, dark hall of oil lamps at night, all flames flickering wildly, wind, shadows, ominous",
+  "prompt": "no humans, scenery, indoors, dark chinese hall at night, many candles on shelves, flickering candlelight, wind, ominous",
   "seed": 1211,
   "ref": null,
   "scale": 0.35,
@@ -637,7 +637,7 @@
   "neg": ""
  },
  "w3_lamps_out": {
-  "prompt": "no humans, row of small oil lamps going out under black water, smoke trails, dark hall, sad",
+  "prompt": "no humans, close-up, row of candles extinguished by dark water, smoke trails, dark hall, sad",
   "seed": 1344,
   "ref": null,
   "scale": 0.35,
@@ -784,14 +784,14 @@
   "neg": "multiple girls, multiple boys"
  },
  "c_plinth": {
-  "prompt": "no humans, end of a long hall of oil lamps, a single small lamp burning on an empty stone plinth, light rays, dust, mysterious",
+  "prompt": "no humans, scenery, indoors, end of a long candlelit hall, a single candle on an empty stone pedestal, light rays, dust, mysterious",
   "seed": 1491,
   "ref": null,
   "scale": 0.35,
   "neg": ""
  },
  "c_newlamp": {
-  "prompt": "no humans, close-up of a single small clay oil lamp with a paper label tied on, flame, dark background, warm",
+  "prompt": "no humans, close-up, single small candle in a clay dish, paper tag tied on, candlelight, dark background, still life",
   "seed": 1498,
   "ref": null,
   "scale": 0.35,

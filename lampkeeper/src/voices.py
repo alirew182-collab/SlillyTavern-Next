@@ -95,7 +95,7 @@ def trim(x, thr_db=-48, pre=0.02, post=0.06):
 
 PRON = {"Bai Ren": "Bye Ren", "Hu Lan": "Hoo Lahn", "Yan Shu": "Yahn Shoo", "Wu Shen": "Woo Shen",
         "Feng Tai": "Fung Tie", "Ah-Mei": "Ah May", "Lu Jun": "Loo Joon", "Jun": "Joon", "Ren": "Ren",
-        "taels": "tails", "dantian": "dahn-tyen", "qi": "chee", "Pei": "Pay", "Gao": "Gow", "Su": "Soo"}
+        "taels": "tails", "dantian": "dan tee en", "qi": "chee", "Pei": "Pay", "Gao": "Gow", "Su": "Soo"}
 
 
 def tts_text(text):

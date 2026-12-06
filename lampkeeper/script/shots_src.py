@@ -29,8 +29,8 @@ def prog(key, kind, **kw):
 N1 = "multiple girls, multiple boys"   # negative for solo shots
 
 # ── S01 hook
-img("h_lamps", "no humans, countless soul lamps on stone shelves half sunk in black sea water, flames going out, smoke, "
-    "storm night, moonlight, cinematic")
+img("h_lamps", "no humans, hundreds of small clay oil lamps with tiny candle flames on wooden shelves, flooded dark hall, "
+    "black water reflections, smoke, night", seed=4242)
 view("h_lamp_drown", "h_lamps", 0.55, 0.62, 1.9)
 img("h_altar", "2boys, tiny figures on a round stone altar in a stormy black sea, giant full moon, huge waves, rain, "
     "lightning, wide shot, epic scale")
@@ -47,10 +47,10 @@ view("h_after", "h_nova", 0.5, 0.5, 1.25, grade="whiteout")
 img("w_floor", "{ren}, lying on wooden floor, eyes open, holding a cloth rag, surrounded by oil lamps, dawn light, "
     "from above", ref="ren")
 view("w_hands", "w_floor", 0.5, 0.6, 2.0)
-img("w_reflect", "{ren}, kneeling, looking at his reflection in a bronze basin of oil, shocked, lamplight, dawn, "
-    "side view", ref="ren")
-img("w_hall", "no humans, enormous ancient chinese hall, endless rows of small oil lamps on tiered wooden shelves, "
-    "all lit, dawn light rays through windows, dust, symmetrical")
+img("w_reflect", "{ren}, close-up, looking down into a bronze basin of water, shocked, trembling, dawn light, "
+    "from side", ref="ren", neg="2boys, multiple boys, twins, mirror", seed=9191)
+img("w_hall", "no humans, scenery, indoors, ancient chinese hall, many candles, rows of candles on tiered wooden shelves, "
+    "candlelight, dawn light rays, symmetrical")
 view("w_rules", "w_hall", 0.5, 0.5, 1.3, grade="dark")
 img("w_ren_look", "{ren}, sitting up on floor, looking up in shock, warm golden glow on face, oil lamps behind, "
     "dawn, upper body", ref="ren", neg=N1)
@@ -142,8 +142,8 @@ img("b_ren_down", "{ren}, sitting, looking down, quiet sad smile, bandaged wrist
 view("b_lan_smile", "l_lan_smile", 0.5, 0.4, 1.3)
 img("n_rows", "{ren}, from behind, walking slowly between tall shelves of oil lamps, hall, afternoon light rays, dust",
     ref="ren", neg=N1)
-img("n_lamp_close", "no humans, close-up of small clay oil lamps with paper name tags, flames, warm, shallow depth "
-    "of field")
+img("n_lamp_close", "no humans, close-up, row of small candles in clay dishes, paper tags, candlelight, warm, "
+    "depth of field")
 img("n_girl", "1girl, little girl, hiding behind rice barrels in a kitchen, peeking, frightened eyes, night, "
     "lamplight", neg="multiple girls")
 
@@ -242,7 +242,7 @@ view("k_tao_back", "k_tao", 0.5, 0.5, 1.15, flip=True, grade="dark")
 view("k_ren", "y_ren", 0.5, 0.35, 1.5)
 img("k_glove", "close-up, black leather glove dripping water onto dry stone floor, white and teal sleeve, night, "
     "lantern light", neg="")
-img("k_flicker", "no humans, dark hall of oil lamps at night, all flames flickering wildly, wind, shadows, ominous")
+img("k_flicker", "no humans, scenery, indoors, dark chinese hall at night, many candles on shelves, flickering candlelight, wind, ominous")
 view("k_lamps_zero", "k_flicker", 0.5, 0.5, 1.4, grade="cold")
 img("k_ren_realize", "{ren}, horrified, eyes wide, lit by flickering lamps from below, night, close-up", ref="ren", neg=N1)
 img("k_ren_run", "{ren}, running through a night corridor, motion blur, urgent, lanterns", ref="ren", neg=N1)
@@ -294,7 +294,7 @@ img("w3_smash", "giant wooden oar smashing through wooden shelves, oil lamps fly
     "impact", neg="")
 view("w3_backhand", "w3_smash", 0.5, 0.5, 1.4, grade="impact")
 view("w3_swat", "w3_smash", 0.4, 0.4, 1.6, grade="impact")
-img("w3_lamps_out", "no humans, row of small oil lamps going out under black water, smoke trails, dark hall, sad")
+img("w3_lamps_out", "no humans, close-up, row of candles extinguished by dark water, smoke trails, dark hall, sad")
 img("w3_wushen_close", "{wushen}, close-up, sad tired eyes, water dripping from hair, dim lamplight", ref="wushen", neg=N1)
 view("w3_eyes", "w3_wushen_close", 0.5, 0.38, 2.0)
 img("w3_ren_wall", "{ren}, collapsed against broken lamp shelves, coughing blood, wet, night, defiant smile",
@@ -350,10 +350,10 @@ img("a_ren_freeze", "{ren}, eyes wide, frozen, shocked, glitching red light on f
 
 # ── S17 cliffhanger
 view("c_walk", "n_rows", 0.5, 0.5, 1.1, grade="dawn")
-img("c_plinth", "no humans, end of a long hall of oil lamps, a single small lamp burning on an empty stone plinth, "
+img("c_plinth", "no humans, scenery, indoors, end of a long candlelit hall, a single candle on an empty stone pedestal, "
     "light rays, dust, mysterious")
-img("c_newlamp", "no humans, close-up of a single small clay oil lamp with a paper label tied on, flame, dark "
-    "background, warm")
+img("c_newlamp", "no humans, close-up, single small candle in a clay dish, paper tag tied on, candlelight, dark "
+    "background, still life")
 view("c_label", "c_newlamp", 0.5, 0.65, 1.8)
 img("c_face", "{ren}, face lit from below by a small flame, shocked, dark background, close-up", ref="ren", neg=N1)
 img("c_flame", "no humans, macro close-up of a single lamp flame, amber with blue core, black background, smoke")
