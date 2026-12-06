@@ -1,0 +1,19 @@
+stream|codec_name=h264|width=1920|height=1080|r_frame_rate=24/1|bit_rate=2500468
+stream|codec_name=aac|sample_rate=48000|channels=2|r_frame_rate=0/0|bit_rate=259828
+format|duration=3538.833333
+
+Summary:
+  Integrated loudness:
+    I:         -14.0 LUFS
+    Threshold: -24.4 LUFS
+  Loudness range:
+    LRA:         4.1 LU
+    Threshold: -34.4 LUFS
+    LRA low:   -16.6 LUFS
+    LRA high:  -12.4 LUFS
+  True peak:
+    Peak:        2.0 dBFS
+
+black segments (>0.5s): []
+
+silences (>1s, < -50 dB): []
