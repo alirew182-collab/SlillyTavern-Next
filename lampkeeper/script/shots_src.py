@@ -144,8 +144,8 @@ img("n_rows", "{ren}, from behind, walking slowly between tall shelves of oil la
     ref="ren", neg=N1)
 img("n_lamp_close", "no humans, close-up, row of small candles in clay dishes, paper tags, candlelight, warm, "
     "depth of field")
-img("n_girl", "1girl, little girl, hiding behind rice barrels in a kitchen, peeking, frightened eyes, night, "
-    "lamplight", neg="multiple girls")
+img("n_girl", "1girl, little girl, peeking out from behind large wooden rice barrels, ancient chinese kitchen, clay stove, "
+    "frightened eyes, night, lamplight", neg="multiple girls, sink, faucet, modern", seed=6161)
 
 # ── S08 Tao / quests
 img("t_tao_door", "{tao}, standing in doorway holding a bowl of medicine, gentle smile, sunset light, upper body",
@@ -240,8 +240,8 @@ img("k_tao", "{tao}, walking in a night corridor with paper lanterns, gentle smi
 view("k_corridor", "k_tao", 0.5, 0.5, 1.0, grade="dark")
 view("k_tao_back", "k_tao", 0.5, 0.5, 1.15, flip=True, grade="dark")
 view("k_ren", "y_ren", 0.5, 0.35, 1.5)
-img("k_glove", "close-up, black leather glove dripping water onto dry stone floor, white and teal sleeve, night, "
-    "lantern light", neg="")
+img("k_glove", "solo focus, close-up of a hand, black leather glove, water droplets dripping from gloved fingertips, "
+    "teal sleeve cuff, dry stone floor, night, lantern light", neg="legs, feet, pants", seed=6262)
 img("k_flicker", "no humans, scenery, indoors, dark chinese hall at night, many candles on shelves, flickering candlelight, wind, ominous")
 view("k_lamps_zero", "k_flicker", 0.5, 0.5, 1.4, grade="cold")
 img("k_ren_realize", "{ren}, horrified, eyes wide, lit by flickering lamps from below, night, close-up", ref="ren", neg=N1)

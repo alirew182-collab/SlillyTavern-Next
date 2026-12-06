@@ -287,11 +287,11 @@
   "neg": ""
  },
  "n_girl": {
-  "prompt": "1girl, little girl, hiding behind rice barrels in a kitchen, peeking, frightened eyes, night, lamplight",
-  "seed": 994,
+  "prompt": "1girl, little girl, peeking out from behind large wooden rice barrels, ancient chinese kitchen, clay stove, frightened eyes, night, lamplight",
+  "seed": 6161,
   "ref": null,
   "scale": 0.35,
-  "neg": "multiple girls"
+  "neg": "multiple girls, sink, faucet, modern"
  },
  "t_tao_door": {
   "prompt": "{tao}, standing in doorway holding a bowl of medicine, gentle smile, sunset light, upper body",
@@ -497,11 +497,11 @@
   "neg": "multiple girls, multiple boys"
  },
  "k_glove": {
-  "prompt": "close-up, black leather glove dripping water onto dry stone floor, white and teal sleeve, night, lantern light",
-  "seed": 1204,
+  "prompt": "solo focus, close-up of a hand, black leather glove, water droplets dripping from gloved fingertips, teal sleeve cuff, dry stone floor, night, lantern light",
+  "seed": 6262,
   "ref": null,
   "scale": 0.35,
-  "neg": ""
+  "neg": "legs, feet, pants"
  },
  "k_flicker": {
   "prompt": "no humans, scenery, indoors, dark chinese hall at night, many candles on shelves, flickering candlelight, wind, ominous",
