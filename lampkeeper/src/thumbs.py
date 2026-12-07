@@ -118,7 +118,35 @@ def thumb2_c():
     return big_text(im, [("HE BEAT", None), ("THE BANK.", (255, 200, 80))], TW - 40, 40, 120, align="right")
 
 
-THUMBS = {1: (thumb_a, thumb_b, thumb_c), 2: (thumb2_a, thumb2_b, thumb2_c)}
+# ── Episode 3 ──
+def thumb3_a():
+    """Ren drinking the poisoned cup + the System warning."""
+    im = vign(pop(load("bq_drink", 0.5, 0.42, 1.2), 1.2, 1.15)).convert("RGBA")
+    return big_text(im, [("LETHAL OIL.", (255, 90, 70)), ("HE DRANK IT.", None)], TW - 40, 420, 112, align="right")
+
+
+def thumb3_b():
+    """Split: Ren with the cup (left) | Feng alarmed (right), Lan's lamp at 7 hours."""
+    left = pop(load("bq_ren_cup", 0.5, 0.42, 1.3)).crop((TW // 4, 0, TW // 4 + TW // 2, TH))
+    right = pop(load("bq_feng_alarm", 0.5, 0.4, 1.3)).crop((TW // 4, 0, TW // 4 + TW // 2, TH))
+    im = Image.new("RGB", (TW, TH))
+    im.paste(left, (0, 0))
+    im.paste(right, (TW // 2, 0))
+    im = vign(im, 0.4)
+    d = ImageDraw.Draw(im)
+    d.polygon([(TW // 2 - 6, 0), (TW // 2 + 14, 0), (TW // 2 + 6, TH), (TW // 2 - 14, TH)], fill=(255, 190, 90))
+    im = lamp_badge(im, "HU LAN", "7 HOURS", TW // 2 + 40, 30, 0.95)
+    return big_text(im, [("HE KNEW", None), ("IT WAS POISON", (255, 90, 70))], TW // 2, 450, 104, align="center")
+
+
+def thumb3_c():
+    """The Gold heir in the koi pond."""
+    im = vign(pop(load("cg_jin_pond", 0.5, 0.45, 1.15), 1.3, 1.15)).convert("RGBA")
+    return big_text(im, [("BROOM FORM:", None), ("MOPPING.", (120, 200, 255))], 40, 40, 116)
+
+
+THUMBS = {1: (thumb_a, thumb_b, thumb_c), 2: (thumb2_a, thumb2_b, thumb2_c),
+          3: (thumb3_a, thumb3_b, thumb3_c)}
 
 
 def main():
