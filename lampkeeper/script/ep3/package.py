@@ -46,6 +46,9 @@ Story, characters and world are original. Visuals, voices and music were made wi
 ## Tags (paste into the Tags field)
 murim, murim regression, regressor, return of the, cultivation anime, wuxia, xianxia, donghua, manhua, manhwa recap, system anime, op mc, revenge story, time travel, second chance, sect, martial arts anime, poison banquet, the lamp keeper returns, lamp keeper, episode 3, iron crane, anime story, animated series, original series
 
+## Thumbnail
+**Use `thumbnail_BEST.jpg` (variant B)** — Ren with the cup | Feng reaching to stop him, "HE KNEW IT WAS POISON". Two faces, one clear question, readable at phone size. A (Ren drinking, "LETHAL OIL. HE DRANK IT.") is the A/B-test alternative; C (Jin Hao in the pond) is a comedy option.
+
 ## Trailer — YouTube Short (`trailer_shorts.mp4`, 1080×1920)
 **Title:** The System said DON'T drink it ☠️ The Lamp Keeper Returns Ep3 #shorts
 **Description:** One banquet. One cup. He knew it was poison. Full episode on the channel — “The Iron Crane Banquet”. #murim #manhua #donghua #anime #shorts
