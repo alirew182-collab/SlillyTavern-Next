@@ -34,8 +34,8 @@ def prog(key, kind, **kw):
 # S03 tomorrow
 img("mn_lan", "{lan}, standing in a sunny courtyard, arms crossed, teasing smile, day, cowboy shot", ref="lan", neg=NB)
 img("mn_ren", "{ren}, carrying two wooden buckets on a shoulder pole, sunny courtyard, day, upper body", ref="ren")
-img("mn_buckets", "{ren}, from behind, carrying water buckets on a shoulder pole up long stone stairs, mountain sect, "
-    "day, wide shot", ref="ren")
+img("mn_buckets", "{ren}, carrying two wooden water buckets hanging from a bamboo pole across his shoulders, "
+    "stone stairs, mountain sect, day, full body", ref="ren", seed=1781)
 img("mn_jun", "{jun}, panicking, running toward viewer, waving arms, kitchen yard, day", ref="jun")
 img("mn_ren_well", "{ren}, pulling a rope bucket up from a stone well, thoughtful, day, upper body", ref="ren")
 img("mn_tao", "{tao}, smiling warmly, reaching out a gloved hand, sunny courtyard, day, upper body", ref="tao")
@@ -53,9 +53,9 @@ img("gs_ren", "{ren}, two wooden buckets on a shoulder pole, calm cold stare, se
 img("gs_strike", "{gushan}, slashing a giant calligraphy brush, arcs of black ink flying, dynamic, day", ref="gushan")
 img("gs_buckets", "{ren}, spinning with two water buckets on a shoulder pole, dodging, dynamic, motion blur, day",
     ref="ren")
-img("gs_inked", "{gushan}, face covered in black ink, ink dripping, shocked, humiliated, open mouth, day", ref="gushan",
+img("gs_inked", "{gushan}, face splattered with black ink, ink dripping, shocked, humiliated, open mouth", ref="gushan", seed=1777,
     neg=N1 + ", smile, smug")
-img("gs_crowd", "6+boys, young disciples in grey robes looking down at their feet, sect courtyard, day", neg="woman")
+img("gs_crowd", "6+boys, young disciples in grey robes looking down at their feet, outdoors, stone courtyard, blue sky, day", seed=1779, neg="woman, indoors")
 img("gs_crowd_laugh", "6+boys, young disciples in grey robes laughing, pointing, sect courtyard, day", neg="woman")
 # S06 three lies
 img("tl_ren", "{ren}, leaning in, whispering, dinner table, lantern light, evening, upper body", ref="ren")

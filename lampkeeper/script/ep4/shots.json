@@ -14,8 +14,8 @@
   "neg": "multiple girls, multiple boys"
  },
  "mn_buckets": {
-  "prompt": "{ren}, from behind, carrying water buckets on a shoulder pole up long stone stairs, mountain sect, day, wide shot",
-  "seed": 10521,
+  "prompt": "{ren}, carrying two wooden water buckets hanging from a bamboo pole across his shoulders, stone stairs, mountain sect, day, full body",
+  "seed": 1781,
   "ref": "ren",
   "scale": 0.35,
   "neg": "multiple girls, multiple boys"
@@ -105,18 +105,18 @@
   "neg": "multiple girls, multiple boys"
  },
  "gs_inked": {
-  "prompt": "{gushan}, face covered in black ink, ink dripping, shocked, humiliated, open mouth, day",
-  "seed": 10612,
+  "prompt": "{gushan}, face splattered with black ink, ink dripping, shocked, humiliated, open mouth",
+  "seed": 1777,
   "ref": "gushan",
   "scale": 0.35,
   "neg": "multiple girls, multiple boys, smile, smug"
  },
  "gs_crowd": {
-  "prompt": "6+boys, young disciples in grey robes looking down at their feet, sect courtyard, day",
-  "seed": 10619,
+  "prompt": "6+boys, young disciples in grey robes looking down at their feet, outdoors, stone courtyard, blue sky, day",
+  "seed": 1779,
   "ref": null,
   "scale": 0,
-  "neg": "woman"
+  "neg": "woman, indoors"
  },
  "gs_crowd_laugh": {
   "prompt": "6+boys, young disciples in grey robes laughing, pointing, sect courtyard, day",
