@@ -96,8 +96,8 @@ img("jr_kindle_fail", "{ren}, raising a palm, a tiny flame fizzling out in heavy
 img("jr_ren_down", "solo, {ren}, lying on his back in mud in the rain, wounded, night, from above, full body",
     ref="ren", seed=1787, neg=N1 + ", 2boys, twins")
 img("jr_ren_rise", "{ren}, rising to his feet in the rain, glowing amber eyes, night, upper body", ref="ren")
-img("jr_shade", "{ren}, inside a dome of amber fire shaped like cupped hands, green needles sliding off, rain, night",
-    ref="ren")
+img("jr_shade", "{ren}, surrounded by a glowing orange fire barrier dome, green crystal shards shattering on it, rain, night",
+    ref="ren", scale=0.25, seed=1789)
 img("jr_palm3", "{tao}, crying, thrusting both palms, wall of glowing jade green needles, rain, night, dynamic",
     ref="tao")
 img("jr_tao_kneel", "{tao}, kneeling in mud in the rain, bare hands held out palms up, crying, night", ref="tao")
@@ -106,10 +106,10 @@ img("af_tao_smile", "{tao}, soaked, tired sad smile, rain, night, close-up", ref
 img("af_lantern", "{lan}, white sleeping robe, holding a paper lantern and a sword, rain, night, stern", ref="lan",
     neg=NB)
 # S13 morning tea
-img("mt_pour", "{tao}, pouring tea with his left hand, black gloves, morning sunlight, gentle smile, upper body",
-    ref="tao")
-img("mt_ren_watch", "{ren}, at a breakfast table, holding a tea cup, watching, morning sunlight, upper body",
-    ref="ren")
+img("mt_pour", "{tao}, holding a clay teapot, pouring tea into a cup, black gloves, morning sunlight, gentle smile",
+    ref="tao", seed=1791, neg=N1 + ", sword, weapon")
+img("mt_ren_watch", "solo, {ren}, sitting at a breakfast table, holding a tea cup, watching, morning sunlight, upper body",
+    ref="ren", seed=1793)
 img("mt_lan", "{lan}, at a breakfast table, amused smile, morning sunlight, upper body", ref="lan", neg=NB)
 img("mt_jun", "{jun}, proud, exhausted, dark circles under eyes, breakfast table, morning, upper body", ref="jun")
 img("mt_lan_sip", "{lan}, sipping tea, eyes closed, smiling, morning sunlight, close-up", ref="lan", neg=NB)
@@ -119,8 +119,10 @@ img("cl_mother", "1woman, solo, old woman, grey hair bun, plain robe, asleep in 
     "sea, holding a small glowing lamp", neg="young, girl, child, man")
 
 # ═════════════ no humans / hands ═════════════
-img("mn_horse", "no humans, white horse standing inside a rustic chinese kitchen, eating radishes, day", neg="")
-img("xb_flash", "no humans, small broom floating on black water among extinguished candles, night", neg="")
+img("mn_horse", "no humans, animal focus, a white horse, horse head, eating radishes from a basket, rustic kitchen, day", seed=1795,
+    neg="cabbage, human")
+img("xb_flash", "no humans, a small straw broom floating on dark black water, unlit candles, night, still water", seed=1797,
+    neg="human")
 img("gs_ink", "no humans, blades of black ink flying through the air, splatter, motion blur, day", neg="")
 img("gs_splash", "no humans, burst of black ink exploding, splatter, day, dynamic", neg="")
 img("tl_label", "close-up, hand writing on a small paper tag with an ink brush, clay oil lamp, candlelight", neg=NH)

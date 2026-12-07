@@ -294,10 +294,10 @@
   "neg": "multiple girls, multiple boys"
  },
  "jr_shade": {
-  "prompt": "{ren}, inside a dome of amber fire shaped like cupped hands, green needles sliding off, rain, night",
-  "seed": 10801,
+  "prompt": "{ren}, surrounded by a glowing orange fire barrier dome, green crystal shards shattering on it, rain, night",
+  "seed": 1789,
   "ref": "ren",
-  "scale": 0.35,
+  "scale": 0.25,
   "neg": "multiple girls, multiple boys"
  },
  "jr_palm3": {
@@ -329,15 +329,15 @@
   "neg": "multiple girls, multiple boys, thighs, cleavage, bare shoulders, off shoulder, bare legs"
  },
  "mt_pour": {
-  "prompt": "{tao}, pouring tea with his left hand, black gloves, morning sunlight, gentle smile, upper body",
-  "seed": 10836,
+  "prompt": "{tao}, holding a clay teapot, pouring tea into a cup, black gloves, morning sunlight, gentle smile",
+  "seed": 1791,
   "ref": "tao",
   "scale": 0.35,
-  "neg": "multiple girls, multiple boys"
+  "neg": "multiple girls, multiple boys, sword, weapon"
  },
  "mt_ren_watch": {
-  "prompt": "{ren}, at a breakfast table, holding a tea cup, watching, morning sunlight, upper body",
-  "seed": 10843,
+  "prompt": "solo, {ren}, sitting at a breakfast table, holding a tea cup, watching, morning sunlight, upper body",
+  "seed": 1793,
   "ref": "ren",
   "scale": 0.35,
   "neg": "multiple girls, multiple boys"
@@ -378,18 +378,18 @@
   "neg": "young, girl, child, man"
  },
  "mn_horse": {
-  "prompt": "no humans, white horse standing inside a rustic chinese kitchen, eating radishes, day",
-  "seed": 10885,
+  "prompt": "no humans, animal focus, a white horse, horse head, eating radishes from a basket, rustic kitchen, day",
+  "seed": 1795,
   "ref": null,
   "scale": 0,
-  "neg": ""
+  "neg": "cabbage, human"
  },
  "xb_flash": {
-  "prompt": "no humans, small broom floating on black water among extinguished candles, night",
-  "seed": 10892,
+  "prompt": "no humans, a small straw broom floating on dark black water, unlit candles, night, still water",
+  "seed": 1797,
   "ref": null,
   "scale": 0,
-  "neg": ""
+  "neg": "human"
  },
  "gs_ink": {
   "prompt": "no humans, blades of black ink flying through the air, splatter, motion blur, day",
