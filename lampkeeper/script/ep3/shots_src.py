@@ -34,11 +34,11 @@ def prog(key, kind, **kw):
 
 # ═════════════ character shots ═════════════
 # S01 hook / S09 toast — banquet
-img("bq_ren_cup", "{ren}, sitting at a low banquet table at night, holding a small white porcelain wine cup, sword "
-    "with red tassel on his back, cold calm eyes, red lanterns, upper body", ref="ren", seed=31301,
+img("bq_ren_cup", "{ren}, at a low banquet table at night, holding a small porcelain cup, cold calm eyes, red "
+    "lanterns, upper body", ref="ren", seed=31301,
     neg=N1 + ", wine glass, stemware, goblet, chair, katana")
-img("bq_feng_alarm", "{feng}, seated at a banquet table at night, leaning forward, alarmed, reaching out one hand, "
-    "worried frown, red lanterns, upper body", ref="feng", seed=31302, neg=N1 + ", smile, smirk, grin")
+img("bq_feng_alarm", "{feng}, at a banquet table, leaning forward, alarmed, reaching out, worried frown, night, "
+    "upper body", ref="feng", seed=31302, neg=N1 + ", smile, smirk, grin")
 img("bq_drink", "{ren}, head tilted back, drinking from a small white porcelain cup, eyes closed, banquet hall at "
     "night, red lanterns, close-up", ref="ren")
 img("fj_ren_seat", "{ren}, sitting cross-legged at a low banquet table, watchful eyes, sword lying beside him, golden "
@@ -59,8 +59,8 @@ img("ts_ren_stand", "{ren}, standing up from a banquet table, determined, sword 
     "lanterns, night, cowboy shot", ref="ren")
 img("ts_poison", "{ren}, close-up, clutching his chest, dark veins on his neck, sweat, pale, gritted teeth, red "
     "lanterns, night", ref="ren")
-img("ts_feng_stand", "{feng}, standing up from a banquet table, white feather cloak, defiant, looking up at "
-    "someone off screen, red lanterns, night, cowboy shot", ref="feng", seed=31303,
+img("ts_feng_stand", "{feng}, standing up from a banquet table, defiant, looking up, red lanterns, night, "
+    "cowboy shot", ref="feng", seed=31303,
     neg=N1 + ", 2boys, other people, white hair child")
 # S03 — inn at Crane Ford
 img("in_lan", "{lan}, sitting at a wooden table in an old inn, chin on hand, teasing smile, sword leaning on the "
@@ -72,7 +72,7 @@ img("in_jun", "{jun}, sitting at an inn table, leaning in, horrified, whispering
     ref="jun")
 img("in_lan_tea", "{lan}, holding a chipped clay tea cup in both hands, amused smile, old inn, afternoon light, "
     "upper body", ref="lan", neg=NB)
-img("in_lan_drink", "{lan}, holding a small chipped clay tea cup to her lips with both hands, sipping, eyes closed, old inn, afternoon light, close-up",
+img("in_lan_drink", "{lan}, sipping from a small clay tea cup, eyes closed, old inn, afternoon light, close-up",
     ref="lan", neg=NB, seed=31304)
 img("in_lan_sleepy", "{lan}, drowsy, half-closed eyes, soft smile, head resting on her hand, inn table, golden "
     "afternoon light, upper body", ref="lan", neg=NB)
@@ -88,8 +88,8 @@ img("rb_sword", "{ren}, from behind, slinging a sheathed sword with a red tassel
 img("rb_bow", "{ren}, bowing deeply toward a bed, fists together, inn room, dusk light, rays, side view", ref="ren")
 img("rb_door", "{ren}, from behind, walking out through an open door, sword on back, dusk light, dust", ref="ren")
 # S05 — the Iron Crane gate
-img("cg_feng", "{feng}, standing at the top of stone stairs at a fortress gate, arms crossed, white feather cloak, "
-    "tired cold eyes, day, cowboy shot", ref="feng")
+img("cg_feng", "{feng}, standing on stone stairs at a fortress gate, arms crossed, tired cold eyes, day, "
+    "cowboy shot", ref="feng")
 img("cg_ren", "{ren}, standing on stone stairs at a fortress gate, a sheathed sword with a red tassel on his back, "
     "calm, day, cowboy shot", ref="ren")
 img("cg_guards", "2boys, two burly guards in black and gold armor, gold knuckle dusters, charging forward, fortress "
@@ -102,8 +102,8 @@ img("cg_guard_fly", "1boy, solo, burly guard in black and gold armor flying back
     "fortress courtyard, day, dynamic, motion blur", neg="girl, woman")
 img("cg_tap", "{ren}, thrusting the tip of a sheathed sword forward, calm, dust, fortress gate, day, dynamic",
     ref="ren")
-img("cg_jin_pond", "{jinhao}, sitting waist-deep in a koi pond, soaked brocade robe, lotus leaf on his head, koi "
-    "fish, shocked, open mouth, humiliated, day", ref="jinhao", neg=N1 + ", smile, smug")
+img("cg_jin_pond", "{jinhao}, waist-deep in a koi pond, soaked, lotus leaf on head, shocked, open mouth, "
+    "humiliated, day", ref="jinhao", neg=N1 + ", smile, smug")
 img("cg_tao", "{tao}, standing beside gift carts at a fortress gate, gentle smile, black leather gloves, day, upper "
     "body", ref="tao")
 # S10 — duel in the courtyard
