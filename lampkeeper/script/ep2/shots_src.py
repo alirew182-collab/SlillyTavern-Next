@@ -162,7 +162,8 @@ img("wl_hands", "close-up, hands only, two small child hands gripping a wooden b
 img("gl_gate", "golden carriages with coin banners at a mountain sect gate, guards, crowd, day", neg="",
     z="A procession of gold-trimmed carriages with gold coin banners and armored guards arrives at the stone gate of a "
       "mountain sect; disciples in grey robes watch; daytime; wide shot.")
-img("gl_kids", "frightened small children in grey robes huddled together at a stone gate, day", neg="",
+img("gl_kids", "4 little kids, small children aged 6, chibi proportions, short, grey robes, frightened, huddled "
+    "together behind a stone pillar at a gate, day", seed=10101, neg="adult, woman, man, tall, mature",
     z="A group of frightened small children in grey disciple robes huddle together behind a stone pillar at a mountain "
       "sect gate; daytime; emotional.")
 img("gl_beads", "no humans, dozens of glowing golden beads flying through the air, motion blur, sparks", neg="",
@@ -189,21 +190,27 @@ img("ic_jar_close", "no humans, single sealed wine jar on a banquet table with r
 img("dl_yard", "no humans, stone training yard in heavy rain, wooden posts, sect buildings", neg="",
     z="No people. A stone training yard of a mountain sect in heavy rain, wooden training posts, puddles, curved tiled "
       "roofs, grey sky; wide shot.")
-img("dl_incense", "no humans, close-up of a burning incense stick under a small roof in the rain, smoke", neg="",
+img("dl_incense", "no humans, still life, close-up, a single thin incense stick standing in a small bronze censer, a "
+    "thin line of grey smoke, rain falling in the blurred background, stone yard", seed=10202,
+    neg="fire, flames, burning roof, house",
     z="No people. Close-up of a single burning incense stick in a bronze holder under a tiny roof, heavy rain falling "
       "behind it, thin smoke curling.")
-img("dl_touch", "close-up, bandaged fingertip touching a red silk sleeve, rain", neg="",
+img("dl_touch", "extreme close-up, hands only, a hand wrapped in white bandages reaching out, index fingertip touching "
+    "the edge of a wide red silk sleeve cuff, heavy rain, water droplets, dark grey background", seed=10303,
+    neg="neck, chest, cleavage, breasts, skin, face",
     z="Extreme close-up: a bandaged fingertip lightly touches the edge of a red silk sleeve in heavy rain; water "
       "droplets frozen in the air; dramatic slow-motion moment.")
 img("ft_town", "market town street with a procession of white horses and silver crane banners, crowd, day", neg="",
     z="A busy ancient Chinese market town street; a procession of riders on white horses with silver crane banners "
       "passes through the crowd; daytime; wide shot.")
-img("ft_hand", "close-up, a young man's hand reaching toward a rider's stirrup, trembling", neg="",
+img("ft_hand", "close-up, a bandaged hand reaching up toward a silver horse stirrup and a white boot, white horse "
+    "flank, market street, day, low angle", seed=10404, neg="floor, table, wood",
     z="Close-up: a young man's bandaged hand reaches up toward the silver stirrup of a white horse's rider, fingers "
       "trembling, just inches away; tense moment; daylight.")
 img("gv_bowl", "no humans, bowl of soup on a wooden table, salt jar beside it, steam", neg="",
     z="No people. A bowl of steaming soup on a wooden table, a small clay salt jar beside it, warm dusk light.")
-img("cf_envelope", "no humans, a plain folded paper letter on wooden planks, dawn light", neg="",
+img("cf_envelope", "no humans, still life, close-up, a single folded white paper letter lying in the center of old "
+    "wooden floor planks, soft dawn light, shallow depth of field", seed=10505, neg="wall, door",
     z="No people. A plain folded paper letter without any seal lying on old wooden floor planks in soft dawn light.")
 img("cf_open", "close-up, hands unfolding a plain paper letter, dawn light", neg="",
     z="Close-up: a young man's hands, one bandaged, unfold a plain paper letter in soft dawn light; the page is turned "

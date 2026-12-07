@@ -392,11 +392,11 @@
   "neg": ""
  },
  "gl_kids": {
-  "prompt": "frightened small children in grey robes huddled together at a stone gate, day",
-  "seed": 5299,
+  "prompt": "4 little kids, small children aged 6, chibi proportions, short, grey robes, frightened, huddled together behind a stone pillar at a gate, day",
+  "seed": 10101,
   "ref": null,
   "scale": 0,
-  "neg": ""
+  "neg": "adult, woman, man, tall, mature"
  },
  "gl_beads": {
   "prompt": "no humans, dozens of glowing golden beads flying through the air, motion blur, sparks",
@@ -455,18 +455,18 @@
   "neg": ""
  },
  "dl_incense": {
-  "prompt": "no humans, close-up of a burning incense stick under a small roof in the rain, smoke",
-  "seed": 5362,
+  "prompt": "no humans, still life, close-up, a single thin incense stick standing in a small bronze censer, a thin line of grey smoke, rain falling in the blurred background, stone yard",
+  "seed": 10202,
   "ref": null,
   "scale": 0,
-  "neg": ""
+  "neg": "fire, flames, burning roof, house"
  },
  "dl_touch": {
-  "prompt": "close-up, bandaged fingertip touching a red silk sleeve, rain",
-  "seed": 5369,
+  "prompt": "extreme close-up, hands only, a hand wrapped in white bandages reaching out, index fingertip touching the edge of a wide red silk sleeve cuff, heavy rain, water droplets, dark grey background",
+  "seed": 10303,
   "ref": null,
   "scale": 0,
-  "neg": ""
+  "neg": "neck, chest, cleavage, breasts, skin, face"
  },
  "ft_town": {
   "prompt": "market town street with a procession of white horses and silver crane banners, crowd, day",
@@ -476,11 +476,11 @@
   "neg": ""
  },
  "ft_hand": {
-  "prompt": "close-up, a young man's hand reaching toward a rider's stirrup, trembling",
-  "seed": 5383,
+  "prompt": "close-up, a bandaged hand reaching up toward a silver horse stirrup and a white boot, white horse flank, market street, day, low angle",
+  "seed": 10404,
   "ref": null,
   "scale": 0,
-  "neg": ""
+  "neg": "floor, table, wood"
  },
  "gv_bowl": {
   "prompt": "no humans, bowl of soup on a wooden table, salt jar beside it, steam",
@@ -490,11 +490,11 @@
   "neg": ""
  },
  "cf_envelope": {
-  "prompt": "no humans, a plain folded paper letter on wooden planks, dawn light",
-  "seed": 5397,
+  "prompt": "no humans, still life, close-up, a single folded white paper letter lying in the center of old wooden floor planks, soft dawn light, shallow depth of field",
+  "seed": 10505,
   "ref": null,
   "scale": 0,
-  "neg": ""
+  "neg": "wall, door"
  },
  "cf_open": {
   "prompt": "close-up, hands unfolding a plain paper letter, dawn light",
