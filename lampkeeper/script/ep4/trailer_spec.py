@@ -16,7 +16,7 @@ def spec(S, card, ep):
         S("gs_buckets", 1.0, "shake", ["speed"], None, ["splash"]),
         S("gs_snuff", 1.0, "shake", ["flash", "glow"], ep("Ren", "Snuff."), ["impact_big"]),
         S("gs_inked", 1.6, "push", ["drips"], None, []),
-        S("gs_kids", 1.8, "push", [], ep("Kid", "It says GUILTY! Backwards!"), []),
+        S("gs_crowd_laugh", 1.8, "push", [], ep("Kid", "It says GUILTY! Backwards!"), []),
         card("TWO DOORS", 1.4),
         S("rn_ren_roof", 4.4, "push", ["rain"], ep("System", "Both doors are being knocked on"), ["glitch"]),
         S("bt_jun", 3.6, "shake", ["rain", "drips"], ep("Jun", "Nine Heavens Thunder Talisman! Wait. It's wet."), []),
