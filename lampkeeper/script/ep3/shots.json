@@ -1,17 +1,17 @@
 {
  "bq_ren_cup": {
   "prompt": "{ren}, sitting at a low banquet table at night, holding a small white porcelain wine cup, sword with red tassel on his back, cold calm eyes, red lanterns, upper body",
-  "seed": 9107,
+  "seed": 31301,
   "ref": "ren",
   "scale": 0.35,
-  "neg": "multiple girls, multiple boys"
+  "neg": "multiple girls, multiple boys, wine glass, stemware, goblet, chair, katana"
  },
  "bq_feng_alarm": {
-  "prompt": "{feng}, seated at a banquet table at night, leaning forward, alarmed, reaching out one hand, red lanterns, upper body",
-  "seed": 9114,
+  "prompt": "{feng}, seated at a banquet table at night, leaning forward, alarmed, reaching out one hand, worried frown, red lanterns, upper body",
+  "seed": 31302,
   "ref": "feng",
   "scale": 0.35,
-  "neg": "multiple girls, multiple boys"
+  "neg": "multiple girls, multiple boys, smile, smirk, grin"
  },
  "bq_drink": {
   "prompt": "{ren}, head tilted back, drinking from a small white porcelain cup, eyes closed, banquet hall at night, red lanterns, close-up",

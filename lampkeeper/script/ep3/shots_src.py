@@ -35,9 +35,10 @@ def prog(key, kind, **kw):
 # ═════════════ character shots ═════════════
 # S01 hook / S09 toast — banquet
 img("bq_ren_cup", "{ren}, sitting at a low banquet table at night, holding a small white porcelain wine cup, sword "
-    "with red tassel on his back, cold calm eyes, red lanterns, upper body", ref="ren")
+    "with red tassel on his back, cold calm eyes, red lanterns, upper body", ref="ren", seed=31301,
+    neg=N1 + ", wine glass, stemware, goblet, chair, katana")
 img("bq_feng_alarm", "{feng}, seated at a banquet table at night, leaning forward, alarmed, reaching out one hand, "
-    "red lanterns, upper body", ref="feng")
+    "worried frown, red lanterns, upper body", ref="feng", seed=31302, neg=N1 + ", smile, smirk, grin")
 img("bq_drink", "{ren}, head tilted back, drinking from a small white porcelain cup, eyes closed, banquet hall at "
     "night, red lanterns, close-up", ref="ren")
 img("fj_ren_seat", "{ren}, sitting cross-legged at a low banquet table, watchful eyes, sword lying beside him, golden "
