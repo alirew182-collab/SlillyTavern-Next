@@ -909,9 +909,9 @@
  },
  "fd_ren_strain": {
   "src": "ts_poison",
-  "cx": 0.5,
-  "cy": 0.45,
-  "z": 1.2,
+  "cx": 0.45,
+  "cy": 0.3,
+  "z": 1.45,
   "flip": false,
   "grade": "cold"
  },

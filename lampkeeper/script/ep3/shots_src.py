@@ -278,7 +278,7 @@ view("fd_wickstep", "x_wickstep", 0.5, 0.5, 1.05, grade="dark")
 view("fd_ren_hit", "x_ren_pillar", 0.5, 0.45, 1.05, grade="dark")
 view("fd_count", "fd_ren_up", 0.5, 0.32, 1.8)
 view("fd_snuff", "x_snuff", 0.5, 0.5, 1.15, grade="cold")
-view("fd_ren_strain", "ts_poison", 0.5, 0.45, 1.2, grade="cold")
+view("fd_ren_strain", "ts_poison", 0.45, 0.3, 1.45, grade="cold")
 view("fd_patriarch", "fj_patriarch", 0.5, 0.45, 1.1, grade="cold")
 # S11
 view("rd_feng_close", "rd_feng", 0.5, 0.35, 1.6)
