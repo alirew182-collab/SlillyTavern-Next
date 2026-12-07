@@ -1,0 +1,1093 @@
+{
+ "bq_ren_cup": {
+  "src": "bq_ren_cup",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "bq_feng_alarm": {
+  "src": "bq_feng_alarm",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "bq_drink": {
+  "src": "bq_drink",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "fj_ren_seat": {
+  "src": "fj_ren_seat",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "fj_feng_seat": {
+  "src": "fj_feng_seat",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "fj_patriarch": {
+  "src": "fj_patriarch",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "fj_tao_pour": {
+  "src": "fj_tao_pour",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "fj_jin_wet": {
+  "src": "fj_jin_wet",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "sh_ren_eyes": {
+  "src": "sh_ren_eyes",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "sh_ren_hands": {
+  "src": "sh_ren_hands",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "ts_ren_stand": {
+  "src": "ts_ren_stand",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "ts_poison": {
+  "src": "ts_poison",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "ts_feng_stand": {
+  "src": "ts_feng_stand",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "in_lan": {
+  "src": "in_lan",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "in_ren": {
+  "src": "in_ren",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "in_flash_tao": {
+  "src": "in_flash_tao",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "in_jun": {
+  "src": "in_jun",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "in_lan_tea": {
+  "src": "in_lan_tea",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "in_lan_drink": {
+  "src": "in_lan_drink",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "in_lan_sleepy": {
+  "src": "in_lan_sleepy",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "in_lan_asleep": {
+  "src": "in_lan_asleep",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "in_jun_stairs": {
+  "src": "in_jun_stairs",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "rb_hands": {
+  "src": "rb_hands",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "rb_sword": {
+  "src": "rb_sword",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "rb_bow": {
+  "src": "rb_bow",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "rb_door": {
+  "src": "rb_door",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "cg_feng": {
+  "src": "cg_feng",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "cg_ren": {
+  "src": "cg_ren",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "cg_guards": {
+  "src": "cg_guards",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "cg_ren_stance": {
+  "src": "cg_ren_stance",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "cg_sweep": {
+  "src": "cg_sweep",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "cg_guard_fly": {
+  "src": "cg_guard_fly",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "cg_tap": {
+  "src": "cg_tap",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "cg_jin_pond": {
+  "src": "cg_jin_pond",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "cg_tao": {
+  "src": "cg_tao",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "fd_feng": {
+  "src": "fd_feng",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "fd_wings_close": {
+  "src": "fd_wings_close",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "fd_ren_up": {
+  "src": "fd_ren_up",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "fd_feng_breath": {
+  "src": "fd_feng_breath",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "fd_sword_throat": {
+  "src": "fd_sword_throat",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "fd_feng_kneel": {
+  "src": "fd_feng_kneel",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "fd_feng_up": {
+  "src": "fd_feng_up",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "rd_feng": {
+  "src": "rd_feng",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "rd_ren": {
+  "src": "rd_ren",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "fi_jun_stairs": {
+  "src": "fi_jun_stairs",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "fi_jun_throw": {
+  "src": "fi_jun_throw",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "fi_ren_arrive": {
+  "src": "fi_ren_arrive",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "fi_eel": {
+  "src": "fi_eel",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "fi_trim_self": {
+  "src": "fi_trim_self",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "fi_ren_rise": {
+  "src": "fi_ren_rise",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "fi_eel_tattoo": {
+  "src": "fi_eel_tattoo",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "fi_eel_flee": {
+  "src": "fi_eel_flee",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "rs_lan_grey": {
+  "src": "rs_lan_grey",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "rs_trim": {
+  "src": "rs_trim",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "rs_ren": {
+  "src": "rs_ren",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "rs_feng": {
+  "src": "rs_feng",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "rs_feng_kneel": {
+  "src": "rs_feng_kneel",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "rs_lan_wake": {
+  "src": "rs_lan_wake",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "rs_lan_smile": {
+  "src": "rs_lan_smile",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "bg_ren_roof": {
+  "src": "bg_ren_roof",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "bq_hall": {
+  "src": "bq_hall",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "in_inn_ext": {
+  "src": "in_inn_ext",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "in_flash_pouch": {
+  "src": "in_flash_pouch",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "in_pinch": {
+  "src": "in_pinch",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "rb_ribbon": {
+  "src": "rb_ribbon",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "cg_fortress": {
+  "src": "cg_fortress",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "cg_pond": {
+  "src": "cg_pond",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "cg_tao_glove": {
+  "src": "cg_tao_glove",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "fj_lamps": {
+  "src": "fj_lamps",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "fj_hands": {
+  "src": "fj_hands",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "fj_tao_thumb": {
+  "src": "fj_tao_thumb",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "fj_tao_cup": {
+  "src": "fj_tao_cup",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "ts_hand": {
+  "src": "ts_hand",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.1,
+  "flip": false,
+  "grade": "dark"
+ },
+ "fd_courtyard": {
+  "src": "fd_courtyard",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "fd_slash": {
+  "src": "fd_slash",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "fd_wings_break": {
+  "src": "fd_wings_break",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "rd_horses": {
+  "src": "rd_horses",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "rd_inn_far": {
+  "src": "rd_inn_far",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "fi_duck": {
+  "src": "fi_duck",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "fi_feng_blast": {
+  "src": "fi_feng_blast",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "fi_trim_burst": {
+  "src": "fi_trim_burst",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "fi_coils": {
+  "src": "fi_coils",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "rs_room": {
+  "src": "rs_room",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "rs_feng_hand": {
+  "src": "rs_feng_hand",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "rs_transfer": {
+  "src": "rs_transfer",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "bg_dawn": {
+  "src": "bg_dawn",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "bg_basin": {
+  "src": "bg_basin",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "bg_basin_black": {
+  "src": "bg_basin_black",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "hk_hall": {
+  "src": "bq_hall",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.1,
+  "flip": false,
+  "grade": null
+ },
+ "hk_ren_cup": {
+  "src": "bq_ren_cup",
+  "cx": 0.5,
+  "cy": 0.45,
+  "z": 1.1,
+  "flip": false,
+  "grade": null
+ },
+ "hk_cup": {
+  "src": "l_cup",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.15,
+  "flip": false,
+  "grade": "red"
+ },
+ "hk_feng": {
+  "src": "bq_feng_alarm",
+  "cx": 0.5,
+  "cy": 0.45,
+  "z": 1.1,
+  "flip": false,
+  "grade": null
+ },
+ "hk_drink": {
+  "src": "bq_drink",
+  "cx": 0.5,
+  "cy": 0.45,
+  "z": 1.1,
+  "flip": false,
+  "grade": null
+ },
+ "in_road": {
+  "src": "in_inn_ext",
+  "cx": 0.35,
+  "cy": 0.5,
+  "z": 1.35,
+  "flip": false,
+  "grade": null
+ },
+ "in_inn": {
+  "src": "in_inn_ext",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.05,
+  "flip": false,
+  "grade": null
+ },
+ "in_window": {
+  "src": "t_ren_window",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.05,
+  "flip": false,
+  "grade": "dawn"
+ },
+ "in_jun_talisman": {
+  "src": "in_jun_stairs",
+  "cx": 0.5,
+  "cy": 0.45,
+  "z": 1.1,
+  "flip": false,
+  "grade": null
+ },
+ "rb_lan_sleep": {
+  "src": "in_lan_asleep",
+  "cx": 0.5,
+  "cy": 0.45,
+  "z": 1.15,
+  "flip": false,
+  "grade": "dawn"
+ },
+ "cg_stairs": {
+  "src": "cg_fortress",
+  "cx": 0.5,
+  "cy": 0.6,
+  "z": 1.3,
+  "flip": false,
+  "grade": null
+ },
+ "cg_feng_lamp": {
+  "src": "cg_feng",
+  "cx": 0.5,
+  "cy": 0.3,
+  "z": 1.5,
+  "flip": false,
+  "grade": null
+ },
+ "cg_jin": {
+  "src": "gl_jin",
+  "cx": 0.5,
+  "cy": 0.45,
+  "z": 1.05,
+  "flip": false,
+  "grade": null
+ },
+ "cg_jin_close": {
+  "src": "gl_jin_close",
+  "cx": 0.5,
+  "cy": 0.45,
+  "z": 1.05,
+  "flip": false,
+  "grade": null
+ },
+ "cg_kid_flash": {
+  "src": "wl_kid_bow",
+  "cx": 0.5,
+  "cy": 0.45,
+  "z": 1.1,
+  "flip": false,
+  "grade": "sepia"
+ },
+ "cg_feng_laugh": {
+  "src": "f_feng_laugh",
+  "cx": 0.5,
+  "cy": 0.45,
+  "z": 1.05,
+  "flip": false,
+  "grade": null
+ },
+ "fj_hall": {
+  "src": "bq_hall",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0,
+  "flip": false,
+  "grade": "dawn"
+ },
+ "fj_jar": {
+  "src": "ic_jars",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.05,
+  "flip": false,
+  "grade": null
+ },
+ "fj_feng_close": {
+  "src": "fj_feng_seat",
+  "cx": 0.5,
+  "cy": 0.35,
+  "z": 1.5,
+  "flip": false,
+  "grade": null
+ },
+ "fj_transfer": {
+  "src": "fj_feng_seat",
+  "cx": 0.5,
+  "cy": 0.3,
+  "z": 1.35,
+  "flip": false,
+  "grade": "fire"
+ },
+ "sh_lanlamp": {
+  "src": "c_newlamp",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.15,
+  "flip": false,
+  "grade": "cold"
+ },
+ "sh_ren_face": {
+  "src": "c_face",
+  "cx": 0.5,
+  "cy": 0.45,
+  "z": 1.05,
+  "flip": false,
+  "grade": null
+ },
+ "sh_window": {
+  "src": "k_flicker",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.05,
+  "flip": false,
+  "grade": null
+ },
+ "sh_tea_flash": {
+  "src": "in_pinch",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.1,
+  "flip": false,
+  "grade": "sepia"
+ },
+ "sh_lan_flash": {
+  "src": "in_lan_drink",
+  "cx": 0.5,
+  "cy": 0.45,
+  "z": 1.1,
+  "flip": false,
+  "grade": "sepia"
+ },
+ "sh_pouch": {
+  "src": "in_flash_pouch",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.2,
+  "flip": false,
+  "grade": "cold"
+ },
+ "sh_ren_broken": {
+  "src": "k_ren_realize",
+  "cx": 0.5,
+  "cy": 0.45,
+  "z": 1.05,
+  "flip": false,
+  "grade": null
+ },
+ "ys_temple": {
+  "src": "v_temple",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.05,
+  "flip": false,
+  "grade": null
+ },
+ "ys_eel": {
+  "src": "v_eel_kneel",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.05,
+  "flip": false,
+  "grade": null
+ },
+ "ys_yanshu": {
+  "src": "v_yanshu",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.05,
+  "flip": false,
+  "grade": null
+ },
+ "ys_yanshu_close": {
+  "src": "v_yanshu",
+  "cx": 0.5,
+  "cy": 0.33,
+  "z": 1.7,
+  "flip": false,
+  "grade": null
+ },
+ "ys_bowl": {
+  "src": "vy_bowl",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.05,
+  "flip": false,
+  "grade": null
+ },
+ "ys_moon": {
+  "src": "v_moon_eye",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.05,
+  "flip": false,
+  "grade": null
+ },
+ "ts_patriarch": {
+  "src": "fj_patriarch",
+  "cx": 0.5,
+  "cy": 0.4,
+  "z": 1.35,
+  "flip": false,
+  "grade": "cold"
+ },
+ "ts_dark": {
+  "src": "bq_hall",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.15,
+  "flip": false,
+  "grade": "dark"
+ },
+ "ts_cup": {
+  "src": "l_cup",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.4,
+  "flip": false,
+  "grade": "red"
+ },
+ "ts_window": {
+  "src": "c_flame",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.1,
+  "flip": false,
+  "grade": null
+ },
+ "ts_ren_cup": {
+  "src": "bq_ren_cup",
+  "cx": 0.5,
+  "cy": 0.38,
+  "z": 1.4,
+  "flip": false,
+  "grade": null
+ },
+ "ts_feng": {
+  "src": "bq_feng_alarm",
+  "cx": 0.5,
+  "cy": 0.4,
+  "z": 1.35,
+  "flip": false,
+  "grade": null
+ },
+ "fd_window": {
+  "src": "fd_courtyard",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.1,
+  "flip": false,
+  "grade": "cold"
+ },
+ "fd_feng_wings": {
+  "src": "x_feng_wings",
+  "cx": 0.5,
+  "cy": 0.45,
+  "z": 1.05,
+  "flip": false,
+  "grade": "dark"
+ },
+ "fd_wickstep": {
+  "src": "x_wickstep",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.05,
+  "flip": false,
+  "grade": "dark"
+ },
+ "fd_ren_hit": {
+  "src": "x_ren_pillar",
+  "cx": 0.5,
+  "cy": 0.45,
+  "z": 1.05,
+  "flip": false,
+  "grade": "dark"
+ },
+ "fd_count": {
+  "src": "fd_ren_up",
+  "cx": 0.5,
+  "cy": 0.32,
+  "z": 1.8,
+  "flip": false,
+  "grade": null
+ },
+ "fd_snuff": {
+  "src": "x_snuff",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.15,
+  "flip": false,
+  "grade": "cold"
+ },
+ "fd_ren_strain": {
+  "src": "ts_poison",
+  "cx": 0.5,
+  "cy": 0.45,
+  "z": 1.2,
+  "flip": false,
+  "grade": "cold"
+ },
+ "fd_patriarch": {
+  "src": "fj_patriarch",
+  "cx": 0.5,
+  "cy": 0.45,
+  "z": 1.1,
+  "flip": false,
+  "grade": "cold"
+ },
+ "rd_feng_close": {
+  "src": "rd_feng",
+  "cx": 0.5,
+  "cy": 0.35,
+  "z": 1.6,
+  "flip": false,
+  "grade": null
+ },
+ "fi_inn": {
+  "src": "rd_inn_far",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.15,
+  "flip": false,
+  "grade": null
+ },
+ "fi_jun_memory": {
+  "src": "d_jun_kids",
+  "cx": 0.5,
+  "cy": 0.45,
+  "z": 1.1,
+  "flip": false,
+  "grade": "sepia"
+ },
+ "fi_jun_grin": {
+  "src": "fi_jun_stairs",
+  "cx": 0.5,
+  "cy": 0.35,
+  "z": 1.6,
+  "flip": false,
+  "grade": null
+ },
+ "fi_feng_wings": {
+  "src": "x_feng_wings",
+  "cx": 0.5,
+  "cy": 0.45,
+  "z": 1.1,
+  "flip": false,
+  "grade": "cold"
+ },
+ "fi_feng": {
+  "src": "rs_feng",
+  "cx": 0.5,
+  "cy": 0.45,
+  "z": 1.1,
+  "flip": false,
+  "grade": null
+ },
+ "fi_undertow": {
+  "src": "e_undertow",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.05,
+  "flip": false,
+  "grade": null
+ },
+ "fi_ren_under": {
+  "src": "e_underwater",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.05,
+  "flip": false,
+  "grade": null
+ },
+ "fi_wickstep": {
+  "src": "x_wickstep",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.15,
+  "flip": false,
+  "grade": "cold"
+ },
+ "fi_snuff": {
+  "src": "x_snuff",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.3,
+  "flip": false,
+  "grade": "dark"
+ },
+ "fi_water_fall": {
+  "src": "mb_collapse",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.05,
+  "flip": false,
+  "grade": null
+ },
+ "rs_lamp": {
+  "src": "c_newlamp",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.3,
+  "flip": false,
+  "grade": "cold"
+ },
+ "rs_window": {
+  "src": "rs_room",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.1,
+  "flip": false,
+  "grade": null
+ },
+ "rs_ren_reach": {
+  "src": "rs_trim",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.3,
+  "flip": false,
+  "grade": null
+ },
+ "rs_hug": {
+  "src": "l_hug",
+  "cx": 0.5,
+  "cy": 0.45,
+  "z": 1.05,
+  "flip": false,
+  "grade": "fire"
+ },
+ "rs_jun": {
+  "src": "j_sheepish",
+  "cx": 0.5,
+  "cy": 0.45,
+  "z": 1.05,
+  "flip": false,
+  "grade": null
+ },
+ "bg_hand_memory": {
+  "src": "fj_hands",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.1,
+  "flip": false,
+  "grade": "sepia"
+ },
+ "bg_hand_black": {
+  "src": "ts_hand",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.35,
+  "flip": false,
+  "grade": null
+ },
+ "bg_letter": {
+  "src": "cf_open",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.15,
+  "flip": false,
+  "grade": "dawn"
+ },
+ "bg_ren_eyes": {
+  "src": "bg_ren_roof",
+  "cx": 0.5,
+  "cy": 0.33,
+  "z": 1.8,
+  "flip": false,
+  "grade": null
+ },
+ "bg_glitch": {
+  "src": "a_ren_freeze",
+  "cx": 0.5,
+  "cy": 0.45,
+  "z": 1.05,
+  "flip": false,
+  "grade": null
+ },
+ "bg_flame": {
+  "src": "c_flame",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.15,
+  "flip": false,
+  "grade": null
+ },
+ "title": {
+  "prog": "title"
+ },
+ "black": {
+  "prog": "black"
+ },
+ "endcard": {
+  "prog": "endcard"
+ }
+}

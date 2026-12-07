@@ -48,6 +48,7 @@ CAST = {
     "JinHao": ("bm_daniel", 1.0, "en-gb"),
     "MoLing": ("af_nicole", 0.86, "en-us"),
     "Kid": ("af_sky", 1.08, "en-us"),
+    "Patriarch": ("am_adam", 0.84, "en-us"),
 }
 
 EMO_SPEED = {"panic": 1.1, "urgent": 1.08, "fast": 1.12, "shout": 1.03, "scream": 1.0, "roar": 0.95,
@@ -99,7 +100,7 @@ def trim(x, thr_db=-48, pre=0.02, post=0.06):
 PRON = {"Bai Ren": "Bye Ren", "Hu Lan": "Hoo Lahn", "Yan Shu": "Yahn Shoo", "Wu Shen": "Woo Shen",
         "Feng Tai": "Fung Tie", "Ah-Mei": "Ah May", "Lu Jun": "Loo Joon", "Jun": "Joon", "Ren": "Ren",
         "taels": "tails", "dantian": "dan tee en", "qi": "chee", "Pei": "Pay", "Gao": "Gow", "Su": "Soo",
-        "Jin Hao": "Jin How", "Mo Ling": "Mo Ling", "Xiao Bo": "Shyao Bo", "Moon-Dew": "Moon Dew"}
+        "Jin Hao": "Jin How", "Mo Ling": "Mo Ling", "Xiao Bo": "Shyao Bo", "Moon-Dew": "Moon Dew", "Feng Wuji": "Fung Woo Jee", "Wuji": "Woo Jee"}
 
 
 def tts_text(text):
@@ -165,6 +166,9 @@ def chain_for(speaker, emotion=""):
     if speaker == "JinHao":
         return Pedalboard([PitchShift(0.5), HighpassFilter(110), COMP, PeakFilter(1800, 3, 1.2),
                            Reverb(room_size=0.3, damping=0.6, wet_level=0.1, dry_level=0.95)])
+    if speaker == "Patriarch":
+        return Pedalboard([PitchShift(-1.5), HighpassFilter(55), COMP, LowShelfFilter(140, 3), PeakFilter(2500, 1.5, 1.0),
+                           Reverb(room_size=0.75, damping=0.45, wet_level=0.2, dry_level=0.92)])
     if speaker == "Eel":
         return Pedalboard([PitchShift(1.5), HighpassFilter(250), PeakFilter(5000, 5, 1.0), COMP,
                            Chorus(rate_hz=4, depth=0.2, mix=0.25),

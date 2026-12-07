@@ -1,0 +1,618 @@
+{
+ "bq_ren_cup": {
+  "prompt": "{ren}, sitting at a low banquet table at night, holding a small white porcelain wine cup, sword with red tassel on his back, cold calm eyes, red lanterns, upper body",
+  "seed": 9107,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "bq_feng_alarm": {
+  "prompt": "{feng}, seated at a banquet table at night, leaning forward, alarmed, reaching out one hand, red lanterns, upper body",
+  "seed": 9114,
+  "ref": "feng",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "bq_drink": {
+  "prompt": "{ren}, head tilted back, drinking from a small white porcelain cup, eyes closed, banquet hall at night, red lanterns, close-up",
+  "seed": 9121,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "fj_ren_seat": {
+  "prompt": "{ren}, sitting cross-legged at a low banquet table, watchful eyes, sword lying beside him, golden cups, red lanterns, night, upper body",
+  "seed": 9128,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "fj_feng_seat": {
+  "prompt": "{feng}, sitting at a low banquet table, holding a wine cup, glancing sideways, tired eyes, red lanterns, night, upper body",
+  "seed": 9135,
+  "ref": "feng",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "fj_patriarch": {
+  "prompt": "1man, solo, old man, long white beard, long white hair, white and silver hanfu robes, silver crane crown, stern dignified face, seated on a high dais, raising a golden wine cup, banquet hall at night, red lanterns, white crane banners",
+  "seed": 9142,
+  "ref": null,
+  "scale": 0,
+  "neg": "multiple girls, multiple boys, young, girl, woman"
+ },
+ "fj_tao_pour": {
+  "prompt": "{tao}, pouring tea from a teapot into a white cup with black gloved hands, gentle smile, banquet table, red lanterns, night, upper body",
+  "seed": 9149,
+  "ref": "tao",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "fj_jin_wet": {
+  "prompt": "{jinhao}, soaked, wet hair, wrapped in a grey blanket, sitting at a banquet table, sulking, glaring, red lanterns, night",
+  "seed": 9156,
+  "ref": "jinhao",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "sh_ren_eyes": {
+  "prompt": "{ren}, close-up, eyes, faint amber light reflected in his pupils, banquet lanterns blurred behind, night",
+  "seed": 9163,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "sh_ren_hands": {
+  "prompt": "{ren}, looking down at his own open trembling hands, horrified, red lanterns, night, upper body",
+  "seed": 9170,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "ts_ren_stand": {
+  "prompt": "{ren}, standing up from a banquet table, determined, sword on back, guests seated around, red lanterns, night, cowboy shot",
+  "seed": 9177,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "ts_poison": {
+  "prompt": "{ren}, close-up, clutching his chest, dark veins on his neck, sweat, pale, gritted teeth, red lanterns, night",
+  "seed": 9184,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "ts_feng_stand": {
+  "prompt": "{feng}, standing up from a banquet table, white feather cloak, defiant, looking up at someone, red lanterns, night, cowboy shot",
+  "seed": 9191,
+  "ref": "feng",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "in_lan": {
+  "prompt": "{lan}, sitting at a wooden table in an old inn, chin on hand, teasing smile, sword leaning on the table, afternoon light, upper body",
+  "seed": 9198,
+  "ref": "lan",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys, thighs, cleavage, bare shoulders, off shoulder, bare legs"
+ },
+ "in_ren": {
+  "prompt": "{ren}, sitting at a wooden inn table, looking up worriedly, afternoon light, upper body",
+  "seed": 9205,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "in_flash_tao": {
+  "prompt": "{tao}, holding out a small white cloth pouch in a black gloved hand, gentle smile, corridor, upper body",
+  "seed": 9212,
+  "ref": "tao",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "in_jun": {
+  "prompt": "{jun}, sitting at an inn table, leaning in, horrified, whispering, afternoon light, upper body",
+  "seed": 9219,
+  "ref": "jun",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "in_lan_tea": {
+  "prompt": "{lan}, holding a chipped clay tea cup in both hands, amused smile, old inn, afternoon light, upper body",
+  "seed": 9226,
+  "ref": "lan",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys, thighs, cleavage, bare shoulders, off shoulder, bare legs"
+ },
+ "in_lan_drink": {
+  "prompt": "{lan}, drinking tea from a chipped clay cup, eyes closed, old inn, afternoon light, close-up",
+  "seed": 9233,
+  "ref": "lan",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys, thighs, cleavage, bare shoulders, off shoulder, bare legs"
+ },
+ "in_lan_sleepy": {
+  "prompt": "{lan}, drowsy, half-closed eyes, soft smile, head resting on her hand, inn table, golden afternoon light, upper body",
+  "seed": 9240,
+  "ref": "lan",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys, thighs, cleavage, bare shoulders, off shoulder, bare legs"
+ },
+ "in_lan_asleep": {
+  "prompt": "{lan}, asleep in a bed under a blanket, peaceful face, crimson hair on the pillow, a sheathed sword beside the bed, inn room, dusk light",
+  "seed": 9247,
+  "ref": "lan",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys, thighs, cleavage, bare shoulders, off shoulder, bare legs"
+ },
+ "in_jun_stairs": {
+  "prompt": "{jun}, standing at the top of a wooden staircase in an inn, holding up yellow paper talismans and a broom handle, nervous determined grin, dusk",
+  "seed": 9254,
+  "ref": "jun",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "rb_hands": {
+  "prompt": "close-up, hands only, a young man's hands carefully untying a red silk tassel ribbon from a sword hilt, dusk light, rays",
+  "seed": 9261,
+  "ref": null,
+  "scale": 0,
+  "neg": "face, multiple girls, multiple boys"
+ },
+ "rb_sword": {
+  "prompt": "{ren}, from behind, slinging a sheathed sword with a red tassel onto his back, inn room, dusk light, rays",
+  "seed": 9268,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "rb_bow": {
+  "prompt": "{ren}, bowing deeply toward a bed, fists together, inn room, dusk light, rays, side view",
+  "seed": 9275,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "rb_door": {
+  "prompt": "{ren}, from behind, walking out through an open door, sword on back, dusk light, dust",
+  "seed": 9282,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "cg_feng": {
+  "prompt": "{feng}, standing at the top of stone stairs at a fortress gate, arms crossed, white feather cloak, tired cold eyes, day, cowboy shot",
+  "seed": 9289,
+  "ref": "feng",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "cg_ren": {
+  "prompt": "{ren}, standing on stone stairs at a fortress gate, a sheathed sword with a red tassel on his back, calm, day, cowboy shot",
+  "seed": 9296,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "cg_guards": {
+  "prompt": "2boys, two burly guards in black and gold armor, gold knuckle dusters, charging forward, fortress gate, day, dynamic, motion blur",
+  "seed": 9303,
+  "ref": null,
+  "scale": 0,
+  "neg": "girl, woman"
+ },
+ "cg_ren_stance": {
+  "prompt": "{ren}, low stance, holding a sheathed sword like a broom, calm eyes, fortress gate, day, full body",
+  "seed": 9310,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "cg_sweep": {
+  "prompt": "{ren}, sweeping a sheathed sword low across the ground, dust cloud, dynamic, motion blur, fortress gate, day",
+  "seed": 9317,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "cg_guard_fly": {
+  "prompt": "1boy, solo, burly guard in black and gold armor flying backward through the air, dust, impact, fortress courtyard, day, dynamic, motion blur",
+  "seed": 9324,
+  "ref": null,
+  "scale": 0,
+  "neg": "girl, woman"
+ },
+ "cg_tap": {
+  "prompt": "{ren}, thrusting the tip of a sheathed sword forward, calm, dust, fortress gate, day, dynamic",
+  "seed": 9331,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "cg_jin_pond": {
+  "prompt": "{jinhao}, sitting waist-deep in a koi pond, soaked brocade robe, lotus leaf on his head, koi fish, shocked, open mouth, humiliated, day",
+  "seed": 9338,
+  "ref": "jinhao",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys, smile, smug"
+ },
+ "cg_tao": {
+  "prompt": "{tao}, standing beside gift carts at a fortress gate, gentle smile, black leather gloves, day, upper body",
+  "seed": 9345,
+  "ref": "tao",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "fd_feng": {
+  "prompt": "{feng}, drawing a sword in a moonlit stone courtyard, white feather cloak, determined, night, cowboy shot",
+  "seed": 9352,
+  "ref": "feng",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "fd_wings_close": {
+  "prompt": "{feng}, leaping, four huge wings of white steel qi spreading behind him, night sky, moon, dynamic, low angle",
+  "seed": 9359,
+  "ref": "feng",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "fd_ren_up": {
+  "prompt": "{ren}, getting up from a stone floor, wiping blood from his lip, dark veins on his neck, pale, night, moonlit courtyard",
+  "seed": 9366,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "fd_feng_breath": {
+  "prompt": "{feng}, close-up, inhaling sharply, mouth open, cold breath vapor, moonlight, night",
+  "seed": 9373,
+  "ref": "feng",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "fd_sword_throat": {
+  "prompt": "{feng}, close-up, the tip of a sword sheath pressed against his throat, frozen, sweat, wide eyes, moonlight, night",
+  "seed": 9380,
+  "ref": "feng",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "fd_feng_kneel": {
+  "prompt": "{feng}, kneeling on one knee in a moonlit courtyard, panting, wry smile, sword on the ground, night",
+  "seed": 9387,
+  "ref": "feng",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "fd_feng_up": {
+  "prompt": "{feng}, standing, throwing his white feather cloak over his shoulder, resolute, red lanterns, night, cowboy shot",
+  "seed": 9394,
+  "ref": "feng",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "rd_feng": {
+  "prompt": "{feng}, riding a white horse at night, galloping, cloak streaming, moonlight, side view",
+  "seed": 9401,
+  "ref": "feng",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "rd_ren": {
+  "prompt": "{ren}, riding a brown horse at night, galloping, pale, determined, moonlight, side view",
+  "seed": 9408,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "fi_jun_stairs": {
+  "prompt": "{jun}, standing at the top of a wooden staircase at night, holding yellow paper talismans and a broom handle, bleeding lip, grinning, black water below",
+  "seed": 9415,
+  "ref": "jun",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "fi_jun_throw": {
+  "prompt": "{jun}, throwing a glowing yellow paper talisman, shouting, wooden stairs, night, dynamic, motion blur",
+  "seed": 9422,
+  "ref": "jun",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "fi_ren_arrive": {
+  "prompt": "{ren}, bursting through an inn door at night, soaked, sword on back, black water around his ankles, determined",
+  "seed": 9429,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "fi_eel": {
+  "prompt": "{eel}, standing in a flooded inn at night, black water swirling around him, glaring, eel tattoo on throat, moonlight",
+  "seed": 9436,
+  "ref": "eel",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "fi_trim_self": {
+  "prompt": "{ren}, underwater, pressing two fingers to his own chest, amber flame glowing from his chest, bubbles, dark water",
+  "seed": 9443,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "fi_ren_rise": {
+  "prompt": "{ren}, rising out of black water, soaked, faint amber glow around him, calm smirk, night, flooded inn",
+  "seed": 9450,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "fi_eel_tattoo": {
+  "prompt": "{eel}, close-up, throat, black eel tattoo on his neck, black cloth mask, glaring, night",
+  "seed": 9457,
+  "ref": "eel",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "fi_eel_flee": {
+  "prompt": "{eel}, from behind, fleeing into black water and mist, river at night, moonlight",
+  "seed": 9464,
+  "ref": "eel",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "rs_lan_grey": {
+  "prompt": "{lan}, lying in bed, pale grey skin, bluish lips, eyes closed, ill, blanket, candlelight, night",
+  "seed": 9471,
+  "ref": "lan",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys, thighs, cleavage, bare shoulders, off shoulder, bare legs"
+ },
+ "rs_trim": {
+  "prompt": "{ren}, kneeling by a bed, two glowing amber fingertips touching a pale wrist, candlelight, night",
+  "seed": 9478,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "rs_ren": {
+  "prompt": "{ren}, kneeling at a bedside, head bowed, hand on his own chest, sad, soaked, candlelight, night, upper body",
+  "seed": 9485,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "rs_feng": {
+  "prompt": "{feng}, soaked, standing in a candlelit inn room, serious, white feather cloak dripping, night, upper body",
+  "seed": 9492,
+  "ref": "feng",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "rs_feng_kneel": {
+  "prompt": "{feng}, kneeling at a bedside, holding a pale hand, solemn, soaked, candlelight, night",
+  "seed": 9499,
+  "ref": "feng",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "rs_lan_wake": {
+  "prompt": "{lan}, lying in bed, eyes half open, waking, annoyed glare, candlelight, night",
+  "seed": 9506,
+  "ref": "lan",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys, thighs, cleavage, bare shoulders, off shoulder, bare legs"
+ },
+ "rs_lan_smile": {
+  "prompt": "{lan}, lying in bed, tired warm smile, candlelight, night, close-up",
+  "seed": 9513,
+  "ref": "lan",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys, thighs, cleavage, bare shoulders, off shoulder, bare legs"
+ },
+ "bg_ren_roof": {
+  "prompt": "{ren}, sitting on an inn roof at dawn, holding a folded letter, mist over the river, thoughtful, upper body",
+  "seed": 9520,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "bq_hall": {
+  "prompt": "no humans, scenery, lavish chinese banquet hall at night, long low tables, red lanterns, golden cups, white crane banners, candles, wide shot",
+  "seed": 9527,
+  "ref": null,
+  "scale": 0,
+  "neg": ""
+ },
+ "in_inn_ext": {
+  "prompt": "no humans, scenery, old wooden inn on a riverbank by a ford, willow trees, mountain road, afternoon sun, wide shot",
+  "seed": 9534,
+  "ref": null,
+  "scale": 0,
+  "neg": ""
+ },
+ "in_flash_pouch": {
+  "prompt": "close-up, hands only, black leather gloved hand holding a small white cloth pouch tied with string, teal sleeve",
+  "seed": 9541,
+  "ref": null,
+  "scale": 0,
+  "neg": "face, multiple girls, multiple boys"
+ },
+ "in_pinch": {
+  "prompt": "close-up, hands only, fingers dropping a pinch of white powder into a chipped clay tea cup of hot tea, steam, wooden table, afternoon light",
+  "seed": 9548,
+  "ref": null,
+  "scale": 0,
+  "neg": "face, multiple girls, multiple boys"
+ },
+ "rb_ribbon": {
+  "prompt": "no humans, still life, close-up, red silk tassel ribbon on the hilt of a sheathed sword leaning against a bed, dusk light, rays, dust",
+  "seed": 9555,
+  "ref": null,
+  "scale": 0,
+  "neg": ""
+ },
+ "cg_fortress": {
+  "prompt": "no humans, scenery, grey stone fortress on a cliff, long stone stairs, white crane banners, mountains, clouds, day, wide shot",
+  "seed": 9562,
+  "ref": null,
+  "scale": 0,
+  "neg": ""
+ },
+ "cg_pond": {
+  "prompt": "no humans, ornamental koi pond with a huge splash, lotus leaves, koi fish, fortress garden, day",
+  "seed": 9569,
+  "ref": null,
+  "scale": 0,
+  "neg": ""
+ },
+ "cg_tao_glove": {
+  "prompt": "close-up, hands only, pulling tight a black leather glove, teal sleeve, day",
+  "seed": 9576,
+  "ref": null,
+  "scale": 0,
+  "neg": "face, multiple girls, multiple boys"
+ },
+ "fj_lamps": {
+  "prompt": "banquet hall at night full of seated guests, a small glowing flame floating above every head, red lanterns, wide shot, from above",
+  "seed": 9583,
+  "ref": null,
+  "scale": 0,
+  "neg": ""
+ },
+ "fj_hands": {
+  "prompt": "close-up, hands only, white gloved servant hands pouring wine from jugs into golden cups on a banquet table, candlelight",
+  "seed": 9590,
+  "ref": null,
+  "scale": 0,
+  "neg": "face, multiple girls, multiple boys"
+ },
+ "fj_tao_thumb": {
+  "prompt": "extreme close-up, black leather gloved thumb wiping the rim of a white porcelain tea cup, candlelight, banquet table",
+  "seed": 9597,
+  "ref": null,
+  "scale": 0,
+  "neg": "face, multiple girls, multiple boys"
+ },
+ "fj_tao_cup": {
+  "prompt": "no humans, still life, close-up, untouched white porcelain tea cup on a red tablecloth, a wet ring beside it, candlelight",
+  "seed": 9604,
+  "ref": null,
+  "scale": 0,
+  "neg": ""
+ },
+ "ts_hand": {
+  "prompt": "close-up, hands only, black leather gloved hand pouring dark wine from a jug into a white porcelain cup, darkness, single candle",
+  "seed": 9611,
+  "ref": null,
+  "scale": 0,
+  "neg": "face, multiple girls, multiple boys, white glove"
+ },
+ "fd_courtyard": {
+  "prompt": "no humans, scenery, stone fortress courtyard at night, white crane banners, red lanterns, full moon, wide shot",
+  "seed": 9618,
+  "ref": null,
+  "scale": 0,
+  "neg": ""
+ },
+ "fd_slash": {
+  "prompt": "no humans, white steel qi slash carving a deep gash in a stone courtyard floor, sparks, debris, night, dynamic",
+  "seed": 9625,
+  "ref": null,
+  "scale": 0,
+  "neg": ""
+ },
+ "fd_wings_break": {
+  "prompt": "no humans, wings of white wind qi shattering into glowing feathers, night sky, sparks, dynamic",
+  "seed": 9632,
+  "ref": null,
+  "scale": 0,
+  "neg": ""
+ },
+ "rd_horses": {
+  "prompt": "two riders galloping on horses along a dark river road at night, moonlight, motion blur, wide shot, from behind",
+  "seed": 9639,
+  "ref": null,
+  "scale": 0,
+  "neg": ""
+ },
+ "rd_inn_far": {
+  "prompt": "no humans, scenery, old wooden inn by a river at night, flooded with black water, silver foam, moonlight, wide shot",
+  "seed": 9646,
+  "ref": null,
+  "scale": 0,
+  "neg": ""
+ },
+ "fi_duck": {
+  "prompt": "no humans, explosion of golden lightning shaped like a giant duck, sparks, black water splashing, wooden stairs, night",
+  "seed": 9653,
+  "ref": null,
+  "scale": 0,
+  "neg": ""
+ },
+ "fi_feng_blast": {
+  "prompt": "no humans, white wind qi blast exploding through black water inside a wooden inn, debris, splinters, night, dynamic",
+  "seed": 9660,
+  "ref": null,
+  "scale": 0,
+  "neg": ""
+ },
+ "fi_trim_burst": {
+  "prompt": "no humans, burst of amber and blue fire exploding upward through black water, steam, night, dynamic",
+  "seed": 9667,
+  "ref": null,
+  "scale": 0,
+  "neg": ""
+ },
+ "fi_coils": {
+  "prompt": "no humans, three huge coils of black water like eels lashing through a flooded inn, silver foam, night, dynamic",
+  "seed": 9674,
+  "ref": null,
+  "scale": 0,
+  "neg": ""
+ },
+ "rs_room": {
+  "prompt": "no humans, scenery, small inn bedroom at night, single candle, wet floor, bed with red blanket",
+  "seed": 9681,
+  "ref": null,
+  "scale": 0,
+  "neg": ""
+ },
+ "rs_feng_hand": {
+  "prompt": "close-up, hands only, a hand in a white sleeve gripping a bandaged wrist, stopping it, candlelight",
+  "seed": 9688,
+  "ref": null,
+  "scale": 0,
+  "neg": "face, multiple girls, multiple boys"
+ },
+ "rs_transfer": {
+  "prompt": "no humans, a ribbon of golden light flowing between two small oil lamp flames, embers, dark room",
+  "seed": 9695,
+  "ref": null,
+  "scale": 0,
+  "neg": ""
+ },
+ "bg_dawn": {
+  "prompt": "no humans, scenery, roof of a riverside inn at dawn, mist on the river, pale golden sky",
+  "seed": 9702,
+  "ref": null,
+  "scale": 0,
+  "neg": ""
+ },
+ "bg_basin": {
+  "prompt": "close-up, hands only, black leather gloved hands washing in a bronze basin of clear water, dawn light",
+  "seed": 9709,
+  "ref": null,
+  "scale": 0,
+  "neg": "face, multiple girls, multiple boys"
+ },
+ "bg_basin_black": {
+  "prompt": "close-up, hands only, black leather gloved hands in a bronze basin, the water turning ink black, swirling, dawn light",
+  "seed": 9716,
+  "ref": null,
+  "scale": 0,
+  "neg": "face, multiple girls, multiple boys"
+ }
+}
