@@ -126,7 +126,7 @@ def thumb3_a():
 
 
 def thumb3_b():
-    """Split: Ren with the cup (left) | Feng alarmed (right), Lan's lamp at 7 hours."""
+    """Split: Ren with the cup (left) | Feng alarmed (right)."""
     left = pop(load("bq_ren_cup", 0.5, 0.42, 1.3)).crop((TW // 4, 0, TW // 4 + TW // 2, TH))
     right = pop(load("bq_feng_alarm", 0.5, 0.4, 1.3)).crop((TW // 4, 0, TW // 4 + TW // 2, TH))
     im = Image.new("RGB", (TW, TH))
@@ -135,7 +135,6 @@ def thumb3_b():
     im = vign(im, 0.4)
     d = ImageDraw.Draw(im)
     d.polygon([(TW // 2 - 6, 0), (TW // 2 + 14, 0), (TW // 2 + 6, TH), (TW // 2 - 14, TH)], fill=(255, 190, 90))
-    im = lamp_badge(im, "HU LAN", "7 HOURS", TW // 2 + 40, 30, 0.95)
     return big_text(im, [("HE KNEW", None), ("IT WAS POISON", (255, 90, 70))], TW // 2, 450, 104, align="center")
 
 
