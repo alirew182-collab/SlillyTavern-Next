@@ -144,8 +144,35 @@ def thumb3_c():
     return big_text(im, [("BROOM FORM:", None), ("MOPPING.", (120, 200, 255))], 40, 40, 116)
 
 
+# ── Episode 4 ──
+def thumb4_a():
+    """Tao in the frozen jade rain, holding the lamp."""
+    im = vign(pop(load("jr_palm", 0.5, 0.45, 1.15), 1.25, 1.15)).convert("RGBA")
+    return big_text(im, [("THE KINDEST MAN", None), ("ON THE MOUNTAIN", (120, 255, 170))], TW - 40, 450, 100, align="right")
+
+
+def thumb4_b():
+    """Split: Ren (left) | Tao (right) in the rain — the traitor is family."""
+    left = pop(load("jr_ren", 0.5, 0.4, 1.3)).crop((TW // 4, 0, TW // 4 + TW // 2, TH))
+    right = pop(load("jr_tao", 0.5, 0.38, 1.4)).crop((TW // 4, 0, TW // 4 + TW // 2, TH))
+    im = Image.new("RGB", (TW, TH))
+    im.paste(left, (0, 0))
+    im.paste(right, (TW // 2, 0))
+    im = vign(im, 0.4)
+    d = ImageDraw.Draw(im)
+    d.polygon([(TW // 2 - 6, 0), (TW // 2 + 14, 0), (TW // 2 + 6, TH), (TW // 2 - 14, TH)], fill=(120, 255, 170))
+    return big_text(im, [("THE TRAITOR", None), ("IS FAMILY", (120, 255, 170))], TW // 2, 450, 110, align="center")
+
+
+def thumb4_c():
+    """The Censor's nephew with his own verdict in ink."""
+    im = vign(pop(load("gs_inked", 0.5, 0.42, 1.2), 1.25, 1.15)).convert("RGBA")
+    return big_text(im, [("HIS OWN", None), ("VERDICT.", (150, 180, 255))], 40, 40, 120)
+
+
 THUMBS = {1: (thumb_a, thumb_b, thumb_c), 2: (thumb2_a, thumb2_b, thumb2_c),
-          3: (thumb3_a, thumb3_b, thumb3_c)}
+          3: (thumb3_a, thumb3_b, thumb3_c),
+          4: (thumb4_a, thumb4_b, thumb4_c)}
 
 
 def main():
