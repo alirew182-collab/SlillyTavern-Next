@@ -46,6 +46,11 @@ Story, characters and world are original. Visuals, voices and music were made wi
 ## Tags (paste into the Tags field)
 murim, murim regression, regressor, return of the, cultivation anime, wuxia, xianxia, donghua, manhua, manhwa recap, system anime, op mc, revenge story, time travel, second chance, sect, martial arts anime, the lamp keeper returns, lamp keeper, episode 2, drowned bride, anime story, animated series, original series
 
+## Trailer — YouTube Short (`trailer_shorts.mp4`, 1080×1920)
+**Title:** Whose oil are you burning? 🔥 The Lamp Keeper Returns Ep2 #shorts
+**Description:** Nine days to save her. Rule four: a lamp can only be filled from another lamp. Full episode on the channel — “Nine Days”. #murim #manhua #donghua #anime #shorts
+Upload it as a Short, then in Studio set **Related video → Episode 2** so the Short links straight to the full episode. Same AI disclosure (Yes).
+
 ## AI-content disclosure (YouTube Studio → Details → “Altered or synthetic content”)
 Select **Yes** (synthetic voices and AI-generated images). Disclosure does not hurt reach; keep the last line of the description.
 Also: **Made for kids → No**, **Category → Film & Animation**, add this video to a **“The Lamp Keeper Returns” playlist** right after Episode 1, put the end screen elements over the end card (Episode 3 / playlist on the left frame, subscribe on the circle, 0:{endlen:02d} long), and pin a comment linking Episode 1. Upload `episode2_en.srt` as English captions if you prefer closed captions over the burned-in ones.
