@@ -182,7 +182,7 @@ def vsub(text, speaker):
     return np.asarray(im)
 
 
-def vertical(img):
+def vertical(img, head=True):
     """16:9 float frame → 9:16 Shorts canvas."""
     import cv2
     small = cv2.resize(img, (192, 108), interpolation=cv2.INTER_AREA)[:, 66:127]
@@ -194,9 +194,10 @@ def vertical(img):
     feather[:60] = ramp
     feather[-60:] = ramp[::-1]
     can[MAIN_Y:MAIN_Y + MAIN_H] = can[MAIN_Y:MAIN_Y + MAIN_H] * (1 - feather) + main * feather
-    t1, t2 = header()
-    R.rgba_over(can, t1, (VW - t1.shape[1]) // 2, 70)
-    R.rgba_over(can, t2, (VW - t2.shape[1]) // 2, 175)
+    if head:
+        t1, t2 = header()
+        R.rgba_over(can, t1, (VW - t1.shape[1]) // 2, 70)
+        R.rgba_over(can, t2, (VW - t2.shape[1]) // 2, 175)
     return can
 
 
@@ -234,12 +235,16 @@ def frames(tl, f0=0):
         t = fi / R.FPS
         seg = next((s for s in segs if s["t0"] <= t < s["t1"]), segs[-1])
         ln = seg["lines"][0]
-        if R.VIEWS.get(seg["v"], {}).get("prog") == "title":
-            base = R.finish(R.prog_frame(R.VIEWS["title"], t - seg["t0"], seg["t1"] - seg["t0"], t), t)
+        is_title = R.VIEWS.get(seg["v"], {}).get("prog") == "title"
+        if is_title:   # vertical title card: flame plate behind, our own two-line title (the 16:9 one would be cut)
+            fl = next((k for k in ("cf_flame", "c_flame", "r4_rule") if k in R.VIEWS), None)
+            bare = dict(seg, v=fl, lines=[{k: v for k, v in l.items() if k not in ("win", "lamp")}
+                                          for l in seg["lines"]])
+            base = R.render_frame(bare, t, []) * 0.55 if fl else np.zeros((R.H, R.W, 3), np.float32)
         else:
             bare = dict(seg, lines=[{k: v for k, v in l.items() if k not in ("win", "lamp")} for l in seg["lines"]])
             base = R.render_frame(bare, t, [])
-        img = vertical(np.clip(base, 0, 1))
+        img = vertical(np.clip(base, 0, 1), head=not is_title)
         a0 = ln["chime_at"] if ln.get("chime_at") is not None else ln["start"]
         if ln.get("win"):
             a1 = max(ln["end"] + 0.45, a0 + 2.4)
@@ -259,7 +264,21 @@ def frames(tl, f0=0):
                 im = vsub(s["text"], s["speaker"])
                 R.rgba_over(img, im, (VW - im.shape[1]) // 2, SUB_CY - im.shape[0] // 2)
                 break
-        if R.VIEWS.get(seg["v"], {}).get("prog") == "title" and t - seg["t0"] > 2.0:
+        if is_title:
+            import cv2
+            age = t - seg["t0"]
+            k = R.ease_out(age / 0.9)
+            y = 640
+            for i, part in enumerate(("THE LAMP KEEPER", "RETURNS")):
+                arr = _txt(part, _fit(part, "title", 120, 1000), (255, 214, 140, 255), 6, True)
+                sc = 1.12 - 0.12 * k
+                arr = cv2.resize(arr, (int(arr.shape[1] * sc), int(arr.shape[0] * sc)))
+                R.rgba_over(img, arr, (VW - arr.shape[1]) // 2, y, min(1, age / 0.6))
+                y += 170
+            s3 = f"EPISODE {EPN}  ·  {R.TITLE.upper()}"
+            im3 = _txt(s3, _fit(s3, "serif", 54, 980, "Bold"), (240, 232, 220, 255), 4)
+            R.rgba_over(img, im3, (VW - im3.shape[1]) // 2, y + 30, min(1, max(0, age - 0.6) / 0.5))
+        if is_title and t - seg["t0"] > 2.0:
             s2 = f"EPISODE {EPN} — NOW ON THE CHANNEL"
             im = _txt(s2, _fit(s2, "serif", 50, 980, "Bold"), (240, 230, 215, 255), 4)
             R.rgba_over(img, im, (VW - im.shape[1]) // 2, 1560, min(1, (t - seg["t0"] - 2.0) / 0.5))
