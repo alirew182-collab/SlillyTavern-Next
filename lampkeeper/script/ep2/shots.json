@@ -336,11 +336,11 @@
   "neg": ""
  },
  "mb_pin": {
-  "prompt": "close-up, fingers pinching a silver crescent hairpin in wet black hair, bright amber spark",
-  "seed": 5243,
+  "prompt": "extreme close-up, silver crescent moon hairpin stuck in wet black hair, a fingertip touching it, bright amber fire spark bursting from the hairpin, water droplets, dark background",
+  "seed": 9808,
   "ref": null,
   "scale": 0,
-  "neg": ""
+  "neg": "eye, eyes, face, multiple girls"
  },
  "mb_collapse": {
   "prompt": "no humans, a tower of black water collapsing onto a stone floor, huge splash, night",
@@ -378,11 +378,11 @@
   "neg": ""
  },
  "wl_hands": {
-  "prompt": "close-up, a woman's hand adjusting a small child's grip on a broom handle, sunlight",
-  "seed": 5285,
+  "prompt": "close-up, hands only, two small child hands gripping a wooden broom handle like a sword hilt, a woman's hand in a red sleeve resting on top guiding them, sunlight, petals, bokeh",
+  "seed": 9909,
   "ref": null,
   "scale": 0,
-  "neg": ""
+  "neg": "face, multiple girls"
  },
  "gl_gate": {
   "prompt": "golden carriages with coin banners at a mountain sect gate, guards, crowd, day",

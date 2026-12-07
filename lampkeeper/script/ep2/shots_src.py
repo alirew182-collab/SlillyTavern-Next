@@ -134,7 +134,9 @@ img("mb_salt", "no humans, a line of white salt on wet stone floor, black water 
 img("mb_memory", "no humans, small lonely grave stone by a river at dusk, willow trees, mist", neg="",
     z="No people. A small lonely grave stone on a riverbank at dusk, weeping willow trees, a little wooden ferry pier, "
       "mist on the water, melancholy.")
-img("mb_pin", "close-up, fingers pinching a silver crescent hairpin in wet black hair, bright amber spark", neg="",
+img("mb_pin", "extreme close-up, silver crescent moon hairpin stuck in wet black hair, a fingertip touching it, bright "
+    "amber fire spark bursting from the hairpin, water droplets, dark background", seed=9808,
+    neg="eye, eyes, face, multiple girls",
     z="Extreme close-up: a young man's fingers pinch a silver crescent-moon hairpin in a woman's wet black hair; a bright "
       "amber spark with a blue core bursts at the touch; water droplets; dynamic.")
 img("mb_collapse", "no humans, a tower of black water collapsing onto a stone floor, huge splash, night", neg="",
@@ -152,7 +154,9 @@ img("d1_pour", "close-up, hands tilting a small clay oil lamp over another clay 
 img("d1_list", "no humans, papers and an ink brush on a wooden desk beside a candle, night", neg="",
     z="No people. Scattered sheets of paper covered in blurry ink brush strokes, an ink stone and a brush on a wooden "
       "desk beside a single candle at night. No readable text.")
-img("wl_hands", "close-up, a woman's hand adjusting a small child's grip on a broom handle, sunlight", neg="",
+img("wl_hands", "close-up, hands only, two small child hands gripping a wooden broom handle like a sword hilt, a "
+    "woman's hand in a red sleeve resting on top guiding them, sunlight, petals, bokeh", seed=9909,
+    neg="face, multiple girls",
     z="Close-up: a woman's hand in a red sleeve gently adjusts a small child's grip on a wooden broom handle; warm "
       "morning sunlight, petals drifting; tender.")
 img("gl_gate", "golden carriages with coin banners at a mountain sect gate, guards, crowd, day", neg="",
