@@ -67,9 +67,11 @@
  },
  "ts_poison": {
   "src": "ts_poison",
-  "cx": 0.5,
-  "cy": 0.5,
-  "z": 1.0
+  "cx": 0.45,
+  "cy": 0.3,
+  "z": 1.45,
+  "flip": false,
+  "grade": null
  },
  "ts_feng_stand": {
   "src": "ts_feng_stand",
@@ -217,9 +219,11 @@
  },
  "fd_wings_close": {
   "src": "fd_wings_close",
-  "cx": 0.5,
-  "cy": 0.5,
-  "z": 1.0
+  "cx": 0.33,
+  "cy": 0.42,
+  "z": 1.45,
+  "flip": false,
+  "grade": null
  },
  "fd_ren_up": {
   "src": "fd_ren_up",

@@ -270,6 +270,8 @@ view("ts_window", "c_flame", 0.5, 0.5, 1.1)
 view("ts_ren_cup", "bq_ren_cup", 0.5, 0.38, 1.4)
 view("ts_feng", "bq_feng_alarm", 0.5, 0.4, 1.35)
 # S10
+view("fd_wings_close", "fd_wings_close", 0.33, 0.42, 1.45)
+view("ts_poison", "ts_poison", 0.45, 0.3, 1.45)
 view("fd_window", "fd_courtyard", 0.5, 0.5, 1.1, grade="cold")
 view("fd_feng_wings", "x_feng_wings", 0.5, 0.45, 1.05, grade="dark")
 view("fd_wickstep", "x_wickstep", 0.5, 0.5, 1.05, grade="dark")
