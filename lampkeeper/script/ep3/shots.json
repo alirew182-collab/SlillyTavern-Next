@@ -196,11 +196,11 @@
   "neg": "multiple girls, multiple boys"
  },
  "cg_guards": {
-  "prompt": "2boys, two burly guards in black and gold armor, gold knuckle dusters, charging forward, fortress gate, day, dynamic, motion blur",
-  "seed": 9303,
+  "prompt": "2boys, two burly chinese guards, black robes with gold trim, bald, gold knuckle dusters, charging, fortress gate, day, dynamic",
+  "seed": 31305,
   "ref": null,
   "scale": 0,
-  "neg": "girl, woman"
+  "neg": "girl, woman, mecha, robot, helmet, knight, full armor"
  },
  "cg_ren_stance": {
   "prompt": "{ren}, low stance, holding a sheathed sword like a broom, calm eyes, fortress gate, day, full body",
@@ -210,11 +210,11 @@
   "neg": "multiple girls, multiple boys"
  },
  "cg_sweep": {
-  "prompt": "{ren}, sweeping a sheathed sword low across the ground, dust cloud, dynamic, motion blur, fortress gate, day",
-  "seed": 9317,
+  "prompt": "{ren}, swinging a long black scabbard low across the ground, sword in sheath, dust cloud, dynamic, day",
+  "seed": 31306,
   "ref": "ren",
   "scale": 0.35,
-  "neg": "multiple girls, multiple boys"
+  "neg": "multiple girls, multiple boys, unsheathed, blade, drawn sword, glowing blade"
  },
  "cg_guard_fly": {
   "prompt": "1boy, solo, burly guard in black and gold armor flying backward through the air, dust, impact, fortress courtyard, day, dynamic, motion blur",
@@ -224,11 +224,11 @@
   "neg": "girl, woman"
  },
  "cg_tap": {
-  "prompt": "{ren}, thrusting the tip of a sheathed sword forward, calm, dust, fortress gate, day, dynamic",
-  "seed": 9331,
+  "prompt": "{ren}, thrusting the end of a black scabbard forward, sword in sheath, calm, dust, day, dynamic",
+  "seed": 31307,
   "ref": "ren",
   "scale": 0.35,
-  "neg": "multiple girls, multiple boys"
+  "neg": "multiple girls, multiple boys, unsheathed, blade, drawn sword, glowing blade"
  },
  "cg_jin_pond": {
   "prompt": "{jinhao}, waist-deep in a koi pond, soaked, lotus leaf on head, shocked, open mouth, humiliated, day",

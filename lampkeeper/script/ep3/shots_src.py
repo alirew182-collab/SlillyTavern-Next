@@ -92,16 +92,16 @@ img("cg_feng", "{feng}, standing on stone stairs at a fortress gate, arms crosse
     "cowboy shot", ref="feng")
 img("cg_ren", "{ren}, standing on stone stairs at a fortress gate, a sheathed sword with a red tassel on his back, "
     "calm, day, cowboy shot", ref="ren")
-img("cg_guards", "2boys, two burly guards in black and gold armor, gold knuckle dusters, charging forward, fortress "
-    "gate, day, dynamic, motion blur", neg="girl, woman")
+img("cg_guards", "2boys, two burly chinese guards, black robes with gold trim, bald, gold knuckle dusters, charging, "
+    "fortress gate, day, dynamic", neg="girl, woman, mecha, robot, helmet, knight, full armor", seed=31305)
 img("cg_ren_stance", "{ren}, low stance, holding a sheathed sword like a broom, calm eyes, fortress gate, day, "
     "full body", ref="ren")
-img("cg_sweep", "{ren}, sweeping a sheathed sword low across the ground, dust cloud, dynamic, motion blur, fortress "
-    "gate, day", ref="ren")
+img("cg_sweep", "{ren}, swinging a long black scabbard low across the ground, sword in sheath, dust cloud, dynamic, "
+    "day", ref="ren", seed=31306, neg=N1 + ", unsheathed, blade, drawn sword, glowing blade")
 img("cg_guard_fly", "1boy, solo, burly guard in black and gold armor flying backward through the air, dust, impact, "
     "fortress courtyard, day, dynamic, motion blur", neg="girl, woman")
-img("cg_tap", "{ren}, thrusting the tip of a sheathed sword forward, calm, dust, fortress gate, day, dynamic",
-    ref="ren")
+img("cg_tap", "{ren}, thrusting the end of a black scabbard forward, sword in sheath, calm, dust, day, dynamic",
+    ref="ren", seed=31307, neg=N1 + ", unsheathed, blade, drawn sword, glowing blade")
 img("cg_jin_pond", "{jinhao}, waist-deep in a koi pond, soaked, lotus leaf on head, shocked, open mouth, "
     "humiliated, day", ref="jinhao", neg=N1 + ", smile, smug")
 img("cg_tao", "{tao}, standing beside gift carts at a fortress gate, gentle smile, black leather gloves, day, upper "
