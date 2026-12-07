@@ -1,0 +1,576 @@
+{
+ "mn_lan": {
+  "prompt": "{lan}, standing in a sunny courtyard, arms crossed, teasing smile, day, cowboy shot",
+  "seed": 10507,
+  "ref": "lan",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys, thighs, cleavage, bare shoulders, off shoulder, bare legs"
+ },
+ "mn_ren": {
+  "prompt": "{ren}, carrying two wooden buckets on a shoulder pole, sunny courtyard, day, upper body",
+  "seed": 10514,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "mn_buckets": {
+  "prompt": "{ren}, from behind, carrying water buckets on a shoulder pole up long stone stairs, mountain sect, day, wide shot",
+  "seed": 10521,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "mn_jun": {
+  "prompt": "{jun}, panicking, running toward viewer, waving arms, kitchen yard, day",
+  "seed": 10528,
+  "ref": "jun",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "mn_ren_well": {
+  "prompt": "{ren}, pulling a rope bucket up from a stone well, thoughtful, day, upper body",
+  "seed": 10535,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "mn_tao": {
+  "prompt": "{tao}, smiling warmly, reaching out a gloved hand, sunny courtyard, day, upper body",
+  "seed": 10542,
+  "ref": "tao",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "xb_sweep": {
+  "prompt": "{kid}, sweeping a sunny stone courtyard with a big broom, petals, day, full body",
+  "seed": 10549,
+  "ref": "kid",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "xb_fall": {
+  "prompt": "{kid}, fallen on his bottom in a courtyard, holding a broom, pouting, petals, day",
+  "seed": 10556,
+  "ref": "kid",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "xb_up": {
+  "prompt": "{kid}, standing up, determined, holding a broom like a sword, petals, day",
+  "seed": 10563,
+  "ref": "kid",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "xb_ren": {
+  "prompt": "{ren}, standing under a tree, watching, teary eyes, soft smile, petals, day, upper body",
+  "seed": 10570,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "gs_arrive": {
+  "prompt": "{gushan}, standing at a mountain sect gate, holding a long calligraphy brush, day, cowboy shot",
+  "seed": 10577,
+  "ref": "gushan",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "gs_brush": {
+  "prompt": "{gushan}, close-up, twirling a calligraphy brush, smug sneer, day",
+  "seed": 10584,
+  "ref": "gushan",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "gs_ren": {
+  "prompt": "{ren}, two wooden buckets on a shoulder pole, calm cold stare, sect courtyard, day, cowboy shot",
+  "seed": 10591,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "gs_strike": {
+  "prompt": "{gushan}, slashing a giant calligraphy brush, arcs of black ink flying, dynamic, day",
+  "seed": 10598,
+  "ref": "gushan",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "gs_buckets": {
+  "prompt": "{ren}, spinning with two water buckets on a shoulder pole, dodging, dynamic, motion blur, day",
+  "seed": 10605,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "gs_inked": {
+  "prompt": "{gushan}, face covered in black ink, ink dripping, shocked, humiliated, open mouth, day",
+  "seed": 10612,
+  "ref": "gushan",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys, smile, smug"
+ },
+ "gs_crowd": {
+  "prompt": "6+boys, young disciples in grey robes looking down at their feet, sect courtyard, day",
+  "seed": 10619,
+  "ref": null,
+  "scale": 0,
+  "neg": "woman"
+ },
+ "gs_crowd_laugh": {
+  "prompt": "6+boys, young disciples in grey robes laughing, pointing, sect courtyard, day",
+  "seed": 10626,
+  "ref": null,
+  "scale": 0,
+  "neg": "woman"
+ },
+ "tl_ren": {
+  "prompt": "{ren}, leaning in, whispering, dinner table, lantern light, evening, upper body",
+  "seed": 10633,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "tl_tao": {
+  "prompt": "{tao}, at a dinner table, listening, gentle smile, lantern light, evening, upper body",
+  "seed": 10640,
+  "ref": "tao",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "tl_lan": {
+  "prompt": "{lan}, at a dinner table, holding chopsticks, scolding, lantern light, evening, upper body",
+  "seed": 10647,
+  "ref": "lan",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys, thighs, cleavage, bare shoulders, off shoulder, bare legs"
+ },
+ "tl_jun": {
+  "prompt": "{jun}, whispering, hand beside mouth, conspiratorial, dinner table, lantern light, upper body",
+  "seed": 10654,
+  "ref": "jun",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "tl_jun_tao": {
+  "prompt": "2boys, brown-haired boy in green whispering to a smiling long-haired man in white and teal, dinner table, lantern light",
+  "seed": 10661,
+  "ref": null,
+  "scale": 0,
+  "neg": "girl, woman"
+ },
+ "th_tao": {
+  "prompt": "{tao}, kneeling before a black stone bowl of water at night, sad, candlelight, bare hands",
+  "seed": 10668,
+  "ref": "tao",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "rn_ren_roof": {
+  "prompt": "{ren}, crouching on a tiled roof in the rain at night, watching, soaked, upper body",
+  "seed": 10675,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "rn_jun_tower": {
+  "prompt": "{jun}, sitting in a wooden bell tower at night, hugging knees, holding talismans, shivering, lantern",
+  "seed": 10682,
+  "ref": "jun",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "rn_ren_jump": {
+  "prompt": "{ren}, leaping across rooftops in heavy rain at night, dynamic, motion blur",
+  "seed": 10689,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "bt_jun": {
+  "prompt": "{jun}, panicking, holding soggy paper talismans, wooden bell tower, black water, night",
+  "seed": 10696,
+  "ref": "jun",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "bt_grab": {
+  "prompt": "{ren}, throwing his arm upward, dynamic, wooden tower stairs, black water, night, motion blur",
+  "seed": 10703,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "bt_jun_up": {
+  "prompt": "{jun}, clinging to a wooden ladder high in a bell tower, grinning, night",
+  "seed": 10710,
+  "ref": "jun",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "bt_ren": {
+  "prompt": "{ren}, standing on wooden tower stairs, soaked, determined, black water below, night",
+  "seed": 10717,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "bt_climb": {
+  "prompt": "{ren}, climbing the outside wall of a wooden tower in heavy rain at night",
+  "seed": 10724,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "bt_jun_head": {
+  "prompt": "{jun}, headbutting a giant bronze bell, eyes shut, comedic, shockwave, night",
+  "seed": 10731,
+  "ref": "jun",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "bt_jun_sit": {
+  "prompt": "{jun}, sitting proudly on top of a large upside-down bronze bell, arms crossed, lantern, night",
+  "seed": 10738,
+  "ref": "jun",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "yr_yinyu": {
+  "prompt": "{yinyu}, sitting on a tiled roof in the rain at night, swinging legs, violet glow",
+  "seed": 10745,
+  "ref": "yinyu",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "jr_tao": {
+  "prompt": "{tao}, standing in heavy rain at night, holding a small clay oil lamp, sad gentle eyes, soaked",
+  "seed": 10752,
+  "ref": "tao",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "jr_ren": {
+  "prompt": "{ren}, standing in heavy rain at night, soaked, determined, sad eyes, upper body",
+  "seed": 10759,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "jr_palm": {
+  "prompt": "{tao}, palm raised, raindrops frozen in the air glowing jade green around him, night",
+  "seed": 10766,
+  "ref": "tao",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "jr_hit": {
+  "prompt": "{ren}, hit by green jade needles, wincing, blood, rain, night, dynamic",
+  "seed": 10773,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "jr_kindle_fail": {
+  "prompt": "{ren}, raising a palm, a tiny flame fizzling out in heavy rain, steam, night",
+  "seed": 10780,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "jr_ren_down": {
+  "prompt": "{ren}, lying on his back in a muddy vegetable bed in the rain, wounded, night, from above",
+  "seed": 10787,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "jr_ren_rise": {
+  "prompt": "{ren}, rising to his feet in the rain, glowing amber eyes, night, upper body",
+  "seed": 10794,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "jr_shade": {
+  "prompt": "{ren}, inside a dome of amber fire shaped like cupped hands, green needles sliding off, rain, night",
+  "seed": 10801,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "jr_palm3": {
+  "prompt": "{tao}, crying, thrusting both palms, wall of glowing jade green needles, rain, night, dynamic",
+  "seed": 10808,
+  "ref": "tao",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "jr_tao_kneel": {
+  "prompt": "{tao}, kneeling in mud in the rain, bare hands held out palms up, crying, night",
+  "seed": 10815,
+  "ref": "tao",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "af_tao_smile": {
+  "prompt": "{tao}, soaked, tired sad smile, rain, night, close-up",
+  "seed": 10822,
+  "ref": "tao",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "af_lantern": {
+  "prompt": "{lan}, white sleeping robe, holding a paper lantern and a sword, rain, night, stern",
+  "seed": 10829,
+  "ref": "lan",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys, thighs, cleavage, bare shoulders, off shoulder, bare legs"
+ },
+ "mt_pour": {
+  "prompt": "{tao}, pouring tea with his left hand, black gloves, morning sunlight, gentle smile, upper body",
+  "seed": 10836,
+  "ref": "tao",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "mt_ren_watch": {
+  "prompt": "{ren}, at a breakfast table, holding a tea cup, watching, morning sunlight, upper body",
+  "seed": 10843,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "mt_lan": {
+  "prompt": "{lan}, at a breakfast table, amused smile, morning sunlight, upper body",
+  "seed": 10850,
+  "ref": "lan",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys, thighs, cleavage, bare shoulders, off shoulder, bare legs"
+ },
+ "mt_jun": {
+  "prompt": "{jun}, proud, exhausted, dark circles under eyes, breakfast table, morning, upper body",
+  "seed": 10857,
+  "ref": "jun",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "mt_lan_sip": {
+  "prompt": "{lan}, sipping tea, eyes closed, smiling, morning sunlight, close-up",
+  "seed": 10864,
+  "ref": "lan",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys, thighs, cleavage, bare shoulders, off shoulder, bare legs"
+ },
+ "cl_tao": {
+  "prompt": "{tao}, bare hands in a bronze basin, desperate, candlelight, night, upper body",
+  "seed": 10871,
+  "ref": "tao",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "cl_mother": {
+  "prompt": "1woman, solo, old woman, grey hair bun, plain robe, asleep in a bubble of air at the bottom of a dark sea, holding a small glowing lamp",
+  "seed": 10878,
+  "ref": null,
+  "scale": 0,
+  "neg": "young, girl, child, man"
+ },
+ "mn_horse": {
+  "prompt": "no humans, white horse standing inside a rustic chinese kitchen, eating radishes, day",
+  "seed": 10885,
+  "ref": null,
+  "scale": 0,
+  "neg": ""
+ },
+ "xb_flash": {
+  "prompt": "no humans, small broom floating on black water among extinguished candles, night",
+  "seed": 10892,
+  "ref": null,
+  "scale": 0,
+  "neg": ""
+ },
+ "gs_ink": {
+  "prompt": "no humans, blades of black ink flying through the air, splatter, motion blur, day",
+  "seed": 10899,
+  "ref": null,
+  "scale": 0,
+  "neg": ""
+ },
+ "gs_splash": {
+  "prompt": "no humans, burst of black ink exploding, splatter, day, dynamic",
+  "seed": 10906,
+  "ref": null,
+  "scale": 0,
+  "neg": ""
+ },
+ "tl_label": {
+  "prompt": "close-up, hand writing on a small paper tag with an ink brush, clay oil lamp, candlelight",
+  "seed": 10913,
+  "ref": null,
+  "scale": 0,
+  "neg": "face, multiple girls, multiple boys"
+ },
+ "tl_sleeve": {
+  "prompt": "close-up, small glowing clay oil lamp hidden inside a grey sleeve, candlelight",
+  "seed": 10920,
+  "ref": null,
+  "scale": 0,
+  "neg": "face, multiple girls, multiple boys"
+ },
+ "tl_dinner": {
+  "prompt": "dinner at a long wooden table in a simple dining hall, disciples eating, lanterns, evening, wide shot",
+  "seed": 10927,
+  "ref": null,
+  "scale": 0,
+  "neg": ""
+ },
+ "tl_pour": {
+  "prompt": "close-up, black gloved hand pouring tea from a clay teapot, dinner table, lantern light",
+  "seed": 10934,
+  "ref": null,
+  "scale": 0,
+  "neg": "face, multiple girls, multiple boys"
+ },
+ "tl_barrel": {
+  "prompt": "no humans, raindrops hitting a wooden water barrel, ripples, evening",
+  "seed": 10941,
+  "ref": null,
+  "scale": 0,
+  "neg": ""
+ },
+ "th_room": {
+  "prompt": "no humans, small bedroom at night, rain on a paper window, candle, medicine stove",
+  "seed": 10948,
+  "ref": null,
+  "scale": 0,
+  "neg": ""
+ },
+ "th_gloves": {
+  "prompt": "close-up, hands pulling off black leather gloves, candlelight, night",
+  "seed": 10955,
+  "ref": null,
+  "scale": 0,
+  "neg": "face, multiple girls, multiple boys"
+ },
+ "th_brand": {
+  "prompt": "close-up, two open palms with a black ring-shaped brand, dark water glistening, candlelight",
+  "seed": 10962,
+  "ref": null,
+  "scale": 0,
+  "neg": "face, multiple girls, multiple boys"
+ },
+ "rn_tower": {
+  "prompt": "no humans, old wooden bell tower at night in rain, single lantern light in window",
+  "seed": 10969,
+  "ref": null,
+  "scale": 0,
+  "neg": ""
+ },
+ "rn_cellar": {
+  "prompt": "no humans, wooden cellar hatch opening in a rainy courtyard at night, dim light",
+  "seed": 10976,
+  "ref": null,
+  "scale": 0,
+  "neg": ""
+ },
+ "bt_stairs": {
+  "prompt": "no humans, black water surging up narrow wooden tower stairs, silver foam, night",
+  "seed": 10983,
+  "ref": null,
+  "scale": 0,
+  "neg": ""
+ },
+ "bt_ink": {
+  "prompt": "no humans, soggy paper talismans in black water, grey ink clouds spreading, night",
+  "seed": 10990,
+  "ref": null,
+  "scale": 0,
+  "neg": ""
+ },
+ "bt_bell": {
+  "prompt": "no humans, huge bronze bell in an old wooden bell tower, night, rain",
+  "seed": 10997,
+  "ref": null,
+  "scale": 0,
+  "neg": ""
+ },
+ "bt_burst": {
+  "prompt": "no humans, sound shockwave rings blasting black water apart in a bell tower, night",
+  "seed": 11004,
+  "ref": null,
+  "scale": 0,
+  "neg": ""
+ },
+ "bt_drop": {
+  "prompt": "no humans, giant bronze bell falling, snapped rope, night, dynamic",
+  "seed": 11011,
+  "ref": null,
+  "scale": 0,
+  "neg": ""
+ },
+ "bt_bell_down": {
+  "prompt": "no humans, large bronze bell upside down on a wet wooden floor, black water seeping, night",
+  "seed": 11018,
+  "ref": null,
+  "scale": 0,
+  "neg": ""
+ },
+ "yr_green": {
+  "prompt": "no humans, glowing green rain falling over a kitchen courtyard at night",
+  "seed": 11025,
+  "ref": null,
+  "scale": 0,
+  "neg": ""
+ },
+ "jr_yard": {
+  "prompt": "no humans, kitchen courtyard at night, heavy rain, rain barrels, vegetable beds, one lantern",
+  "seed": 11032,
+  "ref": null,
+  "scale": 0,
+  "neg": ""
+ },
+ "jr_stop": {
+  "prompt": "no humans, thousands of raindrops frozen in midair glowing jade green, night courtyard",
+  "seed": 11039,
+  "ref": null,
+  "scale": 0,
+  "neg": ""
+ },
+ "jr_needles": {
+  "prompt": "no humans, storm of glowing jade green needles flying, night rain, motion blur",
+  "seed": 11046,
+  "ref": null,
+  "scale": 0,
+  "neg": ""
+ },
+ "jr_glove_burn": {
+  "prompt": "close-up, black leather gloves burning away into embers, fingers pinching a wrist, rain",
+  "seed": 11053,
+  "ref": null,
+  "scale": 0,
+  "neg": "face, multiple girls, multiple boys"
+ },
+ "af_label": {
+  "prompt": "close-up, small paper tag tied to a clay lamp, wet ink brush characters, rain",
+  "seed": 11060,
+  "ref": null,
+  "scale": 0,
+  "neg": "face, multiple girls, multiple boys"
+ },
+ "af_tao_hands": {
+  "prompt": "close-up, hands with black marked palms picking up burnt gloves from mud, rain, night",
+  "seed": 11067,
+  "ref": null,
+  "scale": 0,
+  "neg": "face, multiple girls, multiple boys"
+ },
+ "mt_table": {
+  "prompt": "no humans, morning breakfast table, teapot and cups, sunlight through a window",
+  "seed": 11074,
+  "ref": null,
+  "scale": 0,
+  "neg": ""
+ }
+}

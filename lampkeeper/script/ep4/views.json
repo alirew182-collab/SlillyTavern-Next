@@ -1,0 +1,1079 @@
+{
+ "mn_lan": {
+  "src": "mn_lan",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "mn_ren": {
+  "src": "mn_ren",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "mn_buckets": {
+  "src": "mn_buckets",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "mn_jun": {
+  "src": "mn_jun",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "mn_ren_well": {
+  "src": "mn_ren_well",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "mn_tao": {
+  "src": "mn_tao",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "xb_sweep": {
+  "src": "xb_sweep",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "xb_fall": {
+  "src": "xb_fall",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "xb_up": {
+  "src": "xb_up",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "xb_ren": {
+  "src": "xb_ren",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "gs_arrive": {
+  "src": "gs_arrive",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "gs_brush": {
+  "src": "gs_brush",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "gs_ren": {
+  "src": "gs_ren",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "gs_strike": {
+  "src": "gs_strike",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "gs_buckets": {
+  "src": "gs_buckets",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "gs_inked": {
+  "src": "gs_inked",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "gs_crowd": {
+  "src": "gs_crowd",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "gs_crowd_laugh": {
+  "src": "gs_crowd_laugh",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "tl_ren": {
+  "src": "tl_ren",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "tl_tao": {
+  "src": "tl_tao",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "tl_lan": {
+  "src": "tl_lan",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "tl_jun": {
+  "src": "tl_jun",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "tl_jun_tao": {
+  "src": "tl_jun_tao",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "th_tao": {
+  "src": "th_tao",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "rn_ren_roof": {
+  "src": "rn_ren_roof",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "rn_jun_tower": {
+  "src": "rn_jun_tower",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "rn_ren_jump": {
+  "src": "rn_ren_jump",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "bt_jun": {
+  "src": "bt_jun",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "bt_grab": {
+  "src": "bt_grab",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "bt_jun_up": {
+  "src": "bt_jun_up",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "bt_ren": {
+  "src": "bt_ren",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "bt_climb": {
+  "src": "bt_climb",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "bt_jun_head": {
+  "src": "bt_jun_head",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "bt_jun_sit": {
+  "src": "bt_jun_sit",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "yr_yinyu": {
+  "src": "yr_yinyu",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "jr_tao": {
+  "src": "jr_tao",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "jr_ren": {
+  "src": "jr_ren",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "jr_palm": {
+  "src": "jr_palm",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "jr_hit": {
+  "src": "jr_hit",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "jr_kindle_fail": {
+  "src": "jr_kindle_fail",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "jr_ren_down": {
+  "src": "jr_ren_down",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "jr_ren_rise": {
+  "src": "jr_ren_rise",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "jr_shade": {
+  "src": "jr_shade",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "jr_palm3": {
+  "src": "jr_palm3",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "jr_tao_kneel": {
+  "src": "jr_tao_kneel",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "af_tao_smile": {
+  "src": "af_tao_smile",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "af_lantern": {
+  "src": "af_lantern",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "mt_pour": {
+  "src": "mt_pour",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "mt_ren_watch": {
+  "src": "mt_ren_watch",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "mt_lan": {
+  "src": "mt_lan",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "mt_jun": {
+  "src": "mt_jun",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "mt_lan_sip": {
+  "src": "mt_lan_sip",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "cl_tao": {
+  "src": "cl_tao",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "cl_mother": {
+  "src": "cl_mother",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "mn_horse": {
+  "src": "mn_horse",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "xb_flash": {
+  "src": "xb_flash",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "gs_ink": {
+  "src": "gs_ink",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "gs_splash": {
+  "src": "gs_splash",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "tl_label": {
+  "src": "tl_label",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "tl_sleeve": {
+  "src": "tl_sleeve",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "tl_dinner": {
+  "src": "tl_dinner",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "tl_pour": {
+  "src": "tl_pour",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "tl_barrel": {
+  "src": "tl_barrel",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "th_room": {
+  "src": "th_room",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "th_gloves": {
+  "src": "th_gloves",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "th_brand": {
+  "src": "th_brand",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "rn_tower": {
+  "src": "rn_tower",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "rn_cellar": {
+  "src": "rn_cellar",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "bt_stairs": {
+  "src": "bt_stairs",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "bt_ink": {
+  "src": "bt_ink",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "bt_bell": {
+  "src": "bt_bell",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "bt_burst": {
+  "src": "bt_burst",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "bt_drop": {
+  "src": "bt_drop",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "bt_bell_down": {
+  "src": "bt_bell_down",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "yr_green": {
+  "src": "yr_green",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "jr_yard": {
+  "src": "jr_yard",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "jr_stop": {
+  "src": "jr_stop",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "jr_needles": {
+  "src": "jr_needles",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "jr_glove_burn": {
+  "src": "jr_glove_burn",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "af_label": {
+  "src": "af_label",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "af_tao_hands": {
+  "src": "af_tao_hands",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "mt_table": {
+  "src": "mt_table",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "hk_rain": {
+  "src": "jr_stop",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.1,
+  "flip": false,
+  "grade": null
+ },
+ "hk_tao": {
+  "src": "jr_tao",
+  "cx": 0.5,
+  "cy": 0.4,
+  "z": 1.3,
+  "flip": false,
+  "grade": null
+ },
+ "hk_ren": {
+  "src": "jr_ren",
+  "cx": 0.5,
+  "cy": 0.4,
+  "z": 1.2,
+  "flip": false,
+  "grade": null
+ },
+ "hk_needles": {
+  "src": "jr_needles",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.1,
+  "flip": false,
+  "grade": null
+ },
+ "mn_gate": {
+  "src": "f_gate",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.05,
+  "flip": false,
+  "grade": "dawn"
+ },
+ "mn_lanlamp": {
+  "src": "c_newlamp",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.1,
+  "flip": false,
+  "grade": "dawn"
+ },
+ "mn_lan_smirk": {
+  "src": "mn_lan",
+  "cx": 0.5,
+  "cy": 0.35,
+  "z": 1.5,
+  "flip": false,
+  "grade": null
+ },
+ "mn_glove_flash": {
+  "src": "k_glove",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.1,
+  "flip": false,
+  "grade": "sepia"
+ },
+ "mn_tao_close": {
+  "src": "mn_tao",
+  "cx": 0.5,
+  "cy": 0.35,
+  "z": 1.5,
+  "flip": false,
+  "grade": null
+ },
+ "mn_window": {
+  "src": "c_flame",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.1,
+  "flip": false,
+  "grade": null
+ },
+ "xb_bow": {
+  "src": "wl_kid_bow",
+  "cx": 0.5,
+  "cy": 0.45,
+  "z": 1.05,
+  "flip": false,
+  "grade": null
+ },
+ "gs_gate": {
+  "src": "f_gate",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.1,
+  "flip": false,
+  "grade": null
+ },
+ "gs_close": {
+  "src": "gs_arrive",
+  "cx": 0.5,
+  "cy": 0.3,
+  "z": 1.5,
+  "flip": false,
+  "grade": null
+ },
+ "gs_lan": {
+  "src": "f_lan",
+  "cx": 0.5,
+  "cy": 0.4,
+  "z": 1.15,
+  "flip": false,
+  "grade": null
+ },
+ "gs_wickstep": {
+  "src": "x_wickstep",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.05,
+  "flip": false,
+  "grade": null
+ },
+ "gs_snuff": {
+  "src": "x_snuff",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.15,
+  "flip": false,
+  "grade": null
+ },
+ "gs_kids": {
+  "src": "gl_kids",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.05,
+  "flip": false,
+  "grade": null
+ },
+ "gs_lan_proud": {
+  "src": "wl_lan_laugh",
+  "cx": 0.5,
+  "cy": 0.4,
+  "z": 1.2,
+  "flip": false,
+  "grade": null
+ },
+ "tl_desk": {
+  "src": "d1_list",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.05,
+  "flip": false,
+  "grade": null
+ },
+ "tl_lamp": {
+  "src": "c_newlamp",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.2,
+  "flip": false,
+  "grade": null
+ },
+ "tl_tao_close": {
+  "src": "tl_tao",
+  "cx": 0.5,
+  "cy": 0.35,
+  "z": 1.5,
+  "flip": false,
+  "grade": null
+ },
+ "tl_tao_smile": {
+  "src": "tl_tao",
+  "cx": 0.5,
+  "cy": 0.4,
+  "z": 1.3,
+  "flip": false,
+  "grade": null
+ },
+ "tl_ren_window": {
+  "src": "t_ren_window",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.05,
+  "flip": false,
+  "grade": "cold"
+ },
+ "th_bowl": {
+  "src": "vy_bowl",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.05,
+  "flip": false,
+  "grade": null
+ },
+ "th_yanshu": {
+  "src": "v_yanshu",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.05,
+  "flip": false,
+  "grade": null
+ },
+ "th_yanshu_close": {
+  "src": "v_yanshu",
+  "cx": 0.5,
+  "cy": 0.33,
+  "z": 1.7,
+  "flip": false,
+  "grade": null
+ },
+ "th_moon": {
+  "src": "v_moon_eye",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.05,
+  "flip": false,
+  "grade": null
+ },
+ "th_tao_close": {
+  "src": "th_tao",
+  "cx": 0.5,
+  "cy": 0.35,
+  "z": 1.5,
+  "flip": false,
+  "grade": null
+ },
+ "th_gloves_on": {
+  "src": "th_gloves",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.1,
+  "flip": true,
+  "grade": null
+ },
+ "th_corridor": {
+  "src": "k_tao",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.05,
+  "flip": false,
+  "grade": "dark"
+ },
+ "rn_water": {
+  "src": "d_flood",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.1,
+  "flip": false,
+  "grade": null
+ },
+ "rn_ren_close": {
+  "src": "rn_ren_roof",
+  "cx": 0.5,
+  "cy": 0.35,
+  "z": 1.5,
+  "flip": false,
+  "grade": null
+ },
+ "bt_eel": {
+  "src": "fi_eel",
+  "cx": 0.5,
+  "cy": 0.45,
+  "z": 1.1,
+  "flip": false,
+  "grade": null
+ },
+ "bt_undertow": {
+  "src": "e_undertow",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.05,
+  "flip": false,
+  "grade": null
+ },
+ "bt_wickstep": {
+  "src": "x_wickstep",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.05,
+  "flip": false,
+  "grade": "dark"
+ },
+ "bt_coils": {
+  "src": "fi_coils",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.05,
+  "flip": false,
+  "grade": null
+ },
+ "bt_ring": {
+  "src": "bt_bell",
+  "cx": 0.5,
+  "cy": 0.45,
+  "z": 1.25,
+  "flip": false,
+  "grade": "fire"
+ },
+ "bt_snuff": {
+  "src": "x_snuff",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.15,
+  "flip": false,
+  "grade": "cold"
+ },
+ "yr_roof": {
+  "src": "yr_yinyu",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0,
+  "flip": false,
+  "grade": "violet"
+ },
+ "yr_ren": {
+  "src": "rn_ren_roof",
+  "cx": 0.5,
+  "cy": 0.4,
+  "z": 1.25,
+  "flip": false,
+  "grade": null
+ },
+ "yr_yinyu_close": {
+  "src": "y_yinyu_close",
+  "cx": 0.5,
+  "cy": 0.45,
+  "z": 1.05,
+  "flip": false,
+  "grade": "cold"
+ },
+ "jr_tao_lamp": {
+  "src": "jr_tao",
+  "cx": 0.5,
+  "cy": 0.55,
+  "z": 1.4,
+  "flip": false,
+  "grade": null
+ },
+ "jr_tao_close": {
+  "src": "jr_tao",
+  "cx": 0.5,
+  "cy": 0.35,
+  "z": 1.6,
+  "flip": false,
+  "grade": null
+ },
+ "jr_wickstep": {
+  "src": "x_wickstep",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.05,
+  "flip": false,
+  "grade": "cold"
+ },
+ "jr_palm2": {
+  "src": "jr_palm",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.1,
+  "flip": true,
+  "grade": null
+ },
+ "jr_count": {
+  "src": "jr_ren_down",
+  "cx": 0.5,
+  "cy": 0.4,
+  "z": 1.6,
+  "flip": false,
+  "grade": null
+ },
+ "jr_window": {
+  "src": "c_flame",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.1,
+  "flip": false,
+  "grade": null
+ },
+ "jr_flash": {
+  "src": "l_flash_ditch",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.05,
+  "flip": false,
+  "grade": "sepia"
+ },
+ "jr_ren_walk": {
+  "src": "jr_shade",
+  "cx": 0.5,
+  "cy": 0.45,
+  "z": 1.3,
+  "flip": false,
+  "grade": null
+ },
+ "jr_storm": {
+  "src": "jr_needles",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.3,
+  "flip": true,
+  "grade": null
+ },
+ "jr_wickstep2": {
+  "src": "x_wickstep",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.1,
+  "flip": true,
+  "grade": "cold"
+ },
+ "jr_snuff": {
+  "src": "x_snuff",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.3,
+  "flip": false,
+  "grade": "cold"
+ },
+ "jr_brand": {
+  "src": "th_brand",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.15,
+  "flip": false,
+  "grade": "cold"
+ },
+ "jr_fall": {
+  "src": "jr_yard",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.15,
+  "flip": false,
+  "grade": "cold"
+ },
+ "af_tao_kneel": {
+  "src": "jr_tao_kneel",
+  "cx": 0.5,
+  "cy": 0.45,
+  "z": 1.15,
+  "flip": false,
+  "grade": null
+ },
+ "af_ren": {
+  "src": "jr_ren",
+  "cx": 0.5,
+  "cy": 0.45,
+  "z": 1.05,
+  "flip": false,
+  "grade": null
+ },
+ "af_tao_close": {
+  "src": "af_tao_smile",
+  "cx": 0.5,
+  "cy": 0.45,
+  "z": 1.15,
+  "flip": false,
+  "grade": null
+ },
+ "af_memory": {
+  "src": "in_lan_drink",
+  "cx": 0.5,
+  "cy": 0.45,
+  "z": 1.1,
+  "flip": false,
+  "grade": "sepia"
+ },
+ "af_lan": {
+  "src": "af_lantern",
+  "cx": 0.5,
+  "cy": 0.4,
+  "z": 1.25,
+  "flip": false,
+  "grade": null
+ },
+ "af_lan_turn": {
+  "src": "af_lantern",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.05,
+  "flip": true,
+  "grade": null
+ },
+ "af_tao_look": {
+  "src": "af_tao_smile",
+  "cx": 0.5,
+  "cy": 0.4,
+  "z": 1.35,
+  "flip": false,
+  "grade": null
+ },
+ "af_ren_close": {
+  "src": "jr_ren",
+  "cx": 0.5,
+  "cy": 0.35,
+  "z": 1.5,
+  "flip": false,
+  "grade": null
+ },
+ "af_yard_empty": {
+  "src": "jr_yard",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.05,
+  "flip": false,
+  "grade": "dark"
+ },
+ "mt_hands": {
+  "src": "tl_pour",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.15,
+  "flip": false,
+  "grade": "dawn"
+ },
+ "mt_tao_smile": {
+  "src": "mt_pour",
+  "cx": 0.5,
+  "cy": 0.35,
+  "z": 1.5,
+  "flip": false,
+  "grade": null
+ },
+ "cl_basin": {
+  "src": "bg_basin",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.05,
+  "flip": false,
+  "grade": null
+ },
+ "cl_black": {
+  "src": "bg_basin_black",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.05,
+  "flip": false,
+  "grade": null
+ },
+ "cl_yanshu": {
+  "src": "v_yanshu",
+  "cx": 0.5,
+  "cy": 0.45,
+  "z": 1.1,
+  "flip": false,
+  "grade": "cold"
+ },
+ "cl_mother_close": {
+  "src": "cl_mother",
+  "cx": 0.5,
+  "cy": 0.45,
+  "z": 1.5,
+  "flip": false,
+  "grade": null
+ },
+ "cl_tao_close": {
+  "src": "cl_tao",
+  "cx": 0.5,
+  "cy": 0.35,
+  "z": 1.5,
+  "flip": false,
+  "grade": null
+ },
+ "cl_yanshu_close": {
+  "src": "v_yanshu",
+  "cx": 0.5,
+  "cy": 0.33,
+  "z": 1.8,
+  "flip": false,
+  "grade": "cold"
+ },
+ "cl_flame": {
+  "src": "c_flame",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.2,
+  "flip": false,
+  "grade": null
+ },
+ "title": {
+  "prog": "title"
+ },
+ "black": {
+  "prog": "black"
+ },
+ "endcard": {
+  "prog": "endcard"
+ }
+}
