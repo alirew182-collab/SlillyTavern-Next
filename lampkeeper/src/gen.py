@@ -18,10 +18,12 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 MODEL = "/home/user/models/animagine-xl-4.0-opt.safetensors"
 IPA = "/home/user/models/ipadapter"
-LIGHT = "/home/user/models/lightning/sdxl_lightning_8step_lora.safetensors"
-# LIGHT=1 → SDXL-Lightning 8-step LoRA fused at LIGHT_SCALE, Euler (trailing), ~10 steps, low CFG (keeps negatives)
-USE_LIGHT = os.environ.get("LIGHT") == "1"
-LIGHT_SCALE = float(os.environ.get("LIGHT_SCALE", "0.8"))
+FAST = "/home/user/models/hypersd/Hyper-SDXL-8steps-CFG-lora.safetensors"
+# FAST=1 → Hyper-SDXL 8-step CFG LoRA (keeps real CFG, so negatives + Animagine style still work), DDIM trailing,
+# 8 steps, cfg 5, eta 0.5  ≈ 2.5× fewer UNet passes than the 20-step default.
+# (SDXL-Lightning was tried first and dropped: washed-out colours, lost scene content at low CFG.)
+USE_FAST = os.environ.get("FAST") == "1"
+FAST_SCALE = float(os.environ.get("FAST_SCALE", "1.0"))
 CAST = json.loads((ROOT / "script" / "cast.json").read_text())
 REFS = ROOT / "build" / "refs"
 SHOTS = ROOT / "build" / "shots"
@@ -41,12 +43,12 @@ def pipe(ipa=False):
         p = StableDiffusionXLPipeline.from_single_file(MODEL, torch_dtype=torch.bfloat16)
         p.vae.to(torch.float32)
         p.vae.config.force_upcast = False
-        if USE_LIGHT:
-            from diffusers import EulerDiscreteScheduler
-            p.load_lora_weights(LIGHT, adapter_name="light")
-            p.fuse_lora(lora_scale=LIGHT_SCALE)
+        if USE_FAST:
+            from diffusers import DDIMScheduler
+            p.load_lora_weights(FAST, adapter_name="fast")
+            p.fuse_lora(lora_scale=FAST_SCALE)
             p.unload_lora_weights()
-            p.scheduler = EulerDiscreteScheduler.from_config(p.scheduler.config, timestep_spacing="trailing")
+            p.scheduler = DDIMScheduler.from_config(p.scheduler.config, timestep_spacing="trailing")
         else:
             p.scheduler = EulerAncestralDiscreteScheduler.from_config(p.scheduler.config)
         p.set_progress_bar_config(disable=True)
@@ -82,9 +84,10 @@ def render(out, prompt, seed, w=1344, h=768, steps=22, cfg=5.5, ref=None, scale=
         else:
             p.set_ip_adapter_scale(0.0)
             kw["ip_adapter_image"] = Image.new("RGB", (224, 224), (128, 128, 128))
-    if USE_LIGHT:
-        steps = int(os.environ.get("LIGHT_STEPS", "10"))
-        cfg = float(os.environ.get("LIGHT_CFG", "2.0"))
+    if USE_FAST:
+        steps = int(os.environ.get("FAST_STEPS", "8"))
+        cfg = float(os.environ.get("FAST_CFG", "5.0"))
+        kw["eta"] = 0.5
     full = f"{PRE}, {expand(prompt)}"
     lat = p(prompt=full, negative_prompt=NEG + (", " + neg_extra if neg_extra else ""), width=w, height=h,
             num_inference_steps=steps, guidance_scale=cfg, generator=torch.Generator().manual_seed(seed),

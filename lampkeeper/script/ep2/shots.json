@@ -1,17 +1,17 @@
 {
  "mb_bride_rise": {
   "prompt": "{moling}, rising out of black water in a dark hall full of candles, veil floating, night, eerie, wide shot, mist",
-  "seed": 4907,
+  "seed": 9131,
   "ref": "moling",
   "scale": 0.35,
-  "neg": "multiple girls, multiple boys"
+  "neg": "multiple girls, multiple boys, thighs, side slit, cleavage, china dress, bare shoulders, off shoulder, bare legs"
  },
  "mb_bride": {
   "prompt": "{moling}, standing in ankle-deep black water among candles, looking at viewer, eerie, cowboy shot, night, mist",
-  "seed": 9101,
+  "seed": 9121,
   "ref": "moling",
   "scale": 0.35,
-  "neg": "multiple girls, multiple boys, thighs, side slit, cleavage, china dress"
+  "neg": "multiple girls, multiple boys, thighs, side slit, cleavage, china dress, bare shoulders, off shoulder, bare legs"
  },
  "mb_bride_close": {
   "prompt": "{moling}, close-up, face, wet hair stuck to cheeks, water droplets, empty eyes, veil, candlelight, night",
@@ -29,10 +29,10 @@
  },
  "mb_veil": {
   "prompt": "{moling}, upper body, arm outstretched, a long whip of black water lashing out from her sleeve like a veil, splash, dynamic, motion blur, night, dark hall",
-  "seed": 9202,
+  "seed": 9222,
   "ref": "moling",
   "scale": 0.35,
-  "neg": "multiple girls, multiple boys, thighs, side slit, cleavage, china dress, weapon, sword"
+  "neg": "multiple girls, multiple boys, thighs, side slit, cleavage, china dress, weapon, sword, bare shoulders, off shoulder"
  },
  "mb_bride_kneel": {
   "prompt": "{moling}, kneeling in shallow water, long skirt spread on the water, veil fallen, crying, tears, sad, candlelight, night",
