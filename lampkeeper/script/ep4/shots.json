@@ -14,11 +14,11 @@
   "neg": "multiple girls, multiple boys"
  },
  "mn_buckets": {
-  "prompt": "{ren}, carrying two wooden water buckets hanging from a bamboo pole across his shoulders, stone stairs, mountain sect, day, full body",
-  "seed": 1781,
+  "prompt": "solo, {ren}, carrying a yoke with two wooden water buckets, walking up stone stairs, mountain sect, day, full body, from side",
+  "seed": 1813,
   "ref": "ren",
   "scale": 0.35,
-  "neg": "multiple girls, multiple boys"
+  "neg": "multiple girls, multiple boys, 2boys, twins"
  },
  "mn_jun": {
   "prompt": "{jun}, panicking, running toward viewer, waving arms, kitchen yard, day",
@@ -294,8 +294,8 @@
   "neg": "multiple girls, multiple boys"
  },
  "jr_shade": {
-  "prompt": "{ren}, surrounded by a glowing orange fire barrier dome, green crystal shards shattering on it, rain, night",
-  "seed": 1789,
+  "prompt": "{ren}, standing inside a translucent glowing orange hemisphere of flame, shield, rain bouncing off, night",
+  "seed": 1815,
   "ref": "ren",
   "scale": 0.25,
   "neg": "multiple girls, multiple boys"
@@ -532,11 +532,11 @@
   "neg": ""
  },
  "jr_stop": {
-  "prompt": "no humans, outdoors, countless glowing green water droplets suspended in midair, frozen rain, stone courtyard, night, depth of field",
-  "seed": 1807,
+  "prompt": "no humans, outdoors, rain stopped in midair, tiny glowing green raindrops, frozen time, stone courtyard, lantern, night, wide shot",
+  "seed": 1817,
   "ref": null,
   "scale": 0,
-  "neg": "indoors, room, beam, pillar, human"
+  "neg": "indoors, room, beam, pillar, human, blob, slime"
  },
  "jr_needles": {
   "prompt": "no humans, storm of glowing jade green needles flying, night rain, motion blur",

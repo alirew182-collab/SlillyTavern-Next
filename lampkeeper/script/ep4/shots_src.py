@@ -34,8 +34,8 @@ def prog(key, kind, **kw):
 # S03 tomorrow
 img("mn_lan", "{lan}, standing in a sunny courtyard, arms crossed, teasing smile, day, cowboy shot", ref="lan", neg=NB)
 img("mn_ren", "{ren}, carrying two wooden buckets on a shoulder pole, sunny courtyard, day, upper body", ref="ren")
-img("mn_buckets", "{ren}, carrying two wooden water buckets hanging from a bamboo pole across his shoulders, "
-    "stone stairs, mountain sect, day, full body", ref="ren", seed=1781)
+img("mn_buckets", "solo, {ren}, carrying a yoke with two wooden water buckets, walking up stone stairs, mountain sect, "
+    "day, full body, from side", ref="ren", seed=1813, neg=N1 + ", 2boys, twins")
 img("mn_jun", "{jun}, panicking, running toward viewer, waving arms, kitchen yard, day", ref="jun")
 img("mn_ren_well", "{ren}, pulling a rope bucket up from a stone well, thoughtful, day, upper body", ref="ren")
 img("mn_tao", "{tao}, smiling warmly, reaching out a gloved hand, sunny courtyard, day, upper body", ref="tao")
@@ -96,8 +96,8 @@ img("jr_kindle_fail", "{ren}, raising a palm, a tiny flame fizzling out in heavy
 img("jr_ren_down", "solo, {ren}, lying on his back in mud in the rain, wounded, night, from above, full body",
     ref="ren", seed=1787, neg=N1 + ", 2boys, twins")
 img("jr_ren_rise", "{ren}, rising to his feet in the rain, glowing amber eyes, night, upper body", ref="ren")
-img("jr_shade", "{ren}, surrounded by a glowing orange fire barrier dome, green crystal shards shattering on it, rain, night",
-    ref="ren", scale=0.25, seed=1789)
+img("jr_shade", "{ren}, standing inside a translucent glowing orange hemisphere of flame, shield, rain bouncing off, night",
+    ref="ren", scale=0.25, seed=1815)
 img("jr_palm3", "{tao}, crying, thrusting both palms, wall of glowing jade green needles, rain, night, dynamic",
     ref="tao")
 img("jr_tao_kneel", "{tao}, kneeling in mud in the rain, bare hands held out palms up, crying, night", ref="tao")
@@ -149,8 +149,8 @@ img("bt_bell_down", "no humans, large bronze bell upside down on a wet wooden fl
 img("yr_green", "no humans, outdoors, rooftops, glowing green raindrops falling from a dark sky, night", seed=1805,
     neg="indoors, room, human")
 img("jr_yard", "no humans, kitchen courtyard at night, heavy rain, rain barrels, vegetable beds, one lantern", neg="")
-img("jr_stop", "no humans, outdoors, countless glowing green water droplets suspended in midair, frozen rain, stone courtyard, "
-    "night, depth of field", seed=1807, neg="indoors, room, beam, pillar, human")
+img("jr_stop", "no humans, outdoors, rain stopped in midair, tiny glowing green raindrops, frozen time, stone courtyard, lantern, "
+    "night, wide shot", seed=1817, neg="indoors, room, beam, pillar, human, blob, slime")
 img("jr_needles", "no humans, storm of glowing jade green needles flying, night rain, motion blur", neg="")
 img("jr_glove_burn", "close-up, black leather gloves burning away into embers, fingers pinching a wrist, rain",
     neg=NH)
