@@ -1088,12 +1088,12 @@
   "grade": "sepia"
  },
  "bg_hand_black": {
-  "src": "ts_hand",
+  "src": "k_glove",
   "cx": 0.5,
   "cy": 0.5,
-  "z": 1.35,
+  "z": 1.15,
   "flip": false,
-  "grade": null
+  "grade": "cold"
  },
  "bg_letter": {
   "src": "cf_open",

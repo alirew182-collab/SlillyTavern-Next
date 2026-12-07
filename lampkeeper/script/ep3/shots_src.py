@@ -304,7 +304,7 @@ view("rs_hug", "l_hug", 0.5, 0.45, 1.05, grade="fire")
 view("rs_jun", "j_sheepish", 0.5, 0.45, 1.05)
 # S14
 view("bg_hand_memory", "fj_hands", 0.5, 0.5, 1.1, grade="sepia")
-view("bg_hand_black", "ts_hand", 0.5, 0.5, 1.35)
+view("bg_hand_black", "k_glove", 0.5, 0.5, 1.15, grade="cold")
 view("bg_letter", "cf_open", 0.5, 0.5, 1.15, grade="dawn")
 view("bg_ren_eyes", "bg_ren_roof", 0.5, 0.33, 1.8)
 view("bg_glitch", "a_ren_freeze", 0.5, 0.45, 1.05)
