@@ -22,7 +22,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import voices as V  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
-AUDIO = ROOT / "build" / "audio"
+from epcfg import EPB, SCRIPT  # noqa: E402
+AUDIO = EPB / "audio"
 VOX = AUDIO / "vox"
 SR = 48000
 RNG = np.random.default_rng(7)
@@ -47,7 +48,7 @@ def read_wav(path):
 def synth_lines(lines):
     mf = AUDIO / "vox_meta.json"
     meta = json.loads(mf.read_text()) if mf.exists() else {}
-    cache = AUDIO / "vox_cache"
+    cache = ROOT / "build" / "audio" / "vox_cache"
     cache.mkdir(exist_ok=True)
     out_meta = {}
     for ln in lines:
@@ -424,6 +425,29 @@ def sfx_misc(name):
             k = int(0.12 * SR)
             x[s:s + k] += lp(noise(k), 900) * env(k, 0.002, 0.03)
         return norm(x, 0.4)
+    if name == "hum3":      # Hu Lan's hum: the Lamp motif's first three notes (A G F), soft closed-mouth voice
+        x = np.zeros(int(2.6 * SR), np.float32)
+        for i, f in enumerate((220.0, 196.0, 174.6)):
+            d = 0.75
+            n = int(d * SR)
+            t = np.arange(n) / SR
+            vib = 1 + 0.006 * np.sin(2 * np.pi * 5.2 * t)
+            ph = 2 * np.pi * np.cumsum(f * vib) / SR
+            v = sum(np.sin(k * ph) / k ** 1.6 for k in range(1, 9))
+            v = bpf(v.astype(np.float32), 150, 1400) * np.sin(np.linspace(0, np.pi, n)) ** 0.6
+            s0 = int(i * 0.8 * SR)
+            x[s0:s0 + n] += v
+        return norm(x, 0.45)
+    if name == "chime3":    # the System's victory chime, same three notes as Hu Lan's hum (A G F)
+        x = np.zeros(int(2.2 * SR), np.float32)
+        for i, f in enumerate((880.0, 784.0, 698.5)):
+            b = tone(f, 1.2, ((1, 1), (2.0, .35), (3.01, .15)), 0.45)
+            s0 = int(i * 0.32 * SR)
+            x[s0:s0 + len(b)] += b
+        return norm(x, 0.4)
+    if name == "hiss_salt":
+        n = int(1.6 * SR)
+        return norm(bpf(noise(n), 2500, 9000) * env(n, 0.01, 0.7) + lp(noise(n), 400) * env(n, 0.005, 0.3) * 0.5, 0.6)
     if name == "heartbeat":
         return sfx_heartbeat()
     if name == "glitch":
@@ -760,6 +784,9 @@ def ambience(kind, dur):
             t += RNG.uniform(0.7, 2.5)
         if kind == "hall_flood":
             x += lp(noise(n), 600) * 0.12
+    elif kind == "rain_yard":
+        x += bpf(noise(n), 1500, 7000) * 0.12 + lp(noise(n), 500) * 0.18
+        x *= 0.8 + 0.2 * np.sin(np.linspace(0, dur / 5, n))
     elif kind == "carriage":
         x += lp(noise(n), 250) * 0.15 * (0.8 + 0.2 * np.sin(np.linspace(0, dur * 9, n)))
     elif kind == "dawn_after":
@@ -855,7 +882,7 @@ def master(inp, out):
 
 
 def main():
-    data = json.loads((ROOT / "script" / "script.json").read_text())
+    data = json.loads((SCRIPT / "script.json").read_text())
     meta = synth_lines(data["lines"])
     tl = build_timeline(data, meta)
     (AUDIO / "timeline.json").write_text(json.dumps(tl, indent=1))

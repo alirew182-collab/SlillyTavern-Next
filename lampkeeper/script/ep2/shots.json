@@ -1,0 +1,506 @@
+{
+ "mb_bride_rise": {
+  "prompt": "{moling}, rising out of black water in a dark hall full of candles, veil floating, night, eerie, wide shot, mist",
+  "seed": 4907,
+  "ref": "moling",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "mb_bride": {
+  "prompt": "{moling}, standing in ankle-deep black water among candles, looking at viewer, eerie, cowboy shot, night, mist",
+  "seed": 4914,
+  "ref": "moling",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "mb_bride_close": {
+  "prompt": "{moling}, close-up, face, wet hair stuck to cheeks, water droplets, empty eyes, veil, candlelight, night",
+  "seed": 4921,
+  "ref": "moling",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "mb_lift": {
+  "prompt": "{moling}, from side, reaching a pale hand toward a candle on a shelf, the flame going out, smoke, dark hall, night",
+  "seed": 4928,
+  "ref": "moling",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "mb_veil": {
+  "prompt": "{moling}, lashing forward a long whip of black water like a veil, splash, dynamic pose, motion blur, night, dark hall",
+  "seed": 4935,
+  "ref": "moling",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "mb_bride_kneel": {
+  "prompt": "{moling}, kneeling in shallow water, veil fallen, crying, tears, sad, candlelight, night",
+  "seed": 4942,
+  "ref": "moling",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "mb_ren_lamp": {
+  "prompt": "{ren}, standing beside a stone pedestal, holding a small clay oil lamp protectively against chest, black water at his feet, candlelit hall, night, determined",
+  "seed": 4949,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "mb_wrap": {
+  "prompt": "{ren}, wrapped in ribbons of black water like a bridal veil, struggling, bubbles, dark, night",
+  "seed": 4956,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "mb_ren_stand": {
+  "prompt": "{ren}, soaked, standing up in a dark candlelit hall, right arm bandaged and burned black, determined glare, water dripping, night",
+  "seed": 4963,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "mb_ren_close": {
+  "prompt": "{ren}, close-up, wet hair, quiet sad expression, candlelight on face, night",
+  "seed": 4970,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "mb_ward": {
+  "prompt": "{ren}, surrounded by a sphere of amber flame with a blue core, black water swirling around, glowing, night, dynamic",
+  "seed": 4977,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "mb_ren_sleep": {
+  "prompt": "{ren}, asleep sitting against a wooden pillar in a hall full of candles, night, peaceful",
+  "seed": 4984,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "mb_jun": {
+  "prompt": "{jun}, bursting through a doorway carrying a big clay jar, shouting, night, dynamic",
+  "seed": 4991,
+  "ref": "jun",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "mb_jun_throw": {
+  "prompt": "{jun}, throwing handfuls of white salt in a wide arc, sparkling crystals, night, dark hall, dynamic",
+  "seed": 4998,
+  "ref": "jun",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "mb_jun_sit": {
+  "prompt": "{jun}, sitting on a wet stone floor, exhausted, leaning on a clay jar, weak grin, candlelight",
+  "seed": 5005,
+  "ref": "jun",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "mb_wushen": {
+  "prompt": "{wushen}, standing in a small wooden boat in a flooded doorway, holding a lantern and an oar, mist, night, calm",
+  "seed": 5012,
+  "ref": "wushen",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "mb_wushen_bride": {
+  "prompt": "{wushen}, offering his hand down to someone kneeling in water, gentle expression, lantern, mist, night",
+  "seed": 5019,
+  "ref": "wushen",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "r4_ren_face": {
+  "prompt": "{ren}, kneeling in a candlelit hall, tears, devastated expression, dawn light, close-up",
+  "seed": 5026,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "wl_yard": {
+  "prompt": "{lan}, teaching small children who hold brooms like swords in a sunny courtyard, petals, wide shot",
+  "seed": 5033,
+  "ref": "lan",
+  "scale": 0.3,
+  "neg": ""
+ },
+ "wl_ren_door": {
+  "prompt": "{ren}, leaning in a doorway, watching, soft sad smile, teary eyes, sunlight, petals",
+  "seed": 5040,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "wl_lan_laugh": {
+  "prompt": "{lan}, laughing, bandages under robe, sunny courtyard, petals, cowboy shot",
+  "seed": 5047,
+  "ref": "lan",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "wl_kid_bow": {
+  "prompt": "{kid}, bowing seriously, holding a broom like a sword, sunny courtyard, petals",
+  "seed": 5054,
+  "ref": "kid",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "gl_jin": {
+  "prompt": "{jinhao}, standing arrogantly at a mountain sect gate, guards behind, holding a golden abacus, cowboy shot, day",
+  "seed": 5061,
+  "ref": "jinhao",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "gl_jin_abacus": {
+  "prompt": "{jinhao}, close-up, flicking golden abacus beads with one finger, smug smile, day",
+  "seed": 5068,
+  "ref": "jinhao",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "gl_jin_close": {
+  "prompt": "{jinhao}, close-up, face, sneering, narrow eyes, gold ornament glinting, day",
+  "seed": 5075,
+  "ref": "jinhao",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "gl_jin_strike": {
+  "prompt": "{jinhao}, thrusting a palm forward, dozens of glowing golden beads flying, furious, dynamic, motion blur, day",
+  "seed": 5082,
+  "ref": "jinhao",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "gl_mud": {
+  "prompt": "{jinhao}, sitting in a mud puddle, ruined brocade robe, golden beads scattered around, shocked, day",
+  "seed": 5089,
+  "ref": "jinhao",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "gl_ren": {
+  "prompt": "{ren}, calm stare, right arm bandaged and burned black, mountain sect gate, petals, day",
+  "seed": 5096,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "gl_ren_contract": {
+  "prompt": "{ren}, holding open an old paper contract scroll, reading calmly, sect gate, day",
+  "seed": 5103,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "rf_jun": {
+  "prompt": "{jun}, sitting on a tiled roof at night, proudly holding up many paper drawings, grin, moon, fireflies",
+  "seed": 5110,
+  "ref": "jun",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "dl_ren": {
+  "prompt": "{ren}, standing in heavy rain in a stone training yard, soaked, determined, bandaged arm, night sky grey",
+  "seed": 5117,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "dl_lan": {
+  "prompt": "{lan}, standing in heavy rain, holding a sheathed sword in one hand, stern, soaked, training yard",
+  "seed": 5124,
+  "ref": "lan",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "dl_ren_dash": {
+  "prompt": "{ren}, dashing forward through rain, water splashing, dynamic, motion blur",
+  "seed": 5131,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "dl_tap": {
+  "prompt": "{lan}, striking with a sheathed sword, rain, splash, dynamic, impact",
+  "seed": 5138,
+  "ref": "lan",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "dl_ren_mud": {
+  "prompt": "{ren}, sprawled on his back in a muddy puddle in the rain, wincing",
+  "seed": 5145,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "dl_ren_blood": {
+  "prompt": "{ren}, split lip, blood, rain on face, bloody bandage, defiant glare, close-up",
+  "seed": 5152,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "dl_lan_hum": {
+  "prompt": "{lan}, eyes half closed, calm, humming, rain on face, sword lowered, close-up",
+  "seed": 5159,
+  "ref": "lan",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "dl_lan_shock": {
+  "prompt": "{lan}, surprised, wide eyes, rain on face, close-up",
+  "seed": 5166,
+  "ref": "lan",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "dl_lan_walk": {
+  "prompt": "{lan}, from behind, walking away in the rain, sword on back, training yard",
+  "seed": 5173,
+  "ref": "lan",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "ft_ren": {
+  "prompt": "{ren}, in a crowded market street, looking up, bandaged arm, day",
+  "seed": 5180,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "ft_feng": {
+  "prompt": "{feng}, riding a white horse, looking down with a sneer, market street, day, cowboy shot",
+  "seed": 5187,
+  "ref": "feng",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "rk_lan": {
+  "prompt": "{lan}, sitting on a tiled roof at night, moonlight, gentle sad smile, telling a story, fireflies",
+  "seed": 5194,
+  "ref": "lan",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "cf_lan_carriage": {
+  "prompt": "{lan}, standing beside a carriage at dawn, arms crossed, impatient, sword on back",
+  "seed": 5201,
+  "ref": "lan",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "mb_hall": {
+  "prompt": "no humans, scenery, indoors, dark chinese hall of candles at night, shallow black water covering the floor, mist, reflections",
+  "seed": 5208,
+  "ref": null,
+  "scale": 0,
+  "neg": ""
+ },
+ "mb_drain": {
+  "prompt": "no humans, close-up, stone floor drain with black water bubbling up, candlelight reflections, night",
+  "seed": 5215,
+  "ref": null,
+  "scale": 0,
+  "neg": ""
+ },
+ "mb_douse": {
+  "prompt": "no humans, a wave of black water crashing over a burst of orange flame, steam, night, dark hall",
+  "seed": 5222,
+  "ref": null,
+  "scale": 0,
+  "neg": ""
+ },
+ "mb_salt": {
+  "prompt": "no humans, a line of white salt on wet stone floor, black water recoiling and hissing, steam, sparks",
+  "seed": 5229,
+  "ref": null,
+  "scale": 0,
+  "neg": ""
+ },
+ "mb_memory": {
+  "prompt": "no humans, small lonely grave stone by a river at dusk, willow trees, mist",
+  "seed": 5236,
+  "ref": null,
+  "scale": 0,
+  "neg": ""
+ },
+ "mb_pin": {
+  "prompt": "close-up, fingers pinching a silver crescent hairpin in wet black hair, bright amber spark",
+  "seed": 5243,
+  "ref": null,
+  "scale": 0,
+  "neg": ""
+ },
+ "mb_collapse": {
+  "prompt": "no humans, a tower of black water collapsing onto a stone floor, huge splash, night",
+  "seed": 5250,
+  "ref": null,
+  "scale": 0,
+  "neg": ""
+ },
+ "mb_still": {
+  "prompt": "no humans, quiet hall after a flood, puddles, steam, a few candles still lit, night",
+  "seed": 5257,
+  "ref": null,
+  "scale": 0,
+  "neg": ""
+ },
+ "mb_ferry_bell": {
+  "prompt": "no humans, small wooden ferry boat with a lantern and a bell gliding on dark water through mist",
+  "seed": 5264,
+  "ref": null,
+  "scale": 0,
+  "neg": ""
+ },
+ "d1_pour": {
+  "prompt": "close-up, hands tilting a small clay oil lamp over another clay lamp, golden oil pouring, candlelight",
+  "seed": 5271,
+  "ref": null,
+  "scale": 0,
+  "neg": ""
+ },
+ "d1_list": {
+  "prompt": "no humans, papers and an ink brush on a wooden desk beside a candle, night",
+  "seed": 5278,
+  "ref": null,
+  "scale": 0,
+  "neg": ""
+ },
+ "wl_hands": {
+  "prompt": "close-up, a woman's hand adjusting a small child's grip on a broom handle, sunlight",
+  "seed": 5285,
+  "ref": null,
+  "scale": 0,
+  "neg": ""
+ },
+ "gl_gate": {
+  "prompt": "golden carriages with coin banners at a mountain sect gate, guards, crowd, day",
+  "seed": 5292,
+  "ref": null,
+  "scale": 0,
+  "neg": ""
+ },
+ "gl_kids": {
+  "prompt": "frightened small children in grey robes huddled together at a stone gate, day",
+  "seed": 5299,
+  "ref": null,
+  "scale": 0,
+  "neg": ""
+ },
+ "gl_beads": {
+  "prompt": "no humans, dozens of glowing golden beads flying through the air, motion blur, sparks",
+  "seed": 5306,
+  "ref": null,
+  "scale": 0,
+  "neg": ""
+ },
+ "gl_burst": {
+  "prompt": "no humans, golden abacus exploding into flying beads and wood splinters, flash",
+  "seed": 5313,
+  "ref": null,
+  "scale": 0,
+  "neg": ""
+ },
+ "gl_bead": {
+  "prompt": "no humans, macro, a single golden bead cracked open, hollow inside, on stone",
+  "seed": 5320,
+  "ref": null,
+  "scale": 0,
+  "neg": ""
+ },
+ "gl_tao_glove": {
+  "prompt": "close-up, black leather gloved hand holding a folded paper, wet stain on the paper",
+  "seed": 5327,
+  "ref": null,
+  "scale": 0,
+  "neg": ""
+ },
+ "vy_bowl": {
+  "prompt": "no humans, black stone bowl of water reflecting a tiny flame and a full moon, dark temple",
+  "seed": 5334,
+  "ref": null,
+  "scale": 0,
+  "neg": ""
+ },
+ "ic_jars": {
+  "prompt": "no humans, rows of sealed clay wine jars with blue cloth tops in a lavish cellar, lanterns",
+  "seed": 5341,
+  "ref": null,
+  "scale": 0,
+  "neg": ""
+ },
+ "ic_jar_close": {
+  "prompt": "no humans, single sealed wine jar on a banquet table with red cloth, golden cups, candles",
+  "seed": 5348,
+  "ref": null,
+  "scale": 0,
+  "neg": ""
+ },
+ "dl_yard": {
+  "prompt": "no humans, stone training yard in heavy rain, wooden posts, sect buildings",
+  "seed": 5355,
+  "ref": null,
+  "scale": 0,
+  "neg": ""
+ },
+ "dl_incense": {
+  "prompt": "no humans, close-up of a burning incense stick under a small roof in the rain, smoke",
+  "seed": 5362,
+  "ref": null,
+  "scale": 0,
+  "neg": ""
+ },
+ "dl_touch": {
+  "prompt": "close-up, bandaged fingertip touching a red silk sleeve, rain",
+  "seed": 5369,
+  "ref": null,
+  "scale": 0,
+  "neg": ""
+ },
+ "ft_town": {
+  "prompt": "market town street with a procession of white horses and silver crane banners, crowd, day",
+  "seed": 5376,
+  "ref": null,
+  "scale": 0,
+  "neg": ""
+ },
+ "ft_hand": {
+  "prompt": "close-up, a young man's hand reaching toward a rider's stirrup, trembling",
+  "seed": 5383,
+  "ref": null,
+  "scale": 0,
+  "neg": ""
+ },
+ "gv_bowl": {
+  "prompt": "no humans, bowl of soup on a wooden table, salt jar beside it, steam",
+  "seed": 5390,
+  "ref": null,
+  "scale": 0,
+  "neg": ""
+ },
+ "cf_envelope": {
+  "prompt": "no humans, a plain folded paper letter on wooden planks, dawn light",
+  "seed": 5397,
+  "ref": null,
+  "scale": 0,
+  "neg": ""
+ },
+ "cf_open": {
+  "prompt": "close-up, hands unfolding a plain paper letter, dawn light",
+  "seed": 5404,
+  "ref": null,
+  "scale": 0,
+  "neg": ""
+ }
+}

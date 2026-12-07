@@ -48,5 +48,20 @@
   "name": "The Eel",
   "tag": "1man, solo, black cloth mask, black wet bodysuit, eel tattoo on arm",
   "full": "The Eel: wiry cult scout, black cloth mask over the lower face, black wet bodysuit, eel tattoo coiling up one arm, webbed black gloves; qi = black undertow"
+ },
+ "jinhao": {
+  "name": "Jin Hao",
+  "tag": "1boy, solo, male focus, young man, slicked back black hair, gold hair ornament, narrow eyes, gold and crimson brocade robe, golden abacus, smug",
+  "full": "Jin Hao, 20: heir of the Golden Ledger House; slicked-back black hair with a gold coin hair ornament, narrow amused eyes, gold-and-crimson brocade robe, rings on every finger, carries a golden abacus; qi = gold coin light"
+ },
+ "moling": {
+  "name": "Mo Ling, the Drowned Bride",
+  "tag": "1woman, solo, pale skin, very long wet black hair, torn white bridal veil, red chinese wedding dress, soaked, silver crescent hairpin, empty eyes",
+  "full": "Mo Ling, the Drowned Bride, Second Tide of the Drowned Moon: pale young woman, very long wet black hair, torn white veil, soaked red Chinese wedding hanfu, silver crescent hairpin, eyes like still water, always dripping; qi = black water with silver threads"
+ },
+ "kid": {
+  "name": "Xiao Bo",
+  "tag": "1boy, solo, little boy, child, short black hair, grey robe, holding a broom",
+  "full": "Xiao Bo, 7: small round-faced boy, short black hair, oversized grey disciple robe, holding a broom like a sword"
  }
 }

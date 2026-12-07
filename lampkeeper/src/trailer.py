@@ -2,7 +2,7 @@
 """Trailer (~80 s) built from episode assets: quiet open → death → return + System → fight montage with rising
 music and text cards → cut at the peak → hook line → title.  No spoilers past the midpoint.
 
-    python src/trailer.py      → output/trailer.mp4
+    [EP=n] python src/trailer.py      → output[/epN]/trailer.mp4   (EP>1: spec from script/epN/trailer_spec.py)
 """
 import json
 import subprocess
@@ -15,12 +15,12 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import audio as A  # noqa: E402
 import render as R  # noqa: E402
 
-ROOT = Path(__file__).resolve().parents[1]
-B = ROOT / "build"
-TB = B / "trailer"
+from epcfg import EP as EPN, EPB, SCRIPT  # noqa: E402
+
+TB = EPB / "trailer"
 TB.mkdir(parents=True, exist_ok=True)
 
-EP = json.loads((B / "audio" / "timeline.json").read_text())
+EP = json.loads((EPB / "audio" / "timeline.json").read_text())
 BY_TEXT = {}
 for l in EP["lines"]:
     BY_TEXT.setdefault((l["speaker"], l["text"]), l)
@@ -53,7 +53,7 @@ SPEC = [
     S("h_nova", 1.4, "shake", ["flash", "speed"], None, ["nova"]),
     S("black", 1.0, None, [], None, []),
     # return + System
-    S("w_ren_look", 1.6, "push", ["dust"], None, ["heartbeat"], var=0),
+    S("w_ren_look", 1.6, "push", ["dust"], None, ["heartbeat"], var=0, mark="ret"),
     S("w_ren_window", 5.0, "drift", ["glow"], ep("System", "Good morning, Keeper!"), [],
       win={"kind": "greet", "title": "THE LAMP", "rows": ["Good morning, Keeper!", "Welcome back."]}),
     S("l_lan_door", 2.6, "push", ["dust", "rays"], None, ["lamp_chime"], lamp={"who": "HU LAN", "oil": "41 DAYS"}),
@@ -84,6 +84,13 @@ SPEC = [
     S("black", 0.6, None, [], None, []),
 ]
 
+if EPN > 1:  # episode-specific trailer lives next to the episode script
+    import importlib.util
+    _sp = importlib.util.spec_from_file_location("trailer_spec", SCRIPT / "trailer_spec.py")
+    _m = importlib.util.module_from_spec(_sp)
+    _sp.loader.exec_module(_m)
+    SPEC = _m.spec(S, card, ep)
+
 
 def build():
     t = 0.0
@@ -99,7 +106,7 @@ def build():
               "fx": s["fx"], "start": round(t + (0.15 if v else 0), 3), "dur": round(v["dur"] if v else dur, 3),
               "chime_at": None, "vid": v["id"] if v else None, "slot": round(dur, 3)}
         ln["end"] = round(ln["start"] + ln["dur"], 3)
-        for k in ("win", "lamp", "card"):
+        for k in ("win", "lamp", "card", "mark", "overlay"):
             if k in s:
                 ln[k] = s[k]
         if s.get("win"):
@@ -150,7 +157,7 @@ def frames(tl):
                 im = Image.new("RGBA", (R.W, 120))
                 d = ImageDraw.Draw(im)
                 f = R.font("serif", 44, "Bold")
-                s = "EPISODE 1 — NOW ON THE CHANNEL"
+                s = f"EPISODE {EPN} — NOW ON THE CHANNEL"
                 tw = d.textlength(s, font=f)
                 d.text((R.W / 2 - tw / 2, 20), s, font=f, fill=(240, 230, 215, 255))
                 R.rgba_over(img, np.asarray(im), 0, 900, min(1, (t - seg["t0"] - 2.0) / 0.5))
@@ -182,7 +189,7 @@ def mix(tl):
         starts.setdefault(ln["v"], t)
         ln["_t"] = t
         t += ln["slot"]
-    t_ret = next(l["_t"] for l in tl["lines"] if l["v"] == "w_ren_look")
+    t_ret = next(l["_t"] for l in tl["lines"] if l.get("mark") == "ret")
     t_mont = next(l["_t"] for l in tl["lines"] if l.get("card"))
     t_cut = [l["_t"] for l in tl["lines"] if l["v"] == "black"][-2]
     t_title = next(l["_t"] for l in tl["lines"] if l["v"] == "title")

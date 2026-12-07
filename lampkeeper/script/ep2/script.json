@@ -1,0 +1,4929 @@
+{
+ "series": "The Lamp Keeper Returns",
+ "episode": 2,
+ "title": "Nine Days",
+ "full_title": "The Lamp Keeper Returns · Episode 2 — Nine Days",
+ "scenes": [
+  {
+   "scene": "s01",
+   "title": "Hook — Day eight",
+   "ambience": "hall_flood",
+   "music": "hook"
+  },
+  {
+   "scene": "s02",
+   "title": "Title card",
+   "ambience": "none",
+   "music": "none"
+  },
+  {
+   "scene": "s03",
+   "title": "Day one — No returns",
+   "ambience": "interior_dawn",
+   "music": "system"
+  },
+  {
+   "scene": "s03b",
+   "title": "Her handwriting",
+   "ambience": "interior_day",
+   "music": "family"
+  },
+  {
+   "scene": "s04",
+   "title": "Brooms",
+   "ambience": "interior_day",
+   "music": "family"
+  },
+  {
+   "scene": "s05",
+   "title": "Day two — The Golden Ledger",
+   "ambience": "mountain_day",
+   "music": "villain_light"
+  },
+  {
+   "scene": "s06",
+   "title": "Day three — A kind question",
+   "ambience": "interior_dusk",
+   "music": "mystery"
+  },
+  {
+   "scene": "s07",
+   "title": "Salt",
+   "ambience": "night_roof",
+   "music": "family"
+  },
+  {
+   "scene": "s08",
+   "title": "Day four — Rule four",
+   "ambience": "interior_dawn",
+   "music": "tension"
+  },
+  {
+   "scene": "s09",
+   "title": "The Patriarch changes the question",
+   "ambience": "temple_water",
+   "music": "villain"
+  },
+  {
+   "scene": "s09b",
+   "title": "Forty jars",
+   "ambience": "interior_dusk",
+   "music": "villain_light"
+  },
+  {
+   "scene": "s10",
+   "title": "Day five — Touch my sleeve",
+   "ambience": "rain_yard",
+   "music": "battle"
+  },
+  {
+   "scene": "s10b",
+   "title": "Day six — Confirm?",
+   "ambience": "mountain_day",
+   "music": "tension"
+  },
+  {
+   "scene": "s11",
+   "title": "Day six — The courier",
+   "ambience": "night_mist",
+   "music": "mystery"
+  },
+  {
+   "scene": "s12",
+   "title": "Day seven — Gloves",
+   "ambience": "interior_dusk",
+   "music": "tension"
+  },
+  {
+   "scene": "s12b",
+   "title": "Why the Red Kite quit",
+   "ambience": "night_roof",
+   "music": "family"
+  },
+  {
+   "scene": "s13",
+   "title": "Day eight — The Drowned Bride",
+   "ambience": "hall_flood",
+   "music": "battle_final"
+  },
+  {
+   "scene": "s14",
+   "title": "Day nine — The letter",
+   "ambience": "dawn_after",
+   "music": "cliff"
+  },
+  {
+   "scene": "s15",
+   "title": "End card",
+   "ambience": "none",
+   "music": "endcard"
+  }
+ ],
+ "lines": [
+  {
+   "id": "L001",
+   "scene": "s01",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "water_rise"
+   ],
+   "v": "hk_water",
+   "dur": 1.4,
+   "cam": "push",
+   "fx": [
+    "caustics"
+   ]
+  },
+  {
+   "id": "L002",
+   "scene": "s01",
+   "speaker": "Narrator",
+   "text": "There are two kinds of people who walk into the Hall of Lamps at night.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "hk_hall",
+   "cam": "push",
+   "fx": [
+    "flicker",
+    "drips"
+   ]
+  },
+  {
+   "id": "L003",
+   "scene": "s01",
+   "speaker": "Narrator",
+   "text": "Keepers. And people who want the lights out.",
+   "emotion": "cold",
+   "sfx": [
+    "flame_out"
+   ],
+   "v": "hk_bride",
+   "cam": "push",
+   "fx": [
+    "mist"
+   ]
+  },
+  {
+   "id": "L004",
+   "scene": "s01",
+   "speaker": "MoLing",
+   "text": "Which of you wasn't here last week, little keeper?",
+   "emotion": "whisper",
+   "sfx": [],
+   "v": "hk_bride_close",
+   "cam": "push",
+   "fx": [
+    "mist",
+    "drips"
+   ]
+  },
+  {
+   "id": "L005",
+   "scene": "s01",
+   "speaker": "Narrator",
+   "text": "Day eight. She came for one lamp. Mine.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "hk_ren_lamp",
+   "cam": "push",
+   "fx": [
+    "glow",
+    "drips"
+   ]
+  },
+  {
+   "id": "L006",
+   "scene": "s01",
+   "speaker": "Narrator",
+   "text": "Which was a problem. Because the thirty-two days burning inside it didn't belong to me.",
+   "emotion": "heavy",
+   "sfx": [],
+   "v": "hk_ren_lamp",
+   "lamp": {
+    "who": "BAI REN",
+    "oil": "32 DAYS"
+   }
+  },
+  {
+   "id": "L007",
+   "scene": "s01",
+   "speaker": "MoLing",
+   "text": "Whose oil are you burning, keeper?",
+   "emotion": "whisper",
+   "sfx": [
+    "water_surge"
+   ],
+   "v": "hk_veil",
+   "cam": "shake",
+   "fx": [
+    "speed"
+   ]
+  },
+  {
+   "id": "L008",
+   "scene": "s01",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "impact_big"
+   ],
+   "v": "hk_veil",
+   "dur": 0.8,
+   "cam": "shake",
+   "fx": [
+    "flash"
+   ]
+  },
+  {
+   "id": "L009",
+   "scene": "s01",
+   "speaker": "Narrator",
+   "text": "Good question. I'd been asking it for a week.",
+   "emotion": "dry",
+   "sfx": [],
+   "v": "black",
+   "fx": [
+    "fadeout"
+   ]
+  },
+  {
+   "id": "L010",
+   "scene": "s02",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "bell",
+    "flame_whoof"
+   ],
+   "v": "title",
+   "dur": 5.2,
+   "cam": "title"
+  },
+  {
+   "id": "L011",
+   "scene": "s03",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "chime_soft"
+   ],
+   "v": "d1_hall",
+   "dur": 1.6,
+   "cam": "pull",
+   "fx": [
+    "dust",
+    "rays"
+   ],
+   "overlay": {
+    "text": "DAY ONE",
+    "style": "day"
+   }
+  },
+  {
+   "id": "L012",
+   "scene": "s03",
+   "speaker": "Narrator",
+   "text": "Seven days earlier.",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "d1_hall",
+   "fx": [
+    "dust",
+    "rays"
+   ]
+  },
+  {
+   "id": "L013",
+   "scene": "s03",
+   "speaker": "Narrator",
+   "text": "Four hundred and twelve lamps. I'd counted them nine times since sunrise. The number didn't get smaller.",
+   "emotion": "weary",
+   "sfx": [],
+   "v": "d1_plinth",
+   "cam": "push",
+   "fx": [
+    "dust"
+   ]
+  },
+  {
+   "id": "L014",
+   "scene": "s03",
+   "speaker": "Narrator",
+   "text": "The new one sat on the plinth that had been empty for three hundred years. Label in my master's handwriting. My name.",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "d1_lamp",
+   "cam": "push",
+   "fx": [
+    "glow"
+   ],
+   "overlay": {
+    "text": "Bai Ren",
+    "style": "label"
+   }
+  },
+  {
+   "id": "L015",
+   "scene": "s03",
+   "speaker": "Narrator",
+   "text": "Thirty-two days of oil. Hers. The days she lost when the Ferryman's oar broke her ribs.",
+   "emotion": "heavy",
+   "sfx": [],
+   "v": "d1_lamp",
+   "lamp": {
+    "who": "BAI REN",
+    "oil": "32 DAYS"
+   }
+  },
+  {
+   "id": "L016",
+   "scene": "s03",
+   "speaker": "Narrator",
+   "text": "So I did the obvious thing. I tried to give them back.",
+   "emotion": "dry",
+   "sfx": [],
+   "v": "d1_pour",
+   "cam": "push"
+  },
+  {
+   "id": "L017",
+   "scene": "s03",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "chime_soft"
+   ],
+   "v": "d1_pour",
+   "dur": 1.6,
+   "cam": "push",
+   "fx": [
+    "glow",
+    "slowmo"
+   ]
+  },
+  {
+   "id": "L018",
+   "scene": "s03",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "fire_whoomp"
+   ],
+   "v": "d1_pour",
+   "dur": 0.7,
+   "cam": "shake",
+   "fx": [
+    "flash"
+   ]
+  },
+  {
+   "id": "L019",
+   "scene": "s03",
+   "speaker": "System",
+   "text": "Transfer denied! We're unable to process returns at this time.",
+   "emotion": "cheerful",
+   "sfx": [
+    "glitch"
+   ],
+   "v": "d1_burn",
+   "cam": "push",
+   "fx": [
+    "glitch"
+   ],
+   "win": {
+    "kind": "penalty",
+    "title": "TRANSFER DENIED",
+    "rows": [
+     "Returns are not accepted.",
+     "Reason: RULE 4",
+     "Your flame is very important to us!"
+    ]
+   }
+  },
+  {
+   "id": "L020",
+   "scene": "s03",
+   "speaker": "Ren",
+   "text": "It's her oil.",
+   "emotion": "hard",
+   "sfx": [],
+   "v": "d1_ren",
+   "cam": "push"
+  },
+  {
+   "id": "L021",
+   "scene": "s03",
+   "speaker": "System",
+   "text": "It was her oil, Keeper. Now it's yours. Oil only goes one way. Like rivers. And time. And customers.",
+   "emotion": "cheerful",
+   "sfx": [],
+   "v": "d1_ren"
+  },
+  {
+   "id": "L022",
+   "scene": "s03",
+   "speaker": "Ren",
+   "text": "Then tell me rule four.",
+   "emotion": "hard",
+   "sfx": [],
+   "v": "d1_ren",
+   "cam": "push"
+  },
+  {
+   "id": "L023",
+   "scene": "s03",
+   "speaker": "System",
+   "text": "Rule four is available to Keepers of the Kindling realm and above! You are currently... decorative.",
+   "emotion": "cheerful",
+   "sfx": [],
+   "v": "d1_ren"
+  },
+  {
+   "id": "L024",
+   "scene": "s03",
+   "speaker": "System",
+   "text": "Main quest reminder! Nine Days. Keep Hu Lan's lamp burning past day nine.",
+   "emotion": "cheerful",
+   "sfx": [
+    "chime"
+   ],
+   "v": "d1_window",
+   "cam": "drift",
+   "fx": [
+    "glow"
+   ],
+   "win": {
+    "kind": "main",
+    "title": "MAIN QUEST",
+    "rows": [
+     "NINE DAYS",
+     "Keep Hu Lan's lamp burning past day 9.",
+     "Failure: ALL remaining Memory Oil"
+    ]
+   }
+  },
+  {
+   "id": "L025",
+   "scene": "s03",
+   "speaker": "Narrator",
+   "text": "Nine days until the Iron Crane banquet.",
+   "emotion": "heavy",
+   "sfx": [],
+   "v": "d1_window"
+  },
+  {
+   "id": "L026",
+   "scene": "s03",
+   "speaker": "Narrator",
+   "text": "In my old life, my master drank one cup of wine there and never stood up again.",
+   "emotion": "heavy",
+   "sfx": [],
+   "v": "d1_window"
+  },
+  {
+   "id": "L027",
+   "scene": "s03",
+   "speaker": "Narrator",
+   "text": "I didn't know who poured it. I'd spent fifteen years trying to find out.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "d1_ren",
+   "cam": "push"
+  },
+  {
+   "id": "L028",
+   "scene": "s03",
+   "speaker": "Narrator",
+   "text": "And somewhere in year twenty-two, a memory I'll never get back might have told me.",
+   "emotion": "heavy",
+   "sfx": [],
+   "v": "d1_ren"
+  },
+  {
+   "id": "L029",
+   "scene": "s03",
+   "speaker": "Narrator",
+   "text": "So I made a list. Everyone who'd sit at that table. Feng Tai.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "d1_list",
+   "cam": "push",
+   "fx": [
+    "dust"
+   ]
+  },
+  {
+   "id": "L030",
+   "scene": "s03",
+   "speaker": "Narrator",
+   "text": "His father. Six Alliance elders. Forty servants. One wine steward with a limp.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "d1_list",
+   "cam": "push",
+   "fx": [
+    "dust"
+   ]
+  },
+  {
+   "id": "L031",
+   "scene": "s03",
+   "speaker": "Narrator",
+   "text": "Last time, I'd suspected every one of them. I'd been wrong about at least forty-eight.",
+   "emotion": "dry",
+   "sfx": [],
+   "v": "d1_list"
+  },
+  {
+   "id": "L032",
+   "scene": "s03",
+   "speaker": "System",
+   "text": "Helpful tip, Keeper! Suspecting everyone is very efficient. You're bound to be right eventually!",
+   "emotion": "cheerful",
+   "sfx": [],
+   "v": "d1_list"
+  },
+  {
+   "id": "L033",
+   "scene": "s03b",
+   "speaker": "Lan",
+   "text": "Brat. Come here. What's this I hear about a lamp on the founder's plinth?",
+   "emotion": "gruff",
+   "sfx": [],
+   "v": "hw_lan_bed",
+   "cam": "push",
+   "fx": [
+    "dust",
+    "rays"
+   ]
+  },
+  {
+   "id": "L034",
+   "scene": "s03b",
+   "speaker": "Ren",
+   "text": "It's mine. You made it. After the flood.",
+   "emotion": "careful",
+   "sfx": [],
+   "v": "hw_ren",
+   "cam": "push"
+  },
+  {
+   "id": "L035",
+   "scene": "s03b",
+   "speaker": "Lan",
+   "text": "I made it.",
+   "emotion": "flat",
+   "sfx": [],
+   "v": "hw_lan_bed"
+  },
+  {
+   "id": "L036",
+   "scene": "s03b",
+   "speaker": "Ren",
+   "text": "The label's in your handwriting, Master.",
+   "emotion": "careful",
+   "sfx": [],
+   "v": "hw_ren"
+  },
+  {
+   "id": "L037",
+   "scene": "s03b",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "silence"
+   ],
+   "v": "hw_lan_label",
+   "dur": 1.8,
+   "cam": "push",
+   "fx": [
+    "dust"
+   ]
+  },
+  {
+   "id": "L038",
+   "scene": "s03b",
+   "speaker": "Lan",
+   "text": "It is my handwriting. It's my stupid little hook on the R. I've never seen that lamp in my life.",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "hw_lan_label",
+   "cam": "push"
+  },
+  {
+   "id": "L039",
+   "scene": "s03b",
+   "speaker": "Lan",
+   "text": "Ren. I was lying in this bed with three broken ribs. I couldn't hold a brush.",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "hw_lan_bed",
+   "cam": "push"
+  },
+  {
+   "id": "L040",
+   "scene": "s03b",
+   "speaker": "Narrator",
+   "text": "She looked at me the way she'd looked at the ditch, ten years ago.",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "hw_lan_look",
+   "cam": "push"
+  },
+  {
+   "id": "L041",
+   "scene": "s03b",
+   "speaker": "Narrator",
+   "text": "Like she'd found something that wasn't supposed to be there.",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "hw_lan_look",
+   "cam": "push"
+  },
+  {
+   "id": "L042",
+   "scene": "s03b",
+   "speaker": "Lan",
+   "text": "Well. A lamp's a lamp. Keep it lit. And chin up. You're making that face again.",
+   "emotion": "warm",
+   "sfx": [],
+   "v": "hw_lan_look"
+  },
+  {
+   "id": "L043",
+   "scene": "s04",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "wind"
+   ],
+   "v": "wl_yard",
+   "dur": 2.4,
+   "cam": "pull",
+   "fx": [
+    "petals",
+    "rays"
+   ]
+  },
+  {
+   "id": "L044",
+   "scene": "s04",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [],
+   "v": "wl_lan_kids",
+   "dur": 2.8,
+   "cam": "push",
+   "fx": [
+    "petals",
+    "rays"
+   ]
+  },
+  {
+   "id": "L045",
+   "scene": "s04",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [],
+   "v": "wl_hands",
+   "dur": 2.6,
+   "cam": "push",
+   "fx": [
+    "petals"
+   ]
+  },
+  {
+   "id": "L046",
+   "scene": "s04",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "heartbeat"
+   ],
+   "v": "wl_ren_door",
+   "dur": 2.4,
+   "cam": "push",
+   "fx": [
+    "dust",
+    "rays"
+   ]
+  },
+  {
+   "id": "L047",
+   "scene": "s04",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [],
+   "v": "wl_lan_laugh",
+   "dur": 2.6,
+   "cam": "push",
+   "fx": [
+    "petals",
+    "rays"
+   ],
+   "lamp": {
+    "who": "HU LAN",
+    "oil": "9 DAYS"
+   }
+  },
+  {
+   "id": "L048",
+   "scene": "s04",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [],
+   "v": "wl_kid_bow",
+   "dur": 2.2,
+   "cam": "drift",
+   "fx": [
+    "petals"
+   ]
+  },
+  {
+   "id": "L049",
+   "scene": "s04",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [],
+   "v": "wl_ren_door",
+   "dur": 2.6,
+   "cam": "push",
+   "fx": [
+    "dust",
+    "rays"
+   ]
+  },
+  {
+   "id": "L050",
+   "scene": "s04",
+   "speaker": "Lan",
+   "text": "Are you going to stand there like a coat rack, or are you going to sweep?",
+   "emotion": "warm",
+   "sfx": [],
+   "v": "wl_lan_look",
+   "cam": "push",
+   "fx": [
+    "petals",
+    "rays"
+   ]
+  },
+  {
+   "id": "L051",
+   "scene": "s04",
+   "speaker": "Ren",
+   "text": "Sweep, Master.",
+   "emotion": "soft",
+   "sfx": [],
+   "v": "wl_ren_door"
+  },
+  {
+   "id": "L052",
+   "scene": "s04",
+   "speaker": "Kid",
+   "text": "Senior Brother Ren, Master says a broom is just a sword that does chores!",
+   "emotion": "excited",
+   "sfx": [],
+   "v": "wl_kid_bow",
+   "cam": "push"
+  },
+  {
+   "id": "L053",
+   "scene": "s04",
+   "speaker": "Lan",
+   "text": "And a sword is just a broom that does murder. Grip, Xiao Bo. Thumb on top.",
+   "emotion": "dry",
+   "sfx": [],
+   "v": "wl_lan_kids",
+   "cam": "push"
+  },
+  {
+   "id": "L054",
+   "scene": "s04",
+   "speaker": "Narrator",
+   "text": "She taught me that exact grip when I was six. Same words. Same thumb.",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "wl_hands",
+   "cam": "push"
+  },
+  {
+   "id": "L055",
+   "scene": "s04",
+   "speaker": "Narrator",
+   "text": "In my old life, I never got to watch her teach anyone else. There wasn't anyone else left.",
+   "emotion": "heavy",
+   "sfx": [],
+   "v": "wl_lan_laugh"
+  },
+  {
+   "id": "L056",
+   "scene": "s05",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "crowd",
+    "wheels"
+   ],
+   "v": "gl_gate",
+   "dur": 1.6,
+   "cam": "pull",
+   "fx": [
+    "dust"
+   ],
+   "overlay": {
+    "text": "DAY TWO",
+    "style": "day"
+   }
+  },
+  {
+   "id": "L057",
+   "scene": "s05",
+   "speaker": "Narrator",
+   "text": "On the second day, the bank came up the mountain. Banks can smell a flood from three provinces away.",
+   "emotion": "dry",
+   "sfx": [],
+   "v": "gl_gate",
+   "cam": "push"
+  },
+  {
+   "id": "L058",
+   "scene": "s05",
+   "speaker": "JinHao",
+   "text": "Moonwell Sect! Jin Hao, Golden Ledger House. I'm here about your little flood.",
+   "emotion": "posh",
+   "sfx": [],
+   "v": "gl_jin",
+   "cam": "push",
+   "fx": [
+    "dust"
+   ]
+  },
+  {
+   "id": "L059",
+   "scene": "s05",
+   "speaker": "JinHao",
+   "text": "Clause nine. If the collateral is damaged, the debt is called.",
+   "emotion": "smug",
+   "sfx": [],
+   "v": "gl_jin_abacus",
+   "cam": "push"
+  },
+  {
+   "id": "L060",
+   "scene": "s05",
+   "speaker": "JinHao",
+   "text": "Your well flooded. Your hall flooded. Your instructor is flat on her back.",
+   "emotion": "smug",
+   "sfx": [],
+   "v": "gl_jin_abacus",
+   "cam": "push"
+  },
+  {
+   "id": "L061",
+   "scene": "s05",
+   "speaker": "JinHao",
+   "text": "Nine thousand taels. Today. Or I'll take the deed to the well.",
+   "emotion": "smug",
+   "sfx": [],
+   "v": "gl_jin",
+   "cam": "drift"
+  },
+  {
+   "id": "L062",
+   "scene": "s05",
+   "speaker": "JinHao",
+   "text": "Or, since you're short on coin, the little ones. The Ledger always needs apprentices.",
+   "emotion": "smug",
+   "sfx": [],
+   "v": "gl_jin",
+   "cam": "drift"
+  },
+  {
+   "id": "L063",
+   "scene": "s05",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "crowd_gasp"
+   ],
+   "v": "gl_kids",
+   "dur": 1.2,
+   "cam": "push"
+  },
+  {
+   "id": "L064",
+   "scene": "s05",
+   "speaker": "Jun",
+   "text": "He wants to buy children. With an abacus. Is that legal? That can't be legal.",
+   "emotion": "whisper",
+   "sfx": [],
+   "v": "gl_crowd",
+   "cam": "drift"
+  },
+  {
+   "id": "L065",
+   "scene": "s05",
+   "speaker": "Ren",
+   "text": "It's legal in his ledger.",
+   "emotion": "whisper",
+   "sfx": [],
+   "v": "gl_crowd"
+  },
+  {
+   "id": "L066",
+   "scene": "s05",
+   "speaker": "Tao",
+   "text": "Young Master Jin, please. We buried twelve people this week. Give us until the tournament.",
+   "emotion": "soft",
+   "sfx": [],
+   "v": "gl_tao",
+   "cam": "push"
+  },
+  {
+   "id": "L067",
+   "scene": "s05",
+   "speaker": "JinHao",
+   "text": "Grief isn't currency, Brother Tao. I checked.",
+   "emotion": "smug",
+   "sfx": [],
+   "v": "gl_jin_close",
+   "cam": "push"
+  },
+  {
+   "id": "L068",
+   "scene": "s05",
+   "speaker": "Narrator",
+   "text": "Jin Hao. Heir of the Golden Ledger.",
+   "emotion": "dry",
+   "sfx": [],
+   "v": "gl_jin_abacus",
+   "cam": "push"
+  },
+  {
+   "id": "L069",
+   "scene": "s05",
+   "speaker": "Narrator",
+   "text": "In six years, an Alliance auditor finds a hidden bead in his abacus, and half the sects in the south discover their debts were invented.",
+   "emotion": "dry",
+   "sfx": [],
+   "v": "gl_jin_abacus",
+   "cam": "push"
+  },
+  {
+   "id": "L070",
+   "scene": "s05",
+   "speaker": "Narrator",
+   "text": "But that was six years away. I needed it today.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "gl_ren",
+   "cam": "push"
+  },
+  {
+   "id": "L071",
+   "scene": "s05",
+   "speaker": "Narrator",
+   "text": "And I knew something else. After the drowning, in my old life, I found Moonwell's loan contract in the mud.",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "gl_ren"
+  },
+  {
+   "id": "L072",
+   "scene": "s05",
+   "speaker": "Narrator",
+   "text": "I read it a hundred times, wishing.",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "gl_ren"
+  },
+  {
+   "id": "L073",
+   "scene": "s05",
+   "speaker": "Narrator",
+   "text": "Clause fourteen.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "gl_ren",
+   "cam": "push"
+  },
+  {
+   "id": "L074",
+   "scene": "s05",
+   "speaker": "Ren",
+   "text": "Young Master Jin. Your abacus is wrong.",
+   "emotion": "calm",
+   "sfx": [],
+   "v": "gl_ren",
+   "cam": "push"
+  },
+  {
+   "id": "L075",
+   "scene": "s05",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "silence"
+   ],
+   "v": "gl_jin_close",
+   "dur": 1.0,
+   "cam": "push"
+  },
+  {
+   "id": "L076",
+   "scene": "s05",
+   "speaker": "JinHao",
+   "text": "The lamp boy. The one who threw Feng Tai into a horse trough. I heard. I laughed.",
+   "emotion": "amused",
+   "sfx": [],
+   "v": "gl_jin_close"
+  },
+  {
+   "id": "L077",
+   "scene": "s05",
+   "speaker": "JinHao",
+   "text": "The Golden Abacus has never been wrong. It counted my grandfather's fortune. It will count your funeral.",
+   "emotion": "smug",
+   "sfx": [],
+   "v": "gl_jin_abacus"
+  },
+  {
+   "id": "L078",
+   "scene": "s05",
+   "speaker": "JinHao",
+   "text": "Look at that arm. Burned black. Did you lose a fight with a stove, lamp boy?",
+   "emotion": "amused",
+   "sfx": [],
+   "v": "gl_jin_close",
+   "cam": "push"
+  },
+  {
+   "id": "L079",
+   "scene": "s05",
+   "speaker": "Jun",
+   "text": "He beat a Tide Lord with that arm. And a duck.",
+   "emotion": "offended",
+   "sfx": [],
+   "v": "gl_crowd"
+  },
+  {
+   "id": "L080",
+   "scene": "s05",
+   "speaker": "JinHao",
+   "text": "A duck. Moonwell's finest. Write that in the ledger, someone. Assets: one duck.",
+   "emotion": "smug",
+   "sfx": [],
+   "v": "gl_jin_close"
+  },
+  {
+   "id": "L081",
+   "scene": "s05",
+   "speaker": "Ren",
+   "text": "Third row. Seventh bead. It's hollow. It slides when you sneeze.",
+   "emotion": "calm",
+   "sfx": [],
+   "v": "gl_ren",
+   "cam": "push"
+  },
+  {
+   "id": "L082",
+   "scene": "s05",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "crowd"
+   ],
+   "v": "gl_crowd",
+   "dur": 1.2,
+   "cam": "drift"
+  },
+  {
+   "id": "L083",
+   "scene": "s05",
+   "speaker": "Narrator",
+   "text": "He didn't know I'd seen that bead before. In an auditor's hand, on a silk cloth, six years from now.",
+   "emotion": "dry",
+   "sfx": [],
+   "v": "gl_jin_freeze",
+   "cam": "push"
+  },
+  {
+   "id": "L084",
+   "scene": "s05",
+   "speaker": "Narrator",
+   "text": "And he didn't know that clause fourteen was waiting for him to do exactly what he was about to do.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "gl_jin_freeze"
+  },
+  {
+   "id": "L085",
+   "scene": "s05",
+   "speaker": "JinHao",
+   "text": "You little gutter lamp. Golden Abacus Palm. Compound Interest!",
+   "emotion": "furious",
+   "sfx": [
+    "wind_burst"
+   ],
+   "v": "gl_jin_strike",
+   "cam": "shake",
+   "fx": [
+    "speed",
+    "glow"
+   ]
+  },
+  {
+   "id": "L086",
+   "scene": "s05",
+   "speaker": "System",
+   "text": "Side quest! Paid in Full. Reward: wick repair. Failure: one year of Memory Oil.",
+   "emotion": "cheerful",
+   "sfx": [
+    "chime"
+   ],
+   "v": "gl_jin_strike",
+   "win": {
+    "kind": "quest",
+    "title": "SIDE QUEST",
+    "rows": [
+     "PAID IN FULL",
+     "Settle Moonwell's account.",
+     "Reward: Wick repaired +5%",
+     "Failure: −1 year of Memory Oil"
+    ]
+   }
+  },
+  {
+   "id": "L087",
+   "scene": "s05",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "whoosh"
+   ],
+   "v": "gl_beads",
+   "dur": 0.6,
+   "cam": "shake",
+   "fx": [
+    "speed",
+    "sparks"
+   ]
+  },
+  {
+   "id": "L088",
+   "scene": "s05",
+   "speaker": "Narrator",
+   "text": "Gold beads. Eighty-one of them. Each one hits harder than the last. That's the joke. Interest.",
+   "emotion": "fast",
+   "sfx": [],
+   "v": "gl_beads",
+   "cam": "shake",
+   "fx": [
+    "speed",
+    "sparks"
+   ]
+  },
+  {
+   "id": "L089",
+   "scene": "s05",
+   "speaker": "Ren",
+   "text": "Wick Step.",
+   "emotion": "strain",
+   "sfx": [
+    "whoosh"
+   ],
+   "v": "gl_wickstep",
+   "cam": "panl",
+   "fx": [
+    "afterimage",
+    "speed"
+   ]
+  },
+  {
+   "id": "L090",
+   "scene": "s05",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "whoosh"
+   ],
+   "v": "gl_wickstep",
+   "dur": 0.6,
+   "cam": "panr",
+   "fx": [
+    "afterimage",
+    "speed",
+    "flip"
+   ]
+  },
+  {
+   "id": "L091",
+   "scene": "s05",
+   "speaker": "Narrator",
+   "text": "Left hand only. My right arm was still black to the elbow. Luckily, you only need one finger to find a wick.",
+   "emotion": "dry",
+   "sfx": [],
+   "v": "gl_snuff",
+   "cam": "push"
+  },
+  {
+   "id": "L092",
+   "scene": "s05",
+   "speaker": "Ren",
+   "text": "Snuff.",
+   "emotion": "whisper",
+   "sfx": [
+    "snuff"
+   ],
+   "v": "gl_snuff",
+   "cam": "push",
+   "fx": [
+    "glow"
+   ]
+  },
+  {
+   "id": "L093",
+   "scene": "s05",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "impact_big",
+    "crack"
+   ],
+   "v": "gl_burst",
+   "dur": 1.0,
+   "cam": "shake",
+   "fx": [
+    "flash",
+    "sparks",
+    "freeze"
+   ]
+  },
+  {
+   "id": "L094",
+   "scene": "s05",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "splash",
+    "thud"
+   ],
+   "v": "gl_mud",
+   "dur": 1.4,
+   "cam": "shake",
+   "fx": [
+    "debris"
+   ]
+  },
+  {
+   "id": "L095",
+   "scene": "s05",
+   "speaker": "Jun",
+   "text": "Compound interest! He's paying it! All of it! In the mud!",
+   "emotion": "delighted",
+   "sfx": [],
+   "v": "gl_crowd",
+   "cam": "drift"
+  },
+  {
+   "id": "L096",
+   "scene": "s05",
+   "speaker": "Kid",
+   "text": "Senior Brother Ren beat the bank! With one hand!",
+   "emotion": "excited",
+   "sfx": [],
+   "v": "gl_kids",
+   "cam": "push"
+  },
+  {
+   "id": "L097",
+   "scene": "s05",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "chime_soft"
+   ],
+   "v": "gl_bead",
+   "dur": 1.2,
+   "cam": "push",
+   "fx": [
+    "slowmo"
+   ]
+  },
+  {
+   "id": "L098",
+   "scene": "s05",
+   "speaker": "Narrator",
+   "text": "The seventh bead in the third row rolled to my feet. Hollow. Everybody heard it rattle.",
+   "emotion": "dry",
+   "sfx": [],
+   "v": "gl_bead"
+  },
+  {
+   "id": "L099",
+   "scene": "s05",
+   "speaker": "Ren",
+   "text": "Clause fourteen. If the creditor raises a hand against the debtor on sect ground, the debt is void.",
+   "emotion": "calm",
+   "sfx": [],
+   "v": "gl_ren_contract",
+   "cam": "push"
+  },
+  {
+   "id": "L100",
+   "scene": "s05",
+   "speaker": "Ren",
+   "text": "Your grandfather wrote it. He was proud of it.",
+   "emotion": "calm",
+   "sfx": [],
+   "v": "gl_ren_contract",
+   "cam": "push"
+  },
+  {
+   "id": "L101",
+   "scene": "s05",
+   "speaker": "Ren",
+   "text": "You raised both.",
+   "emotion": "calm",
+   "sfx": [],
+   "v": "gl_ren_contract"
+  },
+  {
+   "id": "L102",
+   "scene": "s05",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "crowd"
+   ],
+   "v": "gl_crowd",
+   "dur": 1.4,
+   "cam": "pull"
+  },
+  {
+   "id": "L103",
+   "scene": "s05",
+   "speaker": "JinHao",
+   "text": "This isn't over. The Ledger never forgets a debt.",
+   "emotion": "shaking",
+   "sfx": [],
+   "v": "gl_jin_mud",
+   "cam": "push"
+  },
+  {
+   "id": "L104",
+   "scene": "s05",
+   "speaker": "Ren",
+   "text": "Good. Then it'll remember this one's paid.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "gl_ren_contract",
+   "cam": "push"
+  },
+  {
+   "id": "L105",
+   "scene": "s05",
+   "speaker": "System",
+   "text": "Quest complete! Wick repaired: five percent. We love a satisfied customer!",
+   "emotion": "cheerful",
+   "sfx": [
+    "chime"
+   ],
+   "v": "gl_ren_contract",
+   "win": {
+    "kind": "reward",
+    "title": "QUEST COMPLETE",
+    "rows": [
+     "PAID IN FULL",
+     "Wick repaired: +5%  (15%)"
+    ]
+   }
+  },
+  {
+   "id": "L106",
+   "scene": "s05",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "paper"
+   ],
+   "v": "gl_tao_glove",
+   "dur": 1.6,
+   "cam": "push",
+   "fx": [
+    "slowmo"
+   ]
+  },
+  {
+   "id": "L107",
+   "scene": "s05",
+   "speaker": "Tao",
+   "text": "May I? I'll keep the contract safe in my room. You've had enough excitement for one week, little brother.",
+   "emotion": "soft",
+   "sfx": [],
+   "v": "gl_tao",
+   "cam": "push"
+  },
+  {
+   "id": "L108",
+   "scene": "s05",
+   "speaker": "Narrator",
+   "text": "Tao Ming folded the contract into his sleeve.",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "gl_tao_glove",
+   "cam": "push"
+  },
+  {
+   "id": "L109",
+   "scene": "s05",
+   "speaker": "Narrator",
+   "text": "His glove left a wet print on the paper. It hadn't rained in two days.",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "gl_tao_glove",
+   "cam": "push"
+  },
+  {
+   "id": "L110",
+   "scene": "s06",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "footsteps"
+   ],
+   "v": "tm_hall",
+   "dur": 1.4,
+   "cam": "push",
+   "fx": [
+    "dust",
+    "rays"
+   ],
+   "overlay": {
+    "text": "DAY THREE",
+    "style": "day"
+   }
+  },
+  {
+   "id": "L111",
+   "scene": "s06",
+   "speaker": "Tao",
+   "text": "Little brother. Master asked me to carry her reply to the Iron Crane tomorrow. She's accepting the banquet.",
+   "emotion": "soft",
+   "sfx": [],
+   "v": "tm_tao",
+   "cam": "push",
+   "fx": [
+    "rays"
+   ]
+  },
+  {
+   "id": "L112",
+   "scene": "s06",
+   "speaker": "Ren",
+   "text": "Of course she is.",
+   "emotion": "flat",
+   "sfx": [],
+   "v": "tm_ren",
+   "cam": "push"
+  },
+  {
+   "id": "L113",
+   "scene": "s06",
+   "speaker": "Tao",
+   "text": "And I noticed something strange this morning. There's a new lamp on the founder's plinth. I've never seen anything on that plinth.",
+   "emotion": "soft",
+   "sfx": [],
+   "v": "tm_tao_plinth",
+   "cam": "push"
+  },
+  {
+   "id": "L114",
+   "scene": "s06",
+   "speaker": "Tao",
+   "text": "Whose is it?",
+   "emotion": "soft",
+   "sfx": [],
+   "v": "tm_tao"
+  },
+  {
+   "id": "L115",
+   "scene": "s06",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "heartbeat"
+   ],
+   "v": "tm_ren",
+   "dur": 1.8,
+   "cam": "push"
+  },
+  {
+   "id": "L116",
+   "scene": "s06",
+   "speaker": "Ren",
+   "text": "Mine. Master made it for me. After the flood. For luck.",
+   "emotion": "flat",
+   "sfx": [],
+   "v": "tm_ren"
+  },
+  {
+   "id": "L117",
+   "scene": "s06",
+   "speaker": "Tao",
+   "text": "That's lovely. She never made one for me.",
+   "emotion": "soft",
+   "sfx": [],
+   "v": "tm_tao_smile",
+   "cam": "push"
+  },
+  {
+   "id": "L118",
+   "scene": "s06",
+   "speaker": "Tao",
+   "text": "Good news, by the way. A merchant from the coast wrote to me.",
+   "emotion": "soft",
+   "sfx": [],
+   "v": "tm_tao_smile"
+  },
+  {
+   "id": "L119",
+   "scene": "s06",
+   "speaker": "Tao",
+   "text": "He says he has the cure for my mother. He only wants a small favor.",
+   "emotion": "soft",
+   "sfx": [],
+   "v": "tm_tao_smile"
+  },
+  {
+   "id": "L120",
+   "scene": "s06",
+   "speaker": "Ren",
+   "text": "What kind of favor?",
+   "emotion": "careful",
+   "sfx": [],
+   "v": "tm_ren"
+  },
+  {
+   "id": "L121",
+   "scene": "s06",
+   "speaker": "Tao",
+   "text": "Directions, mostly. He's new to the mountain.",
+   "emotion": "soft",
+   "sfx": [],
+   "v": "tm_tao_smile"
+  },
+  {
+   "id": "L122",
+   "scene": "s06",
+   "speaker": "Narrator",
+   "text": "He asked it the way you ask about the weather.",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "tm_glove",
+   "cam": "push",
+   "fx": [
+    "slowmo"
+   ]
+  },
+  {
+   "id": "L123",
+   "scene": "s06",
+   "speaker": "Narrator",
+   "text": "Nobody on a mountain asks about the weather. They just look up.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "tm_glove"
+  },
+  {
+   "id": "L124",
+   "scene": "s06",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "footsteps"
+   ],
+   "v": "tm_tao_back",
+   "dur": 1.4,
+   "cam": "drift",
+   "lamp": {
+    "who": "TAO MING",
+    "oil": "38 YEARS"
+   }
+  },
+  {
+   "id": "L125",
+   "scene": "s07",
+   "speaker": "Jun",
+   "text": "Behold. Forty-two thunder ducks. The little ones drew them. I'm a legend, Ren. A legend with a duck.",
+   "emotion": "proud",
+   "sfx": [],
+   "v": "rf_jun",
+   "cam": "push",
+   "fx": [
+    "fireflies"
+   ]
+  },
+  {
+   "id": "L126",
+   "scene": "s07",
+   "speaker": "Ren",
+   "text": "They're beautiful.",
+   "emotion": "dry",
+   "sfx": [],
+   "v": "rf_ren",
+   "cam": "push"
+  },
+  {
+   "id": "L127",
+   "scene": "s07",
+   "speaker": "Jun",
+   "text": "That one's a horse.",
+   "emotion": "offended",
+   "sfx": [],
+   "v": "rf_jun"
+  },
+  {
+   "id": "L128",
+   "scene": "s07",
+   "speaker": "Jun",
+   "text": "Hey. Fifty-four years. That's what you said my lamp says. Fifty-four. I'm going to be so old. I'm going to be unbearable.",
+   "emotion": "delighted",
+   "sfx": [],
+   "v": "rf_wide",
+   "cam": "drift",
+   "fx": [
+    "fireflies"
+   ],
+   "lamp": {
+    "who": "LU JUN",
+    "oil": "54 YEARS"
+   }
+  },
+  {
+   "id": "L129",
+   "scene": "s07",
+   "speaker": "Ren",
+   "text": "You're already unbearable.",
+   "emotion": "dry",
+   "sfx": [],
+   "v": "rf_ren"
+  },
+  {
+   "id": "L130",
+   "scene": "s07",
+   "speaker": "Jun",
+   "text": "Yes, but with wrinkles. Imagine the authority.",
+   "emotion": "proud",
+   "sfx": [],
+   "v": "rf_wide"
+  },
+  {
+   "id": "L131",
+   "scene": "s07",
+   "speaker": "Jun",
+   "text": "You're going to the banquet, aren't you? With Master. Everybody's whispering about it.",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "rf_jun_moon",
+   "cam": "push"
+  },
+  {
+   "id": "L132",
+   "scene": "s07",
+   "speaker": "Ren",
+   "text": "Somebody has to taste the wine.",
+   "emotion": "dry",
+   "sfx": [],
+   "v": "rf_ren"
+  },
+  {
+   "id": "L133",
+   "scene": "s07",
+   "speaker": "Jun",
+   "text": "Ren. The Iron Crane hates us. You threw their heir in a trough.",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "rf_jun_moon"
+  },
+  {
+   "id": "L134",
+   "scene": "s07",
+   "speaker": "Jun",
+   "text": "If they want you dead, they won't use a sword. They'll use a smile.",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "rf_jun_moon"
+  },
+  {
+   "id": "L135",
+   "scene": "s07",
+   "speaker": "Ren",
+   "text": "Then I'll smile back.",
+   "emotion": "dry",
+   "sfx": [],
+   "v": "rf_ren"
+  },
+  {
+   "id": "L136",
+   "scene": "s07",
+   "speaker": "Jun",
+   "text": "You don't know how. I've seen you try. It looks like a cat being sick.",
+   "emotion": "dry",
+   "sfx": [],
+   "v": "rf_jun"
+  },
+  {
+   "id": "L137",
+   "scene": "s07",
+   "speaker": "Ren",
+   "text": "Jun. One more promise.",
+   "emotion": "serious",
+   "sfx": [],
+   "v": "rf_ren",
+   "cam": "push"
+  },
+  {
+   "id": "L138",
+   "scene": "s07",
+   "speaker": "Jun",
+   "text": "Last time I promised you something, I slapped a Tide Lord with a duck.",
+   "emotion": "dry",
+   "sfx": [],
+   "v": "rf_jun"
+  },
+  {
+   "id": "L139",
+   "scene": "s07",
+   "speaker": "Ren",
+   "text": "If water ever comes up through the floor of the Hall, don't fight it.",
+   "emotion": "serious",
+   "sfx": [],
+   "v": "rf_ren",
+   "cam": "push"
+  },
+  {
+   "id": "L140",
+   "scene": "s07",
+   "speaker": "Ren",
+   "text": "Go to Granny Su's kitchen. Bring the salt. All of it.",
+   "emotion": "serious",
+   "sfx": [],
+   "v": "rf_ren",
+   "cam": "push"
+  },
+  {
+   "id": "L141",
+   "scene": "s07",
+   "speaker": "Jun",
+   "text": "Salt.",
+   "emotion": "flat",
+   "sfx": [],
+   "v": "rf_jun"
+  },
+  {
+   "id": "L142",
+   "scene": "s07",
+   "speaker": "Ren",
+   "text": "Salt.",
+   "emotion": "serious",
+   "sfx": [],
+   "v": "rf_ren"
+  },
+  {
+   "id": "L143",
+   "scene": "s07",
+   "speaker": "Jun",
+   "text": "You've gone strange, you know that? Since the morning you hugged Master. Strange like an old man in a young man's coat.",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "rf_jun_moon",
+   "cam": "push"
+  },
+  {
+   "id": "L144",
+   "scene": "s07",
+   "speaker": "Jun",
+   "text": "Fine. Salt. I'll bring the whole jar and the cook with it.",
+   "emotion": "soft",
+   "sfx": [],
+   "v": "rf_jun_moon"
+  },
+  {
+   "id": "L145",
+   "scene": "s07",
+   "speaker": "Narrator",
+   "text": "In my old life, Lu Jun died on the north stairs at nineteen. Now he gets fifty-four years.",
+   "emotion": "warm",
+   "sfx": [],
+   "v": "rf_wide",
+   "cam": "pull",
+   "fx": [
+    "fireflies"
+   ]
+  },
+  {
+   "id": "L146",
+   "scene": "s07",
+   "speaker": "Narrator",
+   "text": "I'd been so happy about it. I never once asked where they came from.",
+   "emotion": "heavy",
+   "sfx": [],
+   "v": "rf_ren",
+   "cam": "push"
+  },
+  {
+   "id": "L147",
+   "scene": "s08",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "chime_soft"
+   ],
+   "v": "r4_hall",
+   "dur": 1.4,
+   "cam": "push",
+   "fx": [
+    "dust"
+   ],
+   "overlay": {
+    "text": "DAY FOUR",
+    "style": "day"
+   }
+  },
+  {
+   "id": "L148",
+   "scene": "s08",
+   "speaker": "Ren",
+   "text": "Lamp. Jun's fifty-four years. Where did they come from?",
+   "emotion": "hard",
+   "sfx": [],
+   "v": "r4_ren",
+   "cam": "push"
+  },
+  {
+   "id": "L149",
+   "scene": "s08",
+   "speaker": "System",
+   "text": "Congratulations, Keeper! You have reached the Kindling realm. Your wick is fifteen percent less broken!",
+   "emotion": "cheerful",
+   "sfx": [
+    "chime"
+   ],
+   "v": "r4_window",
+   "cam": "drift",
+   "fx": [
+    "glow"
+   ],
+   "win": {
+    "kind": "reward",
+    "title": "REALM ADVANCE",
+    "rows": [
+     "SPARK  →  KINDLING",
+     "Wick: 15%",
+     "New clearance: RULE 4"
+    ]
+   }
+  },
+  {
+   "id": "L150",
+   "scene": "s08",
+   "speaker": "System",
+   "text": "New clearance unlocked. Displaying rule four.",
+   "emotion": "cheerful",
+   "sfx": [
+    "ui_tick"
+   ],
+   "v": "r4_window"
+  },
+  {
+   "id": "L151",
+   "scene": "s08",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "low_boom"
+   ],
+   "v": "r4_rule",
+   "dur": 1.2,
+   "cam": "push",
+   "fx": [
+    "glow"
+   ],
+   "win": {
+    "kind": "hidden",
+    "title": "RULES OF SERVICE",
+    "rows": [
+     "4. OIL IS CONSERVED.",
+     "A lamp can only be filled from another lamp."
+    ]
+   }
+  },
+  {
+   "id": "L152",
+   "scene": "s08",
+   "speaker": "System",
+   "text": "Rule four. Oil is conserved. A lamp can only be filled from another lamp.",
+   "emotion": "gentle",
+   "sfx": [],
+   "v": "r4_rule"
+  },
+  {
+   "id": "L153",
+   "scene": "s08",
+   "speaker": "Ren",
+   "text": "Another lamp.",
+   "emotion": "flat",
+   "sfx": [],
+   "v": "r4_ren",
+   "cam": "push"
+  },
+  {
+   "id": "L154",
+   "scene": "s08",
+   "speaker": "System",
+   "text": "Twelve lamps went out on the Drowning Night, Keeper. Their remaining years had to go somewhere. Oil never just disappears.",
+   "emotion": "gentle",
+   "sfx": [],
+   "v": "r4_rows",
+   "cam": "panr",
+   "fx": [
+    "dust"
+   ],
+   "win": {
+    "kind": "info",
+    "title": "TRANSFER RECORD",
+    "rows": [
+     "ELDER GAO · 11 yrs",
+     "PEI LIN · 9 yrs",
+     "PEI SHU · 9 yrs",
+     "GRANNY SU's grandson · 6 yrs",
+     "… 8 more",
+     "→ LU JUN · 54 YEARS"
+    ]
+   }
+  },
+  {
+   "id": "L155",
+   "scene": "s08",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "heartbeat"
+   ],
+   "v": "r4_ren_face",
+   "dur": 2.2,
+   "cam": "push",
+   "fx": [
+    "slowmo"
+   ]
+  },
+  {
+   "id": "L156",
+   "scene": "s08",
+   "speaker": "Narrator",
+   "text": "Elder Gao, who snored through prayers. The Pei twins, who blamed the monkeys.",
+   "emotion": "heavy",
+   "sfx": [],
+   "v": "r4_rows",
+   "cam": "push"
+  },
+  {
+   "id": "L157",
+   "scene": "s08",
+   "speaker": "Narrator",
+   "text": "I didn't save Jun. I traded for him. Twelve for one, and nobody asked me to sign.",
+   "emotion": "heavy",
+   "sfx": [],
+   "v": "r4_ren_face",
+   "cam": "push"
+  },
+  {
+   "id": "L158",
+   "scene": "s08",
+   "speaker": "System",
+   "text": "Somebody always pays for oil, Keeper. We did mention it.",
+   "emotion": "gentle",
+   "sfx": [],
+   "v": "r4_ren_face"
+  },
+  {
+   "id": "L159",
+   "scene": "s08",
+   "speaker": "Ren",
+   "text": "You knew. When I saved him, you knew what it would cost.",
+   "emotion": "hard",
+   "sfx": [],
+   "v": "r4_ren",
+   "cam": "push"
+  },
+  {
+   "id": "L160",
+   "scene": "s08",
+   "speaker": "System",
+   "text": "You didn't ask, Keeper. You never ask what things cost. You just pay. It's one of your best qualities!",
+   "emotion": "gentle",
+   "sfx": [],
+   "v": "r4_window"
+  },
+  {
+   "id": "L161",
+   "scene": "s08",
+   "speaker": "Narrator",
+   "text": "Granny Su's grandson was six. He'd been sleeping in the room under the bell tower. I'd sent Jun to that bell tower.",
+   "emotion": "heavy",
+   "sfx": [],
+   "v": "r4_rows",
+   "cam": "push"
+  },
+  {
+   "id": "L162",
+   "scene": "s08",
+   "speaker": "Narrator",
+   "text": "Nobody blamed me. Nobody knew to.",
+   "emotion": "heavy",
+   "sfx": [],
+   "v": "r4_ren_face"
+  },
+  {
+   "id": "L163",
+   "scene": "s08",
+   "speaker": "Ren",
+   "text": "And Master's thirty-two days? The ones in my lamp?",
+   "emotion": "hard",
+   "sfx": [],
+   "v": "r4_ren",
+   "cam": "push"
+  },
+  {
+   "id": "L164",
+   "scene": "s08",
+   "speaker": "System",
+   "text": "Yours now! A lamp can only be filled from another lamp. Hers can be filled from any lamp you can touch.",
+   "emotion": "cheerful",
+   "sfx": [],
+   "v": "r4_window",
+   "cam": "push"
+  },
+  {
+   "id": "L165",
+   "scene": "s08",
+   "speaker": "Ren",
+   "text": "Any lamp.",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "r4_ren"
+  },
+  {
+   "id": "L166",
+   "scene": "s08",
+   "speaker": "System",
+   "text": "Any lamp, Keeper! Friends. Strangers. Enemies. Oil doesn't check whose it was.",
+   "emotion": "cheerful",
+   "sfx": [],
+   "v": "r4_window"
+  },
+  {
+   "id": "L167",
+   "scene": "s08",
+   "speaker": "Narrator",
+   "text": "Feng Tai had twenty-three years. He'd be sitting right beside her at the banquet.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "r4_feng_memory",
+   "cam": "push",
+   "fx": [
+    "sepia"
+   ],
+   "lamp": {
+    "who": "FENG TAI",
+    "oil": "23 YEARS"
+   }
+  },
+  {
+   "id": "L168",
+   "scene": "s08",
+   "speaker": "Narrator",
+   "text": "That was the first time I thought it. It wasn't the last.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "r4_ren_face",
+   "cam": "push"
+  },
+  {
+   "id": "L169",
+   "scene": "s09",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "drip",
+    "low_drone"
+   ],
+   "v": "vy_temple",
+   "dur": 1.8,
+   "cam": "pull",
+   "fx": [
+    "mist"
+   ]
+  },
+  {
+   "id": "L170",
+   "scene": "s09",
+   "speaker": "Eel",
+   "text": "Patriarch. The boy made the Golden Ledger kneel in mud. He knew the bead. He knew the clause.",
+   "emotion": "pained",
+   "sfx": [],
+   "v": "vy_eel",
+   "cam": "push"
+  },
+  {
+   "id": "L171",
+   "scene": "s09",
+   "speaker": "YanShu",
+   "text": "Of course he did. He's not guessing, Eel. He's remembering.",
+   "emotion": "velvet",
+   "sfx": [],
+   "v": "vy_yanshu",
+   "cam": "push",
+   "fx": [
+    "mist"
+   ]
+  },
+  {
+   "id": "L172",
+   "scene": "s09",
+   "speaker": "YanShu",
+   "text": "And a man who remembers the future has one weakness. He thinks the future is a road.",
+   "emotion": "velvet",
+   "sfx": [],
+   "v": "vy_yanshu_close",
+   "cam": "push"
+  },
+  {
+   "id": "L173",
+   "scene": "s09",
+   "speaker": "YanShu",
+   "text": "Stop asking what he knows. Ask what he changed.",
+   "emotion": "velvet",
+   "sfx": [],
+   "v": "vy_yanshu_close"
+  },
+  {
+   "id": "L174",
+   "scene": "s09",
+   "speaker": "YanShu",
+   "text": "Keepers don't have lamps. They tend them. So if a new lamp appeared on that mountain last week...",
+   "emotion": "velvet",
+   "sfx": [],
+   "v": "vy_bowl",
+   "cam": "push",
+   "fx": [
+    "ripple"
+   ]
+  },
+  {
+   "id": "L175",
+   "scene": "s09",
+   "speaker": "YanShu",
+   "text": "...the reader is sitting beside it.",
+   "emotion": "soft",
+   "sfx": [
+    "low_boom"
+   ],
+   "v": "vy_bowl"
+  },
+  {
+   "id": "L176",
+   "scene": "s09",
+   "speaker": "Eel",
+   "text": "Our friend on the mountain says there's a new lamp. On the founder's plinth.",
+   "emotion": "hiss",
+   "sfx": [],
+   "v": "vy_eel"
+  },
+  {
+   "id": "L177",
+   "scene": "s09",
+   "speaker": "YanShu",
+   "text": "Then send the Bride. The Ferryman has gone home to his daughter. Let him row.",
+   "emotion": "velvet",
+   "sfx": [],
+   "v": "vy_yanshu",
+   "cam": "push"
+  },
+  {
+   "id": "L178",
+   "scene": "s09",
+   "speaker": "Eel",
+   "text": "And if the Bride finds the lamp, Patriarch? Do we kill the reader?",
+   "emotion": "hiss",
+   "sfx": [],
+   "v": "vy_eel"
+  },
+  {
+   "id": "L179",
+   "scene": "s09",
+   "speaker": "YanShu",
+   "text": "Kill him? Eel. He's the first interesting thing that's happened in three hundred years.",
+   "emotion": "velvet",
+   "sfx": [],
+   "v": "vy_yanshu_close",
+   "cam": "push"
+  },
+  {
+   "id": "L180",
+   "scene": "s09",
+   "speaker": "YanShu",
+   "text": "No. Frighten him. A frightened keeper reads the rules very carefully. And sooner or later, he finds rule four.",
+   "emotion": "velvet",
+   "sfx": [],
+   "v": "vy_yanshu_close"
+  },
+  {
+   "id": "L181",
+   "scene": "s09",
+   "speaker": "YanShu",
+   "text": "Every keeper who finds rule four makes the same choice I made. I'd like to watch him make it.",
+   "emotion": "soft",
+   "sfx": [],
+   "v": "vy_moon",
+   "cam": "push"
+  },
+  {
+   "id": "L182",
+   "scene": "s09",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "water_rise"
+   ],
+   "v": "vy_bride",
+   "dur": 1.4,
+   "cam": "push",
+   "fx": [
+    "mist",
+    "drips"
+   ]
+  },
+  {
+   "id": "L183",
+   "scene": "s09",
+   "speaker": "YanShu",
+   "text": "And Eel. Send the Iron Crane a gift for their banquet. Forty jars of Moon-Dew. With my compliments. Unsigned.",
+   "emotion": "velvet",
+   "sfx": [],
+   "v": "vy_yanshu_close",
+   "cam": "push"
+  },
+  {
+   "id": "L184",
+   "scene": "s09",
+   "speaker": "Eel",
+   "text": "Poisoned?",
+   "emotion": "hiss",
+   "sfx": [],
+   "v": "vy_eel"
+  },
+  {
+   "id": "L185",
+   "scene": "s09",
+   "speaker": "YanShu",
+   "text": "Eel. I don't poison wine. I just make sure someone thirsty is standing near it.",
+   "emotion": "velvet",
+   "sfx": [],
+   "v": "vy_moon",
+   "cam": "pull"
+  },
+  {
+   "id": "L186",
+   "scene": "s09b",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "footsteps"
+   ],
+   "v": "ic_jars",
+   "dur": 1.4,
+   "cam": "push",
+   "fx": [
+    "dust",
+    "rays"
+   ]
+  },
+  {
+   "id": "L187",
+   "scene": "s09b",
+   "speaker": "Servant",
+   "text": "Young Master. Forty jars of Moon-Dew arrived at the gate. No name. No seal. Only a note: for the honored guests.",
+   "emotion": "nervous",
+   "sfx": [],
+   "v": "ic_feng",
+   "cam": "push"
+  },
+  {
+   "id": "L188",
+   "scene": "s09b",
+   "speaker": "Feng",
+   "text": "Moon-Dew. That's a coastal wine. Nobody on the coast likes us.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "ic_feng"
+  },
+  {
+   "id": "L189",
+   "scene": "s09b",
+   "speaker": "Servant",
+   "text": "Shall I send them back?",
+   "emotion": "nervous",
+   "sfx": [],
+   "v": "ic_feng"
+  },
+  {
+   "id": "L190",
+   "scene": "s09b",
+   "speaker": "Feng",
+   "text": "And insult a friend I haven't met yet? No. Put the best jar on the high table.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "ic_feng_close",
+   "cam": "push"
+  },
+  {
+   "id": "L191",
+   "scene": "s09b",
+   "speaker": "Feng",
+   "text": "Beside Instructor Hu. A woman who survives a flood deserves a good drink.",
+   "emotion": "smug",
+   "sfx": [],
+   "v": "ic_feng_close"
+  },
+  {
+   "id": "L192",
+   "scene": "s09b",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "silence"
+   ],
+   "v": "ic_jar_close",
+   "dur": 1.6,
+   "cam": "push",
+   "fx": [
+    "slowmo"
+   ]
+  },
+  {
+   "id": "L193",
+   "scene": "s10",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "thunder"
+   ],
+   "v": "dl_yard",
+   "dur": 1.6,
+   "cam": "pull",
+   "fx": [
+    "rain"
+   ],
+   "overlay": {
+    "text": "DAY FIVE",
+    "style": "day"
+   }
+  },
+  {
+   "id": "L194",
+   "scene": "s10",
+   "speaker": "Ren",
+   "text": "Let me go to the banquet in your place, Master.",
+   "emotion": "serious",
+   "sfx": [],
+   "v": "dl_ren",
+   "cam": "push",
+   "fx": [
+    "rain"
+   ]
+  },
+  {
+   "id": "L195",
+   "scene": "s10",
+   "speaker": "Lan",
+   "text": "No.",
+   "emotion": "flat",
+   "sfx": [],
+   "v": "dl_lan",
+   "cam": "push",
+   "fx": [
+    "rain"
+   ]
+  },
+  {
+   "id": "L196",
+   "scene": "s10",
+   "speaker": "Ren",
+   "text": "You can't lift your arm above your shoulder.",
+   "emotion": "serious",
+   "sfx": [],
+   "v": "dl_ren"
+  },
+  {
+   "id": "L197",
+   "scene": "s10",
+   "speaker": "Lan",
+   "text": "I don't need to lift it above my shoulder to beat you, brat.",
+   "emotion": "dry",
+   "sfx": [],
+   "v": "dl_lan"
+  },
+  {
+   "id": "L198",
+   "scene": "s10",
+   "speaker": "Lan",
+   "text": "Fine. One chance. Touch my sleeve before this stick of incense burns out, and you carry my sword to the Iron Crane.",
+   "emotion": "command",
+   "sfx": [],
+   "v": "dl_incense",
+   "cam": "push",
+   "fx": [
+    "rain",
+    "smoke"
+   ]
+  },
+  {
+   "id": "L199",
+   "scene": "s10",
+   "speaker": "Lan",
+   "text": "Miss, and you stay home and sweep.",
+   "emotion": "command",
+   "sfx": [],
+   "v": "dl_incense",
+   "cam": "push",
+   "fx": [
+    "rain",
+    "smoke"
+   ]
+  },
+  {
+   "id": "L200",
+   "scene": "s10",
+   "speaker": "System",
+   "text": "Side quest! The Red Kite's Sleeve. Reward: Lampfire Scripture, Form Two. Failure: she goes to the banquet.",
+   "emotion": "cheerful",
+   "sfx": [
+    "chime"
+   ],
+   "v": "dl_incense",
+   "win": {
+    "kind": "quest",
+    "title": "SIDE QUEST",
+    "rows": [
+     "THE RED KITE'S SLEEVE",
+     "Touch Hu Lan's sleeve.",
+     "Reward: Lampfire Scripture — Form 2",
+     "Failure: she goes to the banquet"
+    ]
+   }
+  },
+  {
+   "id": "L201",
+   "scene": "s10",
+   "speaker": "Narrator",
+   "text": "No Memory Oil penalty this time. The System had found something I'd hate losing more.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "dl_ren",
+   "cam": "push"
+  },
+  {
+   "id": "L202",
+   "scene": "s10",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "whoosh"
+   ],
+   "v": "dl_ren_dash",
+   "dur": 0.6,
+   "cam": "panr",
+   "fx": [
+    "speed",
+    "rain"
+   ]
+  },
+  {
+   "id": "L203",
+   "scene": "s10",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "impact"
+   ],
+   "v": "dl_tap",
+   "dur": 0.5,
+   "cam": "shake",
+   "fx": [
+    "flash",
+    "impact"
+   ]
+  },
+  {
+   "id": "L204",
+   "scene": "s10",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "splash"
+   ],
+   "v": "dl_ren_mud",
+   "dur": 1.2,
+   "cam": "shake",
+   "fx": [
+    "rain"
+   ]
+  },
+  {
+   "id": "L205",
+   "scene": "s10",
+   "speaker": "Lan",
+   "text": "One. You ran at me like a dog at a cart. I taught you better.",
+   "emotion": "dry",
+   "sfx": [],
+   "v": "dl_lan_stand",
+   "cam": "push",
+   "fx": [
+    "rain"
+   ]
+  },
+  {
+   "id": "L206",
+   "scene": "s10",
+   "speaker": "Ren",
+   "text": "Wick Step.",
+   "emotion": "strain",
+   "sfx": [
+    "whoosh"
+   ],
+   "v": "dl_wickstep",
+   "cam": "panl",
+   "fx": [
+    "afterimage",
+    "speed",
+    "rain"
+   ]
+  },
+  {
+   "id": "L207",
+   "scene": "s10",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "whoosh"
+   ],
+   "v": "dl_lan_turn",
+   "dur": 0.5,
+   "cam": "panr",
+   "fx": [
+    "speed",
+    "rain"
+   ]
+  },
+  {
+   "id": "L208",
+   "scene": "s10",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "impact_big"
+   ],
+   "v": "dl_tap",
+   "dur": 0.6,
+   "cam": "shake",
+   "fx": [
+    "flash",
+    "impact"
+   ]
+  },
+  {
+   "id": "L209",
+   "scene": "s10",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "splash"
+   ],
+   "v": "dl_ren_mud",
+   "dur": 1.0,
+   "cam": "shake",
+   "fx": [
+    "rain"
+   ]
+  },
+  {
+   "id": "L210",
+   "scene": "s10",
+   "speaker": "Lan",
+   "text": "Two. Stepping in the gap of my breath? Cute. I learned to breathe wrong on purpose when I was twelve.",
+   "emotion": "dry",
+   "sfx": [],
+   "v": "dl_lan_stand",
+   "cam": "push",
+   "fx": [
+    "rain"
+   ]
+  },
+  {
+   "id": "L211",
+   "scene": "s10",
+   "speaker": "Narrator",
+   "text": "Half the incense was gone. My lip was split. My bad arm had opened again under the bandage.",
+   "emotion": "pain",
+   "sfx": [],
+   "v": "dl_ren_blood",
+   "cam": "push",
+   "fx": [
+    "rain"
+   ]
+  },
+  {
+   "id": "L212",
+   "scene": "s10",
+   "speaker": "System",
+   "text": "Flame at forty percent. Pride at zero percent!",
+   "emotion": "cheerful",
+   "sfx": [],
+   "v": "dl_ren_blood",
+   "win": {
+    "kind": "warn",
+    "title": "WARNING",
+    "rows": [
+     "FLAME: 40%",
+     "PRIDE: 0%"
+    ]
+   }
+  },
+  {
+   "id": "L213",
+   "scene": "s10",
+   "speaker": "Narrator",
+   "text": "She was faster than I remembered. Or I remembered her slower, because by the end, she was.",
+   "emotion": "heavy",
+   "sfx": [],
+   "v": "dl_lan_close",
+   "cam": "push",
+   "fx": [
+    "rain"
+   ]
+  },
+  {
+   "id": "L214",
+   "scene": "s10",
+   "speaker": "Narrator",
+   "text": "But I had fifteen years of watching Hu Lan. And Hu Lan has a tell.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "dl_memory",
+   "cam": "drift",
+   "fx": [
+    "sepia"
+   ]
+  },
+  {
+   "id": "L215",
+   "scene": "s10",
+   "speaker": "Narrator",
+   "text": "When she's about to finish a fight, she hums. Three notes.",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "dl_memory",
+   "cam": "push",
+   "fx": [
+    "sepia"
+   ]
+  },
+  {
+   "id": "L216",
+   "scene": "s10",
+   "speaker": "Narrator",
+   "text": "The same three notes, every time. She doesn't know she does it.",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "dl_memory",
+   "cam": "push",
+   "fx": [
+    "sepia"
+   ]
+  },
+  {
+   "id": "L217",
+   "scene": "s10",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "silence"
+   ],
+   "v": "dl_lan_hum",
+   "dur": 1.2,
+   "cam": "push",
+   "fx": [
+    "rain",
+    "slowmo"
+   ]
+  },
+  {
+   "id": "L218",
+   "scene": "s10",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "hum3"
+   ],
+   "v": "dl_lan_hum",
+   "dur": 2.6,
+   "cam": "push",
+   "fx": [
+    "rain",
+    "slowmo"
+   ]
+  },
+  {
+   "id": "L219",
+   "scene": "s10",
+   "speaker": "Narrator",
+   "text": "I knew those notes. I'd heard them somewhere else, too. Somewhere I couldn't place.",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "dl_ren_eyes",
+   "cam": "push",
+   "fx": [
+    "rain"
+   ]
+  },
+  {
+   "id": "L220",
+   "scene": "s10",
+   "speaker": "Narrator",
+   "text": "On the third note, she steps in. Always.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "dl_ren_eyes"
+  },
+  {
+   "id": "L221",
+   "scene": "s10",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "sword_ring"
+   ],
+   "v": "dl_lan_strike",
+   "dur": 0.6,
+   "cam": "shake",
+   "fx": [
+    "speed",
+    "rain",
+    "embers"
+   ]
+  },
+  {
+   "id": "L222",
+   "scene": "s10",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "whoosh"
+   ],
+   "v": "dl_slide",
+   "dur": 1.0,
+   "cam": "panr",
+   "fx": [
+    "slowmo",
+    "rain"
+   ]
+  },
+  {
+   "id": "L223",
+   "scene": "s10",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "heartbeat"
+   ],
+   "v": "dl_touch",
+   "dur": 1.6,
+   "cam": "push",
+   "fx": [
+    "slowmo",
+    "rain"
+   ]
+  },
+  {
+   "id": "L224",
+   "scene": "s10",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "silence"
+   ],
+   "v": "dl_lan_shock",
+   "dur": 1.4,
+   "cam": "push",
+   "fx": [
+    "rain"
+   ]
+  },
+  {
+   "id": "L225",
+   "scene": "s10",
+   "speaker": "Lan",
+   "text": "Where did you learn to read me?",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "dl_lan_shock",
+   "cam": "push"
+  },
+  {
+   "id": "L226",
+   "scene": "s10",
+   "speaker": "Ren",
+   "text": "From you.",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "dl_ren_close",
+   "cam": "push"
+  },
+  {
+   "id": "L227",
+   "scene": "s10",
+   "speaker": "Lan",
+   "text": "I don't remember teaching you that.",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "dl_lan_shock"
+  },
+  {
+   "id": "L228",
+   "scene": "s10",
+   "speaker": "Ren",
+   "text": "You will.",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "dl_ren_close"
+  },
+  {
+   "id": "L229",
+   "scene": "s10",
+   "speaker": "Lan",
+   "text": "I'll pretend that made sense. You carry my sword. I ride in the second carriage.",
+   "emotion": "gruff",
+   "sfx": [],
+   "v": "dl_lan_smile",
+   "cam": "push",
+   "fx": [
+    "rain"
+   ]
+  },
+  {
+   "id": "L230",
+   "scene": "s10",
+   "speaker": "Lan",
+   "text": "And if I see you drink anything at that table, brat, I will kill you myself.",
+   "emotion": "gruff",
+   "sfx": [],
+   "v": "dl_lan_smile",
+   "cam": "push",
+   "fx": [
+    "rain"
+   ]
+  },
+  {
+   "id": "L231",
+   "scene": "s10",
+   "speaker": "System",
+   "text": "Quest complete! Lampfire Scripture, Form Two: Lantern Ward. A flame that water cannot drown. Three breaths only.",
+   "emotion": "cheerful",
+   "sfx": [],
+   "v": "dl_ren_close",
+   "win": {
+    "kind": "reward",
+    "title": "QUEST COMPLETE",
+    "rows": [
+     "THE RED KITE'S SLEEVE",
+     "LAMPFIRE SCRIPTURE — Form 2: LANTERN WARD",
+     "A flame water cannot drown. 3 breaths."
+    ]
+   }
+  },
+  {
+   "id": "L232",
+   "scene": "s10",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "chime3"
+   ],
+   "v": "dl_lan_walk",
+   "dur": 2.0,
+   "cam": "pull",
+   "fx": [
+    "rain"
+   ]
+  },
+  {
+   "id": "L233",
+   "scene": "s10",
+   "speaker": "Narrator",
+   "text": "The System's victory chime played. Three notes.",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "dl_lan_walk",
+   "cam": "pull",
+   "fx": [
+    "rain"
+   ]
+  },
+  {
+   "id": "L234",
+   "scene": "s10",
+   "speaker": "Narrator",
+   "text": "I told myself it was a coincidence. Lamp keepers are terrible at telling themselves things.",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "dl_lan_walk"
+  },
+  {
+   "id": "L235",
+   "scene": "s10",
+   "speaker": "Lan",
+   "text": "Arm. Now. You bled on my favorite sleeve.",
+   "emotion": "gruff",
+   "sfx": [],
+   "v": "dl_bandage",
+   "cam": "push",
+   "fx": [
+    "rain"
+   ]
+  },
+  {
+   "id": "L236",
+   "scene": "s10",
+   "speaker": "Ren",
+   "text": "You hit me eleven times.",
+   "emotion": "pained",
+   "sfx": [],
+   "v": "dl_bandage"
+  },
+  {
+   "id": "L237",
+   "scene": "s10",
+   "speaker": "Lan",
+   "text": "Twelve. You missed one. That's the one that worries me.",
+   "emotion": "gruff",
+   "sfx": [],
+   "v": "dl_bandage"
+  },
+  {
+   "id": "L238",
+   "scene": "s10",
+   "speaker": "Narrator",
+   "text": "Same knot as last week. Same knot as the last fifteen years. Her hands didn't shake once. Mine did.",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "dl_bandage",
+   "cam": "push"
+  },
+  {
+   "id": "L239",
+   "scene": "s10b",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "crowd",
+    "wheels"
+   ],
+   "v": "ft_town",
+   "dur": 1.4,
+   "cam": "pull",
+   "fx": [
+    "dust"
+   ],
+   "overlay": {
+    "text": "DAY SIX",
+    "style": "day"
+   }
+  },
+  {
+   "id": "L240",
+   "scene": "s10b",
+   "speaker": "Narrator",
+   "text": "On the sixth day, the Iron Crane's procession passed through the market town at the foot of our mountain.",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "ft_town",
+   "cam": "push"
+  },
+  {
+   "id": "L241",
+   "scene": "s10b",
+   "speaker": "Narrator",
+   "text": "I went down to watch.",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "ft_town",
+   "cam": "push"
+  },
+  {
+   "id": "L242",
+   "scene": "s10b",
+   "speaker": "Narrator",
+   "text": "I told Jun I needed lamp wicks. I didn't need lamp wicks.",
+   "emotion": "dry",
+   "sfx": [],
+   "v": "ft_ren",
+   "cam": "push"
+  },
+  {
+   "id": "L243",
+   "scene": "s10b",
+   "speaker": "Feng",
+   "text": "Well. If it isn't the lamp boy. Shopping for a new trough?",
+   "emotion": "smug",
+   "sfx": [],
+   "v": "ft_feng",
+   "cam": "push",
+   "fx": [
+    "dust"
+   ]
+  },
+  {
+   "id": "L244",
+   "scene": "s10b",
+   "speaker": "Ren",
+   "text": "Young Master Feng. How's the back? Three bows is a lot for a man your age.",
+   "emotion": "dry",
+   "sfx": [],
+   "v": "ft_ren"
+  },
+  {
+   "id": "L245",
+   "scene": "s10b",
+   "speaker": "Feng",
+   "text": "Come to my banquet, lamp boy. I've saved you a seat. Very close to the kitchen.",
+   "emotion": "smug",
+   "sfx": [],
+   "v": "ft_feng_close",
+   "cam": "push"
+  },
+  {
+   "id": "L246",
+   "scene": "s10b",
+   "speaker": "Narrator",
+   "text": "He leaned down from his horse to sneer at me. Close. Close enough to touch.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "ft_hand",
+   "cam": "push",
+   "fx": [
+    "slowmo"
+   ]
+  },
+  {
+   "id": "L247",
+   "scene": "s10b",
+   "speaker": "System",
+   "text": "Transfer available! Donor: Feng Tai. Twenty-three years. Recipient: Hu Lan. Would you like to confirm, Keeper?",
+   "emotion": "cheerful",
+   "sfx": [
+    "chime"
+   ],
+   "v": "ft_hand",
+   "win": {
+    "kind": "hidden",
+    "title": "OIL TRANSFER",
+    "rows": [
+     "DONOR: FENG TAI · 23 YEARS",
+     "RECIPIENT: HU LAN · 4 DAYS",
+     "[ CONFIRM ]     [ CANCEL ]"
+    ]
+   }
+  },
+  {
+   "id": "L248",
+   "scene": "s10b",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "heartbeat"
+   ],
+   "v": "ft_ren_eyes",
+   "dur": 2.6,
+   "cam": "push",
+   "fx": [
+    "slowmo"
+   ]
+  },
+  {
+   "id": "L249",
+   "scene": "s10b",
+   "speaker": "Narrator",
+   "text": "One touch. Twenty-three years for her.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "ft_ren_eyes",
+   "cam": "push"
+  },
+  {
+   "id": "L250",
+   "scene": "s10b",
+   "speaker": "Narrator",
+   "text": "A peacock with a bank behind him would go to sleep one night in his forties and not wake up.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "ft_ren_eyes",
+   "cam": "push"
+  },
+  {
+   "id": "L251",
+   "scene": "s10b",
+   "speaker": "Narrator",
+   "text": "Nobody would ever know. Not even him.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "ft_ren_eyes"
+  },
+  {
+   "id": "L252",
+   "scene": "s10b",
+   "speaker": "Feng",
+   "text": "What's the matter, lamp boy? Forgot how to talk?",
+   "emotion": "smug",
+   "sfx": [],
+   "v": "ft_feng_close"
+  },
+  {
+   "id": "L253",
+   "scene": "s10b",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "silence"
+   ],
+   "v": "ft_hand",
+   "dur": 1.4,
+   "cam": "push"
+  },
+  {
+   "id": "L254",
+   "scene": "s10b",
+   "speaker": "Ren",
+   "text": "Enjoy your banquet, Young Master.",
+   "emotion": "flat",
+   "sfx": [],
+   "v": "ft_ren",
+   "cam": "push"
+  },
+  {
+   "id": "L255",
+   "scene": "s10b",
+   "speaker": "System",
+   "text": "Transfer cancelled! Offer remains open. Oil is very patient, Keeper.",
+   "emotion": "cheerful",
+   "sfx": [],
+   "v": "ft_ren"
+  },
+  {
+   "id": "L256",
+   "scene": "s10b",
+   "speaker": "Narrator",
+   "text": "I didn't cancel it because I was a good person.",
+   "emotion": "heavy",
+   "sfx": [],
+   "v": "ft_ren_walk",
+   "cam": "pull",
+   "fx": [
+    "dust"
+   ]
+  },
+  {
+   "id": "L257",
+   "scene": "s10b",
+   "speaker": "Narrator",
+   "text": "I cancelled it because my hand was shaking too hard to be sure.",
+   "emotion": "heavy",
+   "sfx": [],
+   "v": "ft_ren_walk",
+   "cam": "pull",
+   "fx": [
+    "dust"
+   ]
+  },
+  {
+   "id": "L258",
+   "scene": "s11",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "wind"
+   ],
+   "v": "yy_well",
+   "dur": 1.4,
+   "cam": "push",
+   "fx": [
+    "mist"
+   ]
+  },
+  {
+   "id": "L259",
+   "scene": "s11",
+   "speaker": "YinYu",
+   "text": "You almost pressed confirm today, Keeper. I could hear your heartbeat from the well.",
+   "emotion": "amused",
+   "sfx": [],
+   "v": "yy_yinyu",
+   "cam": "push",
+   "fx": [
+    "mist",
+    "violet"
+   ]
+  },
+  {
+   "id": "L260",
+   "scene": "s11",
+   "speaker": "Ren",
+   "text": "Can it be done? Taking oil from someone who isn't dying?",
+   "emotion": "hard",
+   "sfx": [],
+   "v": "yy_ren",
+   "cam": "push"
+  },
+  {
+   "id": "L261",
+   "scene": "s11",
+   "speaker": "YinYu",
+   "text": "It's been done once.",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "yy_yinyu_close",
+   "cam": "push"
+  },
+  {
+   "id": "L262",
+   "scene": "s11",
+   "speaker": "Ren",
+   "text": "By who?",
+   "emotion": "sharp",
+   "sfx": [],
+   "v": "yy_ren"
+  },
+  {
+   "id": "L263",
+   "scene": "s11",
+   "speaker": "YinYu",
+   "text": "By a man who used to tend lamps, a long time ago.",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "yy_yinyu_close"
+  },
+  {
+   "id": "L264",
+   "scene": "s11",
+   "speaker": "YinYu",
+   "text": "Before he decided the moon was the one who should pay.",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "yy_yinyu_close"
+  },
+  {
+   "id": "L265",
+   "scene": "s11",
+   "speaker": "YinYu",
+   "text": "He took one lamp to save one person. Then another. Then he stopped counting. You know him. He drowned your mountain.",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "yy_moon",
+   "cam": "pull",
+   "fx": [
+    "mist",
+    "violet"
+   ]
+  },
+  {
+   "id": "L266",
+   "scene": "s11",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "heartbeat"
+   ],
+   "v": "yy_ren",
+   "dur": 1.6,
+   "cam": "push"
+  },
+  {
+   "id": "L267",
+   "scene": "s11",
+   "speaker": "Ren",
+   "text": "Yan Shu was a lamp keeper.",
+   "emotion": "whisper",
+   "sfx": [],
+   "v": "yy_ren"
+  },
+  {
+   "id": "L268",
+   "scene": "s11",
+   "speaker": "YinYu",
+   "text": "Everybody starts as somebody's keeper. Tomorrow I'll have a letter for you. Try not to open it angry.",
+   "emotion": "soft",
+   "sfx": [],
+   "v": "yy_yinyu",
+   "cam": "push",
+   "fx": [
+    "mist",
+    "violet"
+   ]
+  },
+  {
+   "id": "L269",
+   "scene": "s11",
+   "speaker": "Ren",
+   "text": "Why are you helping me?",
+   "emotion": "wary",
+   "sfx": [],
+   "v": "yy_ren",
+   "cam": "push"
+  },
+  {
+   "id": "L270",
+   "scene": "s11",
+   "speaker": "YinYu",
+   "text": "I'm not. I'm delivering. Helping is what you do with what I deliver. Last time you helped very badly.",
+   "emotion": "amused",
+   "sfx": [],
+   "v": "yy_yinyu_close"
+  },
+  {
+   "id": "L271",
+   "scene": "s11",
+   "speaker": "Ren",
+   "text": "What happened last time?",
+   "emotion": "sharp",
+   "sfx": [],
+   "v": "yy_ren"
+  },
+  {
+   "id": "L272",
+   "scene": "s11",
+   "speaker": "YinYu",
+   "text": "You opened it angry.",
+   "emotion": "soft",
+   "sfx": [],
+   "v": "yy_yinyu_close"
+  },
+  {
+   "id": "L273",
+   "scene": "s11",
+   "speaker": "Ren",
+   "text": "Who's it from?",
+   "emotion": "wary",
+   "sfx": [],
+   "v": "yy_ren"
+  },
+  {
+   "id": "L274",
+   "scene": "s11",
+   "speaker": "YinYu",
+   "text": "Somebody who doesn't exist yet.",
+   "emotion": "soft",
+   "sfx": [
+    "wind"
+   ],
+   "v": "yy_empty",
+   "cam": "drift",
+   "fx": [
+    "mist",
+    "violet"
+   ]
+  },
+  {
+   "id": "L275",
+   "scene": "s12",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "footsteps"
+   ],
+   "v": "gv_gate",
+   "dur": 1.4,
+   "cam": "push",
+   "fx": [
+    "rays"
+   ],
+   "overlay": {
+    "text": "DAY SEVEN",
+    "style": "day"
+   }
+  },
+  {
+   "id": "L276",
+   "scene": "s12",
+   "speaker": "Tao",
+   "text": "The Iron Crane received Master's reply. Young Master Feng sends his warmest regards. He seemed very excited about the seating.",
+   "emotion": "soft",
+   "sfx": [],
+   "v": "gv_tao",
+   "cam": "push",
+   "fx": [
+    "rays"
+   ]
+  },
+  {
+   "id": "L277",
+   "scene": "s12",
+   "speaker": "Jun",
+   "text": "Brother Tao! Granny Su says try the soup. Extra salt. I've been carrying salt around all week, it's a whole thing.",
+   "emotion": "cheerful",
+   "sfx": [],
+   "v": "gv_jun",
+   "cam": "push"
+  },
+  {
+   "id": "L278",
+   "scene": "s12",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "silence"
+   ],
+   "v": "gv_bowl",
+   "dur": 1.6,
+   "cam": "push",
+   "fx": [
+    "slowmo"
+   ]
+  },
+  {
+   "id": "L279",
+   "scene": "s12",
+   "speaker": "Tao",
+   "text": "Later, Jun. I'm not hungry.",
+   "emotion": "soft",
+   "sfx": [],
+   "v": "gv_tao"
+  },
+  {
+   "id": "L280",
+   "scene": "s12",
+   "speaker": "Narrator",
+   "text": "He didn't touch the bowl. He didn't even look at it.",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "gv_glove",
+   "cam": "push",
+   "fx": [
+    "slowmo"
+   ]
+  },
+  {
+   "id": "L281",
+   "scene": "s12",
+   "speaker": "Narrator",
+   "text": "He took one step back from it, like it was a snake.",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "gv_glove",
+   "cam": "push",
+   "fx": [
+    "slowmo"
+   ]
+  },
+  {
+   "id": "L282",
+   "scene": "s12",
+   "speaker": "Narrator",
+   "text": "His gloves were wet again.",
+   "emotion": "cold",
+   "sfx": [
+    "drip",
+    "drip"
+   ],
+   "v": "gv_glove"
+  },
+  {
+   "id": "L283",
+   "scene": "s12",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "lamp_chime"
+   ],
+   "v": "gv_lamp",
+   "dur": 1.8,
+   "cam": "push",
+   "fx": [
+    "flicker"
+   ],
+   "lamp": {
+    "who": "HU LAN",
+    "oil": "2 DAYS",
+    "roll": "9"
+   }
+  },
+  {
+   "id": "L284",
+   "scene": "s12",
+   "speaker": "Narrator",
+   "text": "Day seven. Her lamp said two days.",
+   "emotion": "heavy",
+   "sfx": [],
+   "v": "gv_lamp"
+  },
+  {
+   "id": "L285",
+   "scene": "s12",
+   "speaker": "Narrator",
+   "text": "One day left to ride to the Iron Crane. One night to get through first.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "gv_ren",
+   "cam": "push"
+  },
+  {
+   "id": "L286",
+   "scene": "s12b",
+   "speaker": "Lan",
+   "text": "You want to know why I quit. You've wanted to ask since Feng Tai said it at the gate.",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "rk_lan",
+   "cam": "push",
+   "fx": [
+    "fireflies"
+   ]
+  },
+  {
+   "id": "L287",
+   "scene": "s12b",
+   "speaker": "Ren",
+   "text": "Forty duels. Undefeated. Then you ran up a mountain.",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "rk_ren",
+   "cam": "push"
+  },
+  {
+   "id": "L288",
+   "scene": "s12b",
+   "speaker": "Lan",
+   "text": "Forty-one duels. I won the last one too. The man I beat had a son.",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "rk_lan",
+   "cam": "push"
+  },
+  {
+   "id": "L289",
+   "scene": "s12b",
+   "speaker": "Lan",
+   "text": "Six years old. He watched from a ditch by the road.",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "rk_lan",
+   "cam": "push"
+  },
+  {
+   "id": "L290",
+   "scene": "s12b",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "wind"
+   ],
+   "v": "rk_lan_hands",
+   "dur": 2.2,
+   "cam": "push",
+   "fx": [
+    "fireflies"
+   ]
+  },
+  {
+   "id": "L291",
+   "scene": "s12b",
+   "speaker": "Lan",
+   "text": "I went back for the boy. He was gone.",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "rk_lan_hands"
+  },
+  {
+   "id": "L292",
+   "scene": "s12b",
+   "speaker": "Lan",
+   "text": "Somebody else's ditch had a boy in it, so I took that one instead.",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "rk_lan_hands"
+  },
+  {
+   "id": "L293",
+   "scene": "s12b",
+   "speaker": "Ren",
+   "text": "Me.",
+   "emotion": "whisper",
+   "sfx": [],
+   "v": "rk_ren",
+   "cam": "push"
+  },
+  {
+   "id": "L294",
+   "scene": "s12b",
+   "speaker": "Lan",
+   "text": "You. Worst bargain I ever made. Best one too.",
+   "emotion": "warm",
+   "sfx": [],
+   "v": "rk_lan_smile",
+   "cam": "push"
+  },
+  {
+   "id": "L295",
+   "scene": "s12b",
+   "speaker": "Lan",
+   "text": "So whatever you are now, brat, whatever you've seen, you don't get to carry it alone. That's the rule in this family.",
+   "emotion": "warm",
+   "sfx": [],
+   "v": "rk_lan_smile"
+  },
+  {
+   "id": "L296",
+   "scene": "s12b",
+   "speaker": "Narrator",
+   "text": "In fifteen years, she never told me that story. In my old life, she didn't have time.",
+   "emotion": "heavy",
+   "sfx": [],
+   "v": "rk_wide",
+   "cam": "pull",
+   "fx": [
+    "fireflies"
+   ]
+  },
+  {
+   "id": "L297",
+   "scene": "s13",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "drip",
+    "low_drone"
+   ],
+   "v": "mb_hall",
+   "dur": 1.6,
+   "cam": "push",
+   "fx": [
+    "flicker"
+   ],
+   "overlay": {
+    "text": "DAY EIGHT",
+    "style": "day"
+   }
+  },
+  {
+   "id": "L298",
+   "scene": "s13",
+   "speaker": "Narrator",
+   "text": "I slept in the Hall that night. Lamp keepers usually do. I just hadn't told anyone why.",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "mb_ren_sleep",
+   "cam": "push",
+   "fx": [
+    "flicker"
+   ]
+  },
+  {
+   "id": "L299",
+   "scene": "s13",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "water_rise",
+    "bubble"
+   ],
+   "v": "mb_drain",
+   "dur": 1.4,
+   "cam": "push",
+   "fx": [
+    "caustics"
+   ]
+  },
+  {
+   "id": "L300",
+   "scene": "s13",
+   "speaker": "Narrator",
+   "text": "The Moonwell runs under the whole mountain. Every drain in the Hall leads to it. Somebody had opened them all.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "mb_flood",
+   "cam": "pull",
+   "fx": [
+    "drips",
+    "caustics"
+   ]
+  },
+  {
+   "id": "L301",
+   "scene": "s13",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "water_surge"
+   ],
+   "v": "mb_bride_rise",
+   "dur": 2.0,
+   "cam": "push",
+   "fx": [
+    "mist",
+    "drips"
+   ]
+  },
+  {
+   "id": "L302",
+   "scene": "s13",
+   "speaker": "MoLing",
+   "text": "Which of you wasn't here last week, little keeper?",
+   "emotion": "whisper",
+   "sfx": [],
+   "v": "mb_bride",
+   "cam": "push",
+   "fx": [
+    "mist",
+    "drips"
+   ]
+  },
+  {
+   "id": "L303",
+   "scene": "s13",
+   "speaker": "System",
+   "text": "Warning! Enemy. Mo Ling, the Drowned Bride. Second Tide. Estimated survival: six percent! That's double last time!",
+   "emotion": "cheerful",
+   "sfx": [
+    "chime"
+   ],
+   "v": "mb_bride",
+   "win": {
+    "kind": "boss",
+    "title": "WARNING — ENEMY",
+    "rows": [
+     "MO LING · THE DROWNED BRIDE",
+     "Second Tide · Realm: BONFIRE",
+     "Your realm: KINDLING",
+     "Estimated survival: 6%"
+    ]
+   }
+  },
+  {
+   "id": "L304",
+   "scene": "s13",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "flame_out"
+   ],
+   "v": "mb_lift",
+   "dur": 1.4,
+   "cam": "push",
+   "fx": [
+    "mist"
+   ]
+  },
+  {
+   "id": "L305",
+   "scene": "s13",
+   "speaker": "Narrator",
+   "text": "She walked the rows like a bride lifting veils. Every lamp she looked at went out.",
+   "emotion": "dread",
+   "sfx": [],
+   "v": "mb_lift",
+   "cam": "push"
+  },
+  {
+   "id": "L306",
+   "scene": "s13",
+   "speaker": "Narrator",
+   "text": "If she reached the plinth, my lamp went out. And thirty-two days of my master's life went with it.",
+   "emotion": "dread",
+   "sfx": [],
+   "v": "mb_plinth",
+   "cam": "push",
+   "lamp": {
+    "who": "BAI REN",
+    "oil": "32 DAYS"
+   }
+  },
+  {
+   "id": "L307",
+   "scene": "s13",
+   "speaker": "Ren",
+   "text": "Over here, bride. Kindle.",
+   "emotion": "cold",
+   "sfx": [
+    "fire_roar"
+   ],
+   "v": "mb_kindle",
+   "cam": "pull",
+   "fx": [
+    "embers",
+    "glow"
+   ]
+  },
+  {
+   "id": "L308",
+   "scene": "s13",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "fire_whoomp"
+   ],
+   "v": "mb_fire",
+   "dur": 0.8,
+   "cam": "shake",
+   "fx": [
+    "flash",
+    "embers"
+   ]
+  },
+  {
+   "id": "L309",
+   "scene": "s13",
+   "speaker": "MoLing",
+   "text": "Fire is only water that forgot what it was.",
+   "emotion": "whisper",
+   "sfx": [
+    "water_surge"
+   ],
+   "v": "mb_veil",
+   "cam": "shake",
+   "fx": [
+    "speed",
+    "mist"
+   ]
+  },
+  {
+   "id": "L310",
+   "scene": "s13",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "splash",
+    "flame_out"
+   ],
+   "v": "mb_douse",
+   "dur": 0.7,
+   "cam": "shake",
+   "fx": [
+    "flash"
+   ]
+  },
+  {
+   "id": "L311",
+   "scene": "s13",
+   "speaker": "Narrator",
+   "text": "His words. Yan Shu's. In her mouth. The Patriarch teaches all his children the same prayer.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "mb_douse"
+  },
+  {
+   "id": "L312",
+   "scene": "s13",
+   "speaker": "MoLing",
+   "text": "Do you know what it is to drown on the night before your wedding, little keeper?",
+   "emotion": "whisper",
+   "sfx": [],
+   "v": "mb_bride_close",
+   "cam": "push",
+   "fx": [
+    "mist",
+    "drips"
+   ]
+  },
+  {
+   "id": "L313",
+   "scene": "s13",
+   "speaker": "MoLing",
+   "text": "It's quiet. It's so quiet. Let me show you.",
+   "emotion": "whisper",
+   "sfx": [],
+   "v": "mb_bride_close",
+   "cam": "push",
+   "fx": [
+    "mist",
+    "drips"
+   ]
+  },
+  {
+   "id": "L314",
+   "scene": "s13",
+   "speaker": "Narrator",
+   "text": "Kindle borrows fire. You can't borrow from a lamp that's underwater. Every lamp she passed was one less I could use.",
+   "emotion": "fast",
+   "sfx": [],
+   "v": "mb_lift",
+   "cam": "panr"
+  },
+  {
+   "id": "L315",
+   "scene": "s13",
+   "speaker": "MoLing",
+   "text": "Still Water.",
+   "emotion": "whisper",
+   "sfx": [],
+   "v": "mb_wrap",
+   "cam": "push",
+   "fx": [
+    "bubbles"
+   ]
+  },
+  {
+   "id": "L316",
+   "scene": "s13",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "underwater",
+    "heartbeat"
+   ],
+   "v": "mb_wrap",
+   "dur": 1.6,
+   "cam": "drift",
+   "fx": [
+    "bubbles"
+   ]
+  },
+  {
+   "id": "L317",
+   "scene": "s13",
+   "speaker": "Narrator",
+   "text": "Her veil wasn't cloth. It was the river she'd drowned in. And it wrapped around me like it had been waiting.",
+   "emotion": "strained",
+   "sfx": [],
+   "v": "mb_ren_under",
+   "cam": "push",
+   "fx": [
+    "bubbles"
+   ]
+  },
+  {
+   "id": "L318",
+   "scene": "s13",
+   "speaker": "System",
+   "text": "Flame at fifteen percent! Please hold your breath. Please also hold on.",
+   "emotion": "cheerful_muffled",
+   "sfx": [],
+   "v": "mb_ren_under",
+   "fx": [
+    "bubbles"
+   ],
+   "win": {
+    "kind": "warn",
+    "title": "WARNING",
+    "rows": [
+     "FLAME: 15%",
+     "BREATH: 20 seconds"
+    ]
+   }
+  },
+  {
+   "id": "L319",
+   "scene": "s13",
+   "speaker": "MoLing",
+   "text": "The Patriarch said, find the lamp that wasn't there last week. And our friend told us exactly where it was.",
+   "emotion": "whisper",
+   "sfx": [],
+   "v": "mb_bride_close",
+   "cam": "push",
+   "fx": [
+    "mist"
+   ]
+  },
+  {
+   "id": "L320",
+   "scene": "s13",
+   "speaker": "Narrator",
+   "text": "Our friend. Only one person had asked me about that lamp.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "mb_ren_under",
+   "fx": [
+    "bubbles"
+   ]
+  },
+  {
+   "id": "L321",
+   "scene": "s13",
+   "speaker": "Narrator",
+   "text": "I had twenty seconds of air and one thing she didn't know I had.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "mb_ren_under"
+  },
+  {
+   "id": "L322",
+   "scene": "s13",
+   "speaker": "Jun",
+   "text": "SALT!",
+   "emotion": "scream",
+   "sfx": [
+    "door_bang"
+   ],
+   "v": "mb_jun",
+   "cam": "shake",
+   "fx": [
+    "speed"
+   ]
+  },
+  {
+   "id": "L323",
+   "scene": "s13",
+   "speaker": "Jun",
+   "text": "I brought the salt! And the cook! Mostly the salt!",
+   "emotion": "panic",
+   "sfx": [],
+   "v": "mb_jun_throw",
+   "cam": "shake",
+   "fx": [
+    "speed"
+   ]
+  },
+  {
+   "id": "L324",
+   "scene": "s13",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "hiss_salt",
+    "splash"
+   ],
+   "v": "mb_salt",
+   "dur": 1.2,
+   "cam": "shake",
+   "fx": [
+    "sparks",
+    "flash"
+   ]
+  },
+  {
+   "id": "L325",
+   "scene": "s13",
+   "speaker": "Narrator",
+   "text": "The drowned can't cross salt. Every fisherman's widow on the coast knows that. Most cultivators never ask.",
+   "emotion": "fast",
+   "sfx": [],
+   "v": "mb_salt",
+   "cam": "push"
+  },
+  {
+   "id": "L326",
+   "scene": "s13",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "water_recede"
+   ],
+   "v": "mb_bride_hiss",
+   "dur": 1.0,
+   "cam": "shake",
+   "fx": [
+    "mist"
+   ]
+  },
+  {
+   "id": "L327",
+   "scene": "s13",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "splash"
+   ],
+   "v": "mb_ren_free",
+   "dur": 1.0,
+   "cam": "push",
+   "fx": [
+    "drips"
+   ]
+  },
+  {
+   "id": "L328",
+   "scene": "s13",
+   "speaker": "MoLing",
+   "text": "Children with seasoning. The Patriarch will laugh.",
+   "emotion": "whisper",
+   "sfx": [],
+   "v": "mb_bride_close",
+   "cam": "push"
+  },
+  {
+   "id": "L329",
+   "scene": "s13",
+   "speaker": "Narrator",
+   "text": "Salt would slow her down. It wouldn't stop a Bonfire realm. For that, I needed something only I had.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "mb_ren_stand",
+   "cam": "push"
+  },
+  {
+   "id": "L330",
+   "scene": "s13",
+   "speaker": "Narrator",
+   "text": "Year twenty-seven of my old life. A river village called Willow Ferry.",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "mb_memory",
+   "cam": "drift",
+   "fx": [
+    "sepia"
+   ]
+  },
+  {
+   "id": "L331",
+   "scene": "s13",
+   "speaker": "Narrator",
+   "text": "A grave with no body and a name cut into the stone.",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "mb_memory",
+   "cam": "drift",
+   "fx": [
+    "sepia"
+   ]
+  },
+  {
+   "id": "L332",
+   "scene": "s13",
+   "speaker": "Narrator",
+   "text": "A bride. Seventeen. The river took her the night before the vows.",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "mb_memory",
+   "cam": "push",
+   "fx": [
+    "sepia"
+   ]
+  },
+  {
+   "id": "L333",
+   "scene": "s13",
+   "speaker": "Narrator",
+   "text": "The Drowned forget their names. That's how the moon keeps them.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "mb_ren_stand"
+  },
+  {
+   "id": "L334",
+   "scene": "s13",
+   "speaker": "Ren",
+   "text": "Mo Ling. Of Willow Ferry.",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "mb_ren_stand",
+   "cam": "push"
+  },
+  {
+   "id": "L335",
+   "scene": "s13",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "silence",
+    "heartbeat"
+   ],
+   "v": "mb_bride_freeze",
+   "dur": 1.6,
+   "cam": "push",
+   "fx": [
+    "slowmo"
+   ]
+  },
+  {
+   "id": "L336",
+   "scene": "s13",
+   "speaker": "MoLing",
+   "text": "Who told you that name?",
+   "emotion": "trembling",
+   "sfx": [],
+   "v": "mb_bride_freeze"
+  },
+  {
+   "id": "L337",
+   "scene": "s13",
+   "speaker": "Ren",
+   "text": "Your mother. She cut it into a stone so the river couldn't keep it.",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "mb_ren_close",
+   "cam": "push"
+  },
+  {
+   "id": "L338",
+   "scene": "s13",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "silence"
+   ],
+   "v": "mb_bride_tear",
+   "dur": 1.2,
+   "cam": "push",
+   "fx": [
+    "slowmo",
+    "drips"
+   ]
+  },
+  {
+   "id": "L339",
+   "scene": "s13",
+   "speaker": "Narrator",
+   "text": "One breath of a girl remembering her mother. That's how long the river stopped listening to her.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "mb_ren_close"
+  },
+  {
+   "id": "L340",
+   "scene": "s13",
+   "speaker": "Ren",
+   "text": "Lantern Ward.",
+   "emotion": "strain",
+   "sfx": [
+    "fire_roar"
+   ],
+   "v": "mb_ward",
+   "cam": "pull",
+   "fx": [
+    "embers",
+    "glow"
+   ]
+  },
+  {
+   "id": "L341",
+   "scene": "s13",
+   "speaker": "Narrator",
+   "text": "Three breaths of fire that water can't drown.",
+   "emotion": "fast",
+   "sfx": [],
+   "v": "mb_ward",
+   "fx": [
+    "embers",
+    "glow"
+   ]
+  },
+  {
+   "id": "L342",
+   "scene": "s13",
+   "speaker": "Ren",
+   "text": "One.",
+   "emotion": "strain",
+   "sfx": [],
+   "v": "mb_dash",
+   "cam": "panr",
+   "fx": [
+    "speed",
+    "embers"
+   ]
+  },
+  {
+   "id": "L343",
+   "scene": "s13",
+   "speaker": "Ren",
+   "text": "Two.",
+   "emotion": "strain",
+   "sfx": [],
+   "v": "mb_dash",
+   "cam": "push",
+   "fx": [
+    "speed",
+    "afterimage"
+   ]
+  },
+  {
+   "id": "L344",
+   "scene": "s13",
+   "speaker": "Ren",
+   "text": "Snuff.",
+   "emotion": "roar",
+   "sfx": [
+    "snuff",
+    "impact_big"
+   ],
+   "v": "mb_pin",
+   "cam": "shake",
+   "fx": [
+    "flash",
+    "impact",
+    "freeze"
+   ]
+  },
+  {
+   "id": "L345",
+   "scene": "s13",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "water_splash_big",
+    "crack"
+   ],
+   "v": "mb_collapse",
+   "dur": 1.4,
+   "cam": "shake",
+   "fx": [
+    "debris",
+    "drips"
+   ]
+  },
+  {
+   "id": "L346",
+   "scene": "s13",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "silence"
+   ],
+   "v": "mb_still",
+   "dur": 1.8,
+   "cam": "push",
+   "fx": [
+    "drips",
+    "steam"
+   ]
+  },
+  {
+   "id": "L347",
+   "scene": "s13",
+   "speaker": "Narrator",
+   "text": "The silver pin in her hair was the wick of the whole technique.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "mb_still",
+   "cam": "push"
+  },
+  {
+   "id": "L348",
+   "scene": "s13",
+   "speaker": "Narrator",
+   "text": "Without it, a river was just water on the floor.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "mb_still",
+   "cam": "push"
+  },
+  {
+   "id": "L349",
+   "scene": "s13",
+   "speaker": "MoLing",
+   "text": "Mother.",
+   "emotion": "broken",
+   "sfx": [],
+   "v": "mb_bride_kneel",
+   "cam": "push"
+  },
+  {
+   "id": "L350",
+   "scene": "s13",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "bell_far"
+   ],
+   "v": "mb_ferry_bell",
+   "dur": 1.6,
+   "cam": "push",
+   "fx": [
+    "mist"
+   ]
+  },
+  {
+   "id": "L351",
+   "scene": "s13",
+   "speaker": "WuShen",
+   "text": "That's enough, Keeper.",
+   "emotion": "gravel",
+   "sfx": [],
+   "v": "mb_wushen",
+   "cam": "push",
+   "fx": [
+    "mist"
+   ]
+  },
+  {
+   "id": "L352",
+   "scene": "s13",
+   "speaker": "WuShen",
+   "text": "The ferry owed you a crossing. Consider this a down payment.",
+   "emotion": "gravel",
+   "sfx": [],
+   "v": "mb_wushen"
+  },
+  {
+   "id": "L353",
+   "scene": "s13",
+   "speaker": "WuShen",
+   "text": "Come, child. I'll take you home. The real one.",
+   "emotion": "gentle",
+   "sfx": [],
+   "v": "mb_wushen_bride",
+   "cam": "push"
+  },
+  {
+   "id": "L354",
+   "scene": "s13",
+   "speaker": "Ren",
+   "text": "Ferryman. The banquet.",
+   "emotion": "hard",
+   "sfx": [],
+   "v": "mb_ren_close",
+   "cam": "push"
+  },
+  {
+   "id": "L355",
+   "scene": "s13",
+   "speaker": "WuShen",
+   "text": "The Patriarch sent the Iron Crane forty jars of Moon-Dew wine. Unsigned. He doesn't poison wine, boy. He doesn't have to.",
+   "emotion": "gravel",
+   "sfx": [],
+   "v": "mb_wushen",
+   "cam": "push"
+  },
+  {
+   "id": "L356",
+   "scene": "s13",
+   "speaker": "WuShen",
+   "text": "Somebody at that table will be thirsty enough. Watch the hands, not the cups.",
+   "emotion": "gravel",
+   "sfx": [],
+   "v": "mb_wushen"
+  },
+  {
+   "id": "L357",
+   "scene": "s13",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "water_recede"
+   ],
+   "v": "mb_boat",
+   "dur": 1.8,
+   "cam": "pull",
+   "fx": [
+    "mist"
+   ]
+  },
+  {
+   "id": "L358",
+   "scene": "s13",
+   "speaker": "System",
+   "text": "Your lamp survived, Keeper! Thirty-two days, intact. Oil is very important to us.",
+   "emotion": "cheerful",
+   "sfx": [
+    "chime"
+   ],
+   "v": "mb_plinth",
+   "win": {
+    "kind": "reward",
+    "title": "LAMP INTACT",
+    "rows": [
+     "BAI REN · 32 DAYS",
+     "Lamps lost tonight: 0"
+    ]
+   }
+  },
+  {
+   "id": "L359",
+   "scene": "s13",
+   "speaker": "Jun",
+   "text": "Zero lamps. Zero. I'm putting that on the wall too. Next to the duck.",
+   "emotion": "weak_grin",
+   "sfx": [],
+   "v": "mb_jun_sit",
+   "cam": "push"
+  },
+  {
+   "id": "L360",
+   "scene": "s13",
+   "speaker": "Ren",
+   "text": "You brought the cook.",
+   "emotion": "weak",
+   "sfx": [],
+   "v": "mb_ren_close"
+  },
+  {
+   "id": "L361",
+   "scene": "s13",
+   "speaker": "Jun",
+   "text": "She brought herself. She hit the bride with a ladle. I'm not putting that on the wall. Nobody would believe it.",
+   "emotion": "weak_grin",
+   "sfx": [],
+   "v": "mb_jun_sit"
+  },
+  {
+   "id": "L362",
+   "scene": "s14",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "wind"
+   ],
+   "v": "cf_dawn",
+   "dur": 1.4,
+   "cam": "pull",
+   "fx": [
+    "mist",
+    "rays"
+   ],
+   "overlay": {
+    "text": "DAY NINE",
+    "style": "day"
+   }
+  },
+  {
+   "id": "L363",
+   "scene": "s14",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "lamp_chime"
+   ],
+   "v": "cf_lanlamp",
+   "dur": 1.8,
+   "cam": "push",
+   "fx": [
+    "flicker"
+   ],
+   "lamp": {
+    "who": "HU LAN",
+    "oil": "1 DAY"
+   }
+  },
+  {
+   "id": "L364",
+   "scene": "s14",
+   "speaker": "Narrator",
+   "text": "Day nine. Her lamp said one day. The carriages were waiting at the gate.",
+   "emotion": "heavy",
+   "sfx": [],
+   "v": "cf_lanlamp"
+  },
+  {
+   "id": "L365",
+   "scene": "s14",
+   "speaker": "Narrator",
+   "text": "I'd made up my mind somewhere around midnight.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "cf_ren",
+   "cam": "push"
+  },
+  {
+   "id": "L366",
+   "scene": "s14",
+   "speaker": "Narrator",
+   "text": "At that table, beside her, there would be a lamp with twenty-three years in it.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "cf_ren",
+   "cam": "push"
+  },
+  {
+   "id": "L367",
+   "scene": "s14",
+   "speaker": "Narrator",
+   "text": "Feng Tai would never miss a month or two.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "cf_ren"
+  },
+  {
+   "id": "L368",
+   "scene": "s14",
+   "speaker": "Lan",
+   "text": "Brat! Carriage! If you make me wait, I'm telling the Crane you're my servant and you'll eat in the kitchen!",
+   "emotion": "gruff",
+   "sfx": [],
+   "v": "cf_lan_carriage",
+   "cam": "push",
+   "fx": [
+    "rays"
+   ]
+  },
+  {
+   "id": "L369",
+   "scene": "s14",
+   "speaker": "Ren",
+   "text": "Coming, Master.",
+   "emotion": "soft",
+   "sfx": [],
+   "v": "cf_ren"
+  },
+  {
+   "id": "L370",
+   "scene": "s14",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "wind"
+   ],
+   "v": "cf_yinyu",
+   "dur": 1.4,
+   "cam": "push",
+   "fx": [
+    "mist",
+    "violet"
+   ]
+  },
+  {
+   "id": "L371",
+   "scene": "s14",
+   "speaker": "YinYu",
+   "text": "Delivery, Keeper. Sign here. Or don't. Nobody ever does.",
+   "emotion": "soft",
+   "sfx": [],
+   "v": "cf_yinyu",
+   "cam": "push",
+   "fx": [
+    "mist",
+    "violet"
+   ]
+  },
+  {
+   "id": "L372",
+   "scene": "s14",
+   "speaker": "Ren",
+   "text": "Who's it from?",
+   "emotion": "wary",
+   "sfx": [],
+   "v": "cf_ren"
+  },
+  {
+   "id": "L373",
+   "scene": "s14",
+   "speaker": "YinYu",
+   "text": "I told you. Somebody who doesn't exist yet.",
+   "emotion": "soft",
+   "sfx": [],
+   "v": "cf_yinyu_close",
+   "cam": "push"
+  },
+  {
+   "id": "L374",
+   "scene": "s14",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "paper"
+   ],
+   "v": "cf_envelope",
+   "dur": 1.6,
+   "cam": "push",
+   "fx": [
+    "slowmo"
+   ]
+  },
+  {
+   "id": "L375",
+   "scene": "s14",
+   "speaker": "Narrator",
+   "text": "Plain paper. No seal. It smelled like lamp oil and old wood.",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "cf_envelope"
+  },
+  {
+   "id": "L376",
+   "scene": "s14",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "paper"
+   ],
+   "v": "cf_open",
+   "dur": 1.2,
+   "cam": "push"
+  },
+  {
+   "id": "L377",
+   "scene": "s14",
+   "speaker": "Narrator",
+   "text": "I knew the handwriting before I read a word.",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "cf_note",
+   "cam": "push",
+   "overlay": {
+    "text": "Don't give it back.",
+    "style": "note"
+   }
+  },
+  {
+   "id": "L378",
+   "scene": "s14",
+   "speaker": "Narrator",
+   "text": "Every keeper's hand is different. Mine leans left. From a broken wrist I haven't broken yet.",
+   "emotion": "dread",
+   "sfx": [],
+   "v": "cf_note",
+   "overlay": {
+    "text": "Don't give it back.",
+    "style": "note"
+   }
+  },
+  {
+   "id": "L379",
+   "scene": "s14",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "heartbeat"
+   ],
+   "v": "cf_note",
+   "dur": 1.6,
+   "overlay": {
+    "text": "Don't give it back.",
+    "style": "note"
+   }
+  },
+  {
+   "id": "L380",
+   "scene": "s14",
+   "speaker": "Narrator",
+   "text": "It was my handwriting.",
+   "emotion": "dread",
+   "sfx": [],
+   "v": "cf_face",
+   "cam": "push"
+  },
+  {
+   "id": "L381",
+   "scene": "s14",
+   "speaker": "Narrator",
+   "text": "And I had never written it.",
+   "emotion": "dread",
+   "sfx": [],
+   "v": "cf_face"
+  },
+  {
+   "id": "L382",
+   "scene": "s14",
+   "speaker": "SystemLan",
+   "text": "Chin up, br...",
+   "emotion": "glitch_soft",
+   "sfx": [
+    "glitch"
+   ],
+   "v": "cf_face",
+   "fx": [
+    "glitch"
+   ],
+   "win": {
+    "kind": "redink",
+    "title": "",
+    "rows": [
+     "chin up, br—"
+    ]
+   }
+  },
+  {
+   "id": "L383",
+   "scene": "s14",
+   "speaker": "System",
+   "text": "Mind the flame, Keeper. The carriages are waiting.",
+   "emotion": "cheerful",
+   "sfx": [],
+   "v": "cf_flame",
+   "cam": "push",
+   "fx": [
+    "glow"
+   ]
+  },
+  {
+   "id": "L384",
+   "scene": "s14",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "flame_out"
+   ],
+   "v": "black",
+   "dur": 1.2
+  },
+  {
+   "id": "L385",
+   "scene": "s15",
+   "speaker": "Narrator",
+   "text": "One day to save her. One letter telling me not to.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "endcard",
+   "cam": "title"
+  },
+  {
+   "id": "L386",
+   "scene": "s15",
+   "speaker": "Narrator",
+   "text": "Next time, the Iron Crane banquet. Subscribe, and watch the hands, not the cups.",
+   "emotion": "warm",
+   "sfx": [],
+   "v": "endcard"
+  },
+  {
+   "id": "L387",
+   "scene": "s15",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [],
+   "v": "endcard",
+   "dur": 9.0
+  }
+ ],
+ "word_count": 3548
+}

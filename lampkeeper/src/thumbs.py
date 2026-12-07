@@ -91,8 +91,39 @@ def thumb_c():
     return im
 
 
+# ── Episode 2 ──
+def thumb2_a():
+    """The Drowned Bride, face close, black water + the question she asks."""
+    im = vign(pop(load("mb_bride_close", 0.5, 0.42, 1.2), 1.15, 1.15)).convert("RGBA")
+    return big_text(im, [("WHOSE OIL", None), ("ARE YOU BURNING?", (120, 200, 255))], 40, 430, 104)
+
+
+def thumb2_b():
+    """Split: Ren (left) | Lan (right) with one day left on her lamp — the temptation."""
+    left = pop(load("r4_ren_face", 0.5, 0.42, 1.3)).crop((TW // 4, 0, TW // 4 + TW // 2, TH))
+    right = pop(load("dl_lan_hum", 0.5, 0.4, 1.3)).crop((TW // 4, 0, TW // 4 + TW // 2, TH))
+    im = Image.new("RGB", (TW, TH))
+    im.paste(left, (0, 0))
+    im.paste(right, (TW // 2, 0))
+    im = vign(im, 0.4)
+    d = ImageDraw.Draw(im)
+    d.polygon([(TW // 2 - 6, 0), (TW // 2 + 14, 0), (TW // 2 + 6, TH), (TW // 2 - 14, TH)], fill=(255, 190, 90))
+    im = lamp_badge(im, "HU LAN", "1 DAY", TW // 2 + 40, 30, 0.95)
+    return big_text(im, [("STEAL A LIFE", None), ("TO SAVE HERS?", (255, 120, 80))], TW // 2, 450, 104, align="center")
+
+
+def thumb2_c():
+    """The arrogant heir in the mud, golden beads everywhere."""
+    im = vign(pop(load("gl_mud", 0.5, 0.45, 1.1), 1.3, 1.15)).convert("RGBA")
+    return big_text(im, [("HE BEAT", None), ("THE BANK.", (255, 200, 80))], TW - 40, 40, 120, align="right")
+
+
+THUMBS = {1: (thumb_a, thumb_b, thumb_c), 2: (thumb2_a, thumb2_b, thumb2_c)}
+
+
 def main():
-    for k, f in (("A", thumb_a), ("B", thumb_b), ("C", thumb_c)):
+    from epcfg import EP
+    for k, f in zip("ABC", THUMBS[EP]):
         im = f().convert("RGB")
         im.save(R.OUT / f"thumb_{k}.jpg", quality=92)
         print("thumb", k)

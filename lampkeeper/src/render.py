@@ -23,15 +23,15 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 ROOT = Path(__file__).resolve().parents[1]
 B = ROOT / "build"
 PLATES, DEPTH, SHOTS = B / "plates", B / "depth", B / "shots"
-VID = B / "video"
-OUT = ROOT / "output"
+from epcfg import EP, EPB, SCRIPT, OUT, TITLE, NEXT  # noqa: E402
+VID = EPB / "video"
 FONTS = ROOT / "assets" / "fonts"
 W, H, FPS = 1920, 1080, 24
 PW, PH = 2688, 1536
 VID.mkdir(parents=True, exist_ok=True)
 OUT.mkdir(parents=True, exist_ok=True)
 
-VIEWS = json.loads((ROOT / "script" / "views.json").read_text())
+VIEWS = json.loads((SCRIPT / "views.json").read_text())
 SUB_COLOR = {"Narrator": (235, 238, 245), "System": (255, 206, 120), "SystemLan": (255, 120, 110),
              "Ren": (255, 236, 200), "OldRen": (230, 230, 230), "Lan": (255, 170, 150), "Jun": (180, 240, 170),
              "Tao": (170, 235, 215), "Feng": (215, 230, 255), "YinYu": (215, 190, 255), "YanShu": (200, 210, 230),
@@ -574,11 +574,41 @@ def overlay_img(text, style):
         tw = d.textlength(text, font=f)
         d.text((310 - tw / 2, 50), text, font=f, fill=(25, 18, 12, 255))
         return np.asarray(im.rotate(4, expand=True, resample=Image.BICUBIC))
+    if style == "day":
+        f = font("title", 96)
+        d0 = ImageDraw.Draw(Image.new("RGBA", (10, 10)))
+        tw = int(d0.textlength(text, font=f))
+        im = Image.new("RGBA", (tw + 240, 200))
+        d = ImageDraw.Draw(im)
+        cx = (tw + 240) // 2
+        d.text((cx - tw / 2 + 3, 33), text, font=f, fill=(0, 0, 0, 200))
+        d.text((cx - tw / 2, 30), text, font=f, fill=(255, 214, 150, 255))
+        d.line((40, 168, cx - 24, 168), fill=(255, 170, 70, 220), width=3)
+        d.line((cx + 24, 168, tw + 200, 168), fill=(255, 170, 70, 220), width=3)
+        d.polygon([(cx, 156), (cx + 10, 168), (cx, 180), (cx - 10, 168)], fill=(255, 190, 90, 255))
+        return np.asarray(im)
+    if style == "note":
+        f = font("brush", 104)
+        d0 = ImageDraw.Draw(Image.new("RGBA", (10, 10)))
+        tw = int(d0.textlength(text, font=f))
+        wpx, hpx = tw + 160, 300
+        paper = np.zeros((hpx, wpx, 4), np.uint8)
+        r = np.random.default_rng(7)
+        base = np.array([228, 214, 182], np.float32)
+        noise = r.normal(0, 7, (hpx, wpx, 1)).astype(np.float32)
+        paper[..., :3] = np.clip(base + noise, 0, 255).astype(np.uint8)
+        paper[..., 3] = 245
+        im = Image.fromarray(paper)
+        d = ImageDraw.Draw(im)
+        for y in range(70, hpx - 20, 64):
+            d.line((30, y + 70, wpx - 30, y + 70), fill=(150, 160, 180, 90), width=2)
+        d.text((80, 80), text, font=f, fill=(30, 26, 40, 255))
+        return np.asarray(im.rotate(-3, expand=True, resample=Image.BICUBIC))
     return None
 
 
 def draw_overlay(img, ov, age, t):
-    if not ov or ov.get("style") not in ("seal", "label"):
+    if not ov or ov.get("style") not in ("seal", "label", "day", "note"):
         return
     im = overlay_img(ov["text"], ov["style"])
     h, w = im.shape[:2]
@@ -587,6 +617,14 @@ def draw_overlay(img, ov, age, t):
         s = 1.8 - 0.8 * k
         im2 = cv2.resize(im, (int(w * s), int(h * s)))
         rgba_over(img, im2, W // 2 - im2.shape[1] // 2, int(H * 0.45) - im2.shape[0] // 2, min(1, age / 0.1))
+    elif ov["style"] == "day":
+        a = min(1, age / 0.35) * max(0.0, min(1.0, (1.35 - age) / 0.35))
+        dy = int(12 * (1 - ease_out(age / 0.8)))
+        if a > 0:
+            rgba_over(img, im, W // 2 - w // 2, int(H * 0.14) + dy, a)
+    elif ov["style"] == "note":
+        k = ease_out(age / 0.7)
+        rgba_over(img, im, W // 2 - w // 2, int(H * 0.42) - h // 2 + int(40 * (1 - k)), min(1, age / 0.5))
     else:
         rgba_over(img, im, W // 2 - w // 2, int(H * 0.52) - h // 2, min(1, age / 0.5))
 
@@ -736,7 +774,7 @@ def title_img():
     for i, (tx, f, y) in enumerate(((t1, f1, 70), (t2, font("title", 150), 200))):
         tw = d.textlength(tx, font=f)
         d.text((850 - tw / 2, y), tx, font=f, fill=(255, 214, 140, 255), stroke_width=2, stroke_fill=(90, 40, 10, 255))
-    s = "EPISODE 1  ·  FORTY-ONE DAYS"
+    s = f"EPISODE {EP}  ·  {TITLE.upper()}"
     tw = d.textlength(s, font=f2)
     d.text((850 - tw / 2, 410), s, font=f2, fill=(240, 230, 215, 255))
     return np.asarray(add_glow_img(im, 18, 2))
@@ -749,8 +787,8 @@ def endcard_img():
     f0 = font("serif", 44, "Bold")
     f1 = font("title", 92)
     f2 = font("sans", 36, "SemiBold")
-    for tx, f, y, col in (("NEXT EPISODE", f0, 120, (240, 220, 190)), ("NINE DAYS", f1, 180, (255, 200, 120)),
-                          ("Episode 2", f2, 300, (230, 230, 230))):
+    for tx, f, y, col in (("NEXT EPISODE", f0, 120, (240, 220, 190)), (NEXT.upper(), f1 if len(NEXT) < 12 else font("title", 72), 180, (255, 200, 120)),
+                          (f"Episode {EP + 1}", f2, 300, (230, 230, 230))):
         tw = d.textlength(tx, font=f)
         d.text((W / 2 - tw / 2, y), tx, font=f, fill=(*col, 255), stroke_width=2, stroke_fill=(20, 10, 5, 255))
     # end-screen element slots (YouTube video + subscribe overlays go here)
@@ -932,10 +970,10 @@ def render_scene(args):
 
 
 def main():
-    tl = json.loads((B / "audio" / "timeline.json").read_text())
+    tl = json.loads((EPB / "audio" / "timeline.json").read_text())
     segs = plan(tl)
     subs = subs_for(tl)
-    write_srt(subs, OUT / "episode1_en.srt")
+    write_srt(subs, OUT / f"episode{EP}_en.srt")
     if "--still" in sys.argv:
         t = float(sys.argv[-1])
         seg = next((s for s in segs if s["t0"] <= t < s["t1"]), segs[-1])
@@ -961,8 +999,8 @@ def mux(tl):
     lst = VID / "concat.txt"
     lst.write_text("\n".join(f"file '{VID / (s['scene'] + '.mp4')}'" for s in tl["scenes"]))
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-i",
-                    str(B / "audio" / "mix_master.wav"), "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac",
-                    "-b:a", "192k", "-shortest", str(OUT / "episode1_master.mp4")], check=True)
+                    str(EPB / "audio" / "mix_master.wav"), "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac",
+                    "-b:a", "192k", "-shortest", str(OUT / f"episode{EP}_master.mp4")], check=True)
     print("MUX_DONE")
 
 

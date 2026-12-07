@@ -45,6 +45,9 @@ CAST = {
     "WuShen": ("am_fenrir", 0.85, "en-us"),
     "Eel": ("am_echo", 0.95, "en-us"),
     "Servant": ("am_eric", 1.05, "en-us"),
+    "JinHao": ("bm_daniel", 1.0, "en-gb"),
+    "MoLing": ("af_nicole", 0.86, "en-us"),
+    "Kid": ("af_sky", 1.08, "en-us"),
 }
 
 EMO_SPEED = {"panic": 1.1, "urgent": 1.08, "fast": 1.12, "shout": 1.03, "scream": 1.0, "roar": 0.95,
@@ -95,7 +98,8 @@ def trim(x, thr_db=-48, pre=0.02, post=0.06):
 
 PRON = {"Bai Ren": "Bye Ren", "Hu Lan": "Hoo Lahn", "Yan Shu": "Yahn Shoo", "Wu Shen": "Woo Shen",
         "Feng Tai": "Fung Tie", "Ah-Mei": "Ah May", "Lu Jun": "Loo Joon", "Jun": "Joon", "Ren": "Ren",
-        "taels": "tails", "dantian": "dan tee en", "qi": "chee", "Pei": "Pay", "Gao": "Gow", "Su": "Soo"}
+        "taels": "tails", "dantian": "dan tee en", "qi": "chee", "Pei": "Pay", "Gao": "Gow", "Su": "Soo",
+        "Jin Hao": "Jin How", "Mo Ling": "Mo Ling", "Xiao Bo": "Shyao Bo", "Moon-Dew": "Moon Dew"}
 
 
 def tts_text(text):
@@ -151,6 +155,16 @@ def chain_for(speaker, emotion=""):
     if speaker == "WuShen":
         return Pedalboard([PitchShift(-2), HighpassFilter(55), COMP, Distortion(4), LowShelfFilter(130, 3),
                            Reverb(room_size=0.45, damping=0.6, wet_level=0.12, dry_level=0.95)])
+    if speaker == "MoLing":
+        return Pedalboard([PitchShift(-1), HighpassFilter(140), LowpassFilter(6000), COMP,
+                           Chorus(rate_hz=0.3, depth=0.35, mix=0.35), Delay(0.12, 0.25, 0.18),
+                           Reverb(room_size=0.9, damping=0.25, wet_level=0.32, dry_level=0.8)])
+    if speaker == "Kid":
+        return Pedalboard([PitchShift(3), HighpassFilter(160), COMP,
+                           Reverb(room_size=0.3, damping=0.6, wet_level=0.1, dry_level=0.95)])
+    if speaker == "JinHao":
+        return Pedalboard([PitchShift(0.5), HighpassFilter(110), COMP, PeakFilter(1800, 3, 1.2),
+                           Reverb(room_size=0.3, damping=0.6, wet_level=0.1, dry_level=0.95)])
     if speaker == "Eel":
         return Pedalboard([PitchShift(1.5), HighpassFilter(250), PeakFilter(5000, 5, 1.0), COMP,
                            Chorus(rate_hz=4, depth=0.2, mix=0.25),

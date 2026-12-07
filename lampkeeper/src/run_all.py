@@ -5,7 +5,8 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import gen, prep
 ROOT = Path(__file__).resolve().parents[1]
-data = json.loads((ROOT / "script" / "shots.json").read_text())
+from epcfg import SCRIPT, EPB  # noqa: E402
+data = json.loads((SCRIPT / "shots.json").read_text())
 only = sys.argv[1:]
 for k, v in data.items():
     if only and k not in only:
@@ -19,7 +20,7 @@ for k, v in data.items():
     if not (prep.PLATES / f"{k}.jpg").exists() or only:
         prep.process(o)
 if not only:
-    (ROOT / "build" / "shots.done").write_text(time.ctime())
+    (EPB / "shots.done").write_text(time.ctime())
     print("SHOTS_DONE", flush=True)
     gen.sheets()
     print("SHEETS_DONE", flush=True)

@@ -1,14 +1,18 @@
 #!/usr/bin/env python3
 """Production script with real timecodes + per-shot image / animation prompts, and the YouTube package."""
+import importlib.util
 import json
 import re
+import sys
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[1]
-TL = json.loads((ROOT / "build" / "audio" / "timeline.json").read_text())
-SCRIPT = json.loads((ROOT / "script" / "script.json").read_text())
-SHOTS = json.loads((ROOT / "script" / "shots.json").read_text())
-VIEWS = json.loads((ROOT / "script" / "views.json").read_text())
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from epcfg import EP, EPB, OUT, ROOT, SCRIPT as SDIR, all_shots  # noqa: E402
+
+TL = json.loads((EPB / "audio" / "timeline.json").read_text())
+SCRIPT = json.loads((SDIR / "script.json").read_text())
+SHOTS = all_shots()
+VIEWS = json.loads((SDIR / "views.json").read_text())
 CAST = json.loads((ROOT / "script" / "cast.json").read_text())
 MOOD = {"hook": "Hook theme — gong, low drone, solo erhu plays the Lamp motif (A-G-F-D-C-D), taiko heartbeat",
         "system": "System theme — bright guzheng arpeggios in D major pentatonic, music-box bells",
@@ -78,7 +82,7 @@ def script_md():
                 extra += f" · LIFE LAMP: {l['lamp']['who']} — OIL: {l['lamp']['oil']}"
             out.append(f"- `{tc(l['start'])}` **{l['speaker']}** *({l['emotion']})*: {l['text']}{sfx}{extra}")
         out.append("")
-    (ROOT / "script" / "episode1_script.md").write_text("\n".join(out))
+    (SDIR / f"episode{EP}_script.md").write_text("\n".join(out))
 
 
 CHAPTERS = [("s01", "The Moon Altar"), ("s03", "Fifteen years back — The Lamp"), ("s04", "Forty-one days"),
@@ -91,7 +95,17 @@ CHAPTERS = [("s01", "The Moon Altar"), ("s03", "Fifteen years back — The Lamp"
 
 def youtube_md():
     st = {s["scene"]: s["start"] for s in TL["scenes"]}
-    ch = "\n".join(f"{tc(0 if i == 0 else st[s])} {name}" for i, (s, name) in enumerate(CHAPTERS))
+    chapters = CHAPTERS
+    pkg = None
+    if EP > 1:
+        sp = importlib.util.spec_from_file_location("package", SDIR / "package.py")
+        pkg = importlib.util.module_from_spec(sp)
+        sp.loader.exec_module(pkg)
+        chapters = pkg.CHAPTERS
+    ch = "\n".join(f"{tc(0 if i == 0 else st[s])} {name}" for i, (s, name) in enumerate(chapters))
+    if pkg:
+        (OUT / "youtube.md").write_text(pkg.text(ch, int(TL["total"] - TL["scenes"][-1]["start"])))
+        return
     text = f"""# YouTube package — Episode 1
 
 ## Series title
@@ -133,7 +147,7 @@ murim, murim regression, regressor, return of the, cultivation anime, wuxia, xia
 Select **Yes**. The video contains realistic-looking synthetic voices and AI-generated images; YouTube requires disclosure for realistic synthetic media, and an animated fantasy story is low-risk but the voices are synthetic. Disclosure does not hurt reach. Keep the last line of the description as written.
 Also: set **Made for kids → No** (fantasy violence), **Category → Film & Animation**, add the end screen elements over the end card (video on the left frame, subscribe on the circle, 0:{int(TL['total'] - TL['scenes'][-1]['start']):02d} long), and upload `episode1_en.srt` as English subtitles if you prefer closed captions over the burned-in ones.
 """
-    (ROOT / "output" / "youtube.md").write_text(text)
+    (OUT / "youtube.md").write_text(text)
 
 
 if __name__ == "__main__":
