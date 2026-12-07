@@ -518,11 +518,11 @@
   "neg": ""
  },
  "yr_green": {
-  "prompt": "no humans, glowing green rain falling over a kitchen courtyard at night",
-  "seed": 11025,
+  "prompt": "no humans, outdoors, rooftops, glowing green raindrops falling from a dark sky, night",
+  "seed": 1805,
   "ref": null,
   "scale": 0,
-  "neg": ""
+  "neg": "indoors, room, human"
  },
  "jr_yard": {
   "prompt": "no humans, kitchen courtyard at night, heavy rain, rain barrels, vegetable beds, one lantern",
@@ -532,11 +532,11 @@
   "neg": ""
  },
  "jr_stop": {
-  "prompt": "no humans, thousands of raindrops frozen in midair glowing jade green, night courtyard",
-  "seed": 11039,
+  "prompt": "no humans, outdoors, countless glowing green water droplets suspended in midair, frozen rain, stone courtyard, night, depth of field",
+  "seed": 1807,
   "ref": null,
   "scale": 0,
-  "neg": ""
+  "neg": "indoors, room, beam, pillar, human"
  },
  "jr_needles": {
   "prompt": "no humans, storm of glowing jade green needles flying, night rain, motion blur",
@@ -553,15 +553,15 @@
   "neg": "face, multiple girls, multiple boys"
  },
  "af_label": {
-  "prompt": "close-up, small paper tag tied to a clay lamp, wet ink brush characters, rain",
-  "seed": 11060,
+  "prompt": "still life, close-up, small clay oil lamp with a paper label tag, brush calligraphy, wet, rain, night",
+  "seed": 1809,
   "ref": null,
   "scale": 0,
   "neg": "face, multiple girls, multiple boys"
  },
  "af_tao_hands": {
-  "prompt": "close-up, hands with black marked palms picking up burnt gloves from mud, rain, night",
-  "seed": 11067,
+  "prompt": "close-up, two human hands hiding behind a teal robe sleeve, black scar on palm, rain, night",
+  "seed": 1811,
   "ref": null,
   "scale": 0,
   "neg": "face, multiple girls, multiple boys"

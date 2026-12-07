@@ -146,14 +146,18 @@ img("bt_burst", "no humans, sound shockwave rings blasting black water apart in 
 img("bt_drop", "no humans, giant bronze bell falling, snapped rope, night, dynamic", neg="")
 img("bt_bell_down", "no humans, large bronze bell upside down on a wet wooden floor, black water seeping, night",
     neg="")
-img("yr_green", "no humans, glowing green rain falling over a kitchen courtyard at night", neg="")
+img("yr_green", "no humans, outdoors, rooftops, glowing green raindrops falling from a dark sky, night", seed=1805,
+    neg="indoors, room, human")
 img("jr_yard", "no humans, kitchen courtyard at night, heavy rain, rain barrels, vegetable beds, one lantern", neg="")
-img("jr_stop", "no humans, thousands of raindrops frozen in midair glowing jade green, night courtyard", neg="")
+img("jr_stop", "no humans, outdoors, countless glowing green water droplets suspended in midair, frozen rain, stone courtyard, "
+    "night, depth of field", seed=1807, neg="indoors, room, beam, pillar, human")
 img("jr_needles", "no humans, storm of glowing jade green needles flying, night rain, motion blur", neg="")
 img("jr_glove_burn", "close-up, black leather gloves burning away into embers, fingers pinching a wrist, rain",
     neg=NH)
-img("af_label", "close-up, small paper tag tied to a clay lamp, wet ink brush characters, rain", neg=NH)
-img("af_tao_hands", "close-up, hands with black marked palms picking up burnt gloves from mud, rain, night", neg=NH)
+img("af_label", "still life, close-up, small clay oil lamp with a paper label tag, brush calligraphy, wet, rain, night", seed=1809,
+    neg=NH)
+img("af_tao_hands", "close-up, two human hands hiding behind a teal robe sleeve, black scar on palm, rain, night", seed=1811,
+    neg=NH)
 img("mt_table", "no humans, morning breakfast table, teapot and cups, sunlight through a window", neg="")
 
 # ═════════════ views ═════════════
