@@ -299,12 +299,6 @@
   "cy": 0.5,
   "z": 1.0
  },
- "fi_eel_tattoo": {
-  "src": "fi_eel_tattoo",
-  "cx": 0.5,
-  "cy": 0.5,
-  "z": 1.0
- },
  "fi_kindle": {
   "src": "fi_kindle",
   "cx": 0.5,
@@ -1024,6 +1018,14 @@
   "cx": 0.5,
   "cy": 0.45,
   "z": 1.15,
+  "flip": false,
+  "grade": "cold"
+ },
+ "fi_eel_tattoo": {
+  "src": "fi_eel",
+  "cx": 0.5,
+  "cy": 0.55,
+  "z": 1.6,
   "flip": false,
   "grade": "cold"
  },

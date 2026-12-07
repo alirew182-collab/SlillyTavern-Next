@@ -109,8 +109,8 @@ img("cg_tao", "{tao}, standing beside gift carts at a fortress gate, gentle smil
 # S10 — duel in the courtyard
 img("fd_feng", "{feng}, drawing a sword in a moonlit stone courtyard, white feather cloak, determined, night, "
     "cowboy shot", ref="feng")
-img("fd_wings_close", "{feng}, leaping, four huge wings of white steel qi spreading behind him, night sky, moon, "
-    "dynamic, low angle", ref="feng")
+img("fd_wings_close", "{feng}, full body, flying, huge glowing wings of white light spreading from his back, "
+    "sword raised, night sky, moon, low angle", ref="feng", seed=31308)
 img("fd_ren_up", "{ren}, getting up from a stone floor, wiping blood from his lip, dark veins on his neck, pale, "
     "night, moonlit courtyard", ref="ren")
 img("fd_feng_breath", "{feng}, close-up, inhaling sharply, mouth open, cold breath vapor, moonlight, night",
@@ -122,8 +122,10 @@ img("fd_feng_kneel", "{feng}, kneeling on one knee in a moonlit courtyard, panti
 img("fd_feng_up", "{feng}, standing, throwing his white feather cloak over his shoulder, resolute, red lanterns, "
     "night, cowboy shot", ref="feng")
 # S11 ride
-img("rd_feng", "{feng}, riding a white horse at night, galloping, cloak streaming, moonlight, side view", ref="feng")
-img("rd_ren", "{ren}, riding a brown horse at night, galloping, pale, determined, moonlight, side view", ref="ren")
+img("rd_feng", "{feng}, on horseback, riding a white horse, horse head visible, galloping, night, moonlight, "
+    "cowboy shot", ref="feng", seed=31309)
+img("rd_ren", "{ren}, on horseback, riding a brown horse, horse head visible, galloping, night, moonlight, "
+    "cowboy shot", ref="ren", seed=31310)
 # S12 — the flooded inn
 img("fi_jun_stairs", "{jun}, standing at the top of a wooden staircase at night, holding yellow paper talismans and "
     "a broom handle, bleeding lip, grinning, black water below", ref="jun")
@@ -137,8 +139,6 @@ img("fi_trim_self", "{ren}, underwater, pressing two fingers to his own chest, a
     "bubbles, dark water", ref="ren")
 img("fi_ren_rise", "{ren}, rising out of black water, soaked, faint amber glow around him, calm smirk, night, "
     "flooded inn", ref="ren")
-img("fi_eel_tattoo", "{eel}, close-up, throat, black eel tattoo on his neck, black cloth mask, glaring, night",
-    ref="eel")
 img("fi_kindle", "{ren}, raising one palm in a flooded inn courtyard at night, small lamp flames streaming toward "
     "his hand like ribbons of fire, rain, determined", ref="ren")
 img("fi_feng_hit", "{feng}, struck across the shoulder by a whip of black water, laughing, soaked, rain, night, "
@@ -293,6 +293,7 @@ view("fi_snuff", "x_snuff", 0.5, 0.5, 1.3, grade="dark")
 view("fi_water_fall", "mb_collapse", 0.5, 0.5, 1.05)
 view("fi_wickstep2", "x_wickstep", 0.5, 0.5, 1.05, flip=True, grade="dark")
 view("fi_ren_hit", "x_ren_pillar", 0.5, 0.45, 1.15, grade="cold")
+view("fi_eel_tattoo", "fi_eel", 0.5, 0.55, 1.6, grade="cold")
 view("fi_fire", "e_fire", 0.5, 0.5, 1.05)
 # S13
 view("rs_lamp", "c_newlamp", 0.5, 0.5, 1.3, grade="cold")
