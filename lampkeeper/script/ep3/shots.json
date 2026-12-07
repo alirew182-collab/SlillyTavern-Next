@@ -616,17 +616,17 @@
   "neg": ""
  },
  "bg_basin": {
-  "prompt": "close-up, hands only, black leather gloved hands washing in a bronze basin of clear water, dawn light",
-  "seed": 9723,
+  "prompt": "close-up, hands wearing black leather gloves, black gloves, washing in a bronze basin of clear water, dawn light",
+  "seed": 31315,
   "ref": null,
   "scale": 0,
-  "neg": "face, multiple girls, multiple boys"
+  "neg": "face, multiple girls, multiple boys, bare hands, skin, dark skin"
  },
  "bg_basin_black": {
-  "prompt": "close-up, hands only, black leather gloved hands in a bronze basin, the water turning ink black, swirling, dawn light",
-  "seed": 9730,
+  "prompt": "close-up, bronze basin full of ink black water, black ink clouds swirling in the water, hands wearing black leather gloves, dark",
+  "seed": 31316,
   "ref": null,
   "scale": 0,
-  "neg": "face, multiple girls, multiple boys"
+  "neg": "face, multiple girls, multiple boys, bare hands, skin, gold water, orange water"
  }
 }

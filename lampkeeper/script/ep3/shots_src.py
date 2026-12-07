@@ -215,10 +215,10 @@ img("rs_feng_hand", "close-up, hands only, a hand in a white sleeve gripping a b
 img("rs_transfer", "no humans, a ribbon of golden light flowing between two small oil lamp flames, embers, dark "
     "room", neg="")
 img("bg_dawn", "no humans, scenery, roof of a riverside inn at dawn, mist on the river, pale golden sky", neg="")
-img("bg_basin", "close-up, hands only, black leather gloved hands washing in a bronze basin of clear water, dawn "
-    "light", neg=NH)
-img("bg_basin_black", "close-up, hands only, black leather gloved hands in a bronze basin, the water turning ink "
-    "black, swirling, dawn light", neg=NH)
+img("bg_basin", "close-up, hands wearing black leather gloves, black gloves, washing in a bronze basin of clear "
+    "water, dawn light", neg=NH + ", bare hands, skin, dark skin", seed=31315)
+img("bg_basin_black", "close-up, bronze basin full of ink black water, black ink clouds swirling in the water, hands "
+    "wearing black leather gloves, dark", neg=NH + ", bare hands, skin, gold water, orange water", seed=31316)
 
 # ═════════════ views ═════════════
 # S01
