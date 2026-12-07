@@ -8,10 +8,10 @@
  },
  "mb_bride": {
   "prompt": "{moling}, standing in ankle-deep black water among candles, looking at viewer, eerie, cowboy shot, night, mist",
-  "seed": 4914,
+  "seed": 9101,
   "ref": "moling",
   "scale": 0.35,
-  "neg": "multiple girls, multiple boys"
+  "neg": "multiple girls, multiple boys, thighs, side slit, cleavage, china dress"
  },
  "mb_bride_close": {
   "prompt": "{moling}, close-up, face, wet hair stuck to cheeks, water droplets, empty eyes, veil, candlelight, night",
@@ -28,25 +28,25 @@
   "neg": "multiple girls, multiple boys"
  },
  "mb_veil": {
-  "prompt": "{moling}, lashing forward a long whip of black water like a veil, splash, dynamic pose, motion blur, night, dark hall",
-  "seed": 4935,
+  "prompt": "{moling}, upper body, arm outstretched, a long whip of black water lashing out from her sleeve like a veil, splash, dynamic, motion blur, night, dark hall",
+  "seed": 9202,
   "ref": "moling",
   "scale": 0.35,
-  "neg": "multiple girls, multiple boys"
+  "neg": "multiple girls, multiple boys, thighs, side slit, cleavage, china dress, weapon, sword"
  },
  "mb_bride_kneel": {
-  "prompt": "{moling}, kneeling in shallow water, veil fallen, crying, tears, sad, candlelight, night",
-  "seed": 4942,
+  "prompt": "{moling}, kneeling in shallow water, long skirt spread on the water, veil fallen, crying, tears, sad, candlelight, night",
+  "seed": 9303,
   "ref": "moling",
   "scale": 0.35,
-  "neg": "multiple girls, multiple boys"
+  "neg": "multiple girls, multiple boys, thighs, side slit, cleavage, china dress"
  },
  "mb_ren_lamp": {
-  "prompt": "{ren}, standing beside a stone pedestal, holding a small clay oil lamp protectively against chest, black water at his feet, candlelit hall, night, determined",
-  "seed": 4949,
+  "prompt": "{ren}, night, dark hall, holding a small glowing clay oil lamp in both hands against his chest, black water around his feet, candles in the dark background, determined, dark blue lighting",
+  "seed": 9404,
   "ref": "ren",
   "scale": 0.35,
-  "neg": "multiple girls, multiple boys"
+  "neg": "multiple girls, multiple boys, daylight, window, bright"
  },
  "mb_wrap": {
   "prompt": "{ren}, wrapped in ribbons of black water like a bridal veil, struggling, bubbles, dark, night",

@@ -37,17 +37,19 @@ def prog(key, kind, **kw):
 img("mb_bride_rise", "{moling}, rising out of black water in a dark hall full of candles, veil floating, night, eerie, "
     "wide shot, mist", ref="moling")
 img("mb_bride", "{moling}, standing in ankle-deep black water among candles, looking at viewer, eerie, cowboy shot, "
-    "night, mist", ref="moling")
+    "night, mist", ref="moling", neg=N1 + ", thighs, side slit, cleavage, china dress", seed=9101)
 img("mb_bride_close", "{moling}, close-up, face, wet hair stuck to cheeks, water droplets, empty eyes, veil, "
     "candlelight, night", ref="moling")
 img("mb_lift", "{moling}, from side, reaching a pale hand toward a candle on a shelf, the flame going out, smoke, "
     "dark hall, night", ref="moling")
-img("mb_veil", "{moling}, lashing forward a long whip of black water like a veil, splash, dynamic pose, motion blur, "
-    "night, dark hall", ref="moling")
-img("mb_bride_kneel", "{moling}, kneeling in shallow water, veil fallen, crying, tears, sad, candlelight, night",
-    ref="moling")
-img("mb_ren_lamp", "{ren}, standing beside a stone pedestal, holding a small clay oil lamp protectively against chest, "
-    "black water at his feet, candlelit hall, night, determined", ref="ren")
+img("mb_veil", "{moling}, upper body, arm outstretched, a long whip of black water lashing out from her sleeve like a "
+    "veil, splash, dynamic, motion blur, night, dark hall", ref="moling",
+    neg=N1 + ", thighs, side slit, cleavage, china dress, weapon, sword", seed=9202)
+img("mb_bride_kneel", "{moling}, kneeling in shallow water, long skirt spread on the water, veil fallen, crying, "
+    "tears, sad, candlelight, night", ref="moling", neg=N1 + ", thighs, side slit, cleavage, china dress", seed=9303)
+img("mb_ren_lamp", "{ren}, night, dark hall, holding a small glowing clay oil lamp in both hands against his chest, "
+    "black water around his feet, candles in the dark background, determined, dark blue lighting", ref="ren",
+    neg=N1 + ", daylight, window, bright", seed=9404)
 img("mb_wrap", "{ren}, wrapped in ribbons of black water like a bridal veil, struggling, bubbles, dark, night",
     ref="ren")
 img("mb_ren_stand", "{ren}, soaked, standing up in a dark candlelit hall, right arm bandaged and burned black, "
