@@ -153,14 +153,14 @@ img("rs_ren", "{ren}, kneeling at a bedside, head bowed, hand on his own chest, 
     "upper body", ref="ren")
 img("rs_feng", "{feng}, soaked, standing in a candlelit inn room, serious, white feather cloak dripping, night, upper "
     "body", ref="feng")
-img("rs_feng_kneel", "{feng}, kneeling at a bedside, holding a pale hand, solemn, soaked, candlelight, night",
-    ref="feng")
-img("rs_lan_wake", "{lan}, lying in bed, eyes half open, waking, annoyed glare, candlelight, night", ref="lan",
-    neg=NB)
+img("rs_feng_kneel", "{feng}, kneeling beside a bed, holding a woman's pale hand on the blanket, solemn, candlelight, "
+    "night", ref="feng", seed=31311, neg=N1 + ", 2boys, other boy, white hair boy in bed")
+img("rs_lan_wake", "{lan}, lying on her back in bed, face visible, eyes half open, annoyed glare, looking at "
+    "viewer, candlelight, night", ref="lan", neg=NB, seed=31313)
 img("rs_lan_smile", "{lan}, lying in bed, tired warm smile, candlelight, night, close-up", ref="lan", neg=NB)
 # S14
-img("bg_ren_roof", "{ren}, sitting on an inn roof at dawn, holding a folded letter, mist over the river, "
-    "thoughtful, upper body", ref="ren")
+img("bg_ren_roof", "{ren}, sitting alone on a tiled roof at dawn, holding a folded letter, river mist, "
+    "thoughtful, upper body", ref="ren", seed=31312, neg=N1 + ", 2boys, other boy")
 
 # ═════════════ no-human / hands shots ═════════════
 img("bq_hall", "no humans, scenery, lavish chinese banquet hall at night, long low tables, red lanterns, golden cups, "
@@ -296,6 +296,7 @@ view("fi_ren_hit", "x_ren_pillar", 0.5, 0.45, 1.15, grade="cold")
 view("fi_eel_tattoo", "fi_eel", 0.5, 0.55, 1.6, grade="cold")
 view("fi_fire", "e_fire", 0.5, 0.5, 1.05)
 # S13
+view("rs_lan_grey", "rs_lan_grey", 0.5, 0.45, 1.05, grade="cold")
 view("rs_lamp", "c_newlamp", 0.5, 0.5, 1.3, grade="cold")
 view("rs_window", "rs_room", 0.5, 0.5, 1.1)
 view("rs_ren_reach", "rs_trim", 0.5, 0.5, 1.3)

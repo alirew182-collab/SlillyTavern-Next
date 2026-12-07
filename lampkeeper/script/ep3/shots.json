@@ -399,15 +399,15 @@
   "neg": "multiple girls, multiple boys"
  },
  "rs_feng_kneel": {
-  "prompt": "{feng}, kneeling at a bedside, holding a pale hand, solemn, soaked, candlelight, night",
-  "seed": 9506,
+  "prompt": "{feng}, kneeling beside a bed, holding a woman's pale hand on the blanket, solemn, candlelight, night",
+  "seed": 31311,
   "ref": "feng",
   "scale": 0.35,
-  "neg": "multiple girls, multiple boys"
+  "neg": "multiple girls, multiple boys, 2boys, other boy, white hair boy in bed"
  },
  "rs_lan_wake": {
-  "prompt": "{lan}, lying in bed, eyes half open, waking, annoyed glare, candlelight, night",
-  "seed": 9513,
+  "prompt": "{lan}, lying on her back in bed, face visible, eyes half open, annoyed glare, looking at viewer, candlelight, night",
+  "seed": 31313,
   "ref": "lan",
   "scale": 0.35,
   "neg": "multiple girls, multiple boys, thighs, cleavage, bare shoulders, off shoulder, bare legs"
@@ -420,11 +420,11 @@
   "neg": "multiple girls, multiple boys, thighs, cleavage, bare shoulders, off shoulder, bare legs"
  },
  "bg_ren_roof": {
-  "prompt": "{ren}, sitting on an inn roof at dawn, holding a folded letter, mist over the river, thoughtful, upper body",
-  "seed": 9527,
+  "prompt": "{ren}, sitting alone on a tiled roof at dawn, holding a folded letter, river mist, thoughtful, upper body",
+  "seed": 31312,
   "ref": "ren",
   "scale": 0.35,
-  "neg": "multiple girls, multiple boys"
+  "neg": "multiple girls, multiple boys, 2boys, other boy"
  },
  "bq_hall": {
   "prompt": "no humans, scenery, lavish chinese banquet hall at night, long low tables, red lanterns, golden cups, white crane banners, candles, wide shot",

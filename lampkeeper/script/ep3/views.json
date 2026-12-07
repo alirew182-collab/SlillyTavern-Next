@@ -320,8 +320,10 @@
  "rs_lan_grey": {
   "src": "rs_lan_grey",
   "cx": 0.5,
-  "cy": 0.5,
-  "z": 1.0
+  "cy": 0.45,
+  "z": 1.05,
+  "flip": false,
+  "grade": "cold"
  },
  "rs_trim": {
   "src": "rs_trim",
