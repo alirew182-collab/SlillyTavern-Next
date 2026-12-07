@@ -60,7 +60,8 @@ img("ts_ren_stand", "{ren}, standing up from a banquet table, determined, sword 
 img("ts_poison", "{ren}, close-up, clutching his chest, dark veins on his neck, sweat, pale, gritted teeth, red "
     "lanterns, night", ref="ren")
 img("ts_feng_stand", "{feng}, standing up from a banquet table, white feather cloak, defiant, looking up at "
-    "someone, red lanterns, night, cowboy shot", ref="feng")
+    "someone off screen, red lanterns, night, cowboy shot", ref="feng", seed=31303,
+    neg=N1 + ", 2boys, other people, white hair child")
 # S03 — inn at Crane Ford
 img("in_lan", "{lan}, sitting at a wooden table in an old inn, chin on hand, teasing smile, sword leaning on the "
     "table, afternoon light, upper body", ref="lan", neg=NB)
@@ -71,8 +72,8 @@ img("in_jun", "{jun}, sitting at an inn table, leaning in, horrified, whispering
     ref="jun")
 img("in_lan_tea", "{lan}, holding a chipped clay tea cup in both hands, amused smile, old inn, afternoon light, "
     "upper body", ref="lan", neg=NB)
-img("in_lan_drink", "{lan}, drinking tea from a chipped clay cup, eyes closed, old inn, afternoon light, close-up",
-    ref="lan", neg=NB)
+img("in_lan_drink", "{lan}, holding a small chipped clay tea cup to her lips with both hands, sipping, eyes closed, old inn, afternoon light, close-up",
+    ref="lan", neg=NB, seed=31304)
 img("in_lan_sleepy", "{lan}, drowsy, half-closed eyes, soft smile, head resting on her hand, inn table, golden "
     "afternoon light, upper body", ref="lan", neg=NB)
 img("in_lan_asleep", "{lan}, asleep in a bed under a blanket, peaceful face, crimson hair on the pillow, a sheathed "

@@ -84,11 +84,11 @@
   "neg": "multiple girls, multiple boys"
  },
  "ts_feng_stand": {
-  "prompt": "{feng}, standing up from a banquet table, white feather cloak, defiant, looking up at someone, red lanterns, night, cowboy shot",
-  "seed": 9191,
+  "prompt": "{feng}, standing up from a banquet table, white feather cloak, defiant, looking up at someone off screen, red lanterns, night, cowboy shot",
+  "seed": 31303,
   "ref": "feng",
   "scale": 0.35,
-  "neg": "multiple girls, multiple boys"
+  "neg": "multiple girls, multiple boys, 2boys, other people, white hair child"
  },
  "in_lan": {
   "prompt": "{lan}, sitting at a wooden table in an old inn, chin on hand, teasing smile, sword leaning on the table, afternoon light, upper body",
@@ -126,8 +126,8 @@
   "neg": "multiple girls, multiple boys, thighs, cleavage, bare shoulders, off shoulder, bare legs"
  },
  "in_lan_drink": {
-  "prompt": "{lan}, drinking tea from a chipped clay cup, eyes closed, old inn, afternoon light, close-up",
-  "seed": 9233,
+  "prompt": "{lan}, holding a small chipped clay tea cup to her lips with both hands, sipping, eyes closed, old inn, afternoon light, close-up",
+  "seed": 31304,
   "ref": "lan",
   "scale": 0.35,
   "neg": "multiple girls, multiple boys, thighs, cleavage, bare shoulders, off shoulder, bare legs"
