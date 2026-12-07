@@ -413,11 +413,11 @@
   "neg": "face, multiple girls, multiple boys"
  },
  "tl_sleeve": {
-  "prompt": "close-up, small glowing clay oil lamp hidden inside a grey sleeve, candlelight",
-  "seed": 10920,
+  "prompt": "close-up, hand holding a tiny glowing oil lamp half hidden inside a wide grey robe sleeve, night",
+  "seed": 1799,
   "ref": null,
   "scale": 0,
-  "neg": "face, multiple girls, multiple boys"
+  "neg": "face, multiple girls, multiple boys, bowl, water"
  },
  "tl_dinner": {
   "prompt": "dinner at a long wooden table in a simple dining hall, disciples eating, lanterns, evening, wide shot",
@@ -455,11 +455,11 @@
   "neg": "face, multiple girls, multiple boys"
  },
  "th_brand": {
-  "prompt": "close-up, two open palms with a black ring-shaped brand, dark water glistening, candlelight",
-  "seed": 10962,
+  "prompt": "close-up, two open palms facing up, black circle scar burned into the center of each palm, candlelight",
+  "seed": 1801,
   "ref": null,
   "scale": 0,
-  "neg": "face, multiple girls, multiple boys"
+  "neg": "face, multiple girls, multiple boys, ring, jewelry"
  },
  "rn_tower": {
   "prompt": "no humans, old wooden bell tower at night in rain, single lantern light in window",
@@ -476,11 +476,11 @@
   "neg": ""
  },
  "bt_stairs": {
-  "prompt": "no humans, black water surging up narrow wooden tower stairs, silver foam, night",
-  "seed": 10983,
+  "prompt": "no humans, dark flood water rushing up narrow wooden stairs, splashing waves, night, rain",
+  "seed": 1803,
   "ref": null,
   "scale": 0,
-  "neg": ""
+  "neg": "cloud, smoke, human"
  },
  "bt_ink": {
   "prompt": "no humans, soggy paper talismans in black water, grey ink clouds spreading, night",

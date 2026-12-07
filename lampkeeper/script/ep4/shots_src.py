@@ -126,18 +126,20 @@ img("xb_flash", "no humans, a small straw broom floating on dark black water, un
 img("gs_ink", "no humans, blades of black ink flying through the air, splatter, motion blur, day", neg="")
 img("gs_splash", "no humans, burst of black ink exploding, splatter, day, dynamic", neg="")
 img("tl_label", "close-up, hand writing on a small paper tag with an ink brush, clay oil lamp, candlelight", neg=NH)
-img("tl_sleeve", "close-up, small glowing clay oil lamp hidden inside a grey sleeve, candlelight", neg=NH)
+img("tl_sleeve", "close-up, hand holding a tiny glowing oil lamp half hidden inside a wide grey robe sleeve, night", seed=1799,
+    neg=NH + ", bowl, water")
 img("tl_dinner", "dinner at a long wooden table in a simple dining hall, disciples eating, lanterns, evening, wide shot",
     neg="")
 img("tl_pour", "close-up, black gloved hand pouring tea from a clay teapot, dinner table, lantern light", neg=NH)
 img("tl_barrel", "no humans, raindrops hitting a wooden water barrel, ripples, evening", neg="")
 img("th_room", "no humans, small bedroom at night, rain on a paper window, candle, medicine stove", neg="")
 img("th_gloves", "close-up, hands pulling off black leather gloves, candlelight, night", neg=NH)
-img("th_brand", "close-up, two open palms with a black ring-shaped brand, dark water glistening, candlelight",
-    neg=NH)
+img("th_brand", "close-up, two open palms facing up, black circle scar burned into the center of each palm, candlelight",
+    seed=1801, neg=NH + ", ring, jewelry")
 img("rn_tower", "no humans, old wooden bell tower at night in rain, single lantern light in window", neg="")
 img("rn_cellar", "no humans, wooden cellar hatch opening in a rainy courtyard at night, dim light", neg="")
-img("bt_stairs", "no humans, black water surging up narrow wooden tower stairs, silver foam, night", neg="")
+img("bt_stairs", "no humans, dark flood water rushing up narrow wooden stairs, splashing waves, night, rain", seed=1803,
+    neg="cloud, smoke, human")
 img("bt_ink", "no humans, soggy paper talismans in black water, grey ink clouds spreading, night", neg="")
 img("bt_bell", "no humans, huge bronze bell in an old wooden bell tower, night, rain", neg="")
 img("bt_burst", "no humans, sound shockwave rings blasting black water apart in a bell tower, night", neg="")
