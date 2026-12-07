@@ -231,8 +231,8 @@
   "neg": "multiple girls, multiple boys"
  },
  "bt_jun_sit": {
-  "prompt": "{jun}, sitting proudly on top of a large upside-down bronze bell, arms crossed, lantern, night",
-  "seed": 10738,
+  "prompt": "{jun}, sitting on top of a huge bronze temple bell, arms crossed, proud grin, full body, night",
+  "seed": 1783,
   "ref": "jun",
   "scale": 0.35,
   "neg": "multiple girls, multiple boys"
@@ -259,11 +259,11 @@
   "neg": "multiple girls, multiple boys"
  },
  "jr_palm": {
-  "prompt": "{tao}, palm raised, raindrops frozen in the air glowing jade green around him, night",
-  "seed": 10766,
+  "prompt": "{tao}, thrusting open palm forward, frozen raindrops glowing jade green, rain yard, night",
+  "seed": 1785,
   "ref": "tao",
   "scale": 0.35,
-  "neg": "multiple girls, multiple boys"
+  "neg": "multiple girls, multiple boys, weapon, holding, staff, crystal, lantern"
  },
  "jr_hit": {
   "prompt": "{ren}, hit by green jade needles, wincing, blood, rain, night, dynamic",
@@ -280,11 +280,11 @@
   "neg": "multiple girls, multiple boys"
  },
  "jr_ren_down": {
-  "prompt": "{ren}, lying on his back in a muddy vegetable bed in the rain, wounded, night, from above",
-  "seed": 10787,
+  "prompt": "solo, {ren}, lying on his back in mud in the rain, wounded, night, from above, full body",
+  "seed": 1787,
   "ref": "ren",
   "scale": 0.35,
-  "neg": "multiple girls, multiple boys"
+  "neg": "multiple girls, multiple boys, 2boys, twins"
  },
  "jr_ren_rise": {
   "prompt": "{ren}, rising to his feet in the rain, glowing amber eyes, night, upper body",

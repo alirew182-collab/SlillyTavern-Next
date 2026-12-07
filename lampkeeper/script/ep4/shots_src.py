@@ -81,19 +81,20 @@ img("bt_jun_up", "{jun}, clinging to a wooden ladder high in a bell tower, grinn
 img("bt_ren", "{ren}, standing on wooden tower stairs, soaked, determined, black water below, night", ref="ren")
 img("bt_climb", "{ren}, climbing the outside wall of a wooden tower in heavy rain at night", ref="ren")
 img("bt_jun_head", "{jun}, headbutting a giant bronze bell, eyes shut, comedic, shockwave, night", ref="jun")
-img("bt_jun_sit", "{jun}, sitting proudly on top of a large upside-down bronze bell, arms crossed, lantern, night",
-    ref="jun")
+img("bt_jun_sit", "{jun}, sitting on top of a huge bronze temple bell, arms crossed, proud grin, full body, night",
+    ref="jun", seed=1783)
 # S10 courier
 img("yr_yinyu", "{yinyu}, sitting on a tiled roof in the rain at night, swinging legs, violet glow", ref="yinyu")
 # S11 jade rain
 img("jr_tao", "{tao}, standing in heavy rain at night, holding a small clay oil lamp, sad gentle eyes, soaked",
     ref="tao")
 img("jr_ren", "{ren}, standing in heavy rain at night, soaked, determined, sad eyes, upper body", ref="ren")
-img("jr_palm", "{tao}, palm raised, raindrops frozen in the air glowing jade green around him, night", ref="tao")
+img("jr_palm", "{tao}, thrusting open palm forward, frozen raindrops glowing jade green, rain yard, night", ref="tao", seed=1785,
+    neg=N1 + ", weapon, holding, staff, crystal, lantern")
 img("jr_hit", "{ren}, hit by green jade needles, wincing, blood, rain, night, dynamic", ref="ren")
 img("jr_kindle_fail", "{ren}, raising a palm, a tiny flame fizzling out in heavy rain, steam, night", ref="ren")
-img("jr_ren_down", "{ren}, lying on his back in a muddy vegetable bed in the rain, wounded, night, from above",
-    ref="ren")
+img("jr_ren_down", "solo, {ren}, lying on his back in mud in the rain, wounded, night, from above, full body",
+    ref="ren", seed=1787, neg=N1 + ", 2boys, twins")
 img("jr_ren_rise", "{ren}, rising to his feet in the rain, glowing amber eyes, night, upper body", ref="ren")
 img("jr_shade", "{ren}, inside a dome of amber fire shaped like cupped hands, green needles sliding off, rain, night",
     ref="ren")
