@@ -332,6 +332,12 @@ view("cf_note", "cf_open", 0.5, 0.5, 1.2, grade="dark")
 view("cf_face", "c_face", 0.5, 0.45, 1.2)
 view("cf_flame", "c_flame", 0.5, 0.5, 1.1)
 
+# crop / substitute fixes after review
+view("mb_bride_kneel", "mb_bride_kneel", 0.3, 0.38, 1.7)
+view("gl_mud", "gl_mud", 0.3, 0.45, 2.0)
+view("gl_jin_mud", "gl_mud", 0.3, 0.4, 2.0)
+view("mb_pin", "x_snuff", 0.5, 0.5, 1.15, grade="cold")
+
 prog("title", "title")
 prog("black", "black")
 prog("endcard", "endcard")

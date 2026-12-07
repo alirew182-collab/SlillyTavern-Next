@@ -986,6 +986,8 @@ def main():
     for sc in tl["scenes"]:
         if only and sc["scene"] not in only:
             continue
+        if "--resume" in sys.argv and (VID / f"{sc['scene']}.mp4").exists():
+            continue
         ss = [s for s in segs if s["scene"] == sc["scene"]]
         jobs.append((sc["scene"], ss, subs, sc["start"], sc["end"]))
     workers = int(os.environ.get("RENDER_WORKERS", "3"))

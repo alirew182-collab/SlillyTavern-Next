@@ -31,9 +31,11 @@
  },
  "mb_bride_kneel": {
   "src": "mb_bride_kneel",
-  "cx": 0.5,
-  "cy": 0.5,
-  "z": 1.0
+  "cx": 0.3,
+  "cy": 0.38,
+  "z": 1.7,
+  "flip": false,
+  "grade": null
  },
  "mb_ren_lamp": {
   "src": "mb_ren_lamp",
@@ -157,9 +159,11 @@
  },
  "gl_mud": {
   "src": "gl_mud",
-  "cx": 0.5,
-  "cy": 0.5,
-  "z": 1.0
+  "cx": 0.3,
+  "cy": 0.45,
+  "z": 2.0,
+  "flip": false,
+  "grade": null
  },
  "gl_ren": {
   "src": "gl_ren",
@@ -288,10 +292,12 @@
   "z": 1.0
  },
  "mb_pin": {
-  "src": "mb_pin",
+  "src": "x_snuff",
   "cx": 0.5,
   "cy": 0.5,
-  "z": 1.0
+  "z": 1.15,
+  "flip": false,
+  "grade": "cold"
  },
  "mb_collapse": {
   "src": "mb_collapse",
@@ -617,9 +623,9 @@
  },
  "gl_jin_mud": {
   "src": "gl_mud",
-  "cx": 0.5,
+  "cx": 0.3,
   "cy": 0.4,
-  "z": 1.4,
+  "z": 2.0,
   "flip": false,
   "grade": null
  },

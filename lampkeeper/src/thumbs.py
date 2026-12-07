@@ -114,7 +114,7 @@ def thumb2_b():
 
 def thumb2_c():
     """The arrogant heir in the mud, golden beads everywhere."""
-    im = vign(pop(load("gl_mud", 0.5, 0.45, 1.1), 1.3, 1.15)).convert("RGBA")
+    im = vign(pop(load("gl_mud", 0.3, 0.45, 2.0), 1.3, 1.15)).convert("RGBA")
     return big_text(im, [("HE BEAT", None), ("THE BANK.", (255, 200, 80))], TW - 40, 40, 120, align="right")
 
 
