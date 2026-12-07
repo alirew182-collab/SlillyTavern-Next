@@ -137,6 +137,10 @@ img("fi_ren_rise", "{ren}, rising out of black water, soaked, faint amber glow a
     "flooded inn", ref="ren")
 img("fi_eel_tattoo", "{eel}, close-up, throat, black eel tattoo on his neck, black cloth mask, glaring, night",
     ref="eel")
+img("fi_kindle", "{ren}, raising one palm in a flooded inn courtyard at night, small lamp flames streaming toward "
+    "his hand like ribbons of fire, rain, determined", ref="ren")
+img("fi_feng_hit", "{feng}, struck across the shoulder by a whip of black water, laughing, soaked, rain, night, "
+    "dynamic", ref="feng")
 img("fi_eel_flee", "{eel}, from behind, fleeing into black water and mist, river at night, moonlight", ref="eel")
 # S13 — a Crane gives
 img("rs_lan_grey", "{lan}, lying in bed, pale grey skin, bluish lips, eyes closed, ill, blanket, candlelight, night",
@@ -200,6 +204,8 @@ img("fi_trim_burst", "no humans, burst of amber and blue fire exploding upward t
     "dynamic", neg="")
 img("fi_coils", "no humans, three huge coils of black water like eels lashing through a flooded inn, silver foam, "
     "night, dynamic", neg="")
+img("fi_whirl", "no humans, giant whirlpool of black water with silver foam in a flooded inn courtyard, rain, "
+    "night, dynamic, from above", neg="")
 img("rs_room", "no humans, scenery, small inn bedroom at night, single candle, wet floor, bed with red blanket",
     neg="")
 img("rs_feng_hand", "close-up, hands only, a hand in a white sleeve gripping a bandaged wrist, stopping it, "
@@ -283,6 +289,9 @@ view("fi_ren_under", "e_underwater", 0.5, 0.5, 1.05)
 view("fi_wickstep", "x_wickstep", 0.5, 0.5, 1.15, grade="cold")
 view("fi_snuff", "x_snuff", 0.5, 0.5, 1.3, grade="dark")
 view("fi_water_fall", "mb_collapse", 0.5, 0.5, 1.05)
+view("fi_wickstep2", "x_wickstep", 0.5, 0.5, 1.05, flip=True, grade="dark")
+view("fi_ren_hit", "x_ren_pillar", 0.5, 0.45, 1.15, grade="cold")
+view("fi_fire", "e_fire", 0.5, 0.5, 1.05)
 # S13
 view("rs_lamp", "c_newlamp", 0.5, 0.5, 1.3, grade="cold")
 view("rs_window", "rs_room", 0.5, 0.5, 1.1)

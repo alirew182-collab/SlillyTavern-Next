@@ -144,6 +144,30 @@ L("Narrator", "It was, as always, a drawing of a duck. But Jun had soaked it in 
   v="fi_duck", cam="push", fx=["sparks"])
 L("Feng", "Is he always like this?", "posh", v="fi_feng", fx=["rain"])
 L("Ren", "Every day of his life.", "calm", v="fi_ren_rise")
+L("Narrator", "The Eel stopped playing. He sank into the flood until only his eyes were above the water, and the whole courtyard began to turn.", "fast",
+  ["water_roar"], v="fi_whirl", cam="pull", fx=["rain", "speed"])
+B(1.0, "fi_whirl", ["water_surge", "low_boom"], cam="shake", fx=["speed", "drips"])
+L("System", "Warning! Whirlpool detected! Recommended action: be somewhere else!", "cheerful", ["glitch"], v="fi_whirl",
+  fx=["glitch", "rain"], win={"kind": "warn", "title": "WARNING", "rows": ["WHIRLPOOL DETECTED", "Recommended: be elsewhere"]})
+L("Ren", "Wick Step.", "calm", ["whoosh"], v="fi_wickstep2", cam="panl", fx=["speed", "afterimage", "rain"])
+L("Narrator", "I went in low. He was waiting for that. A blade of black water came up out of the whirl and found my ribs.", "fast",
+  ["impact_big"], v="fi_ren_hit", cam="shake", fx=["flash", "drips"])
+B(0.8, "fi_ren_hit", ["water_splash_big", "impact"], cam="shake", fx=["speed", "drips"])
+L("Feng", "Lamp boy! Left!", "roar", v="fi_feng", cam="push", fx=["rain"])
+L("Feng", "Iron Crane. Third Beat!", "roar", ["wind_burst", "whoosh_heavy"], v="fi_feng_wings", cam="pull",
+  fx=["wind", "glow", "speed"])
+L("Narrator", "Feng's wind cut the water blade in half. The other half went for him instead. He took it across the shoulder, didn't fall, and laughed.", "fast",
+  ["water_splash_big"], v="fi_feng_hit", cam="shake", fx=["drips", "rain"])
+L("Feng", "I said I don't touch slimy things. I never said they couldn't touch me.", "posh", v="fi_feng_hit", cam="push",
+  fx=["rain"])
+L("Eel", "Heir of the Crane. Your father will drown in grief.", "hiss", v="fi_eel", cam="push", fx=["rain", "drips"])
+L("Feng", "My father will send you a bill.", "posh", v="fi_feng", fx=["rain"])
+L("Narrator", "Every lamp in the inn was still burning. The kitchen. The hallway. The little shrine by the well. Twelve small flames, and every one could spare me a minute.", "fast",
+  v="fi_kindle", cam="push", fx=["embers", "rain"])
+L("Ren", "Kindle.", "hard", ["fire_roar"], v="fi_kindle", cam="pull", fx=["embers", "glow", "speed"])
+B(1.0, "fi_fire", ["fire_roar", "water_split"], cam="shake", fx=["flash", "embers", "steam"])
+L("Narrator", "Fire on black water. The whirlpool hissed and slowed, and for one breath the Eel had to come up for air. Borrowed flame, not oil. I gave every one of them back before the water settled.", "fast",
+  v="fi_fire", cam="push", fx=["embers", "steam"])
 L("Eel", "Black Undertow!", "hiss", ["water_roar"], v="fi_undertow", cam="shake", fx=["speed"])
 L("Narrator", "Black Undertow pulls with the tattoo on his throat. The eel's mouth. That's the wick.", "fast", v="fi_eel_tattoo",
   cam="push", fx=["slowmo"])

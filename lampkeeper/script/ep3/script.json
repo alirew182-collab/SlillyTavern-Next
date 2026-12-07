@@ -3948,6 +3948,334 @@
   {
    "id": "L292",
    "scene": "s12",
+   "speaker": "Narrator",
+   "text": "The Eel stopped playing.",
+   "emotion": "fast",
+   "sfx": [
+    "water_roar"
+   ],
+   "v": "fi_whirl",
+   "cam": "pull",
+   "fx": [
+    "rain",
+    "speed"
+   ]
+  },
+  {
+   "id": "L293",
+   "scene": "s12",
+   "speaker": "Narrator",
+   "text": "He sank into the flood until only his eyes were above the water, and the whole courtyard began to turn.",
+   "emotion": "fast",
+   "sfx": [],
+   "v": "fi_whirl",
+   "cam": "pull",
+   "fx": [
+    "rain",
+    "speed"
+   ]
+  },
+  {
+   "id": "L294",
+   "scene": "s12",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "water_surge",
+    "low_boom"
+   ],
+   "v": "fi_whirl",
+   "dur": 1.0,
+   "cam": "shake",
+   "fx": [
+    "speed",
+    "drips"
+   ]
+  },
+  {
+   "id": "L295",
+   "scene": "s12",
+   "speaker": "System",
+   "text": "Warning! Whirlpool detected! Recommended action: be somewhere else!",
+   "emotion": "cheerful",
+   "sfx": [
+    "glitch"
+   ],
+   "v": "fi_whirl",
+   "fx": [
+    "glitch",
+    "rain"
+   ],
+   "win": {
+    "kind": "warn",
+    "title": "WARNING",
+    "rows": [
+     "WHIRLPOOL DETECTED",
+     "Recommended: be elsewhere"
+    ]
+   }
+  },
+  {
+   "id": "L296",
+   "scene": "s12",
+   "speaker": "Ren",
+   "text": "Wick Step.",
+   "emotion": "calm",
+   "sfx": [
+    "whoosh"
+   ],
+   "v": "fi_wickstep2",
+   "cam": "panl",
+   "fx": [
+    "speed",
+    "afterimage",
+    "rain"
+   ]
+  },
+  {
+   "id": "L297",
+   "scene": "s12",
+   "speaker": "Narrator",
+   "text": "I went in low. He was waiting for that.",
+   "emotion": "fast",
+   "sfx": [
+    "impact_big"
+   ],
+   "v": "fi_ren_hit",
+   "cam": "shake",
+   "fx": [
+    "flash",
+    "drips"
+   ]
+  },
+  {
+   "id": "L298",
+   "scene": "s12",
+   "speaker": "Narrator",
+   "text": "A blade of black water came up out of the whirl and found my ribs.",
+   "emotion": "fast",
+   "sfx": [],
+   "v": "fi_ren_hit",
+   "cam": "shake",
+   "fx": [
+    "flash",
+    "drips"
+   ]
+  },
+  {
+   "id": "L299",
+   "scene": "s12",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "water_splash_big",
+    "impact"
+   ],
+   "v": "fi_ren_hit",
+   "dur": 0.8,
+   "cam": "shake",
+   "fx": [
+    "speed",
+    "drips"
+   ]
+  },
+  {
+   "id": "L300",
+   "scene": "s12",
+   "speaker": "Feng",
+   "text": "Lamp boy! Left!",
+   "emotion": "roar",
+   "sfx": [],
+   "v": "fi_feng",
+   "cam": "push",
+   "fx": [
+    "rain"
+   ]
+  },
+  {
+   "id": "L301",
+   "scene": "s12",
+   "speaker": "Feng",
+   "text": "Iron Crane. Third Beat!",
+   "emotion": "roar",
+   "sfx": [
+    "wind_burst",
+    "whoosh_heavy"
+   ],
+   "v": "fi_feng_wings",
+   "cam": "pull",
+   "fx": [
+    "wind",
+    "glow",
+    "speed"
+   ]
+  },
+  {
+   "id": "L302",
+   "scene": "s12",
+   "speaker": "Narrator",
+   "text": "Feng's wind cut the water blade in half. The other half went for him instead.",
+   "emotion": "fast",
+   "sfx": [
+    "water_splash_big"
+   ],
+   "v": "fi_feng_hit",
+   "cam": "shake",
+   "fx": [
+    "drips",
+    "rain"
+   ]
+  },
+  {
+   "id": "L303",
+   "scene": "s12",
+   "speaker": "Narrator",
+   "text": "He took it across the shoulder, didn't fall, and laughed.",
+   "emotion": "fast",
+   "sfx": [],
+   "v": "fi_feng_hit",
+   "cam": "shake",
+   "fx": [
+    "drips",
+    "rain"
+   ]
+  },
+  {
+   "id": "L304",
+   "scene": "s12",
+   "speaker": "Feng",
+   "text": "I said I don't touch slimy things. I never said they couldn't touch me.",
+   "emotion": "posh",
+   "sfx": [],
+   "v": "fi_feng_hit",
+   "cam": "push",
+   "fx": [
+    "rain"
+   ]
+  },
+  {
+   "id": "L305",
+   "scene": "s12",
+   "speaker": "Eel",
+   "text": "Heir of the Crane. Your father will drown in grief.",
+   "emotion": "hiss",
+   "sfx": [],
+   "v": "fi_eel",
+   "cam": "push",
+   "fx": [
+    "rain",
+    "drips"
+   ]
+  },
+  {
+   "id": "L306",
+   "scene": "s12",
+   "speaker": "Feng",
+   "text": "My father will send you a bill.",
+   "emotion": "posh",
+   "sfx": [],
+   "v": "fi_feng",
+   "fx": [
+    "rain"
+   ]
+  },
+  {
+   "id": "L307",
+   "scene": "s12",
+   "speaker": "Narrator",
+   "text": "Every lamp in the inn was still burning. The kitchen. The hallway.",
+   "emotion": "fast",
+   "sfx": [],
+   "v": "fi_kindle",
+   "cam": "push",
+   "fx": [
+    "embers",
+    "rain"
+   ]
+  },
+  {
+   "id": "L308",
+   "scene": "s12",
+   "speaker": "Narrator",
+   "text": "The little shrine by the well. Twelve small flames, and every one could spare me a minute.",
+   "emotion": "fast",
+   "sfx": [],
+   "v": "fi_kindle",
+   "cam": "push",
+   "fx": [
+    "embers",
+    "rain"
+   ]
+  },
+  {
+   "id": "L309",
+   "scene": "s12",
+   "speaker": "Ren",
+   "text": "Kindle.",
+   "emotion": "hard",
+   "sfx": [
+    "fire_roar"
+   ],
+   "v": "fi_kindle",
+   "cam": "pull",
+   "fx": [
+    "embers",
+    "glow",
+    "speed"
+   ]
+  },
+  {
+   "id": "L310",
+   "scene": "s12",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "fire_roar",
+    "water_split"
+   ],
+   "v": "fi_fire",
+   "dur": 1.0,
+   "cam": "shake",
+   "fx": [
+    "flash",
+    "embers",
+    "steam"
+   ]
+  },
+  {
+   "id": "L311",
+   "scene": "s12",
+   "speaker": "Narrator",
+   "text": "Fire on black water. The whirlpool hissed and slowed, and for one breath the Eel had to come up for air.",
+   "emotion": "fast",
+   "sfx": [],
+   "v": "fi_fire",
+   "cam": "push",
+   "fx": [
+    "embers",
+    "steam"
+   ]
+  },
+  {
+   "id": "L312",
+   "scene": "s12",
+   "speaker": "Narrator",
+   "text": "Borrowed flame, not oil. I gave every one of them back before the water settled.",
+   "emotion": "fast",
+   "sfx": [],
+   "v": "fi_fire",
+   "cam": "push",
+   "fx": [
+    "embers",
+    "steam"
+   ]
+  },
+  {
+   "id": "L313",
+   "scene": "s12",
    "speaker": "Eel",
    "text": "Black Undertow!",
    "emotion": "hiss",
@@ -3961,7 +4289,7 @@
    ]
   },
   {
-   "id": "L293",
+   "id": "L314",
    "scene": "s12",
    "speaker": "Narrator",
    "text": "Black Undertow pulls with the tattoo on his throat. The eel's mouth. That's the wick.",
@@ -3974,7 +4302,7 @@
    ]
   },
   {
-   "id": "L294",
+   "id": "L315",
    "scene": "s12",
    "speaker": "Ren",
    "text": "Wick Step.",
@@ -3991,7 +4319,7 @@
    ]
   },
   {
-   "id": "L295",
+   "id": "L316",
    "scene": "s12",
    "speaker": "Ren",
    "text": "Snuff.",
@@ -4008,7 +4336,7 @@
    ]
   },
   {
-   "id": "L296",
+   "id": "L317",
    "scene": "s12",
    "speaker": "none",
    "text": "",
@@ -4026,7 +4354,7 @@
    ]
   },
   {
-   "id": "L297",
+   "id": "L318",
    "scene": "s12",
    "speaker": "Narrator",
    "text": "The river forgot why it had come. It went back down the well like a dog that heard its name.",
@@ -4039,7 +4367,7 @@
    ]
   },
   {
-   "id": "L298",
+   "id": "L319",
    "scene": "s12",
    "speaker": "Eel",
    "text": "The Patriarch will hear of this, little keeper.",
@@ -4052,7 +4380,7 @@
    ]
   },
   {
-   "id": "L299",
+   "id": "L320",
    "scene": "s12",
    "speaker": "Ren",
    "text": "Tell him I poured my own cup.",
@@ -4062,7 +4390,7 @@
    "cam": "push"
   },
   {
-   "id": "L300",
+   "id": "L321",
    "scene": "s12",
    "speaker": "none",
    "text": "",
@@ -4079,7 +4407,7 @@
    ]
   },
   {
-   "id": "L301",
+   "id": "L322",
    "scene": "s13",
    "speaker": "none",
    "text": "",
@@ -4096,7 +4424,7 @@
    ]
   },
   {
-   "id": "L302",
+   "id": "L323",
    "scene": "s13",
    "speaker": "Narrator",
    "text": "She was grey. Her lips were the color of the river.",
@@ -4109,7 +4437,7 @@
    ]
   },
   {
-   "id": "L303",
+   "id": "L324",
    "scene": "s13",
    "speaker": "Narrator",
    "text": "The chipped cup was still on the table where I'd left it.",
@@ -4122,7 +4450,7 @@
    ]
   },
   {
-   "id": "L304",
+   "id": "L325",
    "scene": "s13",
    "speaker": "Narrator",
    "text": "Nine minutes.",
@@ -4142,7 +4470,7 @@
    }
   },
   {
-   "id": "L305",
+   "id": "L326",
    "scene": "s13",
    "speaker": "Ren",
    "text": "Wick Trim.",
@@ -4159,7 +4487,7 @@
    ]
   },
   {
-   "id": "L306",
+   "id": "L327",
    "scene": "s13",
    "speaker": "none",
    "text": "",
@@ -4178,7 +4506,7 @@
    ]
   },
   {
-   "id": "L307",
+   "id": "L328",
    "scene": "s13",
    "speaker": "Narrator",
    "text": "The black came out of her like smoke from a wet log. Slowly. Unwillingly. Then all at once.",
@@ -4191,7 +4519,7 @@
    ]
   },
   {
-   "id": "L308",
+   "id": "L329",
    "scene": "s13",
    "speaker": "System",
    "text": "Poison removed! Wonderful! Unfortunately, the oil it drank is gone. Hu Lan has four minutes.",
@@ -4209,7 +4537,7 @@
    }
   },
   {
-   "id": "L309",
+   "id": "L330",
    "scene": "s13",
    "speaker": "System",
    "text": "Rule four, Keeper. A lamp can only be filled from another lamp.",
@@ -4218,7 +4546,7 @@
    "v": "rs_window"
   },
   {
-   "id": "L310",
+   "id": "L331",
    "scene": "s13",
    "speaker": "Narrator",
    "text": "My lamp had thirty-two days in it. Hers, once. The letter in my sleeve said don't give it back. In my handwriting.",
@@ -4228,7 +4556,7 @@
    "cam": "push"
   },
   {
-   "id": "L311",
+   "id": "L332",
    "scene": "s13",
    "speaker": "Narrator",
    "text": "I didn't care what my handwriting thought.",
@@ -4241,7 +4569,7 @@
    ]
   },
   {
-   "id": "L312",
+   "id": "L333",
    "scene": "s13",
    "speaker": "Feng",
    "text": "Stop.",
@@ -4251,7 +4579,7 @@
    "cam": "push"
   },
   {
-   "id": "L313",
+   "id": "L334",
    "scene": "s13",
    "speaker": "Feng",
    "text": "You were going to take it from me tonight. At the table.",
@@ -4261,7 +4589,7 @@
    "cam": "push"
   },
   {
-   "id": "L314",
+   "id": "L335",
    "scene": "s13",
    "speaker": "Feng",
    "text": "I saw your eyes on my head all evening. Like a man looking at a purse.",
@@ -4271,7 +4599,7 @@
    "cam": "push"
   },
   {
-   "id": "L315",
+   "id": "L336",
    "scene": "s13",
    "speaker": "Ren",
    "text": "Yes.",
@@ -4280,7 +4608,7 @@
    "v": "rs_ren"
   },
   {
-   "id": "L316",
+   "id": "L337",
    "scene": "s13",
    "speaker": "Feng",
    "text": "Why didn't you?",
@@ -4289,7 +4617,7 @@
    "v": "rs_feng"
   },
   {
-   "id": "L317",
+   "id": "L338",
    "scene": "s13",
    "speaker": "Ren",
    "text": "You told me about the sword she gave back.",
@@ -4298,7 +4626,7 @@
    "v": "rs_ren"
   },
   {
-   "id": "L318",
+   "id": "L339",
    "scene": "s13",
    "speaker": "Feng",
    "text": "Hm. Then listen, lamp boy. A Crane doesn't get robbed. A Crane gives.",
@@ -4308,7 +4636,7 @@
    "cam": "push"
   },
   {
-   "id": "L319",
+   "id": "L340",
    "scene": "s13",
    "speaker": "Feng",
    "text": "How do I do it? Do I hold her hand? Do I say something?",
@@ -4318,7 +4646,7 @@
    "cam": "push"
   },
   {
-   "id": "L320",
+   "id": "L341",
    "scene": "s13",
    "speaker": "System",
    "text": "Oh! Voluntary transfer detected! Donor: Feng Tai. Please confirm the amount.",
@@ -4341,7 +4669,7 @@
    }
   },
   {
-   "id": "L321",
+   "id": "L342",
    "scene": "s13",
    "speaker": "Feng",
    "text": "A year. She let my father keep his sword. That's worth a year.",
@@ -4351,7 +4679,7 @@
    "cam": "push"
   },
   {
-   "id": "L322",
+   "id": "L343",
    "scene": "s13",
    "speaker": "none",
    "text": "",
@@ -4370,7 +4698,7 @@
    ]
   },
   {
-   "id": "L323",
+   "id": "L344",
    "scene": "s13",
    "speaker": "Narrator",
    "text": "A thread of white-steel light went from his lamp to hers. It didn't look like theft. That's how I knew.",
@@ -4384,7 +4712,7 @@
    ]
   },
   {
-   "id": "L324",
+   "id": "L345",
    "scene": "s13",
    "speaker": "none",
    "text": "",
@@ -4404,7 +4732,7 @@
    }
   },
   {
-   "id": "L325",
+   "id": "L346",
    "scene": "s13",
    "speaker": "Ren",
    "text": "You can do that? Voluntary transfers?",
@@ -4413,7 +4741,7 @@
    "v": "rs_window"
   },
   {
-   "id": "L326",
+   "id": "L347",
    "scene": "s13",
    "speaker": "System",
    "text": "Of course! Voluntary transfers have always been permitted. We didn't mention it because nobody ever asks.",
@@ -4431,7 +4759,7 @@
    }
   },
   {
-   "id": "L327",
+   "id": "L348",
    "scene": "s13",
    "speaker": "Feng",
    "text": "Your spirit is a terrible person, lamp boy.",
@@ -4440,7 +4768,7 @@
    "v": "rs_feng"
   },
   {
-   "id": "L328",
+   "id": "L349",
    "scene": "s13",
    "speaker": "Ren",
    "text": "I know.",
@@ -4449,7 +4777,7 @@
    "v": "rs_ren"
   },
   {
-   "id": "L329",
+   "id": "L350",
    "scene": "s13",
    "speaker": "none",
    "text": "",
@@ -4466,7 +4794,7 @@
    ]
   },
   {
-   "id": "L330",
+   "id": "L351",
    "scene": "s13",
    "speaker": "Lan",
    "text": "Brat.",
@@ -4476,7 +4804,7 @@
    "cam": "push"
   },
   {
-   "id": "L331",
+   "id": "L352",
    "scene": "s13",
    "speaker": "Ren",
    "text": "Master.",
@@ -4486,7 +4814,7 @@
    "cam": "push"
   },
   {
-   "id": "L332",
+   "id": "L353",
    "scene": "s13",
    "speaker": "Lan",
    "text": "Did you put something in my tea?",
@@ -4495,7 +4823,7 @@
    "v": "rs_lan_wake"
   },
   {
-   "id": "L333",
+   "id": "L354",
    "scene": "s13",
    "speaker": "Ren",
    "text": "Yes.",
@@ -4504,7 +4832,7 @@
    "v": "rs_ren"
   },
   {
-   "id": "L334",
+   "id": "L355",
    "scene": "s13",
    "speaker": "Lan",
    "text": "And is that the Crane's heir? In my room? Soaking wet?",
@@ -4513,7 +4841,7 @@
    "v": "rs_lan_wake"
   },
   {
-   "id": "L335",
+   "id": "L356",
    "scene": "s13",
    "speaker": "Feng",
    "text": "Good evening, Instructor Hu. I'm told I'm a guest of Moonwell.",
@@ -4522,7 +4850,7 @@
    "v": "rs_feng"
   },
   {
-   "id": "L336",
+   "id": "L357",
    "scene": "s13",
    "speaker": "Lan",
    "text": "I'm going to kill you, brat. Tomorrow. When I can lift my arm.",
@@ -4535,7 +4863,7 @@
    ]
   },
   {
-   "id": "L337",
+   "id": "L358",
    "scene": "s13",
    "speaker": "Ren",
    "text": "Tomorrow. Yes, Master. Tomorrow.",
@@ -4549,7 +4877,7 @@
    ]
   },
   {
-   "id": "L338",
+   "id": "L359",
    "scene": "s13",
    "speaker": "none",
    "text": "",
@@ -4566,7 +4894,7 @@
    ]
   },
   {
-   "id": "L339",
+   "id": "L360",
    "scene": "s13",
    "speaker": "Jun",
    "text": "Can someone tell me why there's a horse in the kitchen?",
@@ -4576,7 +4904,7 @@
    "cam": "push"
   },
   {
-   "id": "L340",
+   "id": "L361",
    "scene": "s13",
    "speaker": "Feng",
    "text": "That would be my horse.",
@@ -4585,7 +4913,7 @@
    "v": "rs_feng"
   },
   {
-   "id": "L341",
+   "id": "L362",
    "scene": "s13",
    "speaker": "System",
    "text": "Main quest complete! The Iron Crane Banquet. Hu Lan's lamp: one year. Reward: Memory Oil restored, one year. Mind the flame, Keeper!",
@@ -4605,7 +4933,7 @@
    }
   },
   {
-   "id": "L342",
+   "id": "L363",
    "scene": "s14",
    "speaker": "none",
    "text": "",
@@ -4622,7 +4950,7 @@
    ]
   },
   {
-   "id": "L343",
+   "id": "L364",
    "scene": "s14",
    "speaker": "Narrator",
    "text": "Dawn. She was alive past the day she died.",
@@ -4635,7 +4963,7 @@
    ]
   },
   {
-   "id": "L344",
+   "id": "L365",
    "scene": "s14",
    "speaker": "Narrator",
    "text": "For the first time in two lives, I didn't know what tomorrow looked like.",
@@ -4648,7 +4976,7 @@
    ]
   },
   {
-   "id": "L345",
+   "id": "L366",
    "scene": "s14",
    "speaker": "Narrator",
    "text": "I should have slept. Instead I kept seeing the toast. The dark hall. The hand filling her cup.",
@@ -4661,7 +4989,7 @@
    ]
   },
   {
-   "id": "L346",
+   "id": "L367",
    "scene": "s14",
    "speaker": "none",
    "text": "",
@@ -4678,7 +5006,7 @@
    ]
   },
   {
-   "id": "L347",
+   "id": "L368",
    "scene": "s14",
    "speaker": "Narrator",
    "text": "Every servant of the Iron Crane wears white gloves. I'd counted forty pairs.",
@@ -4691,7 +5019,7 @@
    ]
   },
   {
-   "id": "L348",
+   "id": "L369",
    "scene": "s14",
    "speaker": "Narrator",
    "text": "The hand that poured that cup wore black.",
@@ -4707,7 +5035,7 @@
    ]
   },
   {
-   "id": "L349",
+   "id": "L370",
    "scene": "s14",
    "speaker": "Narrator",
    "text": "I took out the letter again. Don't give it back. In my handwriting.",
@@ -4720,7 +5048,7 @@
    ]
   },
   {
-   "id": "L350",
+   "id": "L371",
    "scene": "s14",
    "speaker": "Narrator",
    "text": "I hadn't. Somebody else had given instead. Somehow, a version of me that doesn't exist yet had known that would happen.",
@@ -4730,7 +5058,7 @@
    "cam": "push"
   },
   {
-   "id": "L351",
+   "id": "L372",
    "scene": "s14",
    "speaker": "Narrator",
    "text": "Which meant he probably knew about the next part too.",
@@ -4740,7 +5068,7 @@
    "cam": "push"
   },
   {
-   "id": "L352",
+   "id": "L373",
    "scene": "s14",
    "speaker": "Narrator",
    "text": "On our mountain, only one man wears black gloves.",
@@ -4750,7 +5078,7 @@
    "cam": "push"
   },
   {
-   "id": "L353",
+   "id": "L374",
    "scene": "s14",
    "speaker": "none",
    "text": "",
@@ -4767,7 +5095,7 @@
    ]
   },
   {
-   "id": "L354",
+   "id": "L375",
    "scene": "s14",
    "speaker": "none",
    "text": "",
@@ -4784,7 +5112,7 @@
    ]
   },
   {
-   "id": "L355",
+   "id": "L376",
    "scene": "s14",
    "speaker": "SystemLan",
    "text": "Chin up, br...",
@@ -4805,7 +5133,7 @@
    }
   },
   {
-   "id": "L356",
+   "id": "L377",
    "scene": "s14",
    "speaker": "System",
    "text": "Mind the flame, Keeper. The rain is coming. The jade kind.",
@@ -4818,7 +5146,7 @@
    ]
   },
   {
-   "id": "L357",
+   "id": "L378",
    "scene": "s14",
    "speaker": "none",
    "text": "",
@@ -4830,7 +5158,7 @@
    "dur": 1.0
   },
   {
-   "id": "L358",
+   "id": "L379",
    "scene": "s15",
    "speaker": "Narrator",
    "text": "One year of borrowed oil. One black glove.",
@@ -4840,7 +5168,7 @@
    "cam": "title"
   },
   {
-   "id": "L359",
+   "id": "L380",
    "scene": "s15",
    "speaker": "Narrator",
    "text": "Next time, Jade Rain. Subscribe, and mind the flame.",
@@ -4849,7 +5177,7 @@
    "v": "endcard"
   },
   {
-   "id": "L360",
+   "id": "L381",
    "scene": "s15",
    "speaker": "none",
    "text": "",
@@ -4859,5 +5187,5 @@
    "dur": 9.0
   }
  ],
- "word_count": 3565
+ "word_count": 3752
 }

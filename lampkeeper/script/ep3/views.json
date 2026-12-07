@@ -305,6 +305,18 @@
   "cy": 0.5,
   "z": 1.0
  },
+ "fi_kindle": {
+  "src": "fi_kindle",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "fi_feng_hit": {
+  "src": "fi_feng_hit",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
  "fi_eel_flee": {
   "src": "fi_eel_flee",
   "cx": 0.5,
@@ -489,6 +501,12 @@
  },
  "fi_coils": {
   "src": "fi_coils",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "fi_whirl": {
+  "src": "fi_whirl",
   "cx": 0.5,
   "cy": 0.5,
   "z": 1.0
@@ -987,6 +1005,30 @@
  },
  "fi_water_fall": {
   "src": "mb_collapse",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.05,
+  "flip": false,
+  "grade": null
+ },
+ "fi_wickstep2": {
+  "src": "x_wickstep",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.05,
+  "flip": true,
+  "grade": "dark"
+ },
+ "fi_ren_hit": {
+  "src": "x_ren_pillar",
+  "cx": 0.5,
+  "cy": 0.45,
+  "z": 1.15,
+  "flip": false,
+  "grade": "cold"
+ },
+ "fi_fire": {
+  "src": "e_fire",
   "cx": 0.5,
   "cy": 0.5,
   "z": 1.05,
