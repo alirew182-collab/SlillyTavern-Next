@@ -72,8 +72,9 @@ img("mb_wushen_bride", "{wushen}, offering his hand down to someone kneeling in 
 img("r4_ren_face", "{ren}, kneeling in a candlelit hall, tears, devastated expression, dawn light, close-up",
     ref="ren")
 # S04 — brooms (wordless)
-img("wl_yard", "{lan}, teaching small children who hold brooms like swords in a sunny courtyard, petals, wide shot",
-    ref="lan", scale=0.3, neg="")
+img("wl_yard", "1woman, red hair, red robe, 3 little boys in grey robes in the foreground holding wooden brooms like "
+    "swords, the woman demonstrating a sword stance behind them, sunny courtyard, petals, wide shot, from behind the "
+    "children", ref="lan", scale=0.2, neg="solo", seed=9505)
 img("wl_ren_door", "{ren}, leaning in a doorway, watching, soft sad smile, teary eyes, sunlight, petals", ref="ren")
 img("wl_lan_laugh", "{lan}, laughing, bandages under robe, sunny courtyard, petals, cowboy shot", ref="lan")
 img("wl_kid_bow", "{kid}, bowing seriously, holding a broom like a sword, sunny courtyard, petals", ref="kid")
@@ -85,8 +86,9 @@ img("gl_jin_abacus", "{jinhao}, close-up, flicking golden abacus beads with one 
 img("gl_jin_close", "{jinhao}, close-up, face, sneering, narrow eyes, gold ornament glinting, day", ref="jinhao")
 img("gl_jin_strike", "{jinhao}, thrusting a palm forward, dozens of glowing golden beads flying, furious, dynamic, "
     "motion blur, day", ref="jinhao")
-img("gl_mud", "{jinhao}, sitting in a mud puddle, ruined brocade robe, golden beads scattered around, shocked, day",
-    ref="jinhao")
+img("gl_mud", "{jinhao}, sitting in a mud puddle, mud splattered on face and ruined brocade robe, golden beads "
+    "scattered around, shocked, wide eyes, open mouth, humiliated, day", ref="jinhao",
+    neg=N1 + ", smile, smug, grin", seed=9606)
 img("gl_ren", "{ren}, calm stare, right arm bandaged and burned black, mountain sect gate, petals, day", ref="ren")
 img("gl_ren_contract", "{ren}, holding open an old paper contract scroll, reading calmly, sect gate, day", ref="ren")
 # S07 roof
@@ -99,7 +101,8 @@ img("dl_lan", "{lan}, standing in heavy rain, holding a sheathed sword in one ha
     ref="lan")
 img("dl_ren_dash", "{ren}, dashing forward through rain, water splashing, dynamic, motion blur", ref="ren")
 img("dl_tap", "{lan}, striking with a sheathed sword, rain, splash, dynamic, impact", ref="lan")
-img("dl_ren_mud", "{ren}, sprawled on his back in a muddy puddle in the rain, wincing", ref="ren")
+img("dl_ren_mud", "{ren}, lying on his back in a puddle on a stone training yard, heavy rain, wincing, soaked, grey "
+    "sky, from above", ref="ren", neg=N1 + ", grass, sunny", seed=9707)
 img("dl_ren_blood", "{ren}, split lip, blood, rain on face, bloody bandage, defiant glare, close-up", ref="ren")
 img("dl_lan_hum", "{lan}, eyes half closed, calm, humming, rain on face, sword lowered, close-up", ref="lan")
 img("dl_lan_shock", "{lan}, surprised, wide eyes, rain on face, close-up", ref="lan")

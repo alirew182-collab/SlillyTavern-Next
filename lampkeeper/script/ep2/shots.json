@@ -126,11 +126,11 @@
   "neg": "multiple girls, multiple boys"
  },
  "wl_yard": {
-  "prompt": "{lan}, teaching small children who hold brooms like swords in a sunny courtyard, petals, wide shot",
-  "seed": 5033,
+  "prompt": "1woman, red hair, red robe, 3 little boys in grey robes in the foreground holding wooden brooms like swords, the woman demonstrating a sword stance behind them, sunny courtyard, petals, wide shot, from behind the children",
+  "seed": 9505,
   "ref": "lan",
-  "scale": 0.3,
-  "neg": ""
+  "scale": 0.2,
+  "neg": "solo"
  },
  "wl_ren_door": {
   "prompt": "{ren}, leaning in a doorway, watching, soft sad smile, teary eyes, sunlight, petals",
@@ -182,11 +182,11 @@
   "neg": "multiple girls, multiple boys"
  },
  "gl_mud": {
-  "prompt": "{jinhao}, sitting in a mud puddle, ruined brocade robe, golden beads scattered around, shocked, day",
-  "seed": 5089,
+  "prompt": "{jinhao}, sitting in a mud puddle, mud splattered on face and ruined brocade robe, golden beads scattered around, shocked, wide eyes, open mouth, humiliated, day",
+  "seed": 9606,
   "ref": "jinhao",
   "scale": 0.35,
-  "neg": "multiple girls, multiple boys"
+  "neg": "multiple girls, multiple boys, smile, smug, grin"
  },
  "gl_ren": {
   "prompt": "{ren}, calm stare, right arm bandaged and burned black, mountain sect gate, petals, day",
@@ -238,11 +238,11 @@
   "neg": "multiple girls, multiple boys"
  },
  "dl_ren_mud": {
-  "prompt": "{ren}, sprawled on his back in a muddy puddle in the rain, wincing",
-  "seed": 5145,
+  "prompt": "{ren}, lying on his back in a puddle on a stone training yard, heavy rain, wincing, soaked, grey sky, from above",
+  "seed": 9707,
   "ref": "ren",
   "scale": 0.35,
-  "neg": "multiple girls, multiple boys"
+  "neg": "multiple girls, multiple boys, grass, sunny"
  },
  "dl_ren_blood": {
   "prompt": "{ren}, split lip, blood, rain on face, bloody bandage, defiant glare, close-up",
