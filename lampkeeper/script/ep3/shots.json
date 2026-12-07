@@ -511,11 +511,11 @@
   "neg": ""
  },
  "ts_hand": {
-  "prompt": "close-up, hands only, black leather gloved hand pouring dark wine from a jug into a white porcelain cup, darkness, single candle",
-  "seed": 9618,
+  "prompt": "close-up, hand wearing a black leather glove, black gloves, pouring wine from a jug into a white porcelain cup, darkness, single candle",
+  "seed": 31314,
   "ref": null,
   "scale": 0,
-  "neg": "face, multiple girls, multiple boys, white glove"
+  "neg": "face, multiple girls, multiple boys, white glove, bare hands, skin"
  },
  "fd_courtyard": {
   "prompt": "no humans, scenery, stone fortress courtyard at night, white crane banners, red lanterns, full moon, wide shot",

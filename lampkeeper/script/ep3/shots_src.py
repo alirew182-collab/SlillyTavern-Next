@@ -186,8 +186,8 @@ img("fj_tao_thumb", "extreme close-up, black leather gloved thumb wiping the rim
     "candlelight, banquet table", neg=NH)
 img("fj_tao_cup", "no humans, still life, close-up, untouched white porcelain tea cup on a red tablecloth, a wet ring "
     "beside it, candlelight", neg="")
-img("ts_hand", "close-up, hands only, black leather gloved hand pouring dark wine from a jug into a white porcelain "
-    "cup, darkness, single candle", neg=NH + ", white glove")
+img("ts_hand", "close-up, hand wearing a black leather glove, black gloves, pouring wine from a jug into a white "
+    "porcelain cup, darkness, single candle", neg=NH + ", white glove, bare hands, skin", seed=31314)
 img("fd_courtyard", "no humans, scenery, stone fortress courtyard at night, white crane banners, red lanterns, full "
     "moon, wide shot", neg="")
 img("fd_slash", "no humans, white steel qi slash carving a deep gash in a stone courtyard floor, sparks, debris, "
