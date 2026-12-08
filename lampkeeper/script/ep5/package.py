@@ -46,7 +46,7 @@ Story, characters and world are original. Visuals, voices and music were made wi
 murim, murim regression, regressor, return of the, cultivation anime, wuxia, xianxia, donghua, manhua, manhwa recap, system anime, op mc, ascension, heavenly tribulation, time travel, second chance, sect, martial arts anime, the lamp keeper returns, lamp keeper, episode 5, the ferry goes back, anime story, animated series, original series
 
 ## Thumbnail
-**Use `thumbnail_BEST.jpg` (variant B)** — the Ferryman rowing under a giant moon, "THE MOON IS HUNGRY". One striking image, one dark question, readable at phone size. A (Ah-Mei smiling — "HEAVEN CHOSE HER. I SAID NO.") is the A/B-test alternative and pairs with title option 1; C (the harbor bully in the mud with a paper boat on his head) is the comedy option.
+**Use `thumbnail_BEST.jpg` (variant A)** — Ah-Mei smiling in warm light, "HEAVEN CHOSE HER. I SAID NO." Bright face, big readable text, and it matches the chosen title word for word. B (the Ferryman under a giant moon, "THE MOON IS HUNGRY") is the A/B-test alternative; C (the harbor bully with a paper boat on his head) is the comedy option.
 
 ## Trailer — YouTube Short (`trailer_shorts.mp4`, 1080×1920)
 **Title:** He rows souls to the bottom of the sea. Tonight he's rowing me. 🌊 The Lamp Keeper Returns Ep5 #shorts
