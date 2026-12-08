@@ -61,7 +61,7 @@ def inpaint(base_rgb, mask, prompt, seed, ref, strength):
     x0, y0 = max(0, cx - half), max(0, cy - half)
     x1, y1 = min(W, cx + half), min(H, cy + half)
     crop = base_rgb[y0:y1, x0:x1]; cm = mask[y0:y1, x0:x1]
-    S = 1024
+    S = 768
     ci = Image.fromarray(cv2.resize(crop, (S, S), interpolation=cv2.INTER_LANCZOS4))
     mi = Image.fromarray(cv2.resize(cm, (S, S), interpolation=cv2.INTER_LINEAR))
     p.set_ip_adapter_scale(0.5)
@@ -85,12 +85,17 @@ def build(char, pose, prompt, seed, w=832, h=1216, only=None, dirname=None):
     base = d / "base.png"
     if not base.exists():
         gen.render(base, f"{tag}, {prompt}, simple background, white background", seed=seed, w=w, h=h, ref=ref, scale=0.5)
-    rgb, a, kp, sc, box = detect.analyse(str(base))
+    if not (d / "det.json").exists():   # ONNX models in a child process: keeps the SDXL process under the RAM limit
+        import subprocess
+        subprocess.run([sys.executable, str(Path(__file__).with_name("detect.py")), "--save", str(base), str(d)], check=True)
+    det = json.loads((d / "det.json").read_text())
+    rgb = cv2.cvtColor(cv2.imread(str(base)), cv2.COLOR_BGR2RGB)
+    a = cv2.imread(str(d / "alpha.png"), 0).astype(np.float32) / 255
+    kp, sc, box = np.array(det["kp"], np.float32), np.array(det["score"], np.float32), det["box"]
     m = masks(kp, sc, a.shape)
     face_ok = bool(sc[23:91].mean() > 0.45)
     rig = {"size": [w, h], "box": [int(v) for v in box], "kp": kp.round(1).tolist(), "score": sc.round(3).tolist(),
            "face_ok": face_ok, "parts": []}
-    cv2.imwrite(str(d / "alpha.png"), (a * 255).astype(np.uint8))
     for name, (region, pr, st) in VAR.items():
         if only is not None and name not in only:
             continue
@@ -99,6 +104,7 @@ def build(char, pose, prompt, seed, w=832, h=1216, only=None, dirname=None):
         f = d / f"{name}.png"
         if not f.exists():
             r = inpaint(rgb, m[region], f"{tag}, {pr}", seed + 7, ref, st)
+            import gc; gc.collect()
             cv2.imwrite(str(f), cv2.cvtColor(r, cv2.COLOR_RGB2BGR))
             print("   ", f.name, flush=True)
         rig["parts"].append(name)

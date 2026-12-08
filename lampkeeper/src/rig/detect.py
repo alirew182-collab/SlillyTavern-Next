@@ -46,7 +46,13 @@ def analyse(path):
     return rgb, a, kp, sc, box
 
 if __name__ == "__main__":
-    import sys
+    import sys, json
+    if sys.argv[1] == "--save":   # detect.py --save base.png outdir  → alpha.png + det.json (run as a subprocess)
+        rgb, a, kp, sc, box = analyse(sys.argv[2])
+        cv2.imwrite(os.path.join(sys.argv[3], "alpha.png"), (a * 255).astype(np.uint8))
+        json.dump({"kp": kp.tolist(), "score": sc.tolist(), "box": [int(v) for v in box]},
+                  open(os.path.join(sys.argv[3], "det.json"), "w"))
+        sys.exit(0)
     for p in sys.argv[1:]:
         rgb, a, kp, sc, box = analyse(p)
         v = cv2.cvtColor(rgb, cv2.COLOR_RGB2BGR) // 2 + (a[..., None] * 127).astype(np.uint8)
