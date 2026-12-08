@@ -5,7 +5,7 @@ import cv2
 import numpy as np
 
 
-def bg_mask(rgb, lum_t=0.86, sat_t=0.14):
+def bg_mask(rgb, lum_t=0.80, sat_t=0.16):
     f = rgb.astype(np.float32) / 255
     mx, mn = f.max(2), f.min(2)
     pale = ((mx > lum_t) & ((mx - mn) < sat_t * np.maximum(mx, 1e-3))).astype(np.uint8)
