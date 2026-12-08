@@ -43,6 +43,71 @@ def masks(kp, sc, shape):
     m["mouth"] = mm
     return m
 
+def proc_eyes(rgb, kp, alpha):
+    """Hand-made style eyelids (SDXL inpaint refuses to close anime eyes): fill the eye with lid skin and draw the
+    lash line, like an animator's replacement drawing. Returns (half, closed, mask)."""
+    f = kp[23:91]
+    H, W = alpha.shape
+    half, closed = rgb.copy(), rgb.copy()
+    mask = np.zeros((H, W), np.uint8)
+    lum = rgb.astype(np.float32).mean(2)
+    for a in (36, 42):
+        e = f[a:a + 6]
+        c0, c1 = e[0], e[3]                       # corners
+        w = np.linalg.norm(c1 - c0) + 1e-3
+        cx, cy = (c0 + c1) / 2
+        ang = np.degrees(np.arctan2(c1[1] - c0[1], c1[0] - c0[0]))
+        ax, ay = 0.72 * w, 0.62 * w               # anime eyes are larger than the landmark hull
+        ecy = cy - 0.02 * w
+        reg = np.zeros((H, W), np.uint8)
+        cv2.ellipse(reg, (int(cx), int(ecy)), (int(ax), int(ay)), ang, 0, 360, 255, -1)
+        # lid skin: median colour of the cheek band just under the eye
+        band = np.zeros((H, W), np.uint8)
+        cv2.ellipse(band, (int(cx), int(cy + 0.95 * w)), (int(0.6 * w), int(0.18 * w)), ang, 0, 360, 255, -1)
+        sel = (band > 0) & (alpha > 0.5)
+        bl = lum[sel] if sel.sum() > 20 else None
+        skin = (rgb[sel][(bl >= np.percentile(bl, 55)) & (bl <= np.percentile(bl, 90))].mean(0)
+                if bl is not None else np.array([235, 205, 190]))
+        dark = rgb[(reg > 0)][lum[reg > 0] < np.percentile(lum[reg > 0], 6)]
+        lash = (dark.mean(0) * 0.8 if len(dark) else np.array([40, 25, 30])).astype(np.float32)
+        th = max(2, int(w * 0.07))
+        # closed: whole eye is lid; lash line is a gentle downward arc through the lower third
+        sk = np.zeros_like(rgb); sk[:] = skin
+        shade = np.clip(1.0 - 0.08 * ((np.mgrid[0:H, 0:W][0] - (ecy - ay)) / (2 * ay + 1e-3)), 0.85, 1.0)[..., None]
+        lid = (sk * shade).astype(np.uint8)
+        # keep hair strands that cross the eye: pixels near the hair colour, outside the landmark eye core
+        bh = np.zeros((H, W), np.uint8)
+        by = f[17:27, 1].min()
+        cv2.rectangle(bh, (int(cx - w), int(by - 0.9 * w)), (int(cx + w), int(by - 0.25 * w)), 255, -1)
+        fd = np.linalg.norm(rgb.astype(np.float32) - skin, axis=2)
+        hs = (bh > 0) & (alpha > 0.5) & (fd > 70)
+        core = np.zeros((H, W), np.uint8)
+        cv2.fillConvexPoly(core, cv2.convexHull(e.astype(np.int32)), 255)
+        core = cv2.dilate(core, np.ones((int(w * 0.2) | 1,) * 2, np.uint8))
+        if hs.sum() > 50:
+            hair = np.median(rgb[hs], 0).astype(np.float32)
+            keep = (np.linalg.norm(rgb.astype(np.float32) - hair, axis=2) < 55) & (core == 0)
+            keep = cv2.morphologyEx(keep.astype(np.uint8), cv2.MORPH_OPEN, np.ones((3, 3), np.uint8)) > 0
+            reg = np.where(keep, 0, reg).astype(np.uint8)
+        rf = cv2.GaussianBlur(reg.astype(np.float32) / 255, (0, 0), max(1.5, w * 0.05))[..., None]
+        closed = (lid * rf + closed * (1 - rf)).astype(np.uint8)
+        t = np.linspace(0, 1, 24)
+        R = np.array([[np.cos(np.radians(ang)), -np.sin(np.radians(ang))], [np.sin(np.radians(ang)), np.cos(np.radians(ang))]])
+        arc = np.stack([(t - 0.5) * 2 * ax * 0.92, 0.18 * w + 0.16 * w * np.sin(np.pi * t)], 1) @ R.T + [cx, ecy]
+        cv2.polylines(closed, [arc.astype(np.int32)], False, lash.tolist(), th, cv2.LINE_AA)
+        # half: upper half of the eye is lid, lid edge drawn as a heavier line
+        up = np.zeros((H, W), np.uint8)
+        cv2.ellipse(up, (int(cx), int(ecy + 0.1 * w)), (int(ax), int(ay + 0.1 * w)), ang, 180, 360, 255, -1)
+        up = np.minimum(up, cv2.dilate(reg, np.ones((3, 3), np.uint8)))
+        up = np.minimum(up, reg)
+        uf = cv2.GaussianBlur(up.astype(np.float32) / 255, (0, 0), max(1.5, w * 0.04))[..., None]
+        half = (lid * uf + half * (1 - uf)).astype(np.uint8)
+        line = np.stack([(t - 0.5) * 2 * ax * 0.95, 0.1 * w - 0.08 * w * np.sin(np.pi * t)], 1) @ R.T + [cx, ecy]
+        cv2.polylines(half, [line.astype(np.int32)], False, lash.tolist(), th + 1, cv2.LINE_AA)
+        mask = np.maximum(mask, cv2.dilate(reg, np.ones((int(w * 0.25) | 1,) * 2, np.uint8)))
+    return half, closed, mask
+
+
 def _rss():
     try:
         return int(open("/proc/self/statm").read().split()[1]) * 4096 // 2**20
@@ -130,6 +195,11 @@ def build(char, pose, prompt, seed, w=832, h=1216, only=None, dirname=None):
     face_ok = bool(sc[23:91].mean() > 0.45)
     rig = {"size": [int(rgb.shape[1]), int(rgb.shape[0])], "box": [int(v) for v in box], "kp": kp.round(1).tolist(), "score": sc.round(3).tolist(),
            "face_ok": face_ok, "parts": []}
+    if face_ok and (only is None or any(n.startswith("eyes") for n in only)):
+        eh, ec, em = proc_eyes(rgb, kp, a)          # eyelids are drawn, not generated
+        cv2.imwrite(str(d / "eyes_half.png"), cv2.cvtColor(eh, cv2.COLOR_RGB2BGR))
+        cv2.imwrite(str(d / "eyes_closed.png"), cv2.cvtColor(ec, cv2.COLOR_RGB2BGR))
+        m["eyes"] = em
     for name, (region, pr, st) in VAR.items():
         if only is not None and name not in only:
             continue
