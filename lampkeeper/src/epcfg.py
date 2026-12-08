@@ -13,7 +13,7 @@ EPB = B if EP == 1 else B / f"ep{EP}"
 OUT = ROOT / "output" if EP == 1 else ROOT / "output" / f"ep{EP}"
 EPB.mkdir(parents=True, exist_ok=True)
 OUT.mkdir(parents=True, exist_ok=True)
-TITLES = {1: "Forty-One Days", 2: "Nine Days", 3: "The Iron Crane Banquet", 4: "Jade Rain", 5: "The Ferry Goes Back"}
+TITLES = {1: "Forty-One Days", 2: "Nine Days", 3: "The Iron Crane Banquet", 4: "Jade Rain", 5: "The Ferry Goes Back", 6: "Nine Peaks: Qualifiers"}
 TITLE = TITLES[EP]
 NEXT = TITLES.get(EP + 1, "")
 

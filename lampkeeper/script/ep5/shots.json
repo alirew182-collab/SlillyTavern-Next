@@ -1,0 +1,688 @@
+{
+ "h5_sea": {
+  "prompt": "no humans, small wooden ferry boat with a lantern on a black sea at night, giant full moon, waves, rain, wide shot",
+  "seed": 14007,
+  "ref": null,
+  "scale": 0,
+  "neg": ""
+ },
+ "h5_wushen": {
+  "prompt": "{wushen}, rowing a boat with a giant oar, rain, night, full moon behind, cowboy shot",
+  "seed": 14014,
+  "ref": "wushen",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "h5_ren": {
+  "prompt": "{ren}, standing at the bow of a small boat at sea, rain, night, determined, wind in hair, upper body",
+  "seed": 14021,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "h5_moon": {
+  "prompt": "no humans, giant full moon breaking through dark clouds over a black sea, silver light, night",
+  "seed": 14028,
+  "ref": null,
+  "scale": 0,
+  "neg": ""
+ },
+ "h5_pillar": {
+  "prompt": "no humans, thin pillar of white light rising from a distant shore up to the full moon, black sea, night",
+  "seed": 14035,
+  "ref": null,
+  "scale": 0,
+  "neg": ""
+ },
+ "ed_lan": {
+  "prompt": "{lan}, at a breakfast table, raised eyebrow, teasing smile, morning sunlight, upper body",
+  "seed": 14042,
+  "ref": "lan",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys, thighs, cleavage, bare shoulders, off shoulder, bare legs"
+ },
+ "ed_lan_arm": {
+  "prompt": "{lan}, right arm in a white sling, holding chopsticks in her left hand, morning light, close-up",
+  "seed": 14049,
+  "ref": "lan",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys, thighs, cleavage, bare shoulders, off shoulder, bare legs"
+ },
+ "ed_jun_wax": {
+  "prompt": "{jun}, proudly holding up a yellow wax candle with a duck drawn on it, grin, morning light, upper body",
+  "seed": 14056,
+  "ref": "jun",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "ed_tao_well": {
+  "prompt": "{tao}, rinsing a white tea cup at a stone well, black gloves, sad smile, morning, upper body",
+  "seed": 14063,
+  "ref": "tao",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "ed_gloves": {
+  "prompt": "close-up, black leather gloved hands drying a white tea cup with a cloth, wet stone, morning",
+  "seed": 14070,
+  "ref": null,
+  "scale": 0,
+  "neg": "face, multiple girls, multiple boys"
+ },
+ "pb_boat": {
+  "prompt": "no humans, small white paper boat floating on dark water inside a stone well, faint glow, night, from above",
+  "seed": 14077,
+  "ref": null,
+  "scale": 0,
+  "neg": ""
+ },
+ "pb_letter": {
+  "prompt": "no humans, unfolded paper with brush calligraphy and a small drawing of an oar, candlelight, close-up",
+  "seed": 14084,
+  "ref": null,
+  "scale": 0,
+  "neg": ""
+ },
+ "pb_ren": {
+  "prompt": "{ren}, holding an unfolded paper note, suspicious, candlelight, night, upper body",
+  "seed": 14091,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "pb_tao": {
+  "prompt": "{tao}, standing in a night corridor, surprised, paper lantern light, upper body",
+  "seed": 14098,
+  "ref": "tao",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "pb_salt": {
+  "prompt": "no humans, four cloth sacks of salt on a wooden floor, spilled white salt, lantern light, night",
+  "seed": 14105,
+  "ref": null,
+  "scale": 0,
+  "neg": ""
+ },
+ "pb_lan_door": {
+  "prompt": "{lan}, leaning on a door frame at night, arms crossed, raised eyebrow, lantern light, cowboy shot",
+  "seed": 14112,
+  "ref": "lan",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys, thighs, cleavage, bare shoulders, off shoulder, bare legs"
+ },
+ "wf_harbor": {
+  "prompt": "no humans, scenery, river harbor town, many wooden fishing boats, willow trees, morning mist, wide shot",
+  "seed": 14119,
+  "ref": null,
+  "scale": 0,
+  "neg": ""
+ },
+ "wf_jun": {
+  "prompt": "{jun}, wearing a straw hat, carrying a salt sack, whispering, harbor, day, upper body",
+  "seed": 14126,
+  "ref": "jun",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "wf_ren": {
+  "prompt": "{ren}, wearing a straw hat, carrying a salt sack, deadpan, harbor, day, upper body",
+  "seed": 14133,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "pl_arrive": {
+  "prompt": "{peilang}, standing on a harbor dock, hands on hips, arrogant laugh, day, cowboy shot",
+  "seed": 14140,
+  "ref": "peilang",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "wf_boatman": {
+  "prompt": "1man, solo, old man, fisherman, bald, grey stubble, brown patched clothes, kneeling on a wooden dock, pleading, harbor, day, upper body",
+  "seed": 14147,
+  "ref": null,
+  "scale": 0,
+  "neg": "multiple girls, multiple boys"
+ },
+ "wf_paperboats": {
+  "prompt": "no humans, many small white paper boats sinking in harbor water, overturned basket, day, close-up",
+  "seed": 14154,
+  "ref": null,
+  "scale": 0,
+  "neg": ""
+ },
+ "wf_ren_step": {
+  "prompt": "{ren}, stepping forward, cold stare, straw hat on his back, harbor dock, day, upper body",
+  "seed": 14161,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "pl_stance": {
+  "prompt": "{peilang}, fighting stance, fists raised, golden aura, harbor, day, cowboy shot",
+  "seed": 14168,
+  "ref": "peilang",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "pl_fist": {
+  "prompt": "{peilang}, punching forward, huge glowing whale-shaped qi fist, dynamic angle, day",
+  "seed": 14175,
+  "ref": "peilang",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "pl_miss": {
+  "prompt": "no humans, smashed wooden fish stall, splinters, fish flying, harbor, day, dynamic",
+  "seed": 14182,
+  "ref": null,
+  "scale": 0,
+  "neg": ""
+ },
+ "pl_angry": {
+  "prompt": "{peilang}, furious, shouting, veins on forehead, harbor, day, upper body",
+  "seed": 14189,
+  "ref": "peilang",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "pl_fall": {
+  "prompt": "{peilang}, falling backwards into harbor water, big splash, shocked, day, dynamic",
+  "seed": 14196,
+  "ref": "peilang",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "pl_mud": {
+  "prompt": "{peilang}, sitting waist-deep in black harbor mud, covered in mud, furious, day",
+  "seed": 14203,
+  "ref": "peilang",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "pl_boats_head": {
+  "prompt": "{peilang}, close-up, wet hair, small white paper boat on his head, mud on face, humiliated, day",
+  "seed": 14210,
+  "ref": "peilang",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "wf_jun_laugh": {
+  "prompt": "{jun}, laughing hard, pointing, tears in eyes, harbor, day, upper body",
+  "seed": 14217,
+  "ref": "jun",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "wf_ren_turn": {
+  "prompt": "{ren}, from behind, walking away along a harbor dock, straw hat, salt sack, day",
+  "seed": 14224,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "am_girl": {
+  "prompt": "{ahmei}, sitting on a wooden jetty at dusk, drying paper boats beside her, mist, full body",
+  "seed": 14231,
+  "ref": "ahmei",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "am_hand": {
+  "prompt": "close-up, small child's hand holding out a white paper boat, dusk light, mist",
+  "seed": 14238,
+  "ref": null,
+  "scale": 0,
+  "neg": "face, multiple girls, multiple boys"
+ },
+ "am_face": {
+  "prompt": "{ahmei}, close-up, bright smile, dusk light, mist",
+  "seed": 14245,
+  "ref": "ahmei",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "am_ren_boat": {
+  "prompt": "{ren}, close-up, trembling hands holding a small paper boat, tears in eyes, dusk",
+  "seed": 14252,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "am_girl_smile": {
+  "prompt": "{ahmei}, laughing, holding paper boats, wooden jetty, dusk, upper body",
+  "seed": 14259,
+  "ref": "ahmei",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "am_ren_kneel": {
+  "prompt": "{ren}, kneeling on a wooden jetty, gentle expression, dusk, mist, upper body",
+  "seed": 14266,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "am_wushen": {
+  "prompt": "{wushen}, standing on a jetty at dusk, oar on shoulder, gentle eyes, mist, cowboy shot",
+  "seed": 14273,
+  "ref": "wushen",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "ws_oar": {
+  "prompt": "{wushen}, planting a giant wooden oar on a jetty, stern, dusk, mist, cowboy shot",
+  "seed": 14280,
+  "ref": "wushen",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "sb_incense": {
+  "prompt": "no humans, single incense stick burning on the bow of a wooden boat, smoke, sea at dusk, close-up",
+  "seed": 14287,
+  "ref": null,
+  "scale": 0,
+  "neg": ""
+ },
+ "sb_wushen": {
+  "prompt": "{wushen}, standing on a small boat at sea, holding a giant oar, dusk, mist, cowboy shot",
+  "seed": 14294,
+  "ref": "wushen",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "sb_ren": {
+  "prompt": "{ren}, balancing on a small boat at sea, fighting stance, dusk, mist, cowboy shot",
+  "seed": 14301,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "sb_tilt": {
+  "prompt": "no humans, small wooden boat tipped up vertically on a huge wave, sea spray, dusk, dynamic",
+  "seed": 14308,
+  "ref": null,
+  "scale": 0,
+  "neg": ""
+ },
+ "sb_wick": {
+  "prompt": "{ren}, leaping across a tilting boat, afterimage, sea spray, dusk, dynamic",
+  "seed": 14315,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "sb_ren_hang": {
+  "prompt": "{ren}, hanging off the side of a wooden boat, gripping the edge, soaked, sea, dusk",
+  "seed": 14322,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "sb_oar_close": {
+  "prompt": "no humans, close-up, blade of a giant wooden oar dripping black water and silver foam, dusk",
+  "seed": 14329,
+  "ref": null,
+  "scale": 0,
+  "neg": ""
+ },
+ "sb_snuff_boat": {
+  "prompt": "{ren}, two fingers pressed to the wooden hull of a boat, amber blue shockwave, splash, dynamic",
+  "seed": 14336,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "sb_touch": {
+  "prompt": "close-up, two fingers gently touching a giant wooden oar, mist, dusk, soft light",
+  "seed": 14343,
+  "ref": null,
+  "scale": 0,
+  "neg": "face, multiple girls, multiple boys"
+ },
+ "sb_wushen_smile": {
+  "prompt": "{wushen}, faint smile, tired eyes, sitting in a boat, dusk, mist, upper body",
+  "seed": 14350,
+  "ref": "wushen",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "mk_jetty": {
+  "prompt": "no humans, wooden jetty at night, paper lanterns, calm sea, clouds over the moon, fireflies",
+  "seed": 14357,
+  "ref": null,
+  "scale": 0,
+  "neg": ""
+ },
+ "mk_jun_ahmei": {
+  "prompt": "{jun}, sitting on a jetty at night, folding paper boats with a little girl, lantern light, smiling",
+  "seed": 14364,
+  "ref": "jun",
+  "scale": 0.35,
+  "neg": ""
+ },
+ "mk_ahmei_fold": {
+  "prompt": "{ahmei}, folding a paper boat, concentrating, lantern light, night, upper body",
+  "seed": 14371,
+  "ref": "ahmei",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "mk_wushen": {
+  "prompt": "{wushen}, sitting on a jetty at night, looking at the sea, lantern light, upper body",
+  "seed": 14378,
+  "ref": "wushen",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "mk_palm": {
+  "prompt": "close-up, small child's open palm with a glowing white crescent mark, night, glow",
+  "seed": 14385,
+  "ref": null,
+  "scale": 0,
+  "neg": "face, multiple girls, multiple boys"
+ },
+ "mk_flash_wife": {
+  "prompt": "1girl, solo, young woman in a white dress, glowing white crescent on her palm, reaching out, jetty, sepia",
+  "seed": 14392,
+  "ref": null,
+  "scale": 0,
+  "neg": "multiple girls"
+ },
+ "mk_flash_pillar": {
+  "prompt": "woman rising into the sky inside a pillar of white light, villagers kneeling below, night, sepia",
+  "seed": 14399,
+  "ref": null,
+  "scale": 0,
+  "neg": ""
+ },
+ "mk_flash_scream": {
+  "prompt": "1girl, solo, woman screaming in terror inside white light, tears, close-up, sepia",
+  "seed": 14406,
+  "ref": null,
+  "scale": 0,
+  "neg": "multiple girls"
+ },
+ "ty_boatman": {
+  "prompt": "1man, solo, old man, fisherman, bald, grey stubble, brown patched clothes, kneeling over a bucket of black water, pleading, night, candle, upper body",
+  "seed": 14413,
+  "ref": null,
+  "scale": 0,
+  "neg": "multiple girls, multiple boys"
+ },
+ "ty_tao_gloves": {
+  "prompt": "close-up, hands pulling wet black leather gloves back on, candlelight, night",
+  "seed": 14420,
+  "ref": null,
+  "scale": 0,
+  "neg": "face, multiple girls, multiple boys"
+ },
+ "cr_jun": {
+  "prompt": "{jun}, standing on a jetty at night, waving, holding a candle, lantern light, mist, cowboy shot",
+  "seed": 14427,
+  "ref": "jun",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "cr_boatman_walk": {
+  "prompt": "1man, solo, old man, fisherman, bald, grey stubble, brown patched clothes, walking around a white line of salt on a jetty, night, mist, full body",
+  "seed": 14434,
+  "ref": null,
+  "scale": 0,
+  "neg": "multiple girls, multiple boys"
+ },
+ "cr_blue_lantern": {
+  "prompt": "no humans, single blue paper lantern glowing on a dark harbor at night, mist",
+  "seed": 14441,
+  "ref": null,
+  "scale": 0,
+  "neg": ""
+ },
+ "cr_yinyu_buoy": {
+  "prompt": "{yinyu}, sitting on a floating buoy at sea at night, mist, violet glow, full body",
+  "seed": 14448,
+  "ref": "yinyu",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys, thighs, cleavage, bare shoulders, off shoulder, bare legs"
+ },
+ "cr_sleeve": {
+  "prompt": "close-up, faint warm glow inside a grey robe sleeve, cold mist, night",
+  "seed": 14455,
+  "ref": null,
+  "scale": 0,
+  "neg": "face, multiple girls, multiple boys"
+ },
+ "cr_descend": {
+  "prompt": "no humans, small wooden boat descending a spiral staircase of water into the deep sea, bubbles, moonlight",
+  "seed": 14462,
+  "ref": null,
+  "scale": 0,
+  "neg": ""
+ },
+ "dg_gate": {
+  "prompt": "no humans, giant gate of black coral at the bottom of the sea inside a huge air bubble, silver light",
+  "seed": 14469,
+  "ref": null,
+  "scale": 0,
+  "neg": ""
+ },
+ "dg_drowned": {
+  "prompt": "6+boys, grey-skinned drowned men with blank eyes rising from black water, cave, silver light",
+  "seed": 14476,
+  "ref": null,
+  "scale": 0,
+  "neg": ""
+ },
+ "dg_kindle_fail": {
+  "prompt": "{ren}, holding up a palm with a dying wisp of smoke, steam, wet hair, cave, upper body",
+  "seed": 14483,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "dg_eel_sleeve": {
+  "prompt": "{eel}, close-up, leaning in, sniffing, glaring eyes, dark cave",
+  "seed": 14490,
+  "ref": "eel",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "dg_sleeve_grab": {
+  "prompt": "close-up, webbed black glove grabbing a grey robe sleeve, warm glow inside the sleeve",
+  "seed": 14497,
+  "ref": null,
+  "scale": 0,
+  "neg": "face, multiple girls, multiple boys"
+ },
+ "dg_ren_headbutt": {
+  "prompt": "{ren}, headbutting, impact star, cave, dynamic, motion blur",
+  "seed": 14504,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "dg_drowning": {
+  "prompt": "{eel}, arms spread, giant vortex of black water and silver foam, cave, dynamic",
+  "seed": 14511,
+  "ref": "eel",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "dg_bubble_burst": {
+  "prompt": "no humans, huge air bubble bursting at the bottom of the sea, water crashing in, dynamic",
+  "seed": 14518,
+  "ref": null,
+  "scale": 0,
+  "neg": ""
+ },
+ "dg_ren_sink": {
+  "prompt": "{ren}, sinking underwater, eyes closed, last bubbles, dark sea, faint light above",
+  "seed": 14525,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "dg_shade": {
+  "prompt": "{ren}, underwater, inside a glowing orange dome of fire, bubbles, dark sea",
+  "seed": 14532,
+  "ref": "ren",
+  "scale": 0.25,
+  "neg": "multiple girls, multiple boys"
+ },
+ "dg_eel_water": {
+  "prompt": "{eel}, swimming underwater, mocking, breathing out bubbles, dark sea",
+  "seed": 14539,
+  "ref": "eel",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "dg_wick_water": {
+  "prompt": "{ren}, darting underwater, amber afterimage, bubbles, dynamic",
+  "seed": 14546,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "dg_snuff": {
+  "prompt": "{ren}, underwater, two glowing fingers striking forward, shockwave, bubbles, dynamic",
+  "seed": 14553,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "dg_road": {
+  "prompt": "two tiny figures walking on a road of dry stone between two towering walls of water, sea floor, wide shot",
+  "seed": 14560,
+  "ref": null,
+  "scale": 0,
+  "neg": ""
+ },
+ "dg_wushen_grabbed": {
+  "prompt": "{wushen}, held by grey hands of drowned men, black water, cave, sad eyes, upper body",
+  "seed": 14567,
+  "ref": "wushen",
+  "scale": 0.35,
+  "neg": ""
+ },
+ "dg_drowned_fade": {
+  "prompt": "no humans, ghostly grey figures dissolving into silver light underwater, peaceful",
+  "seed": 14574,
+  "ref": null,
+  "scale": 0,
+  "neg": ""
+ },
+ "dh_hall": {
+  "prompt": "no humans, vast underwater hall, hundreds of floating air bubbles, rows of small oil lamps, silver light",
+  "seed": 14581,
+  "ref": null,
+  "scale": 0,
+  "neg": ""
+ },
+ "dh_sleepers": {
+  "prompt": "people sleeping inside floating air bubbles, peaceful smiles, underwater hall, small lamps",
+  "seed": 14588,
+  "ref": null,
+  "scale": 0,
+  "neg": ""
+ },
+ "dh_ren": {
+  "prompt": "{ren}, inside an underwater hall, awed, lamplight, silver light, upper body",
+  "seed": 14595,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "dh_brother": {
+  "prompt": "1man, solo, old man, fisherman, bald, grey stubble, brown patched clothes, asleep inside an air bubble, peaceful, underwater, small lamp above",
+  "seed": 14602,
+  "ref": null,
+  "scale": 0,
+  "neg": "multiple girls, multiple boys"
+ },
+ "dh_avatar": {
+  "prompt": "{yanshu}, made of black water, rising from the floor, translucent, silver moonlight, underwater hall",
+  "seed": 14609,
+  "ref": "yanshu",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "dh_avatar_close": {
+  "prompt": "{yanshu}, close-up, face of flowing black water, calm smile, silver light",
+  "seed": 14616,
+  "ref": "yanshu",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "su_mother_wake": {
+  "prompt": "1woman, solo, old woman, grey hair bun, plain grey robe, waking up in a wooden boat, wrapped in a coat, moonlight, night, upper body",
+  "seed": 14623,
+  "ref": null,
+  "scale": 0,
+  "neg": "multiple girls, multiple boys"
+ },
+ "su_ren_kneel": {
+  "prompt": "{ren}, kneeling in a boat, soaked, gentle smile, moonlight, night, upper body",
+  "seed": 14630,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "su_tao_run": {
+  "prompt": "{tao}, running along a jetty at night, bare hands, desperate, tears, moonlight",
+  "seed": 14637,
+  "ref": "tao",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "su_hug": {
+  "prompt": "{tao}, kneeling, hugging an old grey-haired woman, crying, jetty, moonlight",
+  "seed": 14644,
+  "ref": "tao",
+  "scale": 0.35,
+  "neg": ""
+ },
+ "su_gao": {
+  "prompt": "1man, solo, old man, fisherman, bald, grey stubble, brown patched clothes, standing at the end of a jetty holding an unlit blue lantern, guilty, moonlight, night",
+  "seed": 14651,
+  "ref": null,
+  "scale": 0,
+  "neg": "multiple girls, multiple boys"
+ },
+ "hv_north": {
+  "prompt": "no humans, dark coastline at night, distant fishing village with tiny lights, calm sea, mist",
+  "seed": 14658,
+  "ref": null,
+  "scale": 0,
+  "neg": ""
+ },
+ "hv_ren_eyes": {
+  "prompt": "{ren}, close-up, glowing amber eyes, reflecting white light, night",
+  "seed": 14665,
+  "ref": "ren",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ },
+ "hv_lamp_drain": {
+  "prompt": "no humans, thin thread of glowing oil flowing from a small lamp up into the sky toward a full moon, night",
+  "seed": 14672,
+  "ref": null,
+  "scale": 0,
+  "neg": ""
+ },
+ "hv_lamp_out": {
+  "prompt": "no humans, extinguished small clay oil lamp, last wisp of smoke, moonlight, night",
+  "seed": 14679,
+  "ref": null,
+  "scale": 0,
+  "neg": ""
+ },
+ "hv_ahmei_sleep": {
+  "prompt": "{ahmei}, asleep on a coat on a wooden jetty, holding a paper boat, moonlight, night",
+  "seed": 14686,
+  "ref": "ahmei",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
+ }
+}

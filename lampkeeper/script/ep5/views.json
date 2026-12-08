@@ -1,0 +1,1375 @@
+{
+ "h5_sea": {
+  "src": "h5_sea",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "h5_wushen": {
+  "src": "h5_wushen",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "h5_ren": {
+  "src": "h5_ren",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "h5_moon": {
+  "src": "h5_moon",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "h5_pillar": {
+  "src": "h5_pillar",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "ed_lan": {
+  "src": "ed_lan",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "ed_lan_arm": {
+  "src": "ed_lan_arm",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "ed_jun_wax": {
+  "src": "ed_jun_wax",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "ed_tao_well": {
+  "src": "ed_tao_well",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "ed_gloves": {
+  "src": "ed_gloves",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "pb_boat": {
+  "src": "pb_boat",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "pb_letter": {
+  "src": "pb_letter",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "pb_ren": {
+  "src": "pb_ren",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "pb_tao": {
+  "src": "pb_tao",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "pb_salt": {
+  "src": "pb_salt",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "pb_lan_door": {
+  "src": "pb_lan_door",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "wf_harbor": {
+  "src": "wf_harbor",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "wf_jun": {
+  "src": "wf_jun",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "wf_ren": {
+  "src": "wf_ren",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "pl_arrive": {
+  "src": "pl_arrive",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "wf_boatman": {
+  "src": "wf_boatman",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "wf_paperboats": {
+  "src": "wf_paperboats",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "wf_ren_step": {
+  "src": "wf_ren_step",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "pl_stance": {
+  "src": "pl_stance",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "pl_fist": {
+  "src": "pl_fist",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "pl_miss": {
+  "src": "pl_miss",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "pl_angry": {
+  "src": "pl_angry",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "pl_fall": {
+  "src": "pl_fall",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "pl_mud": {
+  "src": "pl_mud",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "pl_boats_head": {
+  "src": "pl_boats_head",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "wf_jun_laugh": {
+  "src": "wf_jun_laugh",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "wf_ren_turn": {
+  "src": "wf_ren_turn",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "am_girl": {
+  "src": "am_girl",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "am_hand": {
+  "src": "am_hand",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "am_face": {
+  "src": "am_face",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "am_ren_boat": {
+  "src": "am_ren_boat",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "am_girl_smile": {
+  "src": "am_girl_smile",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "am_ren_kneel": {
+  "src": "am_ren_kneel",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "am_wushen": {
+  "src": "am_wushen",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "ws_oar": {
+  "src": "ws_oar",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "sb_incense": {
+  "src": "sb_incense",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "sb_wushen": {
+  "src": "sb_wushen",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "sb_ren": {
+  "src": "sb_ren",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "sb_tilt": {
+  "src": "sb_tilt",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "sb_wick": {
+  "src": "sb_wick",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "sb_ren_hang": {
+  "src": "sb_ren_hang",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "sb_oar_close": {
+  "src": "sb_oar_close",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "sb_snuff_boat": {
+  "src": "sb_snuff_boat",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "sb_touch": {
+  "src": "sb_touch",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "sb_wushen_smile": {
+  "src": "sb_wushen_smile",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "mk_jetty": {
+  "src": "mk_jetty",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "mk_jun_ahmei": {
+  "src": "mk_jun_ahmei",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "mk_ahmei_fold": {
+  "src": "mk_ahmei_fold",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "mk_wushen": {
+  "src": "mk_wushen",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "mk_palm": {
+  "src": "mk_palm",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "mk_flash_wife": {
+  "src": "mk_flash_wife",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "mk_flash_pillar": {
+  "src": "mk_flash_pillar",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "mk_flash_scream": {
+  "src": "mk_flash_scream",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "ty_boatman": {
+  "src": "ty_boatman",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "ty_tao_gloves": {
+  "src": "ty_tao_gloves",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "cr_jun": {
+  "src": "cr_jun",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "cr_boatman_walk": {
+  "src": "cr_boatman_walk",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "cr_blue_lantern": {
+  "src": "cr_blue_lantern",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "cr_yinyu_buoy": {
+  "src": "cr_yinyu_buoy",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "cr_sleeve": {
+  "src": "cr_sleeve",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "cr_descend": {
+  "src": "cr_descend",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "dg_gate": {
+  "src": "dg_gate",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "dg_drowned": {
+  "src": "dg_drowned",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "dg_kindle_fail": {
+  "src": "dg_kindle_fail",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "dg_eel_sleeve": {
+  "src": "dg_eel_sleeve",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "dg_sleeve_grab": {
+  "src": "dg_sleeve_grab",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "dg_ren_headbutt": {
+  "src": "dg_ren_headbutt",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "dg_drowning": {
+  "src": "dg_drowning",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "dg_bubble_burst": {
+  "src": "dg_bubble_burst",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "dg_ren_sink": {
+  "src": "dg_ren_sink",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "dg_shade": {
+  "src": "dg_shade",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "dg_eel_water": {
+  "src": "dg_eel_water",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "dg_wick_water": {
+  "src": "dg_wick_water",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "dg_snuff": {
+  "src": "dg_snuff",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "dg_road": {
+  "src": "dg_road",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "dg_wushen_grabbed": {
+  "src": "dg_wushen_grabbed",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "dg_drowned_fade": {
+  "src": "dg_drowned_fade",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "dh_hall": {
+  "src": "dh_hall",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "dh_sleepers": {
+  "src": "dh_sleepers",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "dh_ren": {
+  "src": "dh_ren",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "dh_brother": {
+  "src": "dh_brother",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "dh_avatar": {
+  "src": "dh_avatar",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "dh_avatar_close": {
+  "src": "dh_avatar_close",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "su_mother_wake": {
+  "src": "su_mother_wake",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "su_ren_kneel": {
+  "src": "su_ren_kneel",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "su_tao_run": {
+  "src": "su_tao_run",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "su_hug": {
+  "src": "su_hug",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "su_gao": {
+  "src": "su_gao",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "hv_north": {
+  "src": "hv_north",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "hv_ren_eyes": {
+  "src": "hv_ren_eyes",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "hv_lamp_drain": {
+  "src": "hv_lamp_drain",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "hv_lamp_out": {
+  "src": "hv_lamp_out",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "hv_ahmei_sleep": {
+  "src": "hv_ahmei_sleep",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0
+ },
+ "mt_pour": {
+  "src": "mt_pour",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0,
+  "flip": false,
+  "grade": null
+ },
+ "mt_lan": {
+  "src": "mt_lan",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0,
+  "flip": false,
+  "grade": null
+ },
+ "k_tao": {
+  "src": "k_tao",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0,
+  "flip": false,
+  "grade": null
+ },
+ "w3_lamp_lift": {
+  "src": "w3_lamp_lift",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0,
+  "flip": false,
+  "grade": null
+ },
+ "th_tao": {
+  "src": "th_tao",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0,
+  "flip": false,
+  "grade": null
+ },
+ "v_temple": {
+  "src": "v_temple",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0,
+  "flip": false,
+  "grade": null
+ },
+ "v_yanshu": {
+  "src": "v_yanshu",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0,
+  "flip": false,
+  "grade": null
+ },
+ "v_moon_eye": {
+  "src": "v_moon_eye",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0,
+  "flip": false,
+  "grade": null
+ },
+ "y_yinyu_close": {
+  "src": "y_yinyu_close",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0,
+  "flip": false,
+  "grade": null
+ },
+ "fi_coils": {
+  "src": "fi_coils",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0,
+  "flip": false,
+  "grade": null
+ },
+ "e_underwater": {
+  "src": "e_underwater",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0,
+  "flip": false,
+  "grade": null
+ },
+ "cl_mother": {
+  "src": "cl_mother",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0,
+  "flip": false,
+  "grade": null
+ },
+ "ed_ren": {
+  "src": "mt_ren_watch",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0,
+  "flip": false,
+  "grade": null
+ },
+ "ed_well": {
+  "src": "t_well",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0,
+  "flip": false,
+  "grade": "dawn"
+ },
+ "ed_ren_well": {
+  "src": "mn_ren_well",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0,
+  "flip": false,
+  "grade": null
+ },
+ "ed_tao_close": {
+  "src": "ed_tao_well",
+  "cx": 0.5,
+  "cy": 0.35,
+  "z": 1.5,
+  "flip": false,
+  "grade": null
+ },
+ "ed_window": {
+  "src": "c_flame",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.1,
+  "flip": false,
+  "grade": null
+ },
+ "pb_well": {
+  "src": "t_well",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.15,
+  "flip": false,
+  "grade": "cold"
+ },
+ "pb_ren_tao": {
+  "src": "y_ren",
+  "cx": 0.5,
+  "cy": 0.45,
+  "z": 1.15,
+  "flip": false,
+  "grade": "dark"
+ },
+ "pb_tao_smile": {
+  "src": "k_tao",
+  "cx": 0.5,
+  "cy": 0.35,
+  "z": 1.5,
+  "flip": false,
+  "grade": null
+ },
+ "pb_lan_watch": {
+  "src": "pb_lan_door",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0,
+  "flip": true,
+  "grade": "cold"
+ },
+ "pl_close": {
+  "src": "pl_arrive",
+  "cx": 0.5,
+  "cy": 0.3,
+  "z": 1.6,
+  "flip": false,
+  "grade": null
+ },
+ "wf_wickstep": {
+  "src": "x_wickstep",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.05,
+  "flip": false,
+  "grade": null
+ },
+ "wf_snuff": {
+  "src": "x_snuff",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.05,
+  "flip": false,
+  "grade": null
+ },
+ "wf_crowd": {
+  "src": "wf_harbor",
+  "cx": 0.4,
+  "cy": 0.6,
+  "z": 1.6,
+  "flip": false,
+  "grade": null
+ },
+ "am_close": {
+  "src": "am_girl_smile",
+  "cx": 0.5,
+  "cy": 0.35,
+  "z": 1.5,
+  "flip": false,
+  "grade": null
+ },
+ "ws_close": {
+  "src": "w3_wushen_close",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.05,
+  "flip": false,
+  "grade": "dawn"
+ },
+ "sb_lowtide": {
+  "src": "d_wushen",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.05,
+  "flip": false,
+  "grade": null
+ },
+ "sb_wushen_close": {
+  "src": "w3_wushen_close",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.1,
+  "flip": false,
+  "grade": "cold"
+ },
+ "sb_wave": {
+  "src": "sb_tilt",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.2,
+  "flip": true,
+  "grade": null
+ },
+ "sb_ren_eyes": {
+  "src": "sb_ren",
+  "cx": 0.5,
+  "cy": 0.3,
+  "z": 1.8,
+  "flip": false,
+  "grade": null
+ },
+ "sb_lastcross": {
+  "src": "w3_charge",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.05,
+  "flip": false,
+  "grade": null
+ },
+ "sb_lastcross_wave": {
+  "src": "w3_lastcross",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.05,
+  "flip": false,
+  "grade": null
+ },
+ "sb_ren_run": {
+  "src": "sb_wick",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.15,
+  "flip": true,
+  "grade": null
+ },
+ "sb_blind": {
+  "src": "w3_blind",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.05,
+  "flip": false,
+  "grade": null
+ },
+ "sb_incense_out": {
+  "src": "sb_incense",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.4,
+  "flip": false,
+  "grade": "cold"
+ },
+ "sb_window": {
+  "src": "c_flame",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.1,
+  "flip": false,
+  "grade": null
+ },
+ "mk_moon": {
+  "src": "h5_moon",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.2,
+  "flip": false,
+  "grade": "cold"
+ },
+ "mk_wushen_close": {
+  "src": "w3_wushen_close",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.15,
+  "flip": false,
+  "grade": null
+ },
+ "mk_ren_think": {
+  "src": "r_ren_moon",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0,
+  "flip": false,
+  "grade": null
+ },
+ "mk_wushen_lamp": {
+  "src": "mk_wushen",
+  "cx": 0.5,
+  "cy": 0.4,
+  "z": 1.3,
+  "flip": false,
+  "grade": null
+ },
+ "mk_window": {
+  "src": "c_flame",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.2,
+  "flip": false,
+  "grade": null
+ },
+ "cr_depart": {
+  "src": "mb_ferry_bell",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0,
+  "flip": false,
+  "grade": null
+ },
+ "cr_jun_ahmei": {
+  "src": "cr_jun",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0,
+  "flip": false,
+  "grade": null
+ },
+ "cr_sea_night": {
+  "src": "h5_sea",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.2,
+  "flip": false,
+  "grade": "cold"
+ },
+ "dg_eel_wait": {
+  "src": "fi_eel",
+  "cx": 0.5,
+  "cy": 0.45,
+  "z": 1.1,
+  "flip": false,
+  "grade": "cold"
+ },
+ "dg_wushen": {
+  "src": "v_wushen",
+  "cx": 0.5,
+  "cy": 0.45,
+  "z": 1.1,
+  "flip": false,
+  "grade": "cold"
+ },
+ "dg_wushen_sweep": {
+  "src": "d_wushen",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.15,
+  "flip": true,
+  "grade": null
+ },
+ "dg_eel_coils": {
+  "src": "e_eel_rise",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.05,
+  "flip": false,
+  "grade": null
+ },
+ "dg_eel_reel": {
+  "src": "dg_eel_sleeve",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.15,
+  "flip": true,
+  "grade": null
+ },
+ "dg_shade_in": {
+  "src": "dg_shade",
+  "cx": 0.5,
+  "cy": 0.4,
+  "z": 1.5,
+  "flip": false,
+  "grade": null
+ },
+ "dg_eel_bubbles": {
+  "src": "dg_eel_water",
+  "cx": 0.5,
+  "cy": 0.4,
+  "z": 1.6,
+  "flip": false,
+  "grade": null
+ },
+ "dg_eel_miss": {
+  "src": "dg_eel_water",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.15,
+  "flip": true,
+  "grade": null
+ },
+ "dg_tattoo": {
+  "src": "fi_eel",
+  "cx": 0.5,
+  "cy": 0.55,
+  "z": 1.8,
+  "flip": false,
+  "grade": null
+ },
+ "dg_wushen_last": {
+  "src": "w3_charge",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.15,
+  "flip": true,
+  "grade": null
+ },
+ "dg_split": {
+  "src": "w3_lastcross",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.15,
+  "flip": true,
+  "grade": null
+ },
+ "dg_eel_down": {
+  "src": "v_eel_kneel",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.05,
+  "flip": false,
+  "grade": "cold"
+ },
+ "dg_wushen_names": {
+  "src": "dg_wushen_grabbed",
+  "cx": 0.5,
+  "cy": 0.35,
+  "z": 1.5,
+  "flip": false,
+  "grade": null
+ },
+ "dg_window": {
+  "src": "c_flame",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.1,
+  "flip": false,
+  "grade": null
+ },
+ "dh_wushen": {
+  "src": "w3_wushen_close",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0,
+  "flip": false,
+  "grade": "cold"
+ },
+ "dh_mother_close": {
+  "src": "cl_mother",
+  "cx": 0.5,
+  "cy": 0.4,
+  "z": 1.5,
+  "flip": false,
+  "grade": null
+ },
+ "su_jetty": {
+  "src": "mk_jetty",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.15,
+  "flip": false,
+  "grade": null
+ },
+ "su_ren_gao": {
+  "src": "su_ren_kneel",
+  "cx": 0.5,
+  "cy": 0.4,
+  "z": 1.3,
+  "flip": false,
+  "grade": null
+ },
+ "su_tao_laugh": {
+  "src": "af_tao_smile",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.05,
+  "flip": false,
+  "grade": "cold"
+ },
+ "su_jun": {
+  "src": "cr_jun",
+  "cx": 0.5,
+  "cy": 0.4,
+  "z": 1.4,
+  "flip": false,
+  "grade": null
+ },
+ "su_window": {
+  "src": "c_flame",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.1,
+  "flip": false,
+  "grade": null
+ },
+ "hv_pillar": {
+  "src": "h5_pillar",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.1,
+  "flip": false,
+  "grade": null
+ },
+ "hv_wushen": {
+  "src": "mk_wushen",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.1,
+  "flip": false,
+  "grade": "cold"
+ },
+ "hv_moon": {
+  "src": "h5_moon",
+  "cx": 0.5,
+  "cy": 0.45,
+  "z": 1.4,
+  "flip": false,
+  "grade": null
+ },
+ "hv_window": {
+  "src": "c_flame",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.1,
+  "flip": false,
+  "grade": null
+ },
+ "hv_ren_close": {
+  "src": "hv_ren_eyes",
+  "cx": 0.5,
+  "cy": 0.45,
+  "z": 1.25,
+  "flip": false,
+  "grade": null
+ },
+ "hv_ahmei_palm": {
+  "src": "mk_palm",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.2,
+  "flip": false,
+  "grade": null
+ },
+ "hv_glitch": {
+  "src": "c_flame",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.3,
+  "flip": false,
+  "grade": "violet"
+ },
+ "ed_dawn": {
+  "src": "f_gate",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.05,
+  "flip": false,
+  "grade": "dawn"
+ },
+ "ed_jun": {
+  "src": "wf_jun_laugh",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.05,
+  "flip": false,
+  "grade": "dawn"
+ },
+ "pb_open": {
+  "src": "pb_letter",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0,
+  "flip": false,
+  "grade": null
+ },
+ "pb_ren_bag": {
+  "src": "wf_ren_turn",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.1,
+  "flip": false,
+  "grade": "cold"
+ },
+ "wf_kick": {
+  "src": "pl_miss",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.2,
+  "flip": true,
+  "grade": null
+ },
+ "pl_slap": {
+  "src": "pl_fist",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.3,
+  "flip": true,
+  "grade": null
+ },
+ "am_run": {
+  "src": "am_girl",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.1,
+  "flip": true,
+  "grade": null
+ },
+ "ws_bow": {
+  "src": "am_wushen",
+  "cx": 0.5,
+  "cy": 0.4,
+  "z": 1.3,
+  "flip": false,
+  "grade": null
+ },
+ "ws_ren": {
+  "src": "am_ren_kneel",
+  "cx": 0.5,
+  "cy": 0.4,
+  "z": 1.2,
+  "flip": false,
+  "grade": null
+ },
+ "sb_boat_wide": {
+  "src": "h5_sea",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0,
+  "flip": false,
+  "grade": "dawn"
+ },
+ "sb_oar_sweep": {
+  "src": "d_wushen",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.4,
+  "flip": false,
+  "grade": null
+ },
+ "sb_flat": {
+  "src": "mb_ferry_bell",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.05,
+  "flip": false,
+  "grade": "dawn"
+ },
+ "mk_ren": {
+  "src": "r_ren_moon",
+  "cx": 0.5,
+  "cy": 0.4,
+  "z": 1.3,
+  "flip": false,
+  "grade": null
+ },
+ "ty_bucket": {
+  "src": "vy_bowl",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.1,
+  "flip": false,
+  "grade": "dark"
+ },
+ "cr_salt": {
+  "src": "pb_salt",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.4,
+  "flip": false,
+  "grade": null
+ },
+ "dg_ren": {
+  "src": "fd_ren_up",
+  "cx": 0.5,
+  "cy": 0.45,
+  "z": 1.1,
+  "flip": false,
+  "grade": "cold"
+ },
+ "dg_ren_dodge": {
+  "src": "dg_wick_water",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.15,
+  "flip": true,
+  "grade": null
+ },
+ "dg_hit": {
+  "src": "x_ren_pillar",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.1,
+  "flip": false,
+  "grade": "cold"
+ },
+ "dg_collapse": {
+  "src": "fi_coils",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.2,
+  "flip": true,
+  "grade": "cold"
+ },
+ "dh_avatar_fall": {
+  "src": "dg_bubble_burst",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.3,
+  "flip": false,
+  "grade": null
+ },
+ "su_surface": {
+  "src": "h5_sea",
+  "cx": 0.5,
+  "cy": 0.6,
+  "z": 1.3,
+  "flip": false,
+  "grade": "cold"
+ },
+ "su_tao_cry": {
+  "src": "jr_tao_kneel",
+  "cx": 0.5,
+  "cy": 0.4,
+  "z": 1.3,
+  "flip": false,
+  "grade": null
+ },
+ "hv_wide": {
+  "src": "h5_pillar",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.0,
+  "flip": false,
+  "grade": "cold"
+ },
+ "dh_palm": {
+  "src": "mk_palm",
+  "cx": 0.5,
+  "cy": 0.5,
+  "z": 1.1,
+  "flip": false,
+  "grade": "cold"
+ },
+ "title": {
+  "prog": "title"
+ },
+ "black": {
+  "prog": "black"
+ },
+ "endcard": {
+  "prog": "endcard"
+ }
+}
