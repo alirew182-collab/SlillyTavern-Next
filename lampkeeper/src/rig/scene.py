@@ -26,6 +26,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import render as R  # noqa: E402
 from epcfg import EP, EPB, OUT, SCRIPT  # noqa: E402
 from rig.anim import Puppet, blink_track, lip_track  # noqa: E402
+from rig import vfx7 as V  # noqa: E402
 
 cv2.setNumThreads(1)
 ROOT = Path(__file__).resolve().parents[2]
@@ -42,6 +43,8 @@ spec.loader.exec_module(S)
 SPEAKER_CHAR = {"Ren": "ren", "Lan": "lan", "Jun": "jun", "Tao": "tao", "AhMei": "ahmei", "YinYu": "yinyu",
                 "XueNing": "xuening", "JinHao": "jinhao", "GuShan": "gushan", "Eel": "eel", "Announcer": "elder"}
 OUTDOOR = {"road", "gate", "market", "arena", "arena_dusk", "roof", "steps", "well", "inn_ext", "board", "vip"}
+SPEAKER_CHAR.update(getattr(S, "SPEAKER_CHAR", {}))
+OUTDOOR |= set(getattr(S, "OUTDOOR", ()))
 
 
 def ease(x):
@@ -99,6 +102,8 @@ def add_decal(p, decal):
             p1 = (int(c[0] + u * 0.07), int(c[1] + u * 0.02))
             cv2.line(im, p0, p1, (150, 20, 25), max(1, int(u * 0.012)), cv2.LINE_AA)
             cv2.line(im, (p0[0] + 2, p0[1] - 1), (p1[0] + 2, p1[1] - 1), (235, 120, 120), 1, cv2.LINE_AA)
+        if decal == "crack":
+            im = V.mask_crack(im, kp, p.unit)
         if decal == "ink":
             h, w = im.shape[:2]
             r = np.random.default_rng(4)
@@ -332,6 +337,24 @@ CHAR_COL = {"ren": (1.0, 0.78, 0.42), "xn": (1.0, 0.9, 0.55), "xuening": (1.0, 0
             "hong": (1.0, 0.55, 0.25), "jun": (1.0, 0.95, 0.45), "shibao": (0.9, 0.9, 0.9), "zhaopin": (0.8, 0.7, 1.0)}
 
 
+CHAR_COL.update(getattr(S, "CHAR_COL", {}))
+
+
+def screen_kp(p, M):
+    """Puppet keypoints (drawing px) → screen px through the actor's affine."""
+    return p.kp[:, :2] @ M[:, :2].T + M[:, 2]
+
+
+def hand_pt(k, forward=1):
+    """The wrist that is further toward +forward (x), falling back to the raised one."""
+    a, b = k[9], k[10]
+    return a if (a[0] - b[0]) * forward > 0 else b
+
+
+def chest_pt(k):
+    return (k[5] + k[6]) / 2 * 0.7 + (k[11] + k[12]) / 2 * 0.3
+
+
 def char_col(pname):
     return CHAR_COL.get(pname.split("_")[0], (1.0, 0.85, 0.5))
 
@@ -549,8 +572,13 @@ def render_stage(key, st, seg, t, total):
     light = st.get("light", "day")
     wind = 0.75 if st["bg"] in OUTDOOR else 0.3
     act = ln.get("act") or st.get("act")
+    kps = {}
+    if st.get("dark"):
+        img *= np.array([0.22, 0.24, 0.34], np.float32)
     for i, a in enumerate(actors):
         decal = "cheek" if st.get("cheek") and a["p"] == "ren_talk" else ("ink" if st.get("ink") and a["p"] == "gushan_talk" else None)
+        if st.get("crack") and a["p"].startswith("collector"):
+            decal = "crack"
         p = puppet(a["p"], a["flip"], decal)
         idx = st["actors"].index(a)
         speaking = ln if (idx == sp_idx and ln["speaker"] != "none") else None
@@ -565,16 +593,44 @@ def render_stage(key, st, seg, t, total):
             dx = 0.25 * ease(u)
         rgb, al = p.draw(tq, chan)
         rgb = light_layer(rgb, al, light)
+        if st.get("dark"):
+            rgb = rgb * np.array([0.3, 0.32, 0.45], np.float32)
         M = actor_M(p, a, cam, dx=dx, shake=sh)
         if a["p"].split("_")[1] in ("guard", "still", "stance", "stand") or "fall" in a["p"]:
             shadow(img, M, p)
         blit(img, rgb, al, M, 1.0 if st.get("act") != "leave" else 1 - ease((u - 0.6) / 0.4))
+        kps[a["p"]] = screen_kp(p, M)
+    stage_fx(img, st, kps, t, t - seg["t0"])
     if st.get("slash"):
         slash_line(img, t - ln["start"])
     if st.get("lampsight"):
         g = img.mean(2, keepdims=True)
         img[:] = img * 0.55 + g * np.array([0.5, 0.55, 0.75]) * 0.45
     return img
+
+
+def stage_fx(img, st, kps, t, lt):
+    """Ep7 stage flags drawn over the actors: Folded Flame seed, account thread, bound chains, pond, held lantern."""
+    if not kps:
+        if st.get("thread"):
+            V.red_thread(img, (W * 0.3, H * 0.6), (W * 1.05, -H * 0.1), t)
+        return
+    ren = next((k for n, k in kps.items() if n.startswith("ren")), None)
+    if st.get("wet"):
+        V.water_plane(img, t, 0.8)
+        R.particles(img, ["drips"], t, 1.0)
+    if st.get("chains_bind") and ren is not None:
+        V.chain_loops(img, ren, t, W=W)
+    if st.get("seed") and ren is not None:
+        hp = hand_pt(ren, 1)
+        V.seed_flame(img, hp[0], hp[1], t, 1.0 + 0.2 * math.sin(t * 5))
+    if st.get("thread") and ren is not None:
+        src = next((chest_pt(k) for n, k in kps.items() if n.startswith("ahmei")), np.array([W * 1.05, -H * 0.1]))
+        V.red_thread(img, tuple(chest_pt(ren)), tuple(src), t)
+    if st.get("lantern_held"):
+        am = next((k for n, k in kps.items() if n.startswith("ahmei")), None)
+        if am is not None:
+            V.held_lantern(img, float(am[0][0]), float(am[0][1]) - float(np.linalg.norm(am[6] - am[5])) * 1.4 - 60, t)
 
 
 def shake_at(seg, t, amp=24):
@@ -584,6 +640,52 @@ def shake_at(seg, t, amp=24):
         a = amp * (1 - dt / 0.6) ** 2
         return (a * math.sin(dt * 71), a * math.cos(dt * 57))
     return (0.0, 0.0)
+
+
+def move_fx(img, mv, mkps, t, lt, u, age_imp, contact, kind):
+    """Ep7 move flags: coin chains, bound chains (and their melt), Folded Flame seed, the thread cut, coin storm,
+    steam, petal arcs, foreground lanterns."""
+    if mv.get("coins_storm"):
+        V.coin_storm(img, t, 0.9)
+    A_ = mkps.get("a"); B_ = mkps.get("b")
+    if mv.get("chains") and A_:
+        a, k = A_
+        fwd = 1 if a["flip"] else -1          # Collector drawings face left unless flipped
+        hp = hand_pt(k, fwd)
+        if B_ and not B_[0]["p"].startswith("coll"):
+            tgt = chest_pt(B_[1])
+        elif kind == "clash":
+            tgt = np.array(contact)
+        else:
+            tgt = np.array([hp[0] + fwd * W * 0.55, hp[1] + H * 0.12])
+        wave = 1.0 if kind in ("dash", "clash") else 0.5
+        for j in range(2):
+            V.chain(img, tuple(hp), (tgt[0], tgt[1] + j * 70 - 35), t + j * 0.21, wave=wave, coins=8, seed=j * 3)
+    if mv.get("chains_idle"):
+        for n_, (a, k) in mkps.items():
+            if a["p"].startswith("coll"):
+                for w in (9, 10):
+                    V.chain(img, tuple(k[w]), (k[w][0] + 50, H * 0.93), t, wave=0.12, coins=6, seed=w, width=6)
+    ren = next((k for a, k in mkps.values() if a["p"].startswith("ren")), None)
+    if (mv.get("chains_bind") or mv.get("melt")) and ren is not None:
+        heat = min(1.0, lt / 0.45) if mv.get("melt") else 0.0
+        V.chain_loops(img, ren, t, heat=heat, to_edge=not mv.get("melt"), W=W)
+    if mv.get("seed") and ren is not None:
+        hp = hand_pt(ren, -1 if mkps["a"][0]["flip"] else 1) if mkps.get("a") else ren[10]
+        V.seed_flame(img, hp[0], hp[1], t, 1.15 + 0.25 * math.sin(t * 6))
+    if mv.get("thread_cut") and ren is not None:
+        V.red_thread(img, tuple(chest_pt(ren)), (W * 1.05, -H * 0.1), t, cut_age=lt - 0.18)
+        if 0.18 <= lt < 0.5:
+            sparks(img, lt - 0.18, W * 0.62, H * 0.18, col=(1.0, 0.4, 0.35), n=40, seed=9)
+    if mv.get("steam"):
+        V.steam(img, t, contact[0], contact[1] + 120, k=1.0 if age_imp is None or age_imp > 0 else 0.0)
+    if mv.get("petals") and A_:
+        a, k = A_
+        hp = hand_pt(k, -1 if not a["flip"] else 1)
+        V.petals_arc(img, t, hp[0], hp[1])
+        R.particles(img, ["petals"], t, 1.2)
+    if mv.get("lanterns_fall"):
+        V.lanterns_fall(img, t + 3.7, seed=29, n=3, burning=1.0)
 
 
 def render_move(key, mv, seg, t):
@@ -627,6 +729,11 @@ def render_move(key, mv, seg, t):
         img *= 1 - 0.55 * ease(lt / 0.5)
     specs = [(n, mv[n]) for n in ("a", "b", "c") if mv.get(n)]
     contact = (W / 2, H * 0.5)
+    mkps = {}
+    if mv.get("lanterns_fall"):
+        V.lanterns_fall(img, t, n=12)
+    if mv.get("splash") == "water":
+        V.water_plane(img, t, 0.8)
     for n, a in specs:
         p = puppet(a["p"], a["flip"])
         dx = dy = rot = 0.0
@@ -717,6 +824,7 @@ def render_move(key, mv, seg, t):
             blit(img, rgb_s, al_s, M, 0.85)
         else:
             bb = blit(img, rgb, al, M)
+        mkps[n] = (a, screen_kp(p, M))
         if mv.get("qi") and n == "a":
             al_scr = np.zeros((H, W), np.float32)
             Mq = M.copy()
@@ -737,6 +845,7 @@ def render_move(key, mv, seg, t):
             contact = (float(ctr[0]), float(ctr[1]))
     if kind == "clash":
         contact = (W / 2, H * (0.42 if not mv.get("sky") else 0.5))
+    move_fx(img, mv, mkps, t, lt, u, age_imp, contact, kind)
     if age_imp is not None:
         age = age_imp
         seed = zlib.crc32(key.encode()) % 1000
@@ -759,10 +868,18 @@ def render_move(key, mv, seg, t):
         sparks(img, age, *contact, col=mv.get("qi", ca), seed=seed)
         if mv.get("splash") == "ink":
             ink_burst(img, age, contact[0], H * 0.75)
+        if mv.get("splash") == "water":
+            V.water_splash(img, age, contact[0], H * 0.8)
+        if mv.get("coins_burst"):
+            V.coin_burst(img, age, *contact, seed=zlib.crc32(key.encode()) % 97)
     if mv.get("miss") and 0 <= lt < 0.6:
         sparks(img, lt, *contact, col=(0.7, 0.8, 1.0), n=12, seed=3, spread=0.3)
     if mv.get("land"):
         R.particles(img, ["dust"], lt, 1.6)
+    if mv.get("coins_burst") and kind == "pose":
+        V.coin_burst(img, lt, W * mv["a"]["x"], H * 0.5, seed=5)
+    if mv.get("stroke"):
+        V.stroke900(img, u, lt)
     if mv.get("lamps"):
         p = puppet(mv["a"]["p"], mv["a"]["flip"])
         Mh = actor_M(p, mv["a"], cam)
@@ -811,6 +928,8 @@ def render_insert(key, mv, seg, t):
         img *= np.array(S.LIGHT[mv["light"]]["tint"], np.float32)
     if mv and mv.get("beads"):
         beads(img, lt, W / 2, H * 0.5)
+    if mv and mv.get("lanterns_fall"):
+        V.lanterns_fall(img, t, n=24)
     return img
 
 
@@ -902,7 +1021,11 @@ def render_frame(seg, t, subs, total):
         img = render_insert(v, S.MOVE.get(v), seg, t)
     pfx = {"mist" if f in ("clouds",) else "embers" if f in ("lanterns",) else f for f in fx}
     pfx -= {"afterimage", "speedlines", "smear", "impact", "sparks", "slowmo", "splash", "beads", "lamps_dim", "banners",
-            "jade_rain", "crimson", "blood_drop", "glint"}
+            "jade_rain", "crimson", "blood_drop", "glint", "coins"}
+    if "lanterns" in fx:
+        V.lantern_bokeh(img, t)
+    if "coins" in fx and not (S.MOVE.get(v) or {}).get("coins_storm"):
+        V.coin_storm(img, t, 0.5)
     img = R.post(img, pfx, t, lt, ln["dur"], t - seg["t0"])
     if "jade_rain" in fx:
         sparks(img, lt % 0.7, W * 0.4, H * 0.45, (0.4, 1.0, 0.6), 40, seed=7)
@@ -970,7 +1093,7 @@ def main():
             print(t, seg["v"], seg["cam"])
         return
     if "--thumbs" in sys.argv:   # clean frames (no subs / windows) for thumbs.py
-        for name, v, frac in (("A", "xn_close", 0.5), ("B", "f3_catch_hold", 0.6), ("C", "sk_gushan_ink", 0.5)):
+        for name, v, frac in getattr(S, "THUMBS", (("A", "xn_close", 0.5), ("B", "f3_catch_hold", 0.6), ("C", "sk_gushan_ink", 0.5))):
             seg = next(s for s in segs if s["v"] == v)
             seg = dict(seg, olines=[])
             t = seg["t0"] + (seg["t1"] - seg["t0"]) * frac

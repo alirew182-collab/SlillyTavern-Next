@@ -113,5 +113,20 @@
   "name": "Cult diver",
   "tag": "1man, solo, black wet bodysuit, black cloth mask over lower face, webbed black gloves, silver foam patterns",
   "full": "Drowned Moon diver: black wet bodysuit, mask over the lower face, webbed gloves"
+ },
+ "moqiu": {
+  "name": "Mo Qiu",
+  "tag": "1boy, solo, male focus, young man, long brown hair tied with a pink ribbon, pale pink and white silk robe with lotus embroidery, folding fan, smug, handsome",
+  "full": "Mo Qiu, 19: heir of the Lotus Pavilion; long brown hair tied with a pink ribbon, pale pink-and-white silk robe embroidered with lotuses, carries a steel-ribbed folding fan; qi = pink petals"
+ },
+ "collector": {
+  "name": "The Collector",
+  "tag": "1man, solo, tall man, mask made of gold coins covering whole face, black hooded robe, gold coin chains wrapped around arms, mysterious",
+  "full": "The Collector: tall, faceless champion of the Golden Ledger House; a mask of overlapping gold coins hides the whole face, black hooded robe, twelve chains strung with crescent-stamped coins wrapped around both arms; qi = cold gold"
+ },
+ "guard": {
+  "name": "Tower guard",
+  "tag": "1man, solo, red lacquered armor, gold trim, helmet, holding a long spear",
+  "full": "Ledger Tower guard: red lacquered lamellar armour with gold trim, helmet, long spear"
  }
 }

@@ -1,0 +1,5512 @@
+{
+ "series": "The Lamp Keeper Returns",
+ "episode": 7,
+ "title": "Nine Peaks: Finals",
+ "full_title": "The Lamp Keeper Returns · Episode 7 — Nine Peaks: Finals",
+ "scenes": [
+  {
+   "scene": "s01",
+   "title": "Hook — The lantern arena",
+   "ambience": "arena_wind",
+   "music": "hook"
+  },
+  {
+   "scene": "s02",
+   "title": "Title card",
+   "ambience": "none",
+   "music": "none"
+  },
+  {
+   "scene": "s03",
+   "title": "Four days",
+   "ambience": "interior_dawn",
+   "music": "family"
+  },
+  {
+   "scene": "s04",
+   "title": "Fold the flame",
+   "ambience": "mountain_wind",
+   "music": "resolve"
+  },
+  {
+   "scene": "s05",
+   "title": "The letter",
+   "ambience": "night_mist",
+   "music": "mystery"
+  },
+  {
+   "scene": "s06",
+   "title": "The lotus heir",
+   "ambience": "market",
+   "music": "fight"
+  },
+  {
+   "scene": "s07",
+   "title": "The man from the north",
+   "ambience": "market",
+   "music": "lament"
+  },
+  {
+   "scene": "s08",
+   "title": "The Ledger Tower",
+   "ambience": "teahouse",
+   "music": "villain"
+  },
+  {
+   "scene": "s09",
+   "title": "Nine floors down",
+   "ambience": "night_rain",
+   "music": "fight"
+  },
+  {
+   "scene": "s10",
+   "title": "The handwriting",
+   "ambience": "night_roof",
+   "music": "mystery"
+  },
+  {
+   "scene": "s11",
+   "title": "The night before",
+   "ambience": "night_calm",
+   "music": "family"
+  },
+  {
+   "scene": "s11b",
+   "title": "The master's arm",
+   "ambience": "night_calm",
+   "music": "family"
+  },
+  {
+   "scene": "s12",
+   "title": "Stroke nine hundred",
+   "ambience": "arena_wind",
+   "music": "journey"
+  },
+  {
+   "scene": "s13",
+   "title": "The lantern arena",
+   "ambience": "arena_wind",
+   "music": "boss"
+  },
+  {
+   "scene": "s14",
+   "title": "Early collection",
+   "ambience": "arena_wind",
+   "music": "villain"
+  },
+  {
+   "scene": "s15",
+   "title": "The north stairs",
+   "ambience": "night_rain",
+   "music": "lament"
+  },
+  {
+   "scene": "s16",
+   "title": "End card",
+   "ambience": "none",
+   "music": "endcard"
+  }
+ ],
+ "lines": [
+  {
+   "id": "L001",
+   "scene": "s01",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "wind",
+    "crowd_far",
+    "fire_crackle"
+   ],
+   "v": "hook_lanterns",
+   "dur": 1.8,
+   "cam": "pull",
+   "fx": [
+    "embers"
+   ]
+  },
+  {
+   "id": "L002",
+   "scene": "s01",
+   "speaker": "Narrator",
+   "text": "In my first life, the Nine Peaks finals had a winner.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "hook_lanterns",
+   "cam": "push",
+   "fx": [
+    "embers"
+   ]
+  },
+  {
+   "id": "L003",
+   "scene": "s01",
+   "speaker": "Narrator",
+   "text": "I watched him lift the cup from the cheap seats with a broken arm.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "hook_lanterns",
+   "cam": "push",
+   "fx": [
+    "embers"
+   ]
+  },
+  {
+   "id": "L004",
+   "scene": "s01",
+   "speaker": "Narrator",
+   "text": "In this life, the arena was on fire before anyone got that far.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "hook_collector",
+   "cam": "close"
+  },
+  {
+   "id": "L005",
+   "scene": "s01",
+   "speaker": "Narrator",
+   "text": "And the man trying to kill me was wearing a mask made of coins.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "hook_collector",
+   "cam": "close"
+  },
+  {
+   "id": "L006",
+   "scene": "s01",
+   "speaker": "Collector",
+   "text": "Bai Ren. Sixty-one years outstanding. Payment is due.",
+   "emotion": "deep",
+   "sfx": [
+    "coins"
+   ],
+   "v": "hook_collector",
+   "cam": "close"
+  },
+  {
+   "id": "L007",
+   "scene": "s01",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "chain_whip",
+    "whoosh"
+   ],
+   "v": "hook_chain",
+   "dur": 0.5,
+   "cam": "shake",
+   "fx": [
+    "speedlines",
+    "smear"
+   ]
+  },
+  {
+   "id": "L008",
+   "scene": "s01",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "sword_clash",
+    "impact_big"
+   ],
+   "v": "hook_clash",
+   "dur": 0.45,
+   "cam": "shake",
+   "fx": [
+    "impact",
+    "sparks"
+   ]
+  },
+  {
+   "id": "L009",
+   "scene": "s01",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "flame_whoof"
+   ],
+   "v": "hook_ren_flame",
+   "dur": 0.5,
+   "cam": "push",
+   "fx": [
+    "glow",
+    "embers"
+   ]
+  },
+  {
+   "id": "L010",
+   "scene": "s01",
+   "speaker": "System",
+   "text": "Warning! Debt collection in progress. Please do not resist the collector. Resistance is billed separately!",
+   "emotion": "cheerful",
+   "sfx": [
+    "glitch"
+   ],
+   "v": "hook_ren_flame",
+   "fx": [
+    "glitch"
+   ],
+   "win": {
+    "kind": "glitch",
+    "title": "WARNING",
+    "rows": [
+     "DEBT COLLECTION",
+     "Debtor: Bai Ren",
+     "Resistance: billed separately"
+    ]
+   }
+  },
+  {
+   "id": "L011",
+   "scene": "s01",
+   "speaker": "Narrator",
+   "text": "Four days earlier, I still thought I was the one keeping the books.",
+   "emotion": "heavy",
+   "sfx": [],
+   "v": "hook_lanterns",
+   "cam": "pull",
+   "fx": [
+    "embers"
+   ]
+  },
+  {
+   "id": "L012",
+   "scene": "s01",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "silence"
+   ],
+   "v": "black",
+   "dur": 0.8,
+   "fx": [
+    "fadeout"
+   ]
+  },
+  {
+   "id": "L013",
+   "scene": "s02",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "bell",
+    "flame_whoof"
+   ],
+   "v": "title",
+   "dur": 5.2,
+   "cam": "title"
+  },
+  {
+   "id": "L014",
+   "scene": "s03",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "rain_light",
+    "birds"
+   ],
+   "v": "inn_room",
+   "dur": 1.6,
+   "cam": "pull",
+   "fx": [
+    "rays"
+   ],
+   "overlay": {
+    "text": "FOUR DAYS",
+    "style": "day"
+   }
+  },
+  {
+   "id": "L015",
+   "scene": "s03",
+   "speaker": "Narrator",
+   "text": "Four days. The rain had stopped, and Ah-Mei had started on paper lanterns, because she said boats were for summer.",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "room_ahmei",
+   "cam": "close"
+  },
+  {
+   "id": "L016",
+   "scene": "s03",
+   "speaker": "AhMei",
+   "text": "Brother Ren, this one's yours. I made it crooked on purpose, so you can find it.",
+   "emotion": "bright",
+   "sfx": [
+    "paper_rustle"
+   ],
+   "v": "room_ahmei",
+   "cam": "close",
+   "act": "give"
+  },
+  {
+   "id": "L017",
+   "scene": "s03",
+   "speaker": "Ren",
+   "text": "Why would I lose it?",
+   "emotion": "soft",
+   "sfx": [],
+   "v": "room_ren_ahmei",
+   "cam": "two"
+  },
+  {
+   "id": "L018",
+   "scene": "s03",
+   "speaker": "AhMei",
+   "text": "Because you lose everything that isn't a sword.",
+   "emotion": "bright",
+   "sfx": [],
+   "v": "room_ren_ahmei",
+   "cam": "two"
+  },
+  {
+   "id": "L019",
+   "scene": "s03",
+   "speaker": "Narrator",
+   "text": "She wasn't wrong. In my first life I lost a sect, a master, and a little girl I never learned the name of.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "room_ren",
+   "cam": "close"
+  },
+  {
+   "id": "L020",
+   "scene": "s03",
+   "speaker": "Narrator",
+   "text": "I kept the sword.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "room_ren",
+   "cam": "close"
+  },
+  {
+   "id": "L021",
+   "scene": "s03",
+   "speaker": "System",
+   "text": "Reminder! Ah-Mei. Four days remaining. Have you considered a farewell gift? Lanterns are popular this season!",
+   "emotion": "cheerful",
+   "sfx": [
+    "chime"
+   ],
+   "v": "room_ren",
+   "win": {
+    "kind": "redink",
+    "title": "REMINDER",
+    "rows": [
+     "AH-MEI · 61 YEARS",
+     "Four days remaining",
+     "Lanterns are popular"
+    ]
+   }
+  },
+  {
+   "id": "L022",
+   "scene": "s03",
+   "speaker": "Narrator",
+   "text": "I'd started folding the System's reminders into very small squares in my head. It didn't help. They kept unfolding.",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "room_ren",
+   "cam": "push"
+  },
+  {
+   "id": "L023",
+   "scene": "s03",
+   "speaker": "Jun",
+   "text": "Good news! I've improved the duck.",
+   "emotion": "proud",
+   "sfx": [],
+   "v": "room_jun",
+   "cam": "close"
+  },
+  {
+   "id": "L024",
+   "scene": "s03",
+   "speaker": "Lan",
+   "text": "Is it smaller?",
+   "emotion": "dry",
+   "sfx": [],
+   "v": "room_lan",
+   "cam": "close"
+  },
+  {
+   "id": "L025",
+   "scene": "s03",
+   "speaker": "Jun",
+   "text": "It's louder.",
+   "emotion": "proud",
+   "sfx": [],
+   "v": "room_jun",
+   "cam": "close"
+  },
+  {
+   "id": "L026",
+   "scene": "s03",
+   "speaker": "Lan",
+   "text": "Heaven help the finals.",
+   "emotion": "dry",
+   "sfx": [],
+   "v": "room_lan",
+   "cam": "close"
+  },
+  {
+   "id": "L027",
+   "scene": "s03",
+   "speaker": "Narrator",
+   "text": "Tao Ming laid out breakfast. Five bowls, five spoons, his gloves folded beside his own like a second pair of hands.",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "room_tao",
+   "cam": "close"
+  },
+  {
+   "id": "L028",
+   "scene": "s03",
+   "speaker": "Narrator",
+   "text": "He'd hummed the three notes twice since the arena. Both times, he stopped when he saw me listening.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "room_tao",
+   "cam": "push"
+  },
+  {
+   "id": "L029",
+   "scene": "s03",
+   "speaker": "Tao",
+   "text": "Master, the bracket's posted. Ren has the Lotus Pavilion heir in the morning. Mo Qiu.",
+   "emotion": "soft",
+   "sfx": [],
+   "v": "room_tao",
+   "cam": "close"
+  },
+  {
+   "id": "L030",
+   "scene": "s03",
+   "speaker": "Lan",
+   "text": "The boy with the fan? I broke his grandfather's fan once. Over his grandfather.",
+   "emotion": "dry",
+   "sfx": [],
+   "v": "room_lan",
+   "cam": "close"
+  },
+  {
+   "id": "L031",
+   "scene": "s03",
+   "speaker": "Tao",
+   "text": "He's heard. He's been telling everyone he'll return the favour.",
+   "emotion": "soft",
+   "sfx": [],
+   "v": "room_lan_tao",
+   "cam": "two"
+  },
+  {
+   "id": "L032",
+   "scene": "s04",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "wind",
+    "bell_far"
+   ],
+   "v": "yard",
+   "dur": 1.6,
+   "cam": "pull",
+   "fx": [
+    "leaves"
+   ]
+  },
+  {
+   "id": "L033",
+   "scene": "s04",
+   "speaker": "Narrator",
+   "text": "Master found me in the yard before the bout, doing what I always did when I was frightened.",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "yard_ren",
+   "cam": "close"
+  },
+  {
+   "id": "L034",
+   "scene": "s04",
+   "speaker": "Narrator",
+   "text": "Practising the thing I was already good at.",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "yard_ren",
+   "cam": "close"
+  },
+  {
+   "id": "L035",
+   "scene": "s04",
+   "speaker": "Lan",
+   "text": "Stop that. You're polishing a knife you've already sharpened.",
+   "emotion": "gruff",
+   "sfx": [],
+   "v": "yard_lan",
+   "cam": "close"
+  },
+  {
+   "id": "L036",
+   "scene": "s04",
+   "speaker": "Lan",
+   "text": "Xue Ning beat you because you spent everything at once.",
+   "emotion": "gruff",
+   "sfx": [],
+   "v": "yard_two",
+   "cam": "two"
+  },
+  {
+   "id": "L037",
+   "scene": "s04",
+   "speaker": "Lan",
+   "text": "A lamp that burns all its oil in one breath is a torch. Torches go out.",
+   "emotion": "gruff",
+   "sfx": [],
+   "v": "yard_two",
+   "cam": "two"
+  },
+  {
+   "id": "L038",
+   "scene": "s04",
+   "speaker": "Ren",
+   "text": "Then what do I do?",
+   "emotion": "flat",
+   "sfx": [],
+   "v": "yard_ren",
+   "cam": "close"
+  },
+  {
+   "id": "L039",
+   "scene": "s04",
+   "speaker": "Lan",
+   "text": "Fold it.",
+   "emotion": "gruff",
+   "sfx": [],
+   "v": "yard_lan",
+   "cam": "close",
+   "act": "talk"
+  },
+  {
+   "id": "L040",
+   "scene": "s04",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "flame_whoof",
+    "paper_rustle"
+   ],
+   "v": "yard_lan_fold",
+   "dur": 1.2,
+   "cam": "push",
+   "fx": [
+    "glow"
+   ]
+  },
+  {
+   "id": "L041",
+   "scene": "s04",
+   "speaker": "Narrator",
+   "text": "She held up one hand, and the flame above her palm folded in on itself.",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "yard_lan_fold",
+   "fx": [
+    "glow"
+   ]
+  },
+  {
+   "id": "L042",
+   "scene": "s04",
+   "speaker": "Narrator",
+   "text": "Once. Twice. Like a paper lantern collapsing. It got smaller, and brighter.",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "yard_lan_fold",
+   "fx": [
+    "glow"
+   ]
+  },
+  {
+   "id": "L043",
+   "scene": "s04",
+   "speaker": "Lan",
+   "text": "Old Moonwell trick. Nobody uses it. It hurts, and it looks unimpressive until the moment it doesn't.",
+   "emotion": "gruff",
+   "sfx": [],
+   "v": "yard_lan",
+   "cam": "close"
+  },
+  {
+   "id": "L044",
+   "scene": "s04",
+   "speaker": "Ren",
+   "text": "Who taught you?",
+   "emotion": "flat",
+   "sfx": [],
+   "v": "yard_ren",
+   "cam": "close"
+  },
+  {
+   "id": "L045",
+   "scene": "s04",
+   "speaker": "Lan",
+   "text": "Someone who's dead. Chin up, brat. Again.",
+   "emotion": "gruff",
+   "sfx": [],
+   "v": "yard_lan",
+   "cam": "close"
+  },
+  {
+   "id": "L046",
+   "scene": "s04",
+   "speaker": "Narrator",
+   "text": "Chin up. I listened for the echo inside my head. This time, there wasn't one. That frightened me more.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "yard_ren",
+   "cam": "push"
+  },
+  {
+   "id": "L047",
+   "scene": "s04",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "flame_whoof",
+    "glass_ring"
+   ],
+   "v": "yard_ren_fold",
+   "dur": 1.0,
+   "cam": "push",
+   "fx": [
+    "glow"
+   ]
+  },
+  {
+   "id": "L048",
+   "scene": "s04",
+   "speaker": "System",
+   "text": "Skill draft detected! Folded Flame, stage zero. Warning: this technique is not in your catalogue.",
+   "emotion": "cheerful",
+   "sfx": [
+    "chime"
+   ],
+   "v": "yard_ren_fold",
+   "win": {
+    "kind": "status",
+    "title": "NEW SKILL?",
+    "rows": [
+     "Folded Flame · stage 0",
+     "Source: unknown",
+     "Not in catalogue"
+    ]
+   }
+  },
+  {
+   "id": "L049",
+   "scene": "s05",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "wind",
+    "lanterns"
+   ],
+   "v": "gate_night",
+   "dur": 1.4,
+   "cam": "pull",
+   "fx": [
+    "mist"
+   ]
+  },
+  {
+   "id": "L050",
+   "scene": "s05",
+   "speaker": "Narrator",
+   "text": "Xue Ning came to our gate that evening with the red-lamp envelope in her hand, still sealed.",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "gate_xn",
+   "cam": "close"
+  },
+  {
+   "id": "L051",
+   "scene": "s05",
+   "speaker": "XueNing",
+   "text": "I haven't opened it. The courier said I wouldn't like the handwriting.",
+   "emotion": "calm",
+   "sfx": [],
+   "v": "gate_two",
+   "cam": "two"
+  },
+  {
+   "id": "L052",
+   "scene": "s05",
+   "speaker": "XueNing",
+   "text": "I thought you should be here when I find out why.",
+   "emotion": "calm",
+   "sfx": [],
+   "v": "gate_two",
+   "cam": "two"
+  },
+  {
+   "id": "L053",
+   "scene": "s05",
+   "speaker": "Ren",
+   "text": "Why me?",
+   "emotion": "flat",
+   "sfx": [],
+   "v": "gate_ren",
+   "cam": "close"
+  },
+  {
+   "id": "L054",
+   "scene": "s05",
+   "speaker": "XueNing",
+   "text": "Because it smells like your lamp. Smoke and someone else's oil.",
+   "emotion": "calm",
+   "sfx": [],
+   "v": "gate_xn",
+   "cam": "close"
+  },
+  {
+   "id": "L055",
+   "scene": "s05",
+   "speaker": "Narrator",
+   "text": "She turned it over. In the corner of the seal, pressed into the red wax, was a crescent moon.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "ins_seal",
+   "cam": "push"
+  },
+  {
+   "id": "L056",
+   "scene": "s05",
+   "speaker": "Ren",
+   "text": "That's the Golden Ledger mint.",
+   "emotion": "flat",
+   "sfx": [],
+   "v": "gate_ren",
+   "cam": "close"
+  },
+  {
+   "id": "L057",
+   "scene": "s05",
+   "speaker": "XueNing",
+   "text": "No. The mint copies this. This is older.",
+   "emotion": "calm",
+   "sfx": [],
+   "v": "gate_xn",
+   "cam": "close"
+  },
+  {
+   "id": "L058",
+   "scene": "s05",
+   "speaker": "XueNing",
+   "text": "Win your bout tomorrow, Keeper.",
+   "emotion": "calm",
+   "sfx": [],
+   "v": "gate_xn",
+   "cam": "close"
+  },
+  {
+   "id": "L059",
+   "scene": "s05",
+   "speaker": "XueNing",
+   "text": "If you lose to Mo Qiu, I'll have to open it alone, and I don't think I should.",
+   "emotion": "calm",
+   "sfx": [],
+   "v": "gate_xn",
+   "cam": "close"
+  },
+  {
+   "id": "L060",
+   "scene": "s05",
+   "speaker": "Narrator",
+   "text": "She left. Tao Ming had been standing in the shadow of the gatehouse the whole time. I don't know how long.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "gate_tao",
+   "cam": "push"
+  },
+  {
+   "id": "L061",
+   "scene": "s05",
+   "speaker": "Tao",
+   "text": "Cold night, Senior Brother. I brought you tea.",
+   "emotion": "soft",
+   "sfx": [],
+   "v": "gate_tao",
+   "cam": "close",
+   "act": "give"
+  },
+  {
+   "id": "L062",
+   "scene": "s05",
+   "speaker": "Narrator",
+   "text": "His gloves were dry. It hadn't rained in two days. I don't know why that was the thing that bothered me.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "gate_tao"
+  },
+  {
+   "id": "L063",
+   "scene": "s06",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "crowd",
+    "water_drip"
+   ],
+   "v": "lotus",
+   "dur": 1.4,
+   "cam": "pull",
+   "fx": [
+    "petals"
+   ]
+  },
+  {
+   "id": "L064",
+   "scene": "s06",
+   "speaker": "Announcer",
+   "text": "Ring two, the Lotus Terrace! Lotus Pavilion, Mo Qiu, against Moonwell, Bai Ren!",
+   "emotion": "official",
+   "sfx": [
+    "gong"
+   ],
+   "v": "lt_elder",
+   "cam": "close"
+  },
+  {
+   "id": "L065",
+   "scene": "s06",
+   "speaker": "MoQiu",
+   "text": "Moonwell. The sect that pays its entry fees with church bells.",
+   "emotion": "smug",
+   "sfx": [
+    "crowd_laugh"
+   ],
+   "v": "lt_moqiu",
+   "cam": "close",
+   "act": "laugh"
+  },
+  {
+   "id": "L066",
+   "scene": "s06",
+   "speaker": "MoQiu",
+   "text": "Did you bring your master's fan? I'd like to break it back.",
+   "emotion": "smug",
+   "sfx": [],
+   "v": "lt_moqiu",
+   "cam": "close"
+  },
+  {
+   "id": "L067",
+   "scene": "s06",
+   "speaker": "Ren",
+   "text": "She'd let you.",
+   "emotion": "flat",
+   "sfx": [],
+   "v": "lt_ren",
+   "cam": "close"
+  },
+  {
+   "id": "L068",
+   "scene": "s06",
+   "speaker": "MoQiu",
+   "text": "Lotus Pavilion doesn't fight on wet ground, little lamp boy. Kneel on the edge, and I'll make it quick and dignified.",
+   "emotion": "smug",
+   "sfx": [],
+   "v": "lt_two",
+   "cam": "two"
+  },
+  {
+   "id": "L069",
+   "scene": "s06",
+   "speaker": "Narrator",
+   "text": "He was very handsome, very rich, and standing with his heels half a step from the pond.",
+   "emotion": "dry",
+   "sfx": [],
+   "v": "lt_two",
+   "cam": "two"
+  },
+  {
+   "id": "L070",
+   "scene": "s06",
+   "speaker": "Narrator",
+   "text": "Someone should have told him that years ago.",
+   "emotion": "dry",
+   "sfx": [],
+   "v": "lt_two",
+   "cam": "two"
+  },
+  {
+   "id": "L071",
+   "scene": "s06",
+   "speaker": "Announcer",
+   "text": "Begin!",
+   "emotion": "shout",
+   "sfx": [
+    "gong"
+   ],
+   "v": "lt_elder",
+   "cam": "close"
+  },
+  {
+   "id": "L072",
+   "scene": "s06",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "fan_snap",
+    "whoosh"
+   ],
+   "v": "sk_mq_fan",
+   "dur": 0.5,
+   "fx": [
+    "speedlines",
+    "smear"
+   ]
+  },
+  {
+   "id": "L073",
+   "scene": "s06",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "sword_clash"
+   ],
+   "v": "sk_mq_clash",
+   "dur": 0.45,
+   "cam": "shake",
+   "fx": [
+    "impact",
+    "sparks"
+   ]
+  },
+  {
+   "id": "L074",
+   "scene": "s06",
+   "speaker": "MoQiu",
+   "text": "Hundred Petal Fan! Count them as they cut you!",
+   "emotion": "smug",
+   "sfx": [
+    "whoosh_thin"
+   ],
+   "v": "sk_mq_petals",
+   "fx": [
+    "petals",
+    "speedlines"
+   ]
+  },
+  {
+   "id": "L075",
+   "scene": "s06",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "cloth_snap"
+   ],
+   "v": "sk_ren_wick",
+   "dur": 0.5,
+   "fx": [
+    "afterimage"
+   ]
+  },
+  {
+   "id": "L076",
+   "scene": "s06",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "whoosh"
+   ],
+   "v": "sk_ren_dodge2",
+   "dur": 0.4,
+   "cam": "shake",
+   "fx": [
+    "afterimage",
+    "speedlines"
+   ]
+  },
+  {
+   "id": "L077",
+   "scene": "s06",
+   "speaker": "Narrator",
+   "text": "A hundred petals. Ninety-nine of them were decoration. I stepped around the one that wasn't.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "sk_ren_wick",
+   "fx": [
+    "slowmo"
+   ]
+  },
+  {
+   "id": "L078",
+   "scene": "s06",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "fan_snap",
+    "whoosh_thin"
+   ],
+   "v": "sk_mq_fan2",
+   "dur": 0.4,
+   "fx": [
+    "smear",
+    "speedlines"
+   ]
+  },
+  {
+   "id": "L079",
+   "scene": "s06",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "wood_knock",
+    "impact_small"
+   ],
+   "v": "sk_sheath_tap",
+   "dur": 0.4,
+   "cam": "shake",
+   "fx": [
+    "impact"
+   ]
+  },
+  {
+   "id": "L080",
+   "scene": "s06",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "wood_knock",
+    "impact_small"
+   ],
+   "v": "sk_heel_tap",
+   "dur": 0.4,
+   "cam": "shake",
+   "fx": [
+    "impact"
+   ]
+  },
+  {
+   "id": "L081",
+   "scene": "s06",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "water_splash_big",
+    "crowd_roar"
+   ],
+   "v": "sk_mq_splash",
+   "dur": 1.0,
+   "cam": "shake",
+   "fx": [
+    "splash"
+   ]
+  },
+  {
+   "id": "L082",
+   "scene": "s06",
+   "speaker": "Narrator",
+   "text": "One tap on the wrist for the fan. One on the heel for the dignity. The pond did the rest.",
+   "emotion": "dry",
+   "sfx": [],
+   "v": "sk_mq_pond",
+   "cam": "push"
+  },
+  {
+   "id": "L083",
+   "scene": "s06",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "crowd_laugh",
+    "water_drip"
+   ],
+   "v": "sk_mq_pond",
+   "dur": 1.0,
+   "cam": "close",
+   "act": "shock"
+  },
+  {
+   "id": "L084",
+   "scene": "s06",
+   "speaker": "MoQiu",
+   "text": "You... you can't... my father will...",
+   "emotion": "sputter",
+   "sfx": [],
+   "v": "sk_mq_pond",
+   "cam": "close"
+  },
+  {
+   "id": "L085",
+   "scene": "s06",
+   "speaker": "Lan",
+   "text": "Tell your father the water's lovely. He can come and break my fan himself.",
+   "emotion": "dry",
+   "sfx": [
+    "crowd_laugh"
+   ],
+   "v": "lt_lan",
+   "cam": "close",
+   "act": "smile"
+  },
+  {
+   "id": "L086",
+   "scene": "s06",
+   "speaker": "Announcer",
+   "text": "Mo Qiu has... left the ring. Wetly. Moonwell advances to the finals!",
+   "emotion": "official",
+   "sfx": [
+    "crowd_roar"
+   ],
+   "v": "lt_elder",
+   "cam": "close"
+  },
+  {
+   "id": "L087",
+   "scene": "s06",
+   "speaker": "Jun",
+   "text": "Somebody write it down! Two Moonwell victories involving water this week!",
+   "emotion": "delighted",
+   "sfx": [],
+   "v": "lt_jun",
+   "cam": "close"
+  },
+  {
+   "id": "L088",
+   "scene": "s06",
+   "speaker": "System",
+   "text": "Achievement unlocked! Young Master Dunked. Reward: one enemy for life. Congratulations!",
+   "emotion": "cheerful",
+   "sfx": [
+    "chime"
+   ],
+   "v": "lt_ren",
+   "win": {
+    "kind": "info",
+    "title": "ACHIEVEMENT",
+    "rows": [
+     "Young Master Dunked",
+     "Reward: one lifelong enemy",
+     "Congratulations!"
+    ]
+   }
+  },
+  {
+   "id": "L089",
+   "scene": "s07",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "crowd_far",
+    "water_drip",
+    "bell_far"
+   ],
+   "v": "river_market",
+   "dur": 2.2,
+   "cam": "pan",
+   "fx": [
+    "lanterns"
+   ]
+  },
+  {
+   "id": "L090",
+   "scene": "s07",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "crowd_far"
+   ],
+   "v": "rm_feng",
+   "dur": 2.6,
+   "cam": "push",
+   "fx": [
+    "lanterns"
+   ]
+  },
+  {
+   "id": "L091",
+   "scene": "s07",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "heartbeat"
+   ],
+   "v": "rm_ren_still",
+   "dur": 2.4,
+   "cam": "close",
+   "fx": [
+    "lanterns"
+   ]
+  },
+  {
+   "id": "L092",
+   "scene": "s07",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "crowd_laugh"
+   ],
+   "v": "rm_feng_laugh",
+   "dur": 2.6,
+   "cam": "close",
+   "fx": [
+    "lanterns"
+   ]
+  },
+  {
+   "id": "L093",
+   "scene": "s07",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "foot_slide"
+   ],
+   "v": "rm_ren_step",
+   "dur": 2.2,
+   "cam": "push"
+  },
+  {
+   "id": "L094",
+   "scene": "s07",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "crowd_far",
+    "bell_far"
+   ],
+   "v": "rm_feng_gone",
+   "dur": 2.0,
+   "cam": "pull",
+   "fx": [
+    "lanterns"
+   ]
+  },
+  {
+   "id": "L095",
+   "scene": "s07",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "wind"
+   ],
+   "v": "rm_ren_low_cut",
+   "dur": 2.4,
+   "cam": "close",
+   "act": "look_up"
+  },
+  {
+   "id": "L096",
+   "scene": "s07",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "silence"
+   ],
+   "v": "rm_ren_low_cut",
+   "dur": 1.4,
+   "fx": [
+    "fadeout"
+   ]
+  },
+  {
+   "id": "L097",
+   "scene": "s08",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "wind",
+    "lanterns",
+    "coins"
+   ],
+   "v": "tower_ext",
+   "dur": 1.8,
+   "cam": "tiltup",
+   "fx": [
+    "lanterns"
+   ]
+  },
+  {
+   "id": "L098",
+   "scene": "s08",
+   "speaker": "Narrator",
+   "text": "The Ledger Tower had nine floors, and every one of them was lit.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "tower_ext",
+   "cam": "tiltup",
+   "fx": [
+    "lanterns"
+   ]
+  },
+  {
+   "id": "L099",
+   "scene": "s08",
+   "speaker": "Narrator",
+   "text": "Someone was paying for that much oil. Someone always is.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "tower_ext",
+   "cam": "tiltup",
+   "fx": [
+    "lanterns"
+   ]
+  },
+  {
+   "id": "L100",
+   "scene": "s08",
+   "speaker": "Narrator",
+   "text": "Ah-Mei held my hand the whole way up. Her name was on the guest list. Page one. I'd checked twice.",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "bq_ren_ahmei",
+   "cam": "two"
+  },
+  {
+   "id": "L101",
+   "scene": "s08",
+   "speaker": "JinHao",
+   "text": "The Keeper and his little moon! Come in, come in. Mind the floors. They're polished with interest.",
+   "emotion": "smooth",
+   "sfx": [
+    "coins"
+   ],
+   "v": "bq_jinhao",
+   "cam": "close",
+   "act": "smile"
+  },
+  {
+   "id": "L102",
+   "scene": "s08",
+   "speaker": "AhMei",
+   "text": "Brother Ren, everything here is gold.",
+   "emotion": "awed",
+   "sfx": [],
+   "v": "bq_ahmei",
+   "cam": "close"
+  },
+  {
+   "id": "L103",
+   "scene": "s08",
+   "speaker": "JinHao",
+   "text": "Not everything, little one. Some of it is just very well accounted for.",
+   "emotion": "smooth",
+   "sfx": [],
+   "v": "bq_jinhao",
+   "cam": "close"
+  },
+  {
+   "id": "L104",
+   "scene": "s08",
+   "speaker": "Narrator",
+   "text": "He sat us at the high table, between the sect elders and a man in a mask made of coins who didn't eat, and didn't speak, and didn't take his eyes off Ah-Mei.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "bq_collector",
+   "cam": "push"
+  },
+  {
+   "id": "L105",
+   "scene": "s08",
+   "speaker": "Lan",
+   "text": "Who's the coin purse?",
+   "emotion": "dry",
+   "sfx": [],
+   "v": "bq_lan",
+   "cam": "close"
+  },
+  {
+   "id": "L106",
+   "scene": "s08",
+   "speaker": "JinHao",
+   "text": "The House's champion. He'll be your opponent in the final, Keeper. We call him the Collector. He's very good at endings.",
+   "emotion": "smooth",
+   "sfx": [],
+   "v": "bq_jinhao",
+   "cam": "close"
+  },
+  {
+   "id": "L107",
+   "scene": "s08",
+   "speaker": "JinHao",
+   "text": "Which brings me to business. You've read page one, so let me be plain.",
+   "emotion": "smooth",
+   "sfx": [],
+   "v": "bq_jinhao_ren",
+   "cam": "two"
+  },
+  {
+   "id": "L108",
+   "scene": "s08",
+   "speaker": "JinHao",
+   "text": "Sixty-one years. The girl's. Recorded against your name. I can't forgive it, Keeper. Debts aren't forgiven. They're transferred.",
+   "emotion": "smooth",
+   "sfx": [],
+   "v": "bq_jinhao",
+   "cam": "close"
+  },
+  {
+   "id": "L109",
+   "scene": "s08",
+   "speaker": "JinHao",
+   "text": "Lose the final, and I'll move the account to someone who won't miss it.",
+   "emotion": "smooth",
+   "sfx": [],
+   "v": "bq_jinhao",
+   "cam": "close",
+   "act": "smile"
+  },
+  {
+   "id": "L110",
+   "scene": "s08",
+   "speaker": "JinHao",
+   "text": "A beggar. A criminal. A Lotus Pavilion heir, perhaps. The girl walks home.",
+   "emotion": "smooth",
+   "sfx": [],
+   "v": "bq_jinhao",
+   "cam": "close"
+  },
+  {
+   "id": "L111",
+   "scene": "s08",
+   "speaker": "Narrator",
+   "text": "At the far end of the table, Mo Qiu sat in a borrowed robe with his hair still damp.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "bq_moqiu",
+   "cam": "push"
+  },
+  {
+   "id": "L112",
+   "scene": "s08",
+   "speaker": "Narrator",
+   "text": "Jin Hao let his eyes rest on him a moment too long.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "bq_moqiu",
+   "cam": "push"
+  },
+  {
+   "id": "L113",
+   "scene": "s08",
+   "speaker": "MoQiu",
+   "text": "Why is he looking at me like that?",
+   "emotion": "sputter",
+   "sfx": [],
+   "v": "bq_moqiu",
+   "cam": "close"
+  },
+  {
+   "id": "L114",
+   "scene": "s08",
+   "speaker": "JinHao",
+   "text": "Because you lost to a sheath, young master, and your father hasn't paid for the robe.",
+   "emotion": "smooth",
+   "sfx": [],
+   "v": "bq_jinhao",
+   "cam": "close",
+   "act": "smile"
+  },
+  {
+   "id": "L115",
+   "scene": "s08",
+   "speaker": "JinHao",
+   "text": "Accounts have a way of finding the people who can't afford them.",
+   "emotion": "smooth",
+   "sfx": [],
+   "v": "bq_jinhao",
+   "cam": "close"
+  },
+  {
+   "id": "L116",
+   "scene": "s08",
+   "speaker": "Narrator",
+   "text": "Mo Qiu went white. For a moment, I almost liked him.",
+   "emotion": "dry",
+   "sfx": [],
+   "v": "bq_moqiu",
+   "cam": "close"
+  },
+  {
+   "id": "L117",
+   "scene": "s08",
+   "speaker": "Narrator",
+   "text": "Then he glared at me as if it were my fault, and the moment passed.",
+   "emotion": "dry",
+   "sfx": [],
+   "v": "bq_moqiu",
+   "cam": "close"
+  },
+  {
+   "id": "L118",
+   "scene": "s08",
+   "speaker": "Ren",
+   "text": "And if I win?",
+   "emotion": "flat",
+   "sfx": [],
+   "v": "bq_ren",
+   "cam": "close"
+  },
+  {
+   "id": "L119",
+   "scene": "s08",
+   "speaker": "JinHao",
+   "text": "Then the account closes on schedule. With interest. Winners always pay more, Keeper. That's what makes it a prize.",
+   "emotion": "smooth",
+   "sfx": [],
+   "v": "bq_jinhao",
+   "cam": "close"
+  },
+  {
+   "id": "L120",
+   "scene": "s08",
+   "speaker": "Narrator",
+   "text": "It was a beautiful offer. It was clean, and it was fair, and it put someone else's name in the dark instead of hers.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "bq_ren",
+   "cam": "push"
+  },
+  {
+   "id": "L121",
+   "scene": "s08",
+   "speaker": "Narrator",
+   "text": "That was what made it his.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "bq_ren",
+   "cam": "push"
+  },
+  {
+   "id": "L122",
+   "scene": "s08",
+   "speaker": "Ren",
+   "text": "No.",
+   "emotion": "flat",
+   "sfx": [],
+   "v": "bq_ren",
+   "cam": "close"
+  },
+  {
+   "id": "L123",
+   "scene": "s08",
+   "speaker": "JinHao",
+   "text": "You keep saying that word as if it were free.",
+   "emotion": "smooth",
+   "sfx": [
+    "coins"
+   ],
+   "v": "bq_jinhao",
+   "cam": "close"
+  },
+  {
+   "id": "L124",
+   "scene": "s08",
+   "speaker": "Narrator",
+   "text": "He tapped the table twice. Every lantern on the ninth floor went out at once.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "bq_dark",
+   "cam": "pull"
+  },
+  {
+   "id": "L125",
+   "scene": "s08",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "snuff",
+    "glass_ring"
+   ],
+   "v": "bq_dark",
+   "dur": 0.8,
+   "fx": [
+    "flash"
+   ]
+  },
+  {
+   "id": "L126",
+   "scene": "s09",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "chain_whip",
+    "whoosh"
+   ],
+   "v": "st_dark",
+   "dur": 0.6,
+   "cam": "shake",
+   "fx": [
+    "speedlines"
+   ]
+  },
+  {
+   "id": "L127",
+   "scene": "s09",
+   "speaker": "Eel",
+   "text": "Evening again, little Keeper. The House hired us for the stairs. Nine floors. We're billing by the step.",
+   "emotion": "grin",
+   "sfx": [],
+   "v": "st_eel",
+   "cam": "close"
+  },
+  {
+   "id": "L128",
+   "scene": "s09",
+   "speaker": "Lan",
+   "text": "Ren. Take the girl. Tao, the side door. Jun, stop looking at the duck.",
+   "emotion": "gruff",
+   "sfx": [],
+   "v": "st_lan",
+   "cam": "close"
+  },
+  {
+   "id": "L129",
+   "scene": "s09",
+   "speaker": "Narrator",
+   "text": "Tao Ming knew where the side door was. He'd never been in the tower. I filed that away too.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "st_tao",
+   "cam": "close"
+  },
+  {
+   "id": "L130",
+   "scene": "s09",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "whoosh"
+   ],
+   "v": "st_diver_dash",
+   "dur": 0.5,
+   "fx": [
+    "speedlines",
+    "smear"
+   ]
+  },
+  {
+   "id": "L131",
+   "scene": "s09",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "sword_draw",
+    "whoosh_thin"
+   ],
+   "v": "st_lan_cut1",
+   "dur": 0.45,
+   "cam": "shake",
+   "fx": [
+    "smear"
+   ]
+  },
+  {
+   "id": "L132",
+   "scene": "s09",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "impact_med",
+    "body_fall"
+   ],
+   "v": "st_lan_hit1",
+   "dur": 0.4,
+   "cam": "shake",
+   "fx": [
+    "impact",
+    "sparks"
+   ]
+  },
+  {
+   "id": "L133",
+   "scene": "s09",
+   "speaker": "Narrator",
+   "text": "Master had one working arm. She didn't seem to have been told.",
+   "emotion": "dry",
+   "sfx": [],
+   "v": "st_lan_cut1",
+   "fx": [
+    "slowmo"
+   ]
+  },
+  {
+   "id": "L134",
+   "scene": "s09",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "whoosh",
+    "impact_big"
+   ],
+   "v": "st_lan_kick",
+   "dur": 0.45,
+   "cam": "shake",
+   "fx": [
+    "impact"
+   ]
+  },
+  {
+   "id": "L135",
+   "scene": "s09",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "wood_crash",
+    "body_fall"
+   ],
+   "v": "st_lan_hit2",
+   "dur": 0.4,
+   "cam": "shake",
+   "fx": [
+    "impact",
+    "sparks"
+   ]
+  },
+  {
+   "id": "L136",
+   "scene": "s09",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "cloth_snap",
+    "whoosh"
+   ],
+   "v": "st_lan_spin",
+   "dur": 0.5,
+   "fx": [
+    "afterimage",
+    "speedlines"
+   ]
+  },
+  {
+   "id": "L137",
+   "scene": "s09",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "impact_med"
+   ],
+   "v": "st_lan_hit3",
+   "dur": 0.4,
+   "cam": "shake",
+   "fx": [
+    "impact",
+    "sparks"
+   ]
+  },
+  {
+   "id": "L138",
+   "scene": "s09",
+   "speaker": "Lan",
+   "text": "Who's next? I've got another floor of patience.",
+   "emotion": "gruff",
+   "sfx": [],
+   "v": "st_lan",
+   "cam": "close"
+  },
+  {
+   "id": "L139",
+   "scene": "s09",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "armor_clank",
+    "whoosh"
+   ],
+   "v": "st_guard_rush",
+   "dur": 0.5,
+   "cam": "shake",
+   "fx": [
+    "speedlines"
+   ]
+  },
+  {
+   "id": "L140",
+   "scene": "s09",
+   "speaker": "Narrator",
+   "text": "Tower guards, this time. Four of them, in lacquered armour, with spears long enough to make the stairwell feel small.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "st_guard_rush",
+   "fx": [
+    "speedlines"
+   ]
+  },
+  {
+   "id": "L141",
+   "scene": "s09",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "sword_clash",
+    "impact_med"
+   ],
+   "v": "st_lan_parry",
+   "dur": 0.45,
+   "cam": "shake",
+   "fx": [
+    "impact",
+    "sparks"
+   ]
+  },
+  {
+   "id": "L142",
+   "scene": "s09",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "whoosh_thin",
+    "wood_crash"
+   ],
+   "v": "st_lan_cut2",
+   "dur": 0.4,
+   "cam": "shake",
+   "fx": [
+    "smear",
+    "debris"
+   ]
+  },
+  {
+   "id": "L143",
+   "scene": "s09",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "impact_big",
+    "armor_clank"
+   ],
+   "v": "st_lan_hit4",
+   "dur": 0.4,
+   "cam": "shake",
+   "fx": [
+    "impact",
+    "sparks"
+   ]
+  },
+  {
+   "id": "L144",
+   "scene": "s09",
+   "speaker": "Narrator",
+   "text": "She cut the spears, not the men. Four shafts, one stroke. The guards were left holding very expensive walking sticks.",
+   "emotion": "dry",
+   "sfx": [],
+   "v": "st_lan_cut2",
+   "fx": [
+    "slowmo"
+   ]
+  },
+  {
+   "id": "L145",
+   "scene": "s09",
+   "speaker": "Lan",
+   "text": "Go home. Tell Jin Hao the stairs were slippery.",
+   "emotion": "gruff",
+   "sfx": [],
+   "v": "st_lan",
+   "cam": "close"
+  },
+  {
+   "id": "L146",
+   "scene": "s09",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "cloth_snap",
+    "whoosh_thin"
+   ],
+   "v": "st_xn_flip",
+   "dur": 0.5,
+   "fx": [
+    "afterimage",
+    "speedlines"
+   ]
+  },
+  {
+   "id": "L147",
+   "scene": "s09",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "whoosh_thin",
+    "impact_small"
+   ],
+   "v": "st_xn_cut",
+   "dur": 0.4,
+   "cam": "shake",
+   "fx": [
+    "smear",
+    "impact"
+   ]
+  },
+  {
+   "id": "L148",
+   "scene": "s09",
+   "speaker": "XueNing",
+   "text": "Eight hundred and ninety-nine plus nothing. Stairs don't count.",
+   "emotion": "calm",
+   "sfx": [
+    "bead_click"
+   ],
+   "v": "st_xn",
+   "cam": "close",
+   "act": "click"
+  },
+  {
+   "id": "L149",
+   "scene": "s09",
+   "speaker": "Narrator",
+   "text": "Xue Ning came down the outside of the tower, from balcony to balcony, and took two divers off the landing without drawing more than an inch of steel.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "st_xn",
+   "cam": "push"
+  },
+  {
+   "id": "L150",
+   "scene": "s09",
+   "speaker": "Narrator",
+   "text": "She wasn't spending strokes. She was saving one.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "st_xn",
+   "cam": "push"
+  },
+  {
+   "id": "L151",
+   "scene": "s09",
+   "speaker": "Narrator",
+   "text": "Floor eight. Floor seven. She went down the stairs like a landslide that had learned manners.",
+   "emotion": "dry",
+   "sfx": [],
+   "v": "st_lan_run",
+   "cam": "push"
+  },
+  {
+   "id": "L152",
+   "scene": "s09",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "whoosh"
+   ],
+   "v": "st_ren_dash",
+   "dur": 0.5,
+   "fx": [
+    "speedlines",
+    "afterimage"
+   ]
+  },
+  {
+   "id": "L153",
+   "scene": "s09",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "wood_knock",
+    "impact_small"
+   ],
+   "v": "st_ren_hit",
+   "dur": 0.4,
+   "cam": "shake",
+   "fx": [
+    "impact"
+   ]
+  },
+  {
+   "id": "L154",
+   "scene": "s09",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "water_whip",
+    "whoosh"
+   ],
+   "v": "st_eel_whip",
+   "dur": 0.5,
+   "cam": "shake",
+   "fx": [
+    "smear",
+    "speedlines"
+   ]
+  },
+  {
+   "id": "L155",
+   "scene": "s09",
+   "speaker": "Eel",
+   "text": "Black Undertow! The water remembers your face, Keeper!",
+   "emotion": "grin",
+   "sfx": [],
+   "v": "st_eel_whip",
+   "fx": [
+    "speedlines"
+   ]
+  },
+  {
+   "id": "L156",
+   "scene": "s09",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "water_splash_big",
+    "impact_med"
+   ],
+   "v": "st_ren_guard",
+   "dur": 0.4,
+   "cam": "shake",
+   "fx": [
+    "impact",
+    "splash"
+   ]
+  },
+  {
+   "id": "L157",
+   "scene": "s09",
+   "speaker": "Narrator",
+   "text": "I had Ah-Mei on my back and a sword I couldn't swing without hitting a nine-year-old. So I folded the flame.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "st_ren_fold",
+   "cam": "push",
+   "fx": [
+    "glow"
+   ]
+  },
+  {
+   "id": "L158",
+   "scene": "s09",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "flame_whoof",
+    "glass_ring"
+   ],
+   "v": "st_ren_fold",
+   "dur": 0.9,
+   "cam": "push",
+   "fx": [
+    "glow"
+   ]
+  },
+  {
+   "id": "L159",
+   "scene": "s09",
+   "speaker": "System",
+   "text": "Folded Flame, stage zero! Output: very small! Very hot!",
+   "emotion": "cheerful",
+   "sfx": [
+    "chime"
+   ],
+   "v": "st_ren_fold",
+   "win": {
+    "kind": "status",
+    "title": "SKILL",
+    "rows": [
+     "Folded Flame · stage 0",
+     "Output: very small",
+     "Temperature: very hot"
+    ]
+   }
+  },
+  {
+   "id": "L160",
+   "scene": "s09",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "impact_big",
+    "steam_hiss"
+   ],
+   "v": "st_fold_hit",
+   "dur": 0.4,
+   "cam": "shake",
+   "fx": [
+    "impact",
+    "sparks",
+    "flash"
+   ]
+  },
+  {
+   "id": "L161",
+   "scene": "s09",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "steam_hiss",
+    "water_collapse"
+   ],
+   "v": "st_eel_steam",
+   "dur": 0.8,
+   "cam": "shake",
+   "fx": [
+    "steam"
+   ]
+  },
+  {
+   "id": "L162",
+   "scene": "s09",
+   "speaker": "Narrator",
+   "text": "Water doesn't remember anything when you boil it.",
+   "emotion": "dry",
+   "sfx": [],
+   "v": "st_eel_steam",
+   "fx": [
+    "steam"
+   ]
+  },
+  {
+   "id": "L163",
+   "scene": "s09",
+   "speaker": "Eel",
+   "text": "That... wasn't on the invoice.",
+   "emotion": "pained",
+   "sfx": [],
+   "v": "st_eel",
+   "cam": "close"
+  },
+  {
+   "id": "L164",
+   "scene": "s09",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "whoosh"
+   ],
+   "v": "st_diver_dash2",
+   "dur": 0.5,
+   "fx": [
+    "speedlines",
+    "smear"
+   ]
+  },
+  {
+   "id": "L165",
+   "scene": "s09",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "paper_rustle",
+    "pop"
+   ],
+   "v": "st_jun_throw",
+   "dur": 0.4,
+   "cam": "shake",
+   "fx": [
+    "flash"
+   ]
+  },
+  {
+   "id": "L166",
+   "scene": "s09",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "duck_quack",
+    "impact_big"
+   ],
+   "v": "st_duck",
+   "dur": 0.6,
+   "cam": "shake",
+   "fx": [
+    "flash",
+    "impact"
+   ]
+  },
+  {
+   "id": "L167",
+   "scene": "s09",
+   "speaker": "Jun",
+   "text": "Second edition! Louder!",
+   "emotion": "delighted",
+   "sfx": [],
+   "v": "st_jun",
+   "cam": "close"
+  },
+  {
+   "id": "L168",
+   "scene": "s09",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "jade_chime",
+    "impact_big"
+   ],
+   "v": "st_tao_palm",
+   "dur": 0.45,
+   "cam": "shake",
+   "fx": [
+    "impact"
+   ]
+  },
+  {
+   "id": "L169",
+   "scene": "s09",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "body_fall",
+    "wood_crash"
+   ],
+   "v": "st_tao_hit",
+   "dur": 0.4,
+   "cam": "shake",
+   "fx": [
+    "impact",
+    "sparks"
+   ]
+  },
+  {
+   "id": "L170",
+   "scene": "s09",
+   "speaker": "Narrator",
+   "text": "Tao Ming took the last two at the side door. Jade Rain Palm, third stage.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "st_tao",
+   "cam": "close"
+  },
+  {
+   "id": "L171",
+   "scene": "s09",
+   "speaker": "Narrator",
+   "text": "He didn't lose in four moves this time. He didn't lose at all.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "st_tao",
+   "cam": "close"
+  },
+  {
+   "id": "L172",
+   "scene": "s09",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "sword_sheathe",
+    "rain"
+   ],
+   "v": "st_lan_last",
+   "dur": 0.9,
+   "cam": "push",
+   "act": "breathe"
+  },
+  {
+   "id": "L173",
+   "scene": "s09",
+   "speaker": "Lan",
+   "text": "Count heads.",
+   "emotion": "gruff",
+   "sfx": [],
+   "v": "st_lan",
+   "cam": "close"
+  },
+  {
+   "id": "L174",
+   "scene": "s09",
+   "speaker": "Jun",
+   "text": "Five! Six with the duck.",
+   "emotion": "panting",
+   "sfx": [],
+   "v": "st_jun",
+   "cam": "close"
+  },
+  {
+   "id": "L175",
+   "scene": "s09",
+   "speaker": "Narrator",
+   "text": "The Eel was gone. So were the two divers Tao had dropped at the door.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "st_tao",
+   "cam": "push"
+  },
+  {
+   "id": "L176",
+   "scene": "s09",
+   "speaker": "Narrator",
+   "text": "Nobody had seen them leave. Tao had been standing in the doorway the whole time.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "st_tao",
+   "cam": "push"
+  },
+  {
+   "id": "L177",
+   "scene": "s10",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "wind",
+    "lanterns"
+   ],
+   "v": "roof7",
+   "dur": 1.6,
+   "cam": "pull",
+   "fx": [
+    "mist"
+   ]
+  },
+  {
+   "id": "L178",
+   "scene": "s10",
+   "speaker": "Narrator",
+   "text": "We opened the letter on the inn roof. Xue Ning, Yin Yu, and me.",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "roof_three",
+   "cam": "wide"
+  },
+  {
+   "id": "L179",
+   "scene": "s10",
+   "speaker": "Narrator",
+   "text": "Three people with nothing above their heads, and one envelope.",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "roof_three",
+   "cam": "wide"
+  },
+  {
+   "id": "L180",
+   "scene": "s10",
+   "speaker": "XueNing",
+   "text": "Your hands are shaking, Keeper.",
+   "emotion": "calm",
+   "sfx": [],
+   "v": "roof_xn",
+   "cam": "close"
+  },
+  {
+   "id": "L181",
+   "scene": "s10",
+   "speaker": "Ren",
+   "text": "It's cold.",
+   "emotion": "flat",
+   "sfx": [],
+   "v": "roof_ren",
+   "cam": "close"
+  },
+  {
+   "id": "L182",
+   "scene": "s10",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "paper_rustle"
+   ],
+   "v": "ins_letter7",
+   "dur": 1.2,
+   "cam": "push",
+   "fx": [
+    "slowmo"
+   ]
+  },
+  {
+   "id": "L183",
+   "scene": "s10",
+   "speaker": "Narrator",
+   "text": "It wasn't cold. I knew the handwriting from the first stroke. I'd been writing it for forty years.",
+   "emotion": "heavy",
+   "sfx": [],
+   "v": "ins_letter7",
+   "cam": "push"
+  },
+  {
+   "id": "L184",
+   "scene": "s10",
+   "speaker": "Narrator",
+   "text": "It was mine.",
+   "emotion": "heavy",
+   "sfx": [],
+   "v": "roof_ren",
+   "cam": "close"
+  },
+  {
+   "id": "L185",
+   "scene": "s10",
+   "speaker": "YinYu",
+   "text": "I told you that you wouldn't like it.",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "roof_yinyu",
+   "cam": "close"
+  },
+  {
+   "id": "L186",
+   "scene": "s10",
+   "speaker": "Ren",
+   "text": "When did I write this? I don't remember writing this.",
+   "emotion": "tense",
+   "sfx": [],
+   "v": "roof_ren",
+   "cam": "close"
+  },
+  {
+   "id": "L187",
+   "scene": "s10",
+   "speaker": "YinYu",
+   "text": "You wouldn't. You wrote it on the last night of your first life, on the Abyss Bridge, with your own blood for ink.",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "roof_yinyu",
+   "cam": "close"
+  },
+  {
+   "id": "L188",
+   "scene": "s10",
+   "speaker": "YinYu",
+   "text": "Then you gave it to me and asked me to wait.",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "roof_yinyu",
+   "cam": "close"
+  },
+  {
+   "id": "L189",
+   "scene": "s10",
+   "speaker": "YinYu",
+   "text": "I'm a courier, Keeper. I carry the letters people write when they know they won't get to say it themselves.",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "roof_yinyu",
+   "cam": "push"
+  },
+  {
+   "id": "L190",
+   "scene": "s10",
+   "speaker": "YinYu",
+   "text": "I've been waiting forty years for this one to have someone to read it.",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "roof_yinyu",
+   "cam": "push"
+  },
+  {
+   "id": "L191",
+   "scene": "s10",
+   "speaker": "XueNing",
+   "text": "Forty years. You don't look forty.",
+   "emotion": "calm",
+   "sfx": [],
+   "v": "roof_xn",
+   "cam": "close"
+  },
+  {
+   "id": "L192",
+   "scene": "s10",
+   "speaker": "YinYu",
+   "text": "Couriers don't age while they're holding mail. It's the only perk of the job.",
+   "emotion": "amused",
+   "sfx": [],
+   "v": "roof_yinyu",
+   "cam": "close",
+   "act": "smile"
+  },
+  {
+   "id": "L193",
+   "scene": "s10",
+   "speaker": "Narrator",
+   "text": "Not this body's hand. The old one.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "roof_ren",
+   "cam": "push"
+  },
+  {
+   "id": "L194",
+   "scene": "s10",
+   "speaker": "Narrator",
+   "text": "The one that died on the Abyss Bridge with a burnt-out lamp and nobody left to bury him.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "roof_ren",
+   "cam": "push"
+  },
+  {
+   "id": "L195",
+   "scene": "s10",
+   "speaker": "Narrator",
+   "text": "Xue Ning read it aloud, because I couldn't.",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "roof_xn",
+   "cam": "close"
+  },
+  {
+   "id": "L196",
+   "scene": "s10",
+   "speaker": "XueNing",
+   "text": "To the sword with no lamp.",
+   "emotion": "calm",
+   "sfx": [],
+   "v": "ins_letter7",
+   "cam": "close"
+  },
+  {
+   "id": "L197",
+   "scene": "s10",
+   "speaker": "XueNing",
+   "text": "When he looks above your head and sees nothing, tell him the truth he won't ask for.",
+   "emotion": "calm",
+   "sfx": [],
+   "v": "ins_letter7",
+   "cam": "close"
+  },
+  {
+   "id": "L198",
+   "scene": "s10",
+   "speaker": "XueNing",
+   "text": "His new lamp was lit with borrowed oil. Sixty-one years of it. The girl's.",
+   "emotion": "calm",
+   "sfx": [],
+   "v": "roof_xn",
+   "cam": "close"
+  },
+  {
+   "id": "L199",
+   "scene": "s10",
+   "speaker": "XueNing",
+   "text": "He is not her debtor. He is her debt. Every day he lives, she is paying for it.",
+   "emotion": "calm",
+   "sfx": [],
+   "v": "roof_xn",
+   "cam": "close"
+  },
+  {
+   "id": "L200",
+   "scene": "s10",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "heartbeat",
+    "glass_ring"
+   ],
+   "v": "roof_ren",
+   "dur": 1.4,
+   "cam": "push",
+   "fx": [
+    "glitch"
+   ]
+  },
+  {
+   "id": "L201",
+   "scene": "s10",
+   "speaker": "System",
+   "text": "Correct! Account holder: Bai Ren. Funding source: Ah-Mei, sixty-one years. On the day of Ascension, the remainder transfers in full!",
+   "emotion": "cheerful",
+   "sfx": [
+    "chime",
+    "glitch"
+   ],
+   "v": "roof_ren",
+   "fx": [
+    "glitch"
+   ],
+   "win": {
+    "kind": "redink",
+    "title": "ACCOUNT",
+    "rows": [
+     "HOLDER: BAI REN",
+     "FUNDED BY: AH-MEI",
+     "Transfer on Ascension"
+    ]
+   }
+  },
+  {
+   "id": "L202",
+   "scene": "s10",
+   "speaker": "Narrator",
+   "text": "Six days, the System had said. I'd thought it was counting down to her death.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "roof_ren",
+   "cam": "close"
+  },
+  {
+   "id": "L203",
+   "scene": "s10",
+   "speaker": "Narrator",
+   "text": "It was counting down to my life.",
+   "emotion": "heavy",
+   "sfx": [],
+   "v": "roof_ren",
+   "cam": "push"
+  },
+  {
+   "id": "L204",
+   "scene": "s10",
+   "speaker": "XueNing",
+   "text": "There's a second page.",
+   "emotion": "calm",
+   "sfx": [],
+   "v": "roof_xn",
+   "cam": "close"
+  },
+  {
+   "id": "L205",
+   "scene": "s10",
+   "speaker": "XueNing",
+   "text": "The ledger closes at the final bell of the finals.",
+   "emotion": "calm",
+   "sfx": [],
+   "v": "ins_letter7",
+   "cam": "close"
+  },
+  {
+   "id": "L206",
+   "scene": "s10",
+   "speaker": "XueNing",
+   "text": "If the holder is standing when it rings, the transfer completes. If he isn't, it fails.",
+   "emotion": "calm",
+   "sfx": [],
+   "v": "ins_letter7",
+   "cam": "close"
+  },
+  {
+   "id": "L207",
+   "scene": "s10",
+   "speaker": "YinYu",
+   "text": "So Jin Hao wasn't lying. Lose, and she lives.",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "roof_yinyu",
+   "cam": "close"
+  },
+  {
+   "id": "L208",
+   "scene": "s10",
+   "speaker": "Ren",
+   "text": "He said he'd move the debt to someone else.",
+   "emotion": "flat",
+   "sfx": [],
+   "v": "roof_ren",
+   "cam": "close"
+  },
+  {
+   "id": "L209",
+   "scene": "s10",
+   "speaker": "XueNing",
+   "text": "He would. And then he'd own two lamps instead of one. That's not a loss, Keeper. That's a merger.",
+   "emotion": "calm",
+   "sfx": [],
+   "v": "roof_xn",
+   "cam": "close"
+  },
+  {
+   "id": "L210",
+   "scene": "s10",
+   "speaker": "Narrator",
+   "text": "The last line was written smaller, the way I write when I'm ashamed. Don't trust the hands that are always clean.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "ins_letter7",
+   "cam": "push"
+  },
+  {
+   "id": "L211",
+   "scene": "s10",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "wind"
+   ],
+   "v": "roof_tao_below",
+   "dur": 1.0,
+   "cam": "tiltup",
+   "fx": [
+    "mist"
+   ]
+  },
+  {
+   "id": "L212",
+   "scene": "s10",
+   "speaker": "Narrator",
+   "text": "Below us, in the courtyard, Tao Ming was washing his gloves in the well. Very carefully. Both pairs.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "roof_tao_below",
+   "cam": "push"
+  },
+  {
+   "id": "L213",
+   "scene": "s11",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "crickets",
+    "wind"
+   ],
+   "v": "inn_room_night",
+   "dur": 1.4,
+   "cam": "pull",
+   "fx": [
+    "lanterns"
+   ]
+  },
+  {
+   "id": "L214",
+   "scene": "s11",
+   "speaker": "Narrator",
+   "text": "I didn't sleep. Ah-Mei did, with the crooked lantern on her pillow so I could find it.",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "room_ahmei_sleep",
+   "cam": "close"
+  },
+  {
+   "id": "L215",
+   "scene": "s11",
+   "speaker": "Jun",
+   "text": "You've got the face again. The one Master says ends with somebody else's grave.",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "night_jun",
+   "cam": "close"
+  },
+  {
+   "id": "L216",
+   "scene": "s11",
+   "speaker": "Ren",
+   "text": "Jun. If something happens tomorrow, the north stairs behind the arena go down to the river. Remember them.",
+   "emotion": "flat",
+   "sfx": [],
+   "v": "night_two",
+   "cam": "two"
+  },
+  {
+   "id": "L217",
+   "scene": "s11",
+   "speaker": "Jun",
+   "text": "Why would I need the north stairs?",
+   "emotion": "confused",
+   "sfx": [],
+   "v": "night_jun",
+   "cam": "close"
+  },
+  {
+   "id": "L218",
+   "scene": "s11",
+   "speaker": "Narrator",
+   "text": "Because in my first life, you held them alone at nineteen, and you didn't come back up.",
+   "emotion": "heavy",
+   "sfx": [],
+   "v": "night_ren",
+   "cam": "push"
+  },
+  {
+   "id": "L219",
+   "scene": "s11",
+   "speaker": "Ren",
+   "text": "Just remember them.",
+   "emotion": "flat",
+   "sfx": [],
+   "v": "night_ren",
+   "cam": "close"
+  },
+  {
+   "id": "L220",
+   "scene": "s11",
+   "speaker": "Jun",
+   "text": "Fine. North stairs. River. Duck. I'll write it on my sleeve.",
+   "emotion": "warm",
+   "sfx": [],
+   "v": "night_jun",
+   "cam": "close"
+  },
+  {
+   "id": "L221",
+   "scene": "s11",
+   "speaker": "Narrator",
+   "text": "He actually did. In ink.",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "night_jun",
+   "cam": "push"
+  },
+  {
+   "id": "L222",
+   "scene": "s11",
+   "speaker": "Narrator",
+   "text": "Master made him scrub it off in the morning, and he refused, and that was the last ordinary argument our sect had for a long time.",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "night_jun",
+   "cam": "push"
+  },
+  {
+   "id": "L223",
+   "scene": "s11b",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "crickets",
+    "wind"
+   ],
+   "v": "yard_night",
+   "dur": 1.4,
+   "cam": "pull",
+   "fx": [
+    "mist"
+   ]
+  },
+  {
+   "id": "L224",
+   "scene": "s11b",
+   "speaker": "Narrator",
+   "text": "Master was in the yard, practising with her left hand in the dark.",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "yard_lan_night",
+   "cam": "close"
+  },
+  {
+   "id": "L225",
+   "scene": "s11b",
+   "speaker": "Narrator",
+   "text": "She'd been doing it every night for eleven years. I'd never once seen her start.",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "yard_lan_night",
+   "cam": "close"
+  },
+  {
+   "id": "L226",
+   "scene": "s11b",
+   "speaker": "Lan",
+   "text": "Can't sleep either, brat?",
+   "emotion": "gruff",
+   "sfx": [],
+   "v": "yard_lan_night",
+   "cam": "close"
+  },
+  {
+   "id": "L227",
+   "scene": "s11b",
+   "speaker": "Ren",
+   "text": "Master. How did you lose the arm?",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "yard_two_night",
+   "cam": "two"
+  },
+  {
+   "id": "L228",
+   "scene": "s11b",
+   "speaker": "Lan",
+   "text": "I didn't lose it. I know exactly where it is. It's on the end of my shoulder, being useless.",
+   "emotion": "dry",
+   "sfx": [],
+   "v": "yard_lan_night",
+   "cam": "close"
+  },
+  {
+   "id": "L229",
+   "scene": "s11b",
+   "speaker": "Lan",
+   "text": "Golden Ledger House. Eleven years ago, Moonwell borrowed against its own future to buy medicine for a plague in the lower town.",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "yard_lan_night",
+   "cam": "push"
+  },
+  {
+   "id": "L230",
+   "scene": "s11b",
+   "speaker": "Lan",
+   "text": "The House sent a man in a coin mask to collect.",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "yard_lan_night",
+   "cam": "push"
+  },
+  {
+   "id": "L231",
+   "scene": "s11b",
+   "speaker": "Lan",
+   "text": "I fought him on the Moonwell steps for a night and a day.",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "yard_lan_night",
+   "cam": "close"
+  },
+  {
+   "id": "L232",
+   "scene": "s11b",
+   "speaker": "Lan",
+   "text": "He couldn't take the sect. So he took the arm instead. Called it interest.",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "yard_lan_night",
+   "cam": "close"
+  },
+  {
+   "id": "L233",
+   "scene": "s11b",
+   "speaker": "Narrator",
+   "text": "In my first life, she'd told me she fell off a roof. I'd believed her for twenty years.",
+   "emotion": "heavy",
+   "sfx": [],
+   "v": "yard_ren_night",
+   "cam": "close"
+  },
+  {
+   "id": "L234",
+   "scene": "s11b",
+   "speaker": "Ren",
+   "text": "The same man fights me tomorrow.",
+   "emotion": "flat",
+   "sfx": [],
+   "v": "yard_two_night",
+   "cam": "two"
+  },
+  {
+   "id": "L235",
+   "scene": "s11b",
+   "speaker": "Lan",
+   "text": "I know. I've known since the bracket went up. Listen to me.",
+   "emotion": "gruff",
+   "sfx": [],
+   "v": "yard_lan_night",
+   "cam": "close"
+  },
+  {
+   "id": "L236",
+   "scene": "s11b",
+   "speaker": "Lan",
+   "text": "He can't be hurt by qi. His chains run on other people's years.",
+   "emotion": "gruff",
+   "sfx": [],
+   "v": "yard_lan_night",
+   "cam": "close"
+  },
+  {
+   "id": "L237",
+   "scene": "s11b",
+   "speaker": "Lan",
+   "text": "But fire that small, folded that tight, doesn't burn qi. It burns things. Chains are things.",
+   "emotion": "gruff",
+   "sfx": [],
+   "v": "yard_lan_night",
+   "cam": "close"
+  },
+  {
+   "id": "L238",
+   "scene": "s11b",
+   "speaker": "Ren",
+   "text": "You knew. When you taught me the Folded Flame. You knew who it was for.",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "yard_ren_night",
+   "cam": "close"
+  },
+  {
+   "id": "L239",
+   "scene": "s11b",
+   "speaker": "Lan",
+   "text": "I'm your master, brat. Knowing who things are for is the whole job.",
+   "emotion": "warm",
+   "sfx": [],
+   "v": "yard_lan_night",
+   "cam": "close",
+   "act": "smile"
+  },
+  {
+   "id": "L240",
+   "scene": "s11b",
+   "speaker": "Narrator",
+   "text": "She ruffled my hair with her bad hand.",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "yard_two_night",
+   "cam": "push"
+  },
+  {
+   "id": "L241",
+   "scene": "s11b",
+   "speaker": "Narrator",
+   "text": "It took her three tries to lift it that high. She didn't let me see that it hurt.",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "yard_two_night",
+   "cam": "push"
+  },
+  {
+   "id": "L242",
+   "scene": "s11b",
+   "speaker": "Lan",
+   "text": "And Ren. Watch the clean hands. In this sect, only one person has ever kept his gloves that clean.",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "yard_lan_night",
+   "cam": "close"
+  },
+  {
+   "id": "L243",
+   "scene": "s11b",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "wind"
+   ],
+   "v": "yard_lan_night",
+   "dur": 1.2,
+   "cam": "pull",
+   "fx": [
+    "mist"
+   ]
+  },
+  {
+   "id": "L244",
+   "scene": "s12",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "crowd",
+    "fire_crackle",
+    "gong"
+   ],
+   "v": "ar_night",
+   "dur": 1.6,
+   "cam": "pull",
+   "fx": [
+    "embers"
+   ],
+   "overlay": {
+    "text": "FINAL DAY",
+    "style": "day"
+   }
+  },
+  {
+   "id": "L245",
+   "scene": "s12",
+   "speaker": "Narrator",
+   "text": "The finals were held at night, under four thousand paper lanterns.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "ar_night",
+   "cam": "tiltup",
+   "fx": [
+    "embers"
+   ]
+  },
+  {
+   "id": "L246",
+   "scene": "s12",
+   "speaker": "Narrator",
+   "text": "The House paid for every one. It wanted the whole city to see the books close.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "ar_night",
+   "cam": "tiltup",
+   "fx": [
+    "embers"
+   ]
+  },
+  {
+   "id": "L247",
+   "scene": "s12",
+   "speaker": "XueNing",
+   "text": "I've done the arithmetic, Keeper. Win, and she pays. Lose, and Jin Hao buys her twice.",
+   "emotion": "calm",
+   "sfx": [
+    "bead_click"
+   ],
+   "v": "pre_xn",
+   "cam": "close"
+  },
+  {
+   "id": "L248",
+   "scene": "s12",
+   "speaker": "Ren",
+   "text": "There's a third column. There always is. You told me so.",
+   "emotion": "flat",
+   "sfx": [],
+   "v": "pre_ren",
+   "cam": "close"
+  },
+  {
+   "id": "L249",
+   "scene": "s12",
+   "speaker": "XueNing",
+   "text": "The chain. When the Collector binds you, he'll show you the account. It's real. It can be cut.",
+   "emotion": "calm",
+   "sfx": [],
+   "v": "pre_two",
+   "cam": "two"
+  },
+  {
+   "id": "L250",
+   "scene": "s12",
+   "speaker": "XueNing",
+   "text": "One stroke can cut it. A stroke that was never owed to anyone.",
+   "emotion": "calm",
+   "sfx": [],
+   "v": "pre_xn",
+   "cam": "close"
+  },
+  {
+   "id": "L251",
+   "scene": "s12",
+   "speaker": "Ren",
+   "text": "Your nine hundredth.",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "pre_ren",
+   "cam": "close"
+  },
+  {
+   "id": "L252",
+   "scene": "s12",
+   "speaker": "XueNing",
+   "text": "If I give it to the House, I'm free.",
+   "emotion": "calm",
+   "sfx": [],
+   "v": "pre_xn",
+   "cam": "close",
+   "act": "smile"
+  },
+  {
+   "id": "L253",
+   "scene": "s12",
+   "speaker": "XueNing",
+   "text": "If I give it to you, I start again at one. Eleven more years, maybe twelve.",
+   "emotion": "calm",
+   "sfx": [],
+   "v": "pre_xn",
+   "cam": "close"
+  },
+  {
+   "id": "L254",
+   "scene": "s12",
+   "speaker": "Ren",
+   "text": "Why would you do that?",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "pre_two",
+   "cam": "two"
+  },
+  {
+   "id": "L255",
+   "scene": "s12",
+   "speaker": "XueNing",
+   "text": "Because it's the only stroke I'll ever get to choose. And I've never once been asked what I wanted to buy.",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "pre_xn",
+   "cam": "push"
+  },
+  {
+   "id": "L256",
+   "scene": "s12",
+   "speaker": "Narrator",
+   "text": "She bowed, the House's way, hands flat, and went to stand with the House's people.",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "pre_xn_go",
+   "cam": "pull"
+  },
+  {
+   "id": "L257",
+   "scene": "s12",
+   "speaker": "Narrator",
+   "text": "Nobody watching would have known she'd just put her whole life on my side of the table.",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "pre_xn_go",
+   "cam": "pull"
+  },
+  {
+   "id": "L258",
+   "scene": "s12",
+   "speaker": "AhMei",
+   "text": "Brother Ren! I'll hold the lantern up the whole time. Even if my arms get tired. Even if you're winning.",
+   "emotion": "bright",
+   "sfx": [],
+   "v": "pre_ahmei",
+   "cam": "close"
+  },
+  {
+   "id": "L259",
+   "scene": "s12",
+   "speaker": "Ren",
+   "text": "Especially if I'm winning.",
+   "emotion": "soft",
+   "sfx": [],
+   "v": "pre_ren_ahmei",
+   "cam": "two",
+   "act": "smile"
+  },
+  {
+   "id": "L260",
+   "scene": "s12",
+   "speaker": "AhMei",
+   "text": "Why especially?",
+   "emotion": "bright",
+   "sfx": [],
+   "v": "pre_ren_ahmei",
+   "cam": "two"
+  },
+  {
+   "id": "L261",
+   "scene": "s12",
+   "speaker": "Ren",
+   "text": "Because that's when I forget to look up.",
+   "emotion": "soft",
+   "sfx": [],
+   "v": "pre_ren_ahmei",
+   "cam": "two"
+  },
+  {
+   "id": "L262",
+   "scene": "s12",
+   "speaker": "Narrator",
+   "text": "She looked tired. Paler than yesterday. The System had stopped sending reminders that morning, and somehow that was worse.",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "pre_ahmei",
+   "cam": "push"
+  },
+  {
+   "id": "L263",
+   "scene": "s12",
+   "speaker": "Jun",
+   "text": "Ren. I've got the sleeve. North stairs. River. Duck. I didn't forget.",
+   "emotion": "warm",
+   "sfx": [],
+   "v": "pre_jun",
+   "cam": "close"
+  },
+  {
+   "id": "L264",
+   "scene": "s12",
+   "speaker": "Ren",
+   "text": "Good. Now forget it until I tell you.",
+   "emotion": "flat",
+   "sfx": [],
+   "v": "pre_jun",
+   "cam": "close"
+  },
+  {
+   "id": "L265",
+   "scene": "s12",
+   "speaker": "Lan",
+   "text": "Brat. Whatever you're planning, plan it with your chin up.",
+   "emotion": "gruff",
+   "sfx": [],
+   "v": "pre_lan",
+   "cam": "close"
+  },
+  {
+   "id": "L266",
+   "scene": "s12",
+   "speaker": "Narrator",
+   "text": "I looked for Ah-Mei in the stands.",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "pre_ahmei_tao",
+   "cam": "push"
+  },
+  {
+   "id": "L267",
+   "scene": "s12",
+   "speaker": "Narrator",
+   "text": "She was holding the crooked lantern over her head with both arms, so I could find her. Tao Ming was sitting right behind her.",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "pre_ahmei_tao",
+   "cam": "push"
+  },
+  {
+   "id": "L268",
+   "scene": "s12",
+   "speaker": "Announcer",
+   "text": "The final of the Nine Peaks! Moonwell, Bai Ren, against the champion of Golden Ledger House... the Collector!",
+   "emotion": "official",
+   "sfx": [
+    "gong",
+    "crowd_roar"
+   ],
+   "v": "ar_elder",
+   "cam": "close"
+  },
+  {
+   "id": "L269",
+   "scene": "s13",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "wind",
+    "crowd_hush",
+    "fire_crackle"
+   ],
+   "v": "f7_wide",
+   "dur": 2.0,
+   "cam": "pull",
+   "fx": [
+    "embers",
+    "lanterns"
+   ]
+  },
+  {
+   "id": "L270",
+   "scene": "s13",
+   "speaker": "Collector",
+   "text": "Bai Ren. Sixty-one years outstanding. I am not here to win. I am here to collect.",
+   "emotion": "deep",
+   "sfx": [
+    "coins"
+   ],
+   "v": "f7_coll",
+   "cam": "close"
+  },
+  {
+   "id": "L271",
+   "scene": "s13",
+   "speaker": "Ren",
+   "text": "Then you'll want a receipt.",
+   "emotion": "flat",
+   "sfx": [],
+   "v": "f7_ren",
+   "cam": "close"
+  },
+  {
+   "id": "L272",
+   "scene": "s13",
+   "speaker": "Announcer",
+   "text": "Begin!",
+   "emotion": "shout",
+   "sfx": [
+    "gong"
+   ],
+   "v": "ar_elder",
+   "cam": "close"
+  },
+  {
+   "id": "L273",
+   "scene": "s13",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "wind",
+    "coins"
+   ],
+   "v": "f7_face",
+   "dur": 0.8,
+   "cam": "push",
+   "fx": [
+    "embers"
+   ]
+  },
+  {
+   "id": "L274",
+   "scene": "s13",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "chain_whip",
+    "whoosh"
+   ],
+   "v": "f7_chain1",
+   "dur": 0.5,
+   "cam": "shake",
+   "fx": [
+    "speedlines",
+    "smear"
+   ]
+  },
+  {
+   "id": "L275",
+   "scene": "s13",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "cloth_snap"
+   ],
+   "v": "f7_ren_wick",
+   "dur": 0.45,
+   "fx": [
+    "afterimage"
+   ]
+  },
+  {
+   "id": "L276",
+   "scene": "s13",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "chain_whip",
+    "stone_crack"
+   ],
+   "v": "f7_chain2",
+   "dur": 0.4,
+   "cam": "shake",
+   "fx": [
+    "impact",
+    "debris"
+   ]
+  },
+  {
+   "id": "L277",
+   "scene": "s13",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "whoosh"
+   ],
+   "v": "f7_ren_dash",
+   "dur": 0.45,
+   "fx": [
+    "speedlines",
+    "afterimage"
+   ]
+  },
+  {
+   "id": "L278",
+   "scene": "s13",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "sword_clash",
+    "coins"
+   ],
+   "v": "f7_clash1",
+   "dur": 0.4,
+   "cam": "shake",
+   "fx": [
+    "impact",
+    "sparks"
+   ]
+  },
+  {
+   "id": "L279",
+   "scene": "s13",
+   "speaker": "Narrator",
+   "text": "Twelve chains, each strung with the House's coins.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "f7_chain_slow",
+   "fx": [
+    "slowmo",
+    "embers"
+   ]
+  },
+  {
+   "id": "L280",
+   "scene": "s13",
+   "speaker": "Narrator",
+   "text": "Every coin was a debt somebody had died still owing. They sang when they moved.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "f7_chain_slow",
+   "fx": [
+    "slowmo",
+    "embers"
+   ]
+  },
+  {
+   "id": "L281",
+   "scene": "s13",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "chain_whip",
+    "whoosh_thin"
+   ],
+   "v": "f7_chain3",
+   "dur": 0.4,
+   "fx": [
+    "smear",
+    "speedlines"
+   ]
+  },
+  {
+   "id": "L282",
+   "scene": "s13",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "sword_clash"
+   ],
+   "v": "f7_clash2",
+   "dur": 0.4,
+   "cam": "shake",
+   "fx": [
+    "impact",
+    "sparks"
+   ]
+  },
+  {
+   "id": "L283",
+   "scene": "s13",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "sword_clash",
+    "impact_med"
+   ],
+   "v": "f7_clash3",
+   "dur": 0.4,
+   "cam": "shake",
+   "fx": [
+    "impact",
+    "sparks"
+   ]
+  },
+  {
+   "id": "L284",
+   "scene": "s13",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "impact_big",
+    "body_fall"
+   ],
+   "v": "f7_ren_hit1",
+   "dur": 0.5,
+   "cam": "shake",
+   "fx": [
+    "impact",
+    "debris"
+   ]
+  },
+  {
+   "id": "L285",
+   "scene": "s13",
+   "speaker": "Collector",
+   "text": "Interest.",
+   "emotion": "deep",
+   "sfx": [
+    "coins"
+   ],
+   "v": "f7_coll",
+   "cam": "close"
+  },
+  {
+   "id": "L286",
+   "scene": "s13",
+   "speaker": "Jun",
+   "text": "Ren! Get up! The chains are cheating!",
+   "emotion": "panic",
+   "sfx": [],
+   "v": "f7_jun",
+   "cam": "close"
+  },
+  {
+   "id": "L287",
+   "scene": "s13",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "foot_slide",
+    "wind"
+   ],
+   "v": "f7_ren_rise",
+   "dur": 0.6,
+   "cam": "tiltup",
+   "act": "breathe"
+  },
+  {
+   "id": "L288",
+   "scene": "s13",
+   "speaker": "Narrator",
+   "text": "I went for the wick of his art. The point where the qi turns.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "f7_ren_snuff",
+   "fx": [
+    "slowmo",
+    "glow"
+   ]
+  },
+  {
+   "id": "L289",
+   "scene": "s13",
+   "speaker": "Narrator",
+   "text": "I found it, and pinched it, and nothing happened.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "f7_ren_snuff",
+   "fx": [
+    "slowmo",
+    "glow"
+   ]
+  },
+  {
+   "id": "L290",
+   "scene": "s13",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "snuff",
+    "coins"
+   ],
+   "v": "f7_snuff_miss",
+   "dur": 0.6,
+   "cam": "push",
+   "fx": [
+    "glow"
+   ]
+  },
+  {
+   "id": "L291",
+   "scene": "s13",
+   "speaker": "Narrator",
+   "text": "It wasn't his qi. The chains were paid for by four hundred other people's years.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "f7_snuff_miss",
+   "fx": [
+    "glow"
+   ]
+  },
+  {
+   "id": "L292",
+   "scene": "s13",
+   "speaker": "Narrator",
+   "text": "You can't snuff a flame that's burning on someone else's oil.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "f7_snuff_miss",
+   "fx": [
+    "glow"
+   ]
+  },
+  {
+   "id": "L293",
+   "scene": "s13",
+   "speaker": "Narrator",
+   "text": "I knew that better than anyone, now.",
+   "emotion": "heavy",
+   "sfx": [],
+   "v": "f7_ren",
+   "cam": "close"
+  },
+  {
+   "id": "L294",
+   "scene": "s13",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "chain_whip",
+    "whoosh"
+   ],
+   "v": "f7_coll_spin",
+   "dur": 0.5,
+   "cam": "shake",
+   "fx": [
+    "speedlines",
+    "smear"
+   ]
+  },
+  {
+   "id": "L295",
+   "scene": "s13",
+   "speaker": "Collector",
+   "text": "Ledger Art. Compound Interest.",
+   "emotion": "deep",
+   "sfx": [
+    "coins",
+    "low_drone"
+   ],
+   "v": "f7_coinstorm",
+   "fx": [
+    "coins",
+    "speedlines"
+   ]
+  },
+  {
+   "id": "L296",
+   "scene": "s13",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "coin_rain",
+    "whoosh",
+    "impact_med"
+   ],
+   "v": "f7_coinstorm",
+   "dur": 0.9,
+   "cam": "shake",
+   "fx": [
+    "coins",
+    "speedlines"
+   ]
+  },
+  {
+   "id": "L297",
+   "scene": "s13",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "sword_clash",
+    "impact_med"
+   ],
+   "v": "f7_ren_guard",
+   "dur": 0.45,
+   "cam": "shake",
+   "fx": [
+    "impact",
+    "sparks"
+   ]
+  },
+  {
+   "id": "L298",
+   "scene": "s13",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "cut",
+    "crowd_gasp"
+   ],
+   "v": "f7_ren_cut",
+   "dur": 0.4,
+   "cam": "shake",
+   "fx": [
+    "impact",
+    "blood_drop"
+   ]
+  },
+  {
+   "id": "L299",
+   "scene": "s13",
+   "speaker": "System",
+   "text": "Warning! Your balance is being collected! Current health: overdrawn! Please consider paying in full!",
+   "emotion": "cheerful",
+   "sfx": [
+    "glitch"
+   ],
+   "v": "f7_ren_cut",
+   "fx": [
+    "glitch"
+   ],
+   "win": {
+    "kind": "glitch",
+    "title": "WARNING",
+    "rows": [
+     "HEALTH: OVERDRAWN",
+     "Collection: 31%",
+     "Please pay in full"
+    ]
+   }
+  },
+  {
+   "id": "L300",
+   "scene": "s13",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "fire_crackle",
+    "wood_crash"
+   ],
+   "v": "f7_lanterns_fall",
+   "dur": 0.6,
+   "cam": "tiltup",
+   "fx": [
+    "embers",
+    "lanterns"
+   ]
+  },
+  {
+   "id": "L301",
+   "scene": "s13",
+   "speaker": "Narrator",
+   "text": "The coins cut the lantern ropes. Four thousand paper lanterns started coming down, one at a time, burning.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "f7_lanterns_fall",
+   "fx": [
+    "embers",
+    "lanterns"
+   ]
+  },
+  {
+   "id": "L302",
+   "scene": "s13",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "whoosh"
+   ],
+   "v": "f7_ren_dash2",
+   "dur": 0.45,
+   "fx": [
+    "speedlines",
+    "afterimage"
+   ]
+  },
+  {
+   "id": "L303",
+   "scene": "s13",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "sword_clash"
+   ],
+   "v": "f7_clash4",
+   "dur": 0.4,
+   "cam": "shake",
+   "fx": [
+    "impact",
+    "sparks"
+   ]
+  },
+  {
+   "id": "L304",
+   "scene": "s13",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "sword_clash",
+    "coins"
+   ],
+   "v": "f7_clash5",
+   "dur": 0.4,
+   "cam": "shake",
+   "fx": [
+    "impact",
+    "sparks"
+   ]
+  },
+  {
+   "id": "L305",
+   "scene": "s13",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "impact_big",
+    "coins"
+   ],
+   "v": "f7_coll_hit1",
+   "dur": 0.45,
+   "cam": "shake",
+   "fx": [
+    "impact",
+    "sparks"
+   ]
+  },
+  {
+   "id": "L306",
+   "scene": "s13",
+   "speaker": "Narrator",
+   "text": "One cut landed. A coin on his mask split down the middle.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "f7_mask_crack",
+   "cam": "close",
+   "fx": [
+    "slowmo"
+   ]
+  },
+  {
+   "id": "L307",
+   "scene": "s13",
+   "speaker": "Narrator",
+   "text": "Under it, there was skin. Old skin. Older than his voice.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "f7_mask_crack",
+   "cam": "close",
+   "fx": [
+    "slowmo"
+   ]
+  },
+  {
+   "id": "L308",
+   "scene": "s13",
+   "speaker": "Collector",
+   "text": "Good. Your old life hit like that too. I remember the bridge.",
+   "emotion": "deep",
+   "sfx": [],
+   "v": "f7_coll",
+   "cam": "close"
+  },
+  {
+   "id": "L309",
+   "scene": "s13",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "heartbeat",
+    "glass_ring"
+   ],
+   "v": "f7_ren_shock",
+   "dur": 1.0,
+   "cam": "push",
+   "act": "shock"
+  },
+  {
+   "id": "L310",
+   "scene": "s13",
+   "speaker": "Narrator",
+   "text": "He remembered the bridge. Nobody alive remembered the bridge.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "f7_ren_shock",
+   "cam": "close"
+  },
+  {
+   "id": "L311",
+   "scene": "s13",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "chain_whip",
+    "whoosh"
+   ],
+   "v": "f7_chain4",
+   "dur": 0.5,
+   "cam": "shake",
+   "fx": [
+    "speedlines",
+    "smear"
+   ]
+  },
+  {
+   "id": "L312",
+   "scene": "s13",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "chain_rattle",
+    "impact_med"
+   ],
+   "v": "f7_bind",
+   "dur": 0.5,
+   "cam": "shake",
+   "fx": [
+    "impact"
+   ]
+  },
+  {
+   "id": "L313",
+   "scene": "s13",
+   "speaker": "Narrator",
+   "text": "Three chains around my arms. One around my throat. And then he showed me the account.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "f7_bind",
+   "cam": "close"
+  },
+  {
+   "id": "L314",
+   "scene": "s13",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "lamp_chime",
+    "low_drone"
+   ],
+   "v": "f7_ledger_glow",
+   "dur": 1.2,
+   "cam": "push",
+   "fx": [
+    "glow"
+   ],
+   "lamp": {
+    "who": "AH-MEI",
+    "oil": "61y → BAI REN"
+   }
+  },
+  {
+   "id": "L315",
+   "scene": "s13",
+   "speaker": "System",
+   "text": "Displaying account! Holder, Bai Ren. Funding, Ah-Mei. Transfer at the final bell. Time remaining: three minutes!",
+   "emotion": "cheerful",
+   "sfx": [
+    "chime"
+   ],
+   "v": "f7_ledger_glow",
+   "win": {
+    "kind": "redink",
+    "title": "ACCOUNT",
+    "rows": [
+     "HOLDER: BAI REN",
+     "FUNDED BY: AH-MEI",
+     "Final bell: 3:00"
+    ]
+   }
+  },
+  {
+   "id": "L316",
+   "scene": "s13",
+   "speaker": "Narrator",
+   "text": "A thin red thread ran from my chest, up through the burning lanterns, into the stands.",
+   "emotion": "heavy",
+   "sfx": [],
+   "v": "f7_thread",
+   "cam": "tiltup",
+   "fx": [
+    "glow",
+    "embers"
+   ]
+  },
+  {
+   "id": "L317",
+   "scene": "s13",
+   "speaker": "Narrator",
+   "text": "To a girl holding a crooked lantern over her head.",
+   "emotion": "heavy",
+   "sfx": [],
+   "v": "f7_thread",
+   "cam": "tiltup",
+   "fx": [
+    "glow",
+    "embers"
+   ]
+  },
+  {
+   "id": "L318",
+   "scene": "s13",
+   "speaker": "Collector",
+   "text": "There it is. You can still lose, Keeper. Kneel, and she keeps her years. The House keeps you.",
+   "emotion": "deep",
+   "sfx": [],
+   "v": "f7_coll",
+   "cam": "close"
+  },
+  {
+   "id": "L319",
+   "scene": "s13",
+   "speaker": "Narrator",
+   "text": "It was the same offer, in a worse voice. Jin Hao never made you an offer only once.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "f7_jh_box",
+   "cam": "close"
+  },
+  {
+   "id": "L320",
+   "scene": "s13",
+   "speaker": "JinHao",
+   "text": "Take your time, Keeper. The bell is very patient. I pay it to be.",
+   "emotion": "smooth",
+   "sfx": [
+    "coins"
+   ],
+   "v": "f7_jh_box",
+   "cam": "close",
+   "act": "smile"
+  },
+  {
+   "id": "L321",
+   "scene": "s13",
+   "speaker": "Lan",
+   "text": "Chin up!",
+   "emotion": "shout",
+   "sfx": [],
+   "v": "f7_lan",
+   "cam": "close"
+  },
+  {
+   "id": "L322",
+   "scene": "s13",
+   "speaker": "Narrator",
+   "text": "No echo, this time. Only Master. I'd have to be enough on my own.",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "f7_ren_bound",
+   "cam": "close"
+  },
+  {
+   "id": "L323",
+   "scene": "s13",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "flame_whoof",
+    "heartbeat"
+   ],
+   "v": "f7_ren_fold",
+   "dur": 1.0,
+   "cam": "push",
+   "fx": [
+    "glow"
+   ]
+  },
+  {
+   "id": "L324",
+   "scene": "s13",
+   "speaker": "Narrator",
+   "text": "Folded Flame. Don't make the fire bigger. Make it smaller.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "f7_ren_fold",
+   "fx": [
+    "glow",
+    "slowmo"
+   ]
+  },
+  {
+   "id": "L325",
+   "scene": "s13",
+   "speaker": "Narrator",
+   "text": "Fold it until it's the size of a seed, and then fold it again.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "f7_ren_fold",
+   "fx": [
+    "glow",
+    "slowmo"
+   ]
+  },
+  {
+   "id": "L326",
+   "scene": "s13",
+   "speaker": "System",
+   "text": "Folded Flame, stage one! Output: still small! Temperature: please step back!",
+   "emotion": "cheerful",
+   "sfx": [
+    "chime"
+   ],
+   "v": "f7_ren_fold",
+   "win": {
+    "kind": "status",
+    "title": "SKILL",
+    "rows": [
+     "Folded Flame · stage 1",
+     "Output: small",
+     "Temperature: step back"
+    ]
+   }
+  },
+  {
+   "id": "L327",
+   "scene": "s13",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "steam_hiss",
+    "metal_snap"
+   ],
+   "v": "f7_chain_melt",
+   "dur": 0.5,
+   "cam": "shake",
+   "fx": [
+    "flash",
+    "sparks"
+   ]
+  },
+  {
+   "id": "L328",
+   "scene": "s13",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "chain_rattle",
+    "whoosh"
+   ],
+   "v": "f7_ren_free",
+   "dur": 0.45,
+   "cam": "shake",
+   "fx": [
+    "afterimage",
+    "embers"
+   ]
+  },
+  {
+   "id": "L329",
+   "scene": "s13",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "impact_big",
+    "flame_whoof"
+   ],
+   "v": "f7_fold_hit1",
+   "dur": 0.4,
+   "cam": "shake",
+   "fx": [
+    "impact",
+    "flash"
+   ]
+  },
+  {
+   "id": "L330",
+   "scene": "s13",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "sword_clash"
+   ],
+   "v": "f7_clash6",
+   "dur": 0.4,
+   "cam": "shake",
+   "fx": [
+    "impact",
+    "sparks"
+   ]
+  },
+  {
+   "id": "L331",
+   "scene": "s13",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "impact_big",
+    "coins"
+   ],
+   "v": "f7_fold_hit2",
+   "dur": 0.4,
+   "cam": "shake",
+   "fx": [
+    "impact",
+    "debris"
+   ]
+  },
+  {
+   "id": "L332",
+   "scene": "s13",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "foot_slide",
+    "stone_crack"
+   ],
+   "v": "f7_coll_skid",
+   "dur": 0.5,
+   "cam": "shake",
+   "fx": [
+    "debris"
+   ]
+  },
+  {
+   "id": "L333",
+   "scene": "s13",
+   "speaker": "Narrator",
+   "text": "Three chains melted. The coins on them ran like candle wax. Somewhere, I hoped, three debts had just been forgiven by accident.",
+   "emotion": "dry",
+   "sfx": [],
+   "v": "f7_coll_skid",
+   "cam": "push"
+  },
+  {
+   "id": "L334",
+   "scene": "s13",
+   "speaker": "Collector",
+   "text": "You burn well, Keeper. Whose oil is that?",
+   "emotion": "deep",
+   "sfx": [],
+   "v": "f7_coll",
+   "cam": "close"
+  },
+  {
+   "id": "L335",
+   "scene": "s13",
+   "speaker": "Narrator",
+   "text": "He knew. He wanted me to say it.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "f7_ren",
+   "cam": "close"
+  },
+  {
+   "id": "L336",
+   "scene": "s13",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "whoosh",
+    "chain_whip"
+   ],
+   "v": "f7_coll_leap",
+   "dur": 0.5,
+   "cam": "tiltup",
+   "fx": [
+    "speedlines"
+   ]
+  },
+  {
+   "id": "L337",
+   "scene": "s13",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "whoosh"
+   ],
+   "v": "f7_ren_jump",
+   "dur": 0.5,
+   "cam": "tiltup",
+   "fx": [
+    "speedlines",
+    "afterimage"
+   ]
+  },
+  {
+   "id": "L338",
+   "scene": "s13",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "sword_clash",
+    "impact_big"
+   ],
+   "v": "f7_air_clash",
+   "dur": 0.6,
+   "cam": "shake",
+   "fx": [
+    "impact",
+    "sparks",
+    "flash"
+   ]
+  },
+  {
+   "id": "L339",
+   "scene": "s13",
+   "speaker": "Narrator",
+   "text": "We met in the middle of the falling lanterns, forty feet above the stone.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "f7_air_clash",
+   "fx": [
+    "slowmo",
+    "embers"
+   ]
+  },
+  {
+   "id": "L340",
+   "scene": "s13",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "sword_clash",
+    "coins"
+   ],
+   "v": "f7_air_clash2",
+   "dur": 0.4,
+   "cam": "shake",
+   "fx": [
+    "impact",
+    "sparks"
+   ]
+  },
+  {
+   "id": "L341",
+   "scene": "s13",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "sword_clash"
+   ],
+   "v": "f7_air_clash3",
+   "dur": 0.4,
+   "cam": "shake",
+   "fx": [
+    "impact",
+    "sparks"
+   ]
+  },
+  {
+   "id": "L342",
+   "scene": "s13",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "whoosh",
+    "impact_big"
+   ],
+   "v": "f7_ren_fall",
+   "dur": 0.7,
+   "cam": "shake",
+   "fx": [
+    "impact",
+    "debris"
+   ]
+  },
+  {
+   "id": "L343",
+   "scene": "s13",
+   "speaker": "System",
+   "text": "Time remaining: one minute! The holder is standing! The transfer is on schedule! Thank you for your business!",
+   "emotion": "cheerful",
+   "sfx": [
+    "chime",
+    "glitch"
+   ],
+   "v": "f7_ren_fall",
+   "win": {
+    "kind": "redink",
+    "title": "ACCOUNT",
+    "rows": [
+     "Final bell: 1:00",
+     "Holder: STANDING",
+     "Transfer: on schedule"
+    ]
+   }
+  },
+  {
+   "id": "L344",
+   "scene": "s13",
+   "speaker": "Narrator",
+   "text": "I could lie down. That was all it would take.",
+   "emotion": "heavy",
+   "sfx": [],
+   "v": "f7_ren_kneel",
+   "cam": "push"
+  },
+  {
+   "id": "L345",
+   "scene": "s13",
+   "speaker": "Narrator",
+   "text": "Lie down on the stone, and let the House own her instead of me.",
+   "emotion": "heavy",
+   "sfx": [],
+   "v": "f7_ren_kneel",
+   "cam": "push"
+  },
+  {
+   "id": "L346",
+   "scene": "s13",
+   "speaker": "Narrator",
+   "text": "Or stand, and drink her life.",
+   "emotion": "heavy",
+   "sfx": [],
+   "v": "f7_ren_kneel",
+   "cam": "close"
+  },
+  {
+   "id": "L347",
+   "scene": "s13",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "crowd_hush",
+    "heartbeat"
+   ],
+   "v": "f7_ahmei_stand",
+   "dur": 1.2,
+   "cam": "push",
+   "fx": [
+    "lanterns"
+   ]
+  },
+  {
+   "id": "L348",
+   "scene": "s13",
+   "speaker": "Narrator",
+   "text": "In the stands, Ah-Mei was still holding up the crooked lantern. Both arms. Shaking. So I could find her.",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "f7_ahmei_stand",
+   "cam": "close"
+  },
+  {
+   "id": "L349",
+   "scene": "s13",
+   "speaker": "Narrator",
+   "text": "So I stood up. And I gave the Collector the only thing he couldn't account for.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "f7_ren_stand",
+   "cam": "tiltup"
+  },
+  {
+   "id": "L350",
+   "scene": "s13",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "whoosh",
+    "flame_whoof"
+   ],
+   "v": "f7_ren_charge",
+   "dur": 0.6,
+   "cam": "shake",
+   "fx": [
+    "speedlines",
+    "glow",
+    "afterimage"
+   ]
+  },
+  {
+   "id": "L351",
+   "scene": "s13",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "chain_whip",
+    "chain_rattle"
+   ],
+   "v": "f7_bind2",
+   "dur": 0.5,
+   "cam": "shake",
+   "fx": [
+    "impact"
+   ]
+  },
+  {
+   "id": "L352",
+   "scene": "s13",
+   "speaker": "Collector",
+   "text": "Your account is closed.",
+   "emotion": "deep",
+   "sfx": [
+    "bell_far"
+   ],
+   "v": "f7_coll",
+   "cam": "close"
+  },
+  {
+   "id": "L353",
+   "scene": "s13",
+   "speaker": "Narrator",
+   "text": "He pulled the last chain tight. And somebody else stepped into the space between us. Somebody the System couldn't see.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "f7_xn_enter",
+   "fx": [
+    "slowmo"
+   ]
+  },
+  {
+   "id": "L354",
+   "scene": "s13",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "cloth_snap",
+    "crowd_gasp"
+   ],
+   "v": "f7_xn_enter",
+   "dur": 0.8,
+   "cam": "push",
+   "fx": [
+    "slowmo",
+    "afterimage"
+   ]
+  },
+  {
+   "id": "L355",
+   "scene": "s13",
+   "speaker": "XueNing",
+   "text": "Nine hundred.",
+   "emotion": "calm",
+   "sfx": [
+    "bead_click"
+   ],
+   "v": "f7_xn_draw",
+   "cam": "close",
+   "act": "click"
+  },
+  {
+   "id": "L356",
+   "scene": "s13",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "sword_draw",
+    "glass_ring",
+    "impact_big"
+   ],
+   "v": "f7_stroke900",
+   "dur": 1.4,
+   "cam": "shake",
+   "fx": [
+    "flash",
+    "impact",
+    "slowmo"
+   ]
+  },
+  {
+   "id": "L357",
+   "scene": "s13",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "metal_snap",
+    "glass_ring"
+   ],
+   "v": "f7_thread_cut",
+   "dur": 0.8,
+   "cam": "push",
+   "fx": [
+    "sparks",
+    "glow"
+   ]
+  },
+  {
+   "id": "L358",
+   "scene": "s13",
+   "speaker": "Narrator",
+   "text": "It wasn't fast. It was perfectly balanced.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "f7_thread_cut",
+   "fx": [
+    "slowmo",
+    "glow"
+   ]
+  },
+  {
+   "id": "L359",
+   "scene": "s13",
+   "speaker": "Narrator",
+   "text": "It cut exactly one thing, and left nothing over. The red thread parted like a hair.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "f7_thread_cut",
+   "fx": [
+    "slowmo",
+    "glow"
+   ]
+  },
+  {
+   "id": "L360",
+   "scene": "s13",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "whoosh",
+    "flame_whoof"
+   ],
+   "v": "f7_ren_final",
+   "dur": 0.5,
+   "cam": "shake",
+   "fx": [
+    "speedlines",
+    "glow",
+    "afterimage"
+   ]
+  },
+  {
+   "id": "L361",
+   "scene": "s13",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "impact_big",
+    "stone_crack",
+    "coins"
+   ],
+   "v": "f7_final_hit",
+   "dur": 0.6,
+   "cam": "shake",
+   "fx": [
+    "impact",
+    "flash",
+    "debris"
+   ]
+  },
+  {
+   "id": "L362",
+   "scene": "s13",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "body_fall",
+    "coin_rain",
+    "crowd_roar"
+   ],
+   "v": "f7_coll_down",
+   "dur": 1.2,
+   "cam": "pull",
+   "fx": [
+    "coins",
+    "embers"
+   ]
+  },
+  {
+   "id": "L363",
+   "scene": "s13",
+   "speaker": "Narrator",
+   "text": "Folded Flame, through the gap the cut had left. The Collector's mask came apart in nine hundred coins.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "f7_coll_down",
+   "fx": [
+    "coins",
+    "embers"
+   ]
+  },
+  {
+   "id": "L364",
+   "scene": "s13",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "bell",
+    "crowd_roar"
+   ],
+   "v": "f7_bell",
+   "dur": 1.6,
+   "cam": "pull",
+   "fx": [
+    "lanterns",
+    "embers"
+   ]
+  },
+  {
+   "id": "L365",
+   "scene": "s13",
+   "speaker": "Announcer",
+   "text": "The bell! The holder of the ninth seat... Moonwell, Bai Ren, is champion of the Nine Peaks!",
+   "emotion": "official",
+   "sfx": [
+    "crowd_roar",
+    "gong"
+   ],
+   "v": "ar_elder",
+   "cam": "close"
+  },
+  {
+   "id": "L366",
+   "scene": "s13",
+   "speaker": "System",
+   "text": "Main quest complete! Nine Peaks: Finals. Account severed! Transfer failed! Reward... calculating... calculating...",
+   "emotion": "cheerful",
+   "sfx": [
+    "chime",
+    "glitch"
+   ],
+   "v": "f7_ren_win",
+   "fx": [
+    "glitch"
+   ],
+   "win": {
+    "kind": "reward",
+    "title": "MAIN QUEST COMPLETE",
+    "rows": [
+     "NINE PEAKS: FINALS",
+     "Account severed",
+     "Reward: calculating..."
+    ]
+   }
+  },
+  {
+   "id": "L367",
+   "scene": "s13",
+   "speaker": "Collector",
+   "text": "You fought well, Keeper. As well as you did on the bridge. I'm sorry I was the one sent to collect.",
+   "emotion": "deep",
+   "sfx": [],
+   "v": "f7_coll_face",
+   "cam": "close",
+   "act": "bow"
+  },
+  {
+   "id": "L368",
+   "scene": "s13",
+   "speaker": "Narrator",
+   "text": "He had no face under the mask. Just coins, all the way down. And on every one of them, a little crescent.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "f7_coll_face",
+   "cam": "push"
+  },
+  {
+   "id": "L369",
+   "scene": "s13",
+   "speaker": "XueNing",
+   "text": "One.",
+   "emotion": "quiet",
+   "sfx": [
+    "bead_click"
+   ],
+   "v": "f7_xn_one",
+   "cam": "close",
+   "act": "smile"
+  },
+  {
+   "id": "L370",
+   "scene": "s13",
+   "speaker": "Narrator",
+   "text": "She'd already started counting again.",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "f7_xn_one",
+   "cam": "push"
+  },
+  {
+   "id": "L371",
+   "scene": "s14",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "coins",
+    "crowd_far"
+   ],
+   "v": "f7_jh_box",
+   "dur": 1.2,
+   "cam": "close",
+   "act": "smile"
+  },
+  {
+   "id": "L372",
+   "scene": "s14",
+   "speaker": "JinHao",
+   "text": "Bravo. Truly. A severed account. Do you know what the ledger does with a severed account, Keeper?",
+   "emotion": "smooth",
+   "sfx": [],
+   "v": "f7_jh_box",
+   "cam": "close"
+  },
+  {
+   "id": "L373",
+   "scene": "s14",
+   "speaker": "JinHao",
+   "text": "It doesn't cancel it. It calls it in. All at once. Today.",
+   "emotion": "smooth",
+   "sfx": [
+    "coins"
+   ],
+   "v": "f7_jh_box",
+   "cam": "push",
+   "act": "smile"
+  },
+  {
+   "id": "L374",
+   "scene": "s14",
+   "speaker": "System",
+   "text": "Correction! Account severed. Outstanding balance called in full. Collecting now. Thank you for your patience!",
+   "emotion": "cheerful",
+   "sfx": [
+    "glitch",
+    "bell"
+   ],
+   "v": "f7_ren_win",
+   "fx": [
+    "glitch"
+   ],
+   "win": {
+    "kind": "glitch",
+    "title": "CORRECTION",
+    "rows": [
+     "ACCOUNT SEVERED",
+     "Balance: called in full",
+     "Collecting now"
+    ]
+   }
+  },
+  {
+   "id": "L375",
+   "scene": "s14",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "paper_rustle",
+    "heartbeat"
+   ],
+   "v": "f7_lantern_drop",
+   "dur": 1.4,
+   "cam": "push",
+   "fx": [
+    "slowmo"
+   ]
+  },
+  {
+   "id": "L376",
+   "scene": "s14",
+   "speaker": "Narrator",
+   "text": "In the stands, the crooked lantern fell.",
+   "emotion": "heavy",
+   "sfx": [],
+   "v": "f7_lantern_drop",
+   "cam": "close"
+  },
+  {
+   "id": "L377",
+   "scene": "s14",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "crowd_gasp",
+    "heartbeat"
+   ],
+   "v": "f7_ahmei_fall",
+   "dur": 1.6,
+   "cam": "push",
+   "fx": [
+    "slowmo"
+   ]
+  },
+  {
+   "id": "L378",
+   "scene": "s14",
+   "speaker": "Narrator",
+   "text": "I was across the arena, and up the stands, and I still wasn't fast enough. Tao Ming already had her.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "f7_tao_carry",
+   "cam": "close"
+  },
+  {
+   "id": "L379",
+   "scene": "s14",
+   "speaker": "Tao",
+   "text": "She's breathing. The physician's tent, behind the north gate. I'll take her, Ren. Keep your chin up.",
+   "emotion": "soft",
+   "sfx": [],
+   "v": "f7_tao_carry",
+   "cam": "close"
+  },
+  {
+   "id": "L380",
+   "scene": "s14",
+   "speaker": "Narrator",
+   "text": "Master's words, in his mouth. He'd never said them before.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "f7_tao_carry",
+   "cam": "push"
+  },
+  {
+   "id": "L381",
+   "scene": "s14",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "coins"
+   ],
+   "v": "ins_tao_glove",
+   "dur": 1.4,
+   "cam": "push",
+   "fx": [
+    "slowmo"
+   ]
+  },
+  {
+   "id": "L382",
+   "scene": "s14",
+   "speaker": "Narrator",
+   "text": "As he turned, his glove opened around her wrist for a moment.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "ins_tao_glove",
+   "cam": "close",
+   "fx": [
+    "slowmo"
+   ]
+  },
+  {
+   "id": "L383",
+   "scene": "s14",
+   "speaker": "Narrator",
+   "text": "There was a coin in it. A small coin with a crescent stamped on its face.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "ins_tao_glove",
+   "cam": "close",
+   "fx": [
+    "slowmo"
+   ]
+  },
+  {
+   "id": "L384",
+   "scene": "s14",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "crowd_far",
+    "wind"
+   ],
+   "v": "f7_tao_go",
+   "dur": 1.0,
+   "cam": "pull"
+  },
+  {
+   "id": "L385",
+   "scene": "s14",
+   "speaker": "Lan",
+   "text": "Tao Ming! The physician's tent is south!",
+   "emotion": "shout",
+   "sfx": [],
+   "v": "f7_lan",
+   "cam": "close"
+  },
+  {
+   "id": "L386",
+   "scene": "s14",
+   "speaker": "Narrator",
+   "text": "He didn't turn around.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "f7_tao_go",
+   "cam": "pull"
+  },
+  {
+   "id": "L387",
+   "scene": "s14",
+   "speaker": "Ren",
+   "text": "Jin Hao!",
+   "emotion": "shout",
+   "sfx": [],
+   "v": "f7_ren_win",
+   "cam": "close"
+  },
+  {
+   "id": "L388",
+   "scene": "s14",
+   "speaker": "JinHao",
+   "text": "Don't look at me, Keeper. I didn't take her. I only lend the money. I never touch the goods.",
+   "emotion": "smooth",
+   "sfx": [],
+   "v": "f7_jh_box",
+   "cam": "close"
+  },
+  {
+   "id": "L389",
+   "scene": "s14",
+   "speaker": "JinHao",
+   "text": "Congratulations on the cup, by the way. It's solid gold. You'll find the House holds the note on that, too.",
+   "emotion": "smooth",
+   "sfx": [
+    "coins"
+   ],
+   "v": "f7_jh_box",
+   "cam": "push",
+   "act": "smile"
+  },
+  {
+   "id": "L390",
+   "scene": "s14",
+   "speaker": "Narrator",
+   "text": "He was telling the truth. That was the worst part about Jin Hao. He almost always was.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "f7_jh_box",
+   "cam": "close"
+  },
+  {
+   "id": "L391",
+   "scene": "s14",
+   "speaker": "YinYu",
+   "text": "Keeper. The letter had a third page. It says the House doesn't collect years. It collects people.",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "f7_yinyu",
+   "cam": "close"
+  },
+  {
+   "id": "L392",
+   "scene": "s15",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "rain",
+    "wind"
+   ],
+   "v": "north_stairs",
+   "dur": 1.8,
+   "cam": "tiltup",
+   "fx": [
+    "mist"
+   ]
+  },
+  {
+   "id": "L393",
+   "scene": "s15",
+   "speaker": "Narrator",
+   "text": "The north stairs go down to the river. In my first life, they were the last thing my little brother ever held.",
+   "emotion": "heavy",
+   "sfx": [],
+   "v": "north_stairs",
+   "cam": "push",
+   "fx": [
+    "mist"
+   ]
+  },
+  {
+   "id": "L394",
+   "scene": "s15",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "foot_slide",
+    "rain"
+   ],
+   "v": "ns_tao_pass",
+   "dur": 1.4,
+   "cam": "close",
+   "fx": [
+    "mist"
+   ]
+  },
+  {
+   "id": "L395",
+   "scene": "s15",
+   "speaker": "Narrator",
+   "text": "Tao Ming went down them with Ah-Mei in his arms, and at the bottom there was a boat with a crescent lantern, and it was waiting.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "ns_boat",
+   "cam": "pull",
+   "fx": [
+    "mist"
+   ]
+  },
+  {
+   "id": "L396",
+   "scene": "s15",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "rain",
+    "heartbeat"
+   ],
+   "v": "ns_jun_top",
+   "dur": 1.6,
+   "cam": "tiltup",
+   "fx": [
+    "mist"
+   ]
+  },
+  {
+   "id": "L397",
+   "scene": "s15",
+   "speaker": "Jun",
+   "text": "North stairs. River. Duck.",
+   "emotion": "quiet",
+   "sfx": [],
+   "v": "ns_jun_sleeve",
+   "cam": "close"
+  },
+  {
+   "id": "L398",
+   "scene": "s15",
+   "speaker": "Narrator",
+   "text": "He'd remembered. Of course he had. He'd written it on his sleeve.",
+   "emotion": "heavy",
+   "sfx": [],
+   "v": "ns_jun_sleeve",
+   "cam": "push"
+  },
+  {
+   "id": "L399",
+   "scene": "s15",
+   "speaker": "Eel",
+   "text": "Well, look at that. The talisman boy. All alone.",
+   "emotion": "grin",
+   "sfx": [],
+   "v": "ns_eel",
+   "cam": "close"
+  },
+  {
+   "id": "L400",
+   "scene": "s15",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "water_splash_big",
+    "chain_rattle"
+   ],
+   "v": "ns_divers",
+   "dur": 0.8,
+   "cam": "shake",
+   "fx": [
+    "splash"
+   ]
+  },
+  {
+   "id": "L401",
+   "scene": "s15",
+   "speaker": "Narrator",
+   "text": "Twenty divers came up out of the river and onto the stairs.",
+   "emotion": "heavy",
+   "sfx": [],
+   "v": "ns_jun_stand",
+   "cam": "tiltup",
+   "fx": [
+    "mist"
+   ]
+  },
+  {
+   "id": "L402",
+   "scene": "s15",
+   "speaker": "Narrator",
+   "text": "And my brother, at sixteen, three years early, stepped in front of them.",
+   "emotion": "heavy",
+   "sfx": [],
+   "v": "ns_jun_stand",
+   "cam": "tiltup",
+   "fx": [
+    "mist"
+   ]
+  },
+  {
+   "id": "L403",
+   "scene": "s15",
+   "speaker": "Jun",
+   "text": "This is Moonwell's staircase. You can take the long way round.",
+   "emotion": "brave",
+   "sfx": [
+    "paper_rustle"
+   ],
+   "v": "ns_jun_stand",
+   "cam": "close"
+  },
+  {
+   "id": "L404",
+   "scene": "s15",
+   "speaker": "Eel",
+   "text": "Brave. Your big brother teach you that?",
+   "emotion": "grin",
+   "sfx": [],
+   "v": "ns_eel",
+   "cam": "close"
+  },
+  {
+   "id": "L405",
+   "scene": "s15",
+   "speaker": "Jun",
+   "text": "No. He taught me where the stairs were. I worked out the brave part on my own.",
+   "emotion": "brave",
+   "sfx": [],
+   "v": "ns_jun_stand",
+   "cam": "close"
+  },
+  {
+   "id": "L406",
+   "scene": "s15",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "paper_rustle",
+    "wind"
+   ],
+   "v": "ns_jun_talisman",
+   "dur": 0.8,
+   "cam": "push",
+   "fx": [
+    "glow"
+   ]
+  },
+  {
+   "id": "L407",
+   "scene": "s15",
+   "speaker": "Narrator",
+   "text": "He had three talismans left, a borrowed sword, and a sleeve covered in ink.",
+   "emotion": "heavy",
+   "sfx": [],
+   "v": "ns_jun_talisman",
+   "cam": "close"
+  },
+  {
+   "id": "L408",
+   "scene": "s15",
+   "speaker": "Narrator",
+   "text": "In my first life, at nineteen, he'd had more than that, and it hadn't been enough.",
+   "emotion": "heavy",
+   "sfx": [],
+   "v": "ns_jun_talisman",
+   "cam": "close"
+  },
+  {
+   "id": "L409",
+   "scene": "s15",
+   "speaker": "System",
+   "text": "Notice! Lu Jun has entered an event with a recorded outcome. Previous result: did not return. Would you like to watch?",
+   "emotion": "cheerful",
+   "sfx": [
+    "glitch",
+    "bell"
+   ],
+   "v": "ns_ren_run",
+   "fx": [
+    "glitch"
+   ],
+   "win": {
+    "kind": "glitch",
+    "title": "NOTICE",
+    "rows": [
+     "LU JUN · NORTH STAIRS",
+     "Previous result: did not return",
+     "Watch? [YES] [YES]"
+    ]
+   }
+  },
+  {
+   "id": "L410",
+   "scene": "s15",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "heartbeat",
+    "whoosh"
+   ],
+   "v": "ns_ren_run",
+   "dur": 1.4,
+   "cam": "shake",
+   "fx": [
+    "speedlines"
+   ]
+  },
+  {
+   "id": "L411",
+   "scene": "s15",
+   "speaker": "Narrator",
+   "text": "I was four hundred steps away. I started running.",
+   "emotion": "heavy",
+   "sfx": [],
+   "v": "ns_ren_run",
+   "cam": "push"
+  },
+  {
+   "id": "L412",
+   "scene": "s15",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [
+    "silence"
+   ],
+   "v": "black",
+   "dur": 1.2
+  },
+  {
+   "id": "L413",
+   "scene": "s16",
+   "speaker": "Narrator",
+   "text": "One cup won. One chain cut. One girl taken, and one brother on the stairs.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "endcard",
+   "cam": "title"
+  },
+  {
+   "id": "L414",
+   "scene": "s16",
+   "speaker": "Narrator",
+   "text": "Next time, The North Stairs. Subscribe, and mind the flame.",
+   "emotion": "warm",
+   "sfx": [],
+   "v": "endcard"
+  },
+  {
+   "id": "L415",
+   "scene": "s16",
+   "speaker": "none",
+   "text": "",
+   "emotion": "",
+   "sfx": [],
+   "v": "endcard",
+   "dur": 9.0
+  }
+ ],
+ "word_count": 3610
+}

@@ -471,6 +471,52 @@ def sfx_extra(name):
     if name in alias:
         x = sfx(alias[name])
         return None if x is None else (x * 0.4 if name == "thunder_far" else x)
+    # Ep7: coin chains, lanterns, steam, armour
+    if name == "water_drip":
+        return sfx("drip")
+    if name == "fire_crackle":
+        return norm(sfx_crackle(3.0) + lp(noise(int(3 * SR)), 300) * 0.15, 0.4)
+    if name == "lanterns":
+        n = int(2.5 * SR)
+        return norm(bpf(noise(n), 800, 5000) * (0.5 + 0.5 * np.sin(np.linspace(0, 23, n)) ** 2) * np.sin(np.linspace(0, np.pi, n)), 0.2)
+    if name in ("chain_whip", "chain_rattle"):
+        d = 0.7 if name == "chain_whip" else 1.1
+        x = np.zeros(int(d * SR), np.float32)
+        r = np.random.default_rng(11 if name == "chain_whip" else 12)
+        if name == "chain_whip":
+            put(x, sfx_whoosh(0.45, 500, 4000), 0.0)
+        for i in range(18 if name == "chain_whip" else 30):
+            t0 = r.uniform(0.15, d - 0.2) if name == "chain_whip" else r.uniform(0, d - 0.2)
+            put(x, tone(r.uniform(2500, 5200), 0.18, ((1, 1), (2.4, .5), (3.9, .2)), 0.05) * r.uniform(0.2, 0.6), t0)
+        return norm(x, 0.7)
+    if name == "coin_rain":
+        x = np.zeros(int(2.4 * SR), np.float32)
+        r = np.random.default_rng(13)
+        for i in range(70):
+            put(x, tone(r.uniform(3500, 6800), 0.35, ((1, 1), (2.7, .3)), 0.08) * r.uniform(0.15, 0.5), r.uniform(0, 2.0) ** 1.3)
+        return norm(x, 0.6)
+    if name == "fan_snap":
+        n = int(0.35 * SR)
+        return norm(clicks(9, 0.12, 1800, 0.6, seed=4)[:n] + bpf(noise(n), 1000, 6000) * env(n, 0.001, 0.05) * 0.6, 0.7)
+    if name == "metal_snap":
+        n = int(1.2 * SR)
+        x = bpf(noise(n), 1500, 8000) * env(n, 0.0005, 0.03)
+        x += tone(2900, 1.2, ((1, 1), (2.2, .5), (3.7, .3)), 0.3) * 0.5
+        return norm(x, 0.8)
+    if name == "steam_hiss":
+        n = int(1.6 * SR)
+        return norm(hp(noise(n), 3500) * env(n, 0.01, 1.0), 0.45)
+    if name == "stone_crack":
+        n = int(1.0 * SR)
+        x = sfx_impact(False)[:n] * 0.6
+        x[:n] += (bpf(noise(n), 600, 5000) * env(n, 0.001, 0.12))[:len(x)]
+        return norm(x, 0.8)
+    if name == "armor_clank":
+        x = np.zeros(int(0.9 * SR), np.float32)
+        for i, t0 in enumerate((0.0, 0.18, 0.31)):
+            put(x, tone(900 + 230 * i, 0.4, ((1, 1), (2.6, .4)), 0.06) * 0.6
+                + np.pad(bpf(noise(int(0.05 * SR)), 800, 4000), (0, int(0.35 * SR)))[:int(0.4 * SR)] * 0.4, t0)
+        return norm(x, 0.6)
     if name in ("impact_med", "impact_small"):
         return sfx_impact(False) * (0.75 if name == "impact_med" else 0.5)
     if name == "whoosh_thin":
