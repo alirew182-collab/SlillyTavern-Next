@@ -13,7 +13,10 @@ Hugging Face доступен. Поэтому сейчас — только то
 | Hyper-SD 8-step LoRA (ByteDance) | ускорение SDXL в 2,5× | MIT? (проверить) | 0,75 ГБ | уже стоит |
 | Real-ESRGAN (realesr-animevideov3) | апскейл аниме-видео | BSD-3 | малый | уже стоит |
 | RIFE | интерполяция кадров | MIT | малый | поставить при сборке |
-| ElevenLabs (free) | озвучка | сервис | — | 10 000 символов/мес. |
+| [Chatterbox-Nano](https://huggingface.co/ResembleAI/chatterbox-nano) (Resemble AI, 110M) | **озвучка**: клонирование тембра + теги эмоций ([sarcastic], [laugh], [sigh], [fear], [dramatic]…) | MIT | 1,9 ГБ | основной голос с серии 6, ~2× быстрее реального времени на CPU |
+| Kokoro-82M | тембры-референсы для Chatterbox (am_liam, am_onyx, bm_fable, af_river, af_jessica, bf_alice) | Apache 2.0 | 0,3 ГБ | уже стоит |
+| faster-whisper small | автопроверка реплик (распознаём и сверяем со сценарием) | MIT | 0,46 ГБ | уже стоит |
+| ElevenLabs (free) | запасной вариант | сервис | — | больше не основной |
 
 ## Рассмотрены и отложены
 | Модель | Почему не сейчас |

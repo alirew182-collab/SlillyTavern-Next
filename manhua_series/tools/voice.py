@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
-"""Voice lines for an episode.  VOICE=eleven (default, ElevenLabs eleven_v3, ids from series_bible/voices.json)
-or VOICE=kokoro (local temp voices for timing when ElevenLabs credits are out).
+"""Voice lines for an episode.
+VOICE=chatterbox (default): Chatterbox-Nano (Resemble AI, MIT) on CPU, cloning the per-character timbre clips in
+series_bible/voice_refs (made from Kokoro Apache-2.0 voices), with native emotion/paralinguistic tags.
+VOICE=eleven: ElevenLabs eleven_v3.  VOICE=kokoro: plain local temp voices.
 
     VOICE=kokoro python3 tools/voice.py 6
 Writes episodes/epXX/audio/<shot>_<n>.wav (48 kHz mono) + lines.json. Existing takes from the same engine are kept;
@@ -17,11 +19,40 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT.parent / "lampkeeper" / "src"))
 import voices as V  # noqa: E402  (decode/trim/resample/kokoro)
 
-ENGINE = os.environ.get("VOICE", "eleven")
+ENGINE = os.environ.get("VOICE", "chatterbox")
 VOICES = json.loads((ROOT / "series_bible" / "voices.json").read_text())
 KOKORO = {"narrator": "Ren", "stranger_girl": "YinYu", "young_master": "Feng", "protagonist": "Tao",
           "system": "System", "editor": "Lan", "ancient_spirit": "YanShu", "author": "Tao"}
 PRON = {"#47": "forty-seven"}
+
+
+CB_DIR = "/home/user/models/chatterbox-nano"
+CB_TAG = {"deadpan": "[sarcastic]", "flat": "[sarcastic]", "panicked": "[fear]", "nervous": "[fear]",
+          "excited": "[happy]", "laughs": "[laugh]", "shocked": "[surprised]", "sighs": "[sigh]",
+          "tired": "[sigh]", "cold": "[dramatic]", "urgent": "[fear]", "panting": "[gasp]",
+          "determined": "[dramatic]", "shouts": "[angry]", "whispers": "[whispering]", "softly": "[whispering]"}
+_CB = {}
+
+
+def cb_text(t):
+    """Our [emotion] cues -> Chatterbox tags; unknown cues dropped."""
+    t = re.sub(r"\[([^\]]*)\]", lambda m: CB_TAG.get(m.group(1).strip().lower(), ""), t)
+    for a, b in PRON.items():
+        t = t.replace(a, b)
+    return re.sub(r"\s+", " ", t).strip()
+
+
+def chatterbox(text, who):
+    import torch
+    if "m" not in _CB:
+        from chatterbox.tts_turbo import ChatterboxTurboTTS
+        torch.set_num_threads(2)
+        _CB["m"] = ChatterboxTurboTTS.from_local(CB_DIR, "cpu", nano=True)
+    m = _CB["m"]
+    ref = ROOT / "series_bible" / "voice_refs" / f"{who}.wav"
+    torch.manual_seed(abs(hash(text)) % 2 ** 31)
+    w = m.generate(cb_text(text), audio_prompt_path=str(ref)).squeeze().numpy()
+    return V.trim(V.resample(w, m.sr))
 
 
 def plain(t):
@@ -57,7 +88,9 @@ def main(ep):
             old = meta.get(lid, {})
             if wav.exists() and old.get("text") == l["text"] and (old.get("engine") == ENGINE or ENGINE == "kokoro"):
                 continue
-            if ENGINE == "eleven":
+            if ENGINE == "chatterbox":
+                x = chatterbox(l["text"], l["who"])
+            elif ENGINE == "eleven":
                 mp3 = ad / f"{lid}.mp3"
                 eleven(l["text"].replace("#47", "forty-seven"), VOICES[l["who"]]["voice_id"], mp3)
                 x = V.trim(V.decode(mp3))

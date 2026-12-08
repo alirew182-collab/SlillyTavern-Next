@@ -5,7 +5,8 @@
 2. `FAST=1 python3 tools/produce.py kf XX` — ключевые кадры 832×1216, Animagine + IP-Adapter (ref героя, scale 0.4). ~2,5 мин/кадр.
 3. `python3 tools/ltx_encode.py ...` (через `chain_vid.sh`) — T5-XXL fp8 **читается потоком из HTTP прямо в память**, на диск не пишется (диска нет).
 4. `python3 tools/produce.py vid XX` — LTX-Video 2B distilled, 576×1024, 8 шагов. 49 кадров ≈ 2 мин, 73 кадра ≈ 5,5 мин, 97 ≈ 8 мин.
-5. `VOICE=eleven python3 tools/voice.py XX` (или `VOICE=kokoro` для черновых таймингов).
+5. `python3 tools/voice.py XX` — Chatterbox-Nano (по умолчанию), затем `python3 tools/voice_qa.py XX` (Whisper сверяет текст;
+   плохие дубли удаляются → снова voice.py). Тембры: `series_bible/voice_refs/*.wav` (`tools/make_voice_refs.py`).
 6. `python3 tools/edit.py XX` — склейка, апскейл до 1080×1920, окна Системы, штамп, субтитры, звук −14 LUFS, .srt.
 
 Нельзя запускать SDXL (13 ГБ RAM) одновременно с T5 (9,5 ГБ) или LTX (~7 ГБ) — OOM.
@@ -21,6 +22,9 @@
 - Эффект «мир становится карандашным наброском» делаем в монтаже (`fx: sketch_wipe / sketch_edges` в shotlist):
   Animagine с негативом sketch/lineart такое не рисует.
 - Абстрактные объекты в небе (перо) Animagine рисует плохо; кисть для каллиграфии — хорошо.
+
+- Chatterbox обрывает реплику после короткого обращения с точкой («Brother. …» → только «Brother»): перефразировать.
+- Chatterbox на нашем torch 2.15: torchaudio 2.11 (--no-deps) работает; в пакете поправлены float64→float32 (s3tokenizer, tts_turbo).
 
 ## Идеи на следующие серии
 - Шоты с сильной сменой позы — всегда с конечным кадром.

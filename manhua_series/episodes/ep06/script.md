@@ -20,7 +20,7 @@
 **s10** _close-up, 2.0s_ — A small golden crown slips and falls into a wooden tub of soapy dish water with a big splash, water and bubbles burst upward in slow motion. Static camera.  
 > **young_master:** [shocked] My crown!  
 **s11** _medium full, 3.4s_ — a young man with a very long black ponytail, golden eyes and a white robe with gold trim steps through the doorway of the noodle shop, golden light glowing around him, his long ponytail and sleeves blowing in the wind, he looks ahead seriously and speaks. Slow push in.  
-> **protagonist:** [calm] Brother. The world is wrong around you.  
+> **protagonist:** [calm] The world is wrong around you, brother.  
 **s12** _close-up, 1.9s_ — a young man with black hair in a messy bun and a plain grey-blue robe gives an unimpressed deadpan look, sighs, his shoulders drop, and he says a short line. Static camera.  
 > **narrator:** [sighs] Thanks. Very helpful.  
 **s13** _extreme wide, 3.0s_ — The sky above a small town tears open like paper and a giant red calligraphy brush slowly descends through the tear, red ink drips fall, clouds swirl around it. Slow tilt up.  

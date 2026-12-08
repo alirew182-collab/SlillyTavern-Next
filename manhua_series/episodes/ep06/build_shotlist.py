@@ -84,7 +84,7 @@ SHOTS = [
     dict(id="s11", plan="medium full", dur=3.4, ref="hero",
          kf="{hero}, standing in a doorway, backlit, golden glow, wind, serious, noodle shop entrance, morning",
          motion=M("{hero} steps through the doorway of the noodle shop, golden light glowing around him, his long ponytail and sleeves blowing in the wind, he looks ahead seriously and speaks. Slow push in."),
-         lines=[L("protagonist", "[calm] Brother. The world is wrong around you.")], sfx=["shine"]),
+         lines=[L("protagonist", "[calm] The world is wrong around you, brother.")], sfx=["shine"]),
     dict(id="s12", plan="close-up", dur=1.9, ref="me",
          kf="{me}, deadpan, half-closed eyes, unimpressed, close-up, noodle shop",
          motion=M("{me} gives an unimpressed deadpan look, sighs, his shoulders drop, and he says a short line. Static camera."),
