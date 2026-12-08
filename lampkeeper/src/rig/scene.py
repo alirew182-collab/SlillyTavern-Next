@@ -414,9 +414,13 @@ def frame_actor_cam(stage, actors, speaker_idx, cam, u, line_idx):
             i, j = foc, others[0][1]
         cx = (xs[i] + xs[j]) / 2
         vw = max(abs(xs[i] - xs[j]) * 1.9, PW * 0.6)
-        fy = (infos[i][1] + infos[j][1]) / 2
-        vw = min(vw, PW)
-        return (cx, max(fy + vw * H / W * 0.25, PH * 0.0 + vw * H / W / 2), vw * (1.02 - 0.03 * u))
+        # both heads inside the frame with headroom (a tall adult beside a child must not lose the forehead)
+        ytop = min(infos[k][1] - infos[k][2] * 0.13 for k in (i, j))
+        ybot = max(infos[k][1] for k in (i, j))
+        vw = max(vw, (ybot - ytop) / 0.5 * W / H)
+        vw = min(vw * (1.02 - 0.03 * u), PW)
+        vh = vw * H / W
+        return (cx, ytop - vh * 0.07 + vh / 2, vw)
     # wide / pull / pan / tiltup / shake / title
     cx = (min(xs) + max(xs)) / 2
     vw = PW * 0.98
