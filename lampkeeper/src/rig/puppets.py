@@ -82,15 +82,18 @@ NEG_CROP = "cropped, out of frame, cut off, close-up, upper body, feet out of fr
 
 
 def _pre(prompt):
-    return "full body, wide shot, whole figure in frame, feet visible, " if "full body" in prompt else ""
+    return "full body, very wide shot, standing on ground, shoes, simple background, white background, " if "full body" in prompt else ""
 
 
 def base_only(char, prompt, seed, dirname, w=832, h=1216):
     d = OUT / dirname; d.mkdir(parents=True, exist_ok=True)
+    full = "full body" in prompt
+    if full:
+        w, h = 768, 1344
     if not (d / "base.png").exists():
         gen.render(d / "base.png", _pre(prompt) + "{" + char + "}" + f", {prompt}, simple background, white background", seed=seed, w=w, h=h,
-                   ref=ROOT / "build" / "refs" / f"{char}.png", scale=0.5,
-                   neg_extra=NEG_CROP if "full body" in prompt else "")
+                   ref=ROOT / "build" / "refs" / f"{char}.png", scale=0.3 if full else 0.5,
+                   neg_extra=NEG_CROP if full else "")
 
 
 def build(char, pose, prompt, seed, w=832, h=1216, only=None, dirname=None):
@@ -110,7 +113,7 @@ def build(char, pose, prompt, seed, w=832, h=1216, only=None, dirname=None):
     kp, sc, box = np.array(det["kp"], np.float32), np.array(det["score"], np.float32), det["box"]
     m = masks(kp, sc, a.shape)
     face_ok = bool(sc[23:91].mean() > 0.45)
-    rig = {"size": [w, h], "box": [int(v) for v in box], "kp": kp.round(1).tolist(), "score": sc.round(3).tolist(),
+    rig = {"size": [int(rgb.shape[1]), int(rgb.shape[0])], "box": [int(v) for v in box], "kp": kp.round(1).tolist(), "score": sc.round(3).tolist(),
            "face_ok": face_ok, "parts": []}
     for name, (region, pr, st) in VAR.items():
         if only is not None and name not in only:
