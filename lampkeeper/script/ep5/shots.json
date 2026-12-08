@@ -21,15 +21,15 @@
   "neg": "multiple girls, multiple boys"
  },
  "h5_moon": {
-  "prompt": "no humans, giant full moon breaking through dark clouds over a black sea, silver light, night",
-  "seed": 14028,
+  "prompt": "no humans, huge bright white full moon, glowing, dark clouds parting, black sea below, night",
+  "seed": 2911,
   "ref": null,
   "scale": 0,
-  "neg": ""
+  "neg": "eclipse, black moon, dark moon"
  },
  "h5_pillar": {
-  "prompt": "no humans, thin pillar of white light rising from a distant shore up to the full moon, black sea, night",
-  "seed": 14035,
+  "prompt": "no humans, vertical beam of white light shooting from the horizon straight up into the full moon, calm sea, night, wide shot",
+  "seed": 2913,
   "ref": null,
   "scale": 0,
   "neg": ""

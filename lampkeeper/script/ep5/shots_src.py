@@ -37,9 +37,10 @@ img("h5_sea", "no humans, small wooden ferry boat with a lantern on a black sea 
 img("h5_wushen", "{wushen}, rowing a boat with a giant oar, rain, night, full moon behind, cowboy shot",
     ref="wushen")
 img("h5_ren", "{ren}, standing at the bow of a small boat at sea, rain, night, determined, wind in hair, upper body", ref="ren")
-img("h5_moon", "no humans, giant full moon breaking through dark clouds over a black sea, silver light, night", neg="")
-img("h5_pillar", "no humans, thin pillar of white light rising from a distant shore up to the full moon, black sea, night",
-    neg="")
+img("h5_moon", "no humans, huge bright white full moon, glowing, dark clouds parting, black sea below, night", seed=2911,
+    neg="eclipse, black moon, dark moon")
+img("h5_pillar", "no humans, vertical beam of white light shooting from the horizon straight up into the full moon, calm sea, night, wide shot",
+    seed=2913, neg="")
 # ═════════════ S03 eight days ═════════════
 img("ed_lan", "{lan}, at a breakfast table, raised eyebrow, teasing smile, morning sunlight, upper body", ref="lan", neg=NB)
 img("ed_lan_arm", "{lan}, right arm in a white sling, holding chopsticks in her left hand, morning light, close-up", ref="lan",
