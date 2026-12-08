@@ -74,7 +74,7 @@ img("pl_fall", "{peilang}, falling backwards off a dock into the sea, huge water
     seed=2917, neg=N1 + ", smile, smirk")
 img("pl_mud", "{peilang}, sitting in black mud, splattered with mud all over, soaked, furious, humiliated, day", ref="peilang",
     seed=2921, neg=N1 + ", smile, smirk, clean")
-img("pl_boats_head", "{peilang}, close-up, wet hair, a small folded white paper boat sitting on top of his head, mud on face, humiliated, day",
+img("pl_boats_head", "{peilang}, close-up, folded white paper boat on top of his head, mud on face, humiliated",
     ref="peilang", scale=0.25, seed=2923, neg=N1 + ", hat, crown, smile")
 img("wf_jun_laugh", "{jun}, laughing hard, pointing, tears in eyes, harbor, day, upper body", ref="jun")
 img("wf_ren_turn", "{ren}, from behind, walking away along a harbor dock, straw hat, salt sack, day", ref="ren")
