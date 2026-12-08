@@ -553,11 +553,11 @@
   "neg": "multiple girls, multiple boys"
  },
  "dg_road": {
-  "prompt": "parted sea, narrow path of dry seabed between two towering vertical walls of dark water, two tiny figures, night, silver light",
-  "seed": 2941,
+  "prompt": "ocean split in two, huge vertical walls of blue sea water on left and right, wet sand path in middle, two tiny figures, waterfall, night",
+  "seed": 2951,
   "ref": null,
   "scale": 0,
-  "neg": "day, sunlight, ruins, grass"
+  "neg": "rock, cliff, mountain, spire, fire, day"
  },
  "dg_wushen_grabbed": {
   "prompt": "{wushen}, held by grey hands of drowned men, black water, cave, sad eyes, upper body",

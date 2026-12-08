@@ -139,8 +139,8 @@ img("dg_shade", "{ren}, underwater, inside a glowing orange dome of fire, bubble
 img("dg_eel_water", "{eel}, swimming underwater, mocking, breathing out bubbles, dark sea", ref="eel")
 img("dg_wick_water", "{ren}, darting underwater, amber afterimage, bubbles, dynamic", ref="ren")
 img("dg_snuff", "{ren}, underwater, two glowing fingers striking forward, shockwave, bubbles, dynamic", ref="ren")
-img("dg_road", "parted sea, narrow path of dry seabed between two towering vertical walls of dark water, two tiny figures, night, silver light",
-    seed=2941, neg="day, sunlight, ruins, grass")
+img("dg_road", "ocean split in two, huge vertical walls of blue sea water on left and right, wet sand path in middle, two tiny figures, waterfall, night",
+    seed=2951, neg="rock, cliff, mountain, spire, fire, day")
 img("dg_wushen_grabbed", "{wushen}, held by grey hands of drowned men, black water, cave, sad eyes, upper body", ref="wushen",
     neg="")
 img("dg_drowned_fade", "no humans, ghostly grey figures dissolving into silver light underwater, peaceful", neg="")
