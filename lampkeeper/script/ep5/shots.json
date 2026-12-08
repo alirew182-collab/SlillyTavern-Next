@@ -189,11 +189,11 @@
   "neg": "multiple girls, multiple boys"
  },
  "pl_fall": {
-  "prompt": "{peilang}, falling backwards into harbor water, big splash, shocked, day, dynamic",
-  "seed": 14196,
+  "prompt": "{peilang}, falling backwards off a dock into the sea, huge water splash, shocked face, flailing arms, day",
+  "seed": 2917,
   "ref": "peilang",
   "scale": 0.35,
-  "neg": "multiple girls, multiple boys"
+  "neg": "multiple girls, multiple boys, smile, smirk"
  },
  "pl_mud": {
   "prompt": "{peilang}, sitting waist-deep in black harbor mud, covered in mud, furious, day",

@@ -70,7 +70,8 @@ img("pl_stance", "{peilang}, fighting stance, fists raised, golden aura, harbor,
 img("pl_fist", "{peilang}, punching forward, huge glowing whale-shaped qi fist, dynamic angle, day", ref="peilang")
 img("pl_miss", "no humans, smashed wooden fish stall, splinters, fish flying, harbor, day, dynamic", neg="")
 img("pl_angry", "{peilang}, furious, shouting, veins on forehead, harbor, day, upper body", ref="peilang")
-img("pl_fall", "{peilang}, falling backwards into harbor water, big splash, shocked, day, dynamic", ref="peilang")
+img("pl_fall", "{peilang}, falling backwards off a dock into the sea, huge water splash, shocked face, flailing arms, day", ref="peilang",
+    seed=2917, neg=N1 + ", smile, smirk")
 img("pl_mud", "{peilang}, sitting waist-deep in black harbor mud, covered in mud, furious, day", ref="peilang")
 img("pl_boats_head", "{peilang}, close-up, wet hair, small white paper boat on his head, mud on face, humiliated, day",
     ref="peilang")
