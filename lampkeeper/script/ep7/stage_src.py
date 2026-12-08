@@ -29,7 +29,7 @@ PUP = {
     "elder_talk": ("elder", TALK + ", holding a scroll, stern", 6111, True),
     # new in Ep7
     "moqiu_talk": ("moqiu", TALK + ", smug smirk, holding a closed folding fan", 7101, True),
-    "collector_talk": ("collector", "cowboy shot, standing, facing viewer, arms at sides, plain white background, simple background", 7112, False),
+    "collector_talk": ("collector", "full body, standing, facing viewer, arms at sides, hood, solo", 7113, False),
     "feng_talk": ("feng", TALK + ", laughing, carefree, holding a cup of wine", 7103, True),
     # action poses (full body, no face replacements) — Ep6 poses reused
     "ren_guard": ("ren", FULL + ", fighting stance, sheathed sword held low, side view, facing right", 6221, False),
