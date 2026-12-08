@@ -29,7 +29,7 @@ PUP = {
     "elder_talk": ("elder", TALK + ", holding a scroll, stern", 6111, True),
     # new in Ep7
     "moqiu_talk": ("moqiu", TALK + ", smug smirk, holding a closed folding fan", 7101, True),
-    "collector_talk": ("collector", "cowboy shot, standing, facing viewer, arms at sides, coin chains hanging from arms, plain white background", 7102, False),
+    "collector_talk": ("collector", "cowboy shot, standing, facing viewer, arms at sides, plain white background, simple background", 7112, False),
     "feng_talk": ("feng", TALK + ", laughing, carefree, holding a cup of wine", 7103, True),
     # action poses (full body, no face replacements) — Ep6 poses reused
     "ren_guard": ("ren", FULL + ", fighting stance, sheathed sword held low, side view, facing right", 6221, False),
@@ -57,8 +57,8 @@ PUP = {
     "jun_brave": ("jun", FULL + ", standing firm, holding a sword in one hand and paper talismans in the other, determined, solo, facing right", 7241, False),
     "moqiu_fan": ("moqiu", FULL + ", attacking with an open folding fan, solo, facing left", 7251, False),
     "moqiu_fall": ("moqiu", FULL + ", falling backwards, arms flailing, shocked, solo", 7252, False),
-    "coll_stance": ("collector", FULL + ", standing tall, chains hanging from both arms, solo, facing left", 7261, False),
-    "coll_whip": ("collector", FULL + ", swinging a chain overhead with one arm, solo, facing left", 7262, False),
+    "coll_stance": ("collector", FULL + ", standing tall, arms at sides, solo, facing left", 7261, False),
+    "coll_whip": ("collector", FULL + ", one arm raised high, whipping motion, solo, facing left", 7262, False),
     "coll_leap": ("collector", FULL + ", jumping in midair, robe flowing, solo, facing left", 7263, False),
     "coll_hit": ("collector", FULL + ", staggering backwards, hit, solo, facing left", 7264, False),
     "coll_down": ("collector", FULL + ", kneeling on one knee, head bowed, defeated, solo", 7265, False),
