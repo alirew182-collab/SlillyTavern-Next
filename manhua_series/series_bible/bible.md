@@ -31,6 +31,14 @@ slow-motion heroes) undercut by small human jokes (noodles, the mop, green onion
    "dies heroically" and writes his own line. Noodle splash, one cool strike. Author: "I kind of like it. Keeping it."
    NOODLES #47 & MOP. Post-credits: the Young Master washing dishes. THE END.
 
+## Season 2 (vertical shorts, real animation)
+6. **Unwritten.** Day one of season two: #47's hand fades into a pencil sketch — nobody is drawing him any more
+   ("Background budget: zero"). The Young Master laughs and loses his crown in the dishwater. The Protagonist:
+   "The world is wrong around you." A giant red brush tears the sky — **the Editor**: "Unscripted character
+   detected. Ink is expensive. Scheduling deletion." A red ink wave erases the town; #47 and the Maid run, then he
+   turns with a ladle: "Who feeds your main character?" The Protagonist: "He does make good noodles." Editor: "Fine.
+   One chapter. Prove you're worth the ink." Stamp: DUE: CHAPTER 60. Quest: Be Worth The Ink. "I hate this genre."
+
 ## Open loops for Season 2
 - #47 has no scripted fate any more → the story doesn't know what to do with him (plot keeps "glitching" near him).
 - The System offered to make him its host. He refused. It's still pinging.
@@ -48,3 +56,7 @@ slow-motion heroes) undercut by small human jokes (noodles, the mop, green onion
 | system | **The System** | blue notification windows | UI only | Jessica `cgSgspJ2msm6clMCkdW9` |
 | spirit | **Ancient Spirit** | voice from the rock / eraser | glow only | Bill `pqHfZKP75CvOlQylNhV4` |
 | author | **The Author** | god above the page | shadow hand, coffee cup, pencil | Roger `CwhRBWXzGAHq8TQ4Fs17` |
+| editor | **The Editor** (S2 villain) | deletes unscripted characters | giant red calligraphy brush in the sky, red ink | Chatterbox, ref `voice_refs/editor.wav` (bf_alice) |
+
+Season 2 voices: Chatterbox-Nano clones `series_bible/voice_refs/<speaker>.wav` (narrator=am_liam, protagonist=am_onyx,
+young_master=bm_fable, stranger_girl=af_river, system=af_jessica, editor=bf_alice).

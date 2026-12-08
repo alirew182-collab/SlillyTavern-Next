@@ -1,1 +1,2 @@
 date,episode,where,gpu_hours,cpu_hours,shots,notes
+2026-12-08,ep06,local CPU (4 cores),0,~6.5,27,"keyframes 30x ~2 min (Animagine+IP-Adapter), LTX-Video 2B 27 shots + 2 redo ~2.9 h, voices Chatterbox-Nano ~3 min, edit ~3 min"

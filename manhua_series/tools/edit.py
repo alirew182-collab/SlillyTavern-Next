@@ -94,7 +94,7 @@ def stamp_img():
     im = Image.new("RGBA", (760, 300), (0, 0, 0, 0))
     d = ImageDraw.Draw(im)
     red = (225, 30, 40, 235)
-    d.rounded_rectangle((10, 10, 750, 290), 20, outline=red, width=14)
+    d.rounded_rectangle((10, 10, 750, 290), 20, fill=(246, 240, 226, 235), outline=red, width=14)
     text_c(d, 380, 40, "DUE:", font("anton", 90), red, 0)
     text_c(d, 380, 140, "CHAPTER 60", font("anton", 110), red, 0)
     return im.rotate(-9, resample=Image.BICUBIC, expand=True)
@@ -125,7 +125,7 @@ OV = {}
 
 def overlays():
     if not OV:
-        OV["sys_warning"] = sys_window("⚠ WARNING", ["Host has no script.", "Background budget: 0"], warn=True)
+        OV["sys_warning"] = sys_window("WARNING!", ["Host has no script.", "Background budget: 0"], warn=True)
         OV["sys_quest"] = sys_window("NEW QUEST", ["Be Worth The Ink", "Failure: deletion"])
         OV["stamp"] = stamp_img()
         OV["title"] = title_img()
@@ -155,11 +155,11 @@ def draw_overlay(frame, s, lt):
     ov = overlays()
     if o in ("sys_warning", "sys_quest"):
         k = pop(lt, 0.15)
-        paste_scaled(frame, ov[o], W / 2, 560, k * (1 + 0.01 * math.sin(lt * 6)))
+        paste_scaled(frame, ov[o], W / 2, 1180, k * (1 + 0.01 * math.sin(lt * 6)))
     elif o == "stamp":
         k = min(1.0, max(0.0, (lt - 0.1) / 0.18))
         if k > 0:
-            paste_scaled(frame, ov["stamp"], W / 2, 980, 2.4 - 1.4 * k, min(1.0, k * 1.5))
+            paste_scaled(frame, ov["stamp"], W / 2, 1180, 2.4 - 1.4 * k, min(1.0, k * 1.5))
     elif o == "title":
         k = min(1.0, max(0.0, (lt - 0.2) / 0.5))
         paste_scaled(frame, ov["title"], W / 2, 640, 0.9 + 0.1 * k + 0.012 * lt, k)
@@ -316,10 +316,16 @@ def mix(epd, shots, total, out):
     y = y[:int(total * SR)]
     raw = out.with_suffix(".raw.wav")
     pcm = (np.clip(y / max(1.0, np.abs(y).max()), -1, 1) * 32767).astype("<i2").tobytes()
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "s16le", "-ar", str(SR), "-ac", "1", "-i", "-", str(raw)],
-                   input=pcm, check=True)
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(raw), "-af", "loudnorm=I=-14:TP=-1.5:LRA=11",
-                    "-ar", str(SR), "-ac", "2", str(out)], check=True)
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "s16le", "-ar", str(SR), "-ac", "1", "-i", "-",
+                    "-af", "pan=stereo|c0=c0|c1=c0", str(raw)], input=pcm, check=True)
+    meas = subprocess.run(["ffmpeg", "-hide_banner", "-i", str(raw), "-af",
+                           "loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json", "-f", "null", "-"],
+                          capture_output=True, text=True).stderr
+    j = json.loads(meas[meas.rindex("{"):meas.rindex("}") + 1])
+    gain = -14.0 - float(j["input_i"])   # plain gain to -14 LUFS, limiter catches the peaks
+    ln = f"volume={gain:.2f}dB,alimiter=limit=0.84:level=false"
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(raw), "-af", ln, "-ar", str(SR), str(out)],
+                   check=True)
     raw.unlink()
 
 

@@ -26,4 +26,4 @@ from the video; pick the stamp moment as the cover in the YouTube app.)
 
 ## AI disclosure
 In YouTube Studio set **Altered or synthetic content → Yes**: images and animation are AI-generated (Animagine XL,
-LTX-Video), voices are synthetic (ElevenLabs). The story, edit and direction are original.
+LTX-Video), voices are synthetic (Chatterbox-Nano, local). The story, edit and direction are original.
