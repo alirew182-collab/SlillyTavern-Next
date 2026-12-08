@@ -399,11 +399,11 @@
   "neg": ""
  },
  "mk_flash_scream": {
-  "prompt": "1girl, solo, woman screaming in terror inside white light, tears, close-up, sepia",
-  "seed": 14406,
+  "prompt": "1girl, solo, young woman in white, terrified face, screaming, tears, floating up in white light, upper body, sepia",
+  "seed": 2931,
   "ref": null,
   "scale": 0,
-  "neg": "multiple girls"
+  "neg": "multiple girls, teeth, mouth focus"
  },
  "ty_boatman": {
   "prompt": "1man, solo, old man, fisherman, bald, grey stubble, brown patched clothes, kneeling over a bucket of black water, pleading, night, candle, upper body",
@@ -413,11 +413,11 @@
   "neg": "multiple girls, multiple boys"
  },
  "ty_tao_gloves": {
-  "prompt": "close-up, hands pulling wet black leather gloves back on, candlelight, night",
-  "seed": 14420,
-  "ref": null,
-  "scale": 0,
-  "neg": "face, multiple girls, multiple boys"
+  "prompt": "{tao}, pulling a wet black leather glove onto his hand, sad, candlelight, night, upper body",
+  "seed": 2933,
+  "ref": "tao",
+  "scale": 0.35,
+  "neg": "multiple girls, multiple boys"
  },
  "cr_jun": {
   "prompt": "{jun}, standing on a jetty at night, waving, holding a candle, lantern light, mist, cowboy shot",

@@ -111,11 +111,12 @@ img("mk_flash_wife", "1girl, solo, young woman in a white dress, glowing white c
     neg="multiple girls")
 img("mk_flash_pillar", "woman rising into the sky inside a pillar of white light, villagers kneeling below, night, sepia",
     neg="")
-img("mk_flash_scream", "1girl, solo, woman screaming in terror inside white light, tears, close-up, sepia",
-    neg="multiple girls")
+img("mk_flash_scream", "1girl, solo, young woman in white, terrified face, screaming, tears, floating up in white light, upper body, sepia",
+    seed=2931, neg="multiple girls, teeth, mouth focus")
 # ═════════════ S09 the tide hour ═════════════
 img("ty_boatman", GAO + ", kneeling over a bucket of black water, pleading, night, candle, upper body")
-img("ty_tao_gloves", "close-up, hands pulling wet black leather gloves back on, candlelight, night", neg=NH)
+img("ty_tao_gloves", "{tao}, pulling a wet black leather glove onto his hand, sad, candlelight, night, upper body", ref="tao",
+    seed=2933)
 # ═════════════ S10 the crossing ═════════════
 img("cr_jun", "{jun}, standing on a jetty at night, waving, holding a candle, lantern light, mist, cowboy shot", ref="jun")
 img("cr_boatman_walk", GAO + ", walking around a white line of salt on a jetty, night, mist, full body")
