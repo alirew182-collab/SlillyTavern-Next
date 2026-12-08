@@ -139,15 +139,16 @@ img("dg_shade", "{ren}, underwater, inside a glowing orange dome of fire, bubble
 img("dg_eel_water", "{eel}, swimming underwater, mocking, breathing out bubbles, dark sea", ref="eel")
 img("dg_wick_water", "{ren}, darting underwater, amber afterimage, bubbles, dynamic", ref="ren")
 img("dg_snuff", "{ren}, underwater, two glowing fingers striking forward, shockwave, bubbles, dynamic", ref="ren")
-img("dg_road", "two tiny figures walking on a road of dry stone between two towering walls of water, sea floor, wide shot",
-    neg="")
+img("dg_road", "parted sea, narrow path of dry seabed between two towering vertical walls of dark water, two tiny figures, night, silver light",
+    seed=2941, neg="day, sunlight, ruins, grass")
 img("dg_wushen_grabbed", "{wushen}, held by grey hands of drowned men, black water, cave, sad eyes, upper body", ref="wushen",
     neg="")
 img("dg_drowned_fade", "no humans, ghostly grey figures dissolving into silver light underwater, peaceful", neg="")
 # ═════════════ S12 the Drowned Hall ═════════════
 img("dh_hall", "no humans, vast underwater hall, hundreds of floating air bubbles, rows of small oil lamps, silver light",
     neg="")
-img("dh_sleepers", "people sleeping inside floating air bubbles, peaceful smiles, underwater hall, small lamps", neg="")
+img("dh_sleepers", "rows of large transparent bubbles, a sleeping person curled inside each bubble, underwater hall, lanterns, silver light",
+    seed=2943, neg="jellyfish")
 img("dh_ren", "{ren}, inside an underwater hall, awed, lamplight, silver light, upper body", ref="ren")
 img("dh_brother", GAO + ", asleep inside an air bubble, peaceful, underwater, small lamp above")
 img("dh_avatar", "{yanshu}, made of black water, rising from the floor, translucent, silver moonlight, underwater hall",
@@ -157,7 +158,8 @@ img("dh_avatar_close", "{yanshu}, close-up, face of flowing black water, calm sm
 img("su_mother_wake", OLDW + ", waking up in a wooden boat, wrapped in a coat, moonlight, night, upper body")
 img("su_ren_kneel", "{ren}, kneeling in a boat, soaked, gentle smile, moonlight, night, upper body", ref="ren")
 img("su_tao_run", "{tao}, running along a jetty at night, bare hands, desperate, tears, moonlight", ref="tao")
-img("su_hug", "{tao}, kneeling, hugging an old grey-haired woman, crying, jetty, moonlight", ref="tao", neg="")
+img("su_hug", "1boy, 1woman, {tao}, hugging an old woman with a grey hair bun, both kneeling, crying, jetty, moonlight", ref="tao",
+    scale=0.25, seed=2945, neg="")
 img("su_gao", GAO + ", standing at the end of a jetty holding an unlit blue lantern, guilty, moonlight, night")
 # ═════════════ S14 the harvest ═════════════
 img("hv_north", "no humans, dark coastline at night, distant fishing village with tiny lights, calm sea, mist", neg="")

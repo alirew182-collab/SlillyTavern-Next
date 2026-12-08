@@ -553,11 +553,11 @@
   "neg": "multiple girls, multiple boys"
  },
  "dg_road": {
-  "prompt": "two tiny figures walking on a road of dry stone between two towering walls of water, sea floor, wide shot",
-  "seed": 14560,
+  "prompt": "parted sea, narrow path of dry seabed between two towering vertical walls of dark water, two tiny figures, night, silver light",
+  "seed": 2941,
   "ref": null,
   "scale": 0,
-  "neg": ""
+  "neg": "day, sunlight, ruins, grass"
  },
  "dg_wushen_grabbed": {
   "prompt": "{wushen}, held by grey hands of drowned men, black water, cave, sad eyes, upper body",
@@ -581,11 +581,11 @@
   "neg": ""
  },
  "dh_sleepers": {
-  "prompt": "people sleeping inside floating air bubbles, peaceful smiles, underwater hall, small lamps",
-  "seed": 14588,
+  "prompt": "rows of large transparent bubbles, a sleeping person curled inside each bubble, underwater hall, lanterns, silver light",
+  "seed": 2943,
   "ref": null,
   "scale": 0,
-  "neg": ""
+  "neg": "jellyfish"
  },
  "dh_ren": {
   "prompt": "{ren}, inside an underwater hall, awed, lamplight, silver light, upper body",
@@ -637,10 +637,10 @@
   "neg": "multiple girls, multiple boys"
  },
  "su_hug": {
-  "prompt": "{tao}, kneeling, hugging an old grey-haired woman, crying, jetty, moonlight",
-  "seed": 14644,
+  "prompt": "1boy, 1woman, {tao}, hugging an old woman with a grey hair bun, both kneeling, crying, jetty, moonlight",
+  "seed": 2945,
   "ref": "tao",
-  "scale": 0.35,
+  "scale": 0.25,
   "neg": ""
  },
  "su_gao": {
