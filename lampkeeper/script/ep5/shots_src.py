@@ -91,7 +91,8 @@ img("ws_oar", "{wushen}, planting a giant wooden oar on a jetty, stern, dusk, mi
 img("sb_incense", "no humans, one thin incense stick in a small bronze holder, thin trail of smoke, wooden boat, sea at dusk, close-up",
     seed=2925, neg="fire, flames, burning")
 img("sb_wushen", "{wushen}, standing on a small boat at sea, holding a giant oar, dusk, mist, cowboy shot", ref="wushen")
-img("sb_ren", "{ren}, balancing on a small boat at sea, fighting stance, dusk, mist, cowboy shot", ref="ren")
+img("sb_ren", "solo, {ren}, balancing on a small boat at sea, fighting stance, dusk, mist, cowboy shot", ref="ren", seed=2927,
+    neg=N1 + ", 2boys, twins")
 img("sb_tilt", "no humans, small wooden boat tipped up vertically on a huge wave, sea spray, dusk, dynamic", neg="")
 img("sb_wick", "{ren}, leaping across a tilting boat, afterimage, sea spray, dusk, dynamic", ref="ren")
 img("sb_ren_hang", "{ren}, hanging off the side of a wooden boat, gripping the edge, soaked, sea, dusk", ref="ren")

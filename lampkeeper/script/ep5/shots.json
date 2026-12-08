@@ -294,11 +294,11 @@
   "neg": "multiple girls, multiple boys"
  },
  "sb_ren": {
-  "prompt": "{ren}, balancing on a small boat at sea, fighting stance, dusk, mist, cowboy shot",
-  "seed": 14301,
+  "prompt": "solo, {ren}, balancing on a small boat at sea, fighting stance, dusk, mist, cowboy shot",
+  "seed": 2927,
   "ref": "ren",
   "scale": 0.35,
-  "neg": "multiple girls, multiple boys"
+  "neg": "multiple girls, multiple boys, 2boys, twins"
  },
  "sb_tilt": {
   "prompt": "no humans, small wooden boat tipped up vertically on a huge wave, sea spray, dusk, dynamic",
