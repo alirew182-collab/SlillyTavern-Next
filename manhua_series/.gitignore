@@ -8,3 +8,4 @@ episodes/*/frames/
 kaggle/*/output/
 __pycache__/
 *.pt
+*.log
