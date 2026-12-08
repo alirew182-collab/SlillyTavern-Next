@@ -52,6 +52,8 @@ def inpaint(base_rgb, mask, prompt, seed, ref, strength):
     if "inp" not in gen._P:
         gen._P["inp"] = StableDiffusionXLInpaintPipeline.from_pipe(p)
         gen._P["inp"].set_progress_bar_config(disable=True)
+        gen._P["inp"].enable_attention_slicing()   # lower peak RAM on CPU
+        gen._P["inp"].vae.enable_slicing()
     ip = gen._P["inp"]
     ys, xs = np.where(mask > 0)
     cx, cy = (xs.min() + xs.max()) // 2, (ys.min() + ys.max()) // 2
