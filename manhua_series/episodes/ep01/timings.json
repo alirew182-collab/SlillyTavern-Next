@@ -1,0 +1,659 @@
+{
+  "total_seconds": 79.12,
+  "scenes": [
+    {
+      "scene": 1,
+      "name": "Wake up in a manhua",
+      "start": 0.0,
+      "end": 10.9
+    },
+    {
+      "scene": 2,
+      "name": "No system",
+      "start": 10.9,
+      "end": 26.34
+    },
+    {
+      "scene": 3,
+      "name": "The real main character",
+      "start": 26.34,
+      "end": 43.38
+    },
+    {
+      "scene": 4,
+      "name": "Young Master's aura blast",
+      "start": 43.38,
+      "end": 53.22
+    },
+    {
+      "scene": 5,
+      "name": "Tournament extra",
+      "start": 53.22,
+      "end": 64.18
+    },
+    {
+      "scene": 6,
+      "name": "Twist: chapter three",
+      "start": 64.18,
+      "end": 79.12
+    }
+  ],
+  "lines": [
+    {
+      "id": "l01",
+      "scene": 1,
+      "speaker": "narrator",
+      "text": "[confused] I woke up inside a manhua. [pause] Cool. I've read like two hundred of these. I know how this goes.",
+      "file": "audio/l01_narrator.mp3",
+      "start": 2.2,
+      "duration": 8.0,
+      "words": [
+        {
+          "word": "I",
+          "start": 2.272,
+          "end": 2.28
+        },
+        {
+          "word": "woke",
+          "start": 2.328,
+          "end": 2.52
+        },
+        {
+          "word": "up",
+          "start": 2.573,
+          "end": 2.68
+        },
+        {
+          "word": "inside",
+          "start": 2.737,
+          "end": 3.08
+        },
+        {
+          "word": "a",
+          "start": 3.12,
+          "end": 3.16
+        },
+        {
+          "word": "manhua.",
+          "start": 3.26,
+          "end": 3.96
+        },
+        {
+          "word": "Cool.",
+          "start": 5.955,
+          "end": 6.12
+        },
+        {
+          "word": "I've",
+          "start": 6.68,
+          "end": 7.32
+        },
+        {
+          "word": "read",
+          "start": 7.352,
+          "end": 7.48
+        },
+        {
+          "word": "like",
+          "start": 7.528,
+          "end": 7.72
+        },
+        {
+          "word": "two",
+          "start": 7.76,
+          "end": 7.88
+        },
+        {
+          "word": "hundred",
+          "start": 7.92,
+          "end": 8.2
+        },
+        {
+          "word": "of",
+          "start": 8.227,
+          "end": 8.28
+        },
+        {
+          "word": "these.",
+          "start": 8.347,
+          "end": 8.76
+        },
+        {
+          "word": "I",
+          "start": 9.04,
+          "end": 9.32
+        },
+        {
+          "word": "know",
+          "start": 9.336,
+          "end": 9.4
+        },
+        {
+          "word": "how",
+          "start": 9.44,
+          "end": 9.56
+        },
+        {
+          "word": "this",
+          "start": 9.592,
+          "end": 9.72
+        },
+        {
+          "word": "goes.",
+          "start": 9.8,
+          "end": 10.2
+        }
+      ]
+    },
+    {
+      "id": "l02",
+      "scene": 2,
+      "speaker": "narrator",
+      "text": "[confident] System! [pause] Status window! [pause] [quietly] ...Grandpa in a ring? Anyone?",
+      "file": "audio/l02_narrator.mp3",
+      "start": 11.5,
+      "duration": 7.12,
+      "words": [
+        {
+          "word": "System!",
+          "start": 11.831,
+          "end": 11.98
+        },
+        {
+          "word": "Status",
+          "start": 13.089,
+          "end": 13.18
+        },
+        {
+          "word": "window!",
+          "start": 13.237,
+          "end": 13.74
+        },
+        {
+          "word": "...Grandpa",
+          "start": 15.66,
+          "end": 16.7
+        },
+        {
+          "word": "in",
+          "start": 16.78,
+          "end": 17.237
+        },
+        {
+          "word": "a",
+          "start": 17.466,
+          "end": 17.694
+        },
+        {
+          "word": "ring?",
+          "start": 17.923,
+          "end": 18.62
+        },
+        {
+          "word": "Anyone?",
+          "start": 18.62,
+          "end": 18.62
+        }
+      ]
+    },
+    {
+      "id": "l03",
+      "scene": 2,
+      "speaker": "narrator",
+      "text": "[deadpan] No system. No cheat. No hidden bloodline.",
+      "file": "audio/l03_narrator.mp3",
+      "start": 22.12,
+      "duration": 3.52,
+      "words": [
+        {
+          "word": "No",
+          "start": 22.267,
+          "end": 22.28
+        },
+        {
+          "word": "system.",
+          "start": 22.371,
+          "end": 23.0
+        },
+        {
+          "word": "No",
+          "start": 23.187,
+          "end": 23.56
+        },
+        {
+          "word": "cheat.",
+          "start": 23.64,
+          "end": 24.12
+        },
+        {
+          "word": "No",
+          "start": 24.28,
+          "end": 24.6
+        },
+        {
+          "word": "hidden",
+          "start": 24.634,
+          "end": 24.84
+        },
+        {
+          "word": "bloodline.",
+          "start": 24.907,
+          "end": 25.64
+        }
+      ]
+    },
+    {
+      "id": "l04",
+      "scene": 3,
+      "speaker": "protagonist",
+      "text": "[calm] Today, I will change my fate.",
+      "file": "audio/l04_protagonist.mp3",
+      "start": 29.34,
+      "duration": 2.72,
+      "words": [
+        {
+          "word": "Today,",
+          "start": 29.673,
+          "end": 30.22
+        },
+        {
+          "word": "I",
+          "start": 30.3,
+          "end": 30.38
+        },
+        {
+          "word": "will",
+          "start": 30.428,
+          "end": 30.62
+        },
+        {
+          "word": "change",
+          "start": 30.689,
+          "end": 31.1
+        },
+        {
+          "word": "my",
+          "start": 31.233,
+          "end": 31.5
+        },
+        {
+          "word": "fate.",
+          "start": 31.58,
+          "end": 32.06
+        }
+      ]
+    },
+    {
+      "id": "l05",
+      "scene": 3,
+      "speaker": "narrator",
+      "text": "[sighs] Oh no. That's the main character. [pause] I'm the guy behind him. My name is literally Disciple Number Forty-Seven.",
+      "file": "audio/l05_narrator.mp3",
+      "start": 32.76,
+      "duration": 9.92,
+      "words": [
+        {
+          "word": "Oh",
+          "start": 33.4,
+          "end": 33.56
+        },
+        {
+          "word": "no.",
+          "start": 33.667,
+          "end": 33.96
+        },
+        {
+          "word": "That's",
+          "start": 34.056,
+          "end": 34.52
+        },
+        {
+          "word": "the",
+          "start": 34.54,
+          "end": 34.6
+        },
+        {
+          "word": "main",
+          "start": 34.632,
+          "end": 34.76
+        },
+        {
+          "word": "character.",
+          "start": 34.824,
+          "end": 35.56
+        },
+        {
+          "word": "I'm",
+          "start": 37.547,
+          "end": 37.64
+        },
+        {
+          "word": "the",
+          "start": 37.66,
+          "end": 37.72
+        },
+        {
+          "word": "guy",
+          "start": 37.76,
+          "end": 37.88
+        },
+        {
+          "word": "behind",
+          "start": 37.926,
+          "end": 38.2
+        },
+        {
+          "word": "him.",
+          "start": 38.26,
+          "end": 38.52
+        },
+        {
+          "word": "My",
+          "start": 38.707,
+          "end": 39.08
+        },
+        {
+          "word": "name",
+          "start": 39.112,
+          "end": 39.24
+        },
+        {
+          "word": "is",
+          "start": 39.293,
+          "end": 39.4
+        },
+        {
+          "word": "literally",
+          "start": 39.448,
+          "end": 39.88
+        },
+        {
+          "word": "Disciple",
+          "start": 39.944,
+          "end": 40.44
+        },
+        {
+          "word": "Number",
+          "start": 40.474,
+          "end": 40.68
+        },
+        {
+          "word": "Forty-Seven.",
+          "start": 40.733,
+          "end": 42.68
+        }
+      ]
+    },
+    {
+      "id": "l06",
+      "scene": 4,
+      "speaker": "young_master",
+      "text": "[laughs] You dare offend me?!",
+      "file": "audio/l06_young_master.mp3",
+      "start": 44.98,
+      "duration": 3.68,
+      "words": [
+        {
+          "word": "You",
+          "start": 46.57,
+          "end": 46.9
+        },
+        {
+          "word": "dare",
+          "start": 46.964,
+          "end": 47.22
+        },
+        {
+          "word": "offend",
+          "start": 47.3,
+          "end": 47.78
+        },
+        {
+          "word": "me?!",
+          "start": 47.913,
+          "end": 48.66
+        }
+      ]
+    },
+    {
+      "id": "l07",
+      "scene": 4,
+      "speaker": "narrator",
+      "text": "[panicked] I didn't even do anything!",
+      "file": "audio/l07_narrator.mp3",
+      "start": 50.26,
+      "duration": 2.16,
+      "words": [
+        {
+          "word": "I",
+          "start": 50.55,
+          "end": 50.58
+        },
+        {
+          "word": "didn't",
+          "start": 50.612,
+          "end": 50.82
+        },
+        {
+          "word": "even",
+          "start": 50.852,
+          "end": 50.98
+        },
+        {
+          "word": "do",
+          "start": 51.06,
+          "end": 51.22
+        },
+        {
+          "word": "anything!",
+          "start": 51.291,
+          "end": 52.42
+        }
+      ]
+    },
+    {
+      "id": "l08",
+      "scene": 5,
+      "speaker": "narrator",
+      "text": "[shouting] Impossible! He's only at the Qi Condensation stage!",
+      "file": "audio/l08_narrator.mp3",
+      "start": 55.42,
+      "duration": 4.64,
+      "words": [
+        {
+          "word": "Impossible!",
+          "start": 56.056,
+          "end": 56.5
+        },
+        {
+          "word": "He's",
+          "start": 56.593,
+          "end": 56.86
+        },
+        {
+          "word": "only",
+          "start": 56.924,
+          "end": 57.18
+        },
+        {
+          "word": "at",
+          "start": 57.233,
+          "end": 57.34
+        },
+        {
+          "word": "the",
+          "start": 57.38,
+          "end": 57.5
+        },
+        {
+          "word": "Qi",
+          "start": 57.607,
+          "end": 57.82
+        },
+        {
+          "word": "Condensation",
+          "start": 57.884,
+          "end": 58.78
+        },
+        {
+          "word": "stage!",
+          "start": 58.887,
+          "end": 60.06
+        }
+      ]
+    },
+    {
+      "id": "l09",
+      "scene": 5,
+      "speaker": "narrator",
+      "text": "[whispers] ...Why did I say that? I don't even know what that means.",
+      "file": "audio/l09_narrator.mp3",
+      "start": 60.56,
+      "duration": 2.72,
+      "words": [
+        {
+          "word": "...Why",
+          "start": 60.692,
+          "end": 60.72
+        },
+        {
+          "word": "did",
+          "start": 60.76,
+          "end": 60.88
+        },
+        {
+          "word": "I",
+          "start": 60.96,
+          "end": 61.04
+        },
+        {
+          "word": "say",
+          "start": 61.08,
+          "end": 61.2
+        },
+        {
+          "word": "that?",
+          "start": 61.264,
+          "end": 61.6
+        },
+        {
+          "word": "I",
+          "start": 61.8,
+          "end": 62.0
+        },
+        {
+          "word": "don't",
+          "start": 62.02,
+          "end": 62.16
+        },
+        {
+          "word": "even",
+          "start": 62.192,
+          "end": 62.32
+        },
+        {
+          "word": "know",
+          "start": 62.336,
+          "end": 62.4
+        },
+        {
+          "word": "what",
+          "start": 62.432,
+          "end": 62.56
+        },
+        {
+          "word": "that",
+          "start": 62.608,
+          "end": 62.8
+        },
+        {
+          "word": "means.",
+          "start": 62.867,
+          "end": 63.28
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "scene": 6,
+      "speaker": "narrator",
+      "text": "[pause] Chapter three. [deadpan] It's chapter two.",
+      "file": "audio/l10_narrator.mp3",
+      "start": 66.78,
+      "duration": 2.8,
+      "words": [
+        {
+          "word": "Chapter",
+          "start": 66.968,
+          "end": 67.02
+        },
+        {
+          "word": "three.",
+          "start": 67.087,
+          "end": 67.5
+        },
+        {
+          "word": "It's",
+          "start": 68.687,
+          "end": 68.701
+        },
+        {
+          "word": "chapter",
+          "start": 68.75,
+          "end": 69.1
+        },
+        {
+          "word": "two.",
+          "start": 69.16,
+          "end": 69.58
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "scene": 6,
+      "speaker": "narrator",
+      "text": "[determined] New plan. I'm opening a noodle shop.",
+      "file": "audio/l11_narrator.mp3",
+      "start": 71.08,
+      "duration": 3.04,
+      "words": [
+        {
+          "word": "New",
+          "start": 71.28,
+          "end": 71.32
+        },
+        {
+          "word": "plan.",
+          "start": 71.416,
+          "end": 71.88
+        },
+        {
+          "word": "I'm",
+          "start": 72.24,
+          "end": 72.68
+        },
+        {
+          "word": "opening",
+          "start": 72.73,
+          "end": 73.08
+        },
+        {
+          "word": "a",
+          "start": 73.12,
+          "end": 73.16
+        },
+        {
+          "word": "noodle",
+          "start": 73.224,
+          "end": 73.56
+        },
+        {
+          "word": "shop.",
+          "start": 73.64,
+          "end": 74.12
+        }
+      ]
+    }
+  ]
+}

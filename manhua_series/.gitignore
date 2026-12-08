@@ -1,0 +1,9 @@
+.env
+*.mp4
+*.wav
+models/
+episodes/*/shots/
+episodes/*/edit/
+episodes/*/frames/
+kaggle/*/output/
+__pycache__/

@@ -1,0 +1,741 @@
+{
+  "total_seconds": 82.7,
+  "scenes": [
+    {
+      "scene": 0,
+      "name": "Recap: previously...",
+      "start": 0.0,
+      "end": 8.18
+    },
+    {
+      "scene": 1,
+      "name": "Secret Realm, chapter 47",
+      "start": 8.18,
+      "end": 17.1
+    },
+    {
+      "scene": 2,
+      "name": "Inheritance... and a rock",
+      "start": 17.1,
+      "end": 37.26
+    },
+    {
+      "scene": 3,
+      "name": "Spirit beast: BONK x3",
+      "start": 37.26,
+      "end": 48.78
+    },
+    {
+      "scene": 4,
+      "name": "Chapter 50: the Young Master",
+      "start": 48.78,
+      "end": 59.62
+    },
+    {
+      "scene": 5,
+      "name": "Time freezes: the maid",
+      "start": 59.62,
+      "end": 73.4
+    },
+    {
+      "scene": 6,
+      "name": "Survive together / Part 4",
+      "start": 73.4,
+      "end": 82.7
+    }
+  ],
+  "lines": [
+    {
+      "id": "q01",
+      "scene": 0,
+      "speaker": "narrator",
+      "text": "[fast] Previously: the system wasn't mine, my shop exploded, and now I'm the sidekick. Sidekicks die in chapter fifty.",
+      "file": "audio/part3/q01_narrator.mp3",
+      "start": 0.2,
+      "duration": 7.68,
+      "words": [
+        {
+          "word": "Previously:",
+          "start": 0.571,
+          "end": 1.08
+        },
+        {
+          "word": "the",
+          "start": 1.1,
+          "end": 1.16
+        },
+        {
+          "word": "system",
+          "start": 1.206,
+          "end": 1.48
+        },
+        {
+          "word": "wasn't",
+          "start": 1.512,
+          "end": 1.72
+        },
+        {
+          "word": "mine,",
+          "start": 1.784,
+          "end": 2.28
+        },
+        {
+          "word": "my",
+          "start": 2.333,
+          "end": 2.44
+        },
+        {
+          "word": "shop",
+          "start": 2.504,
+          "end": 2.76
+        },
+        {
+          "word": "exploded,",
+          "start": 2.813,
+          "end": 3.48
+        },
+        {
+          "word": "and",
+          "start": 3.54,
+          "end": 3.72
+        },
+        {
+          "word": "now",
+          "start": 3.78,
+          "end": 3.96
+        },
+        {
+          "word": "I'm",
+          "start": 4.08,
+          "end": 4.36
+        },
+        {
+          "word": "the",
+          "start": 4.38,
+          "end": 4.44
+        },
+        {
+          "word": "sidekick.",
+          "start": 4.52,
+          "end": 5.52
+        },
+        {
+          "word": "Sidekicks",
+          "start": 5.608,
+          "end": 6.28
+        },
+        {
+          "word": "die",
+          "start": 6.38,
+          "end": 6.68
+        },
+        {
+          "word": "in",
+          "start": 6.76,
+          "end": 6.92
+        },
+        {
+          "word": "chapter",
+          "start": 6.97,
+          "end": 7.32
+        },
+        {
+          "word": "fifty.",
+          "start": 7.387,
+          "end": 7.88
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "scene": 1,
+      "speaker": "protagonist",
+      "text": "[calm] Brother, follow me. Great treasures await.",
+      "file": "audio/part3/q02_protagonist.mp3",
+      "start": 9.98,
+      "duration": 3.52,
+      "words": [
+        {
+          "word": "Brother,",
+          "start": 10.31,
+          "end": 10.86
+        },
+        {
+          "word": "follow",
+          "start": 10.906,
+          "end": 11.18
+        },
+        {
+          "word": "me.",
+          "start": 11.26,
+          "end": 11.5
+        },
+        {
+          "word": "Great",
+          "start": 11.633,
+          "end": 12.3
+        },
+        {
+          "word": "treasures",
+          "start": 12.356,
+          "end": 12.86
+        },
+        {
+          "word": "await.",
+          "start": 12.94,
+          "end": 13.5
+        }
+      ]
+    },
+    {
+      "id": "q03",
+      "scene": 1,
+      "speaker": "narrator",
+      "text": "[deadpan] Great. Three chapters to live.",
+      "file": "audio/part3/q03_narrator.mp3",
+      "start": 14.0,
+      "duration": 2.4,
+      "words": [
+        {
+          "word": "Great.",
+          "start": 14.147,
+          "end": 14.84
+        },
+        {
+          "word": "Three",
+          "start": 14.9,
+          "end": 15.2
+        },
+        {
+          "word": "chapters",
+          "start": 15.262,
+          "end": 15.76
+        },
+        {
+          "word": "to",
+          "start": 15.787,
+          "end": 15.84
+        },
+        {
+          "word": "live.",
+          "start": 15.936,
+          "end": 16.4
+        }
+      ]
+    },
+    {
+      "id": "q04",
+      "scene": 2,
+      "speaker": "ancient_spirit",
+      "text": "[echoing] Chosen one. Take my inheritance.",
+      "file": "audio/part3/q04_ancient_spirit.mp3",
+      "start": 18.1,
+      "duration": 3.76,
+      "words": [
+        {
+          "word": "Chosen",
+          "start": 18.239,
+          "end": 18.74
+        },
+        {
+          "word": "one.",
+          "start": 18.88,
+          "end": 19.38
+        },
+        {
+          "word": "Take",
+          "start": 19.556,
+          "end": 20.26
+        },
+        {
+          "word": "my",
+          "start": 20.393,
+          "end": 20.66
+        },
+        {
+          "word": "inheritance.",
+          "start": 20.747,
+          "end": 21.86
+        }
+      ]
+    },
+    {
+      "id": "q05",
+      "scene": 2,
+      "speaker": "ancient_spirit",
+      "text": "[echoing] [unsure] And you... take... this.",
+      "file": "audio/part3/q05_ancient_spirit.mp3",
+      "start": 22.96,
+      "duration": 4.4,
+      "words": [
+        {
+          "word": "And",
+          "start": 23.28,
+          "end": 23.36
+        },
+        {
+          "word": "you...",
+          "start": 23.64,
+          "end": 25.04
+        },
+        {
+          "word": "take...",
+          "start": 25.152,
+          "end": 26.48
+        },
+        {
+          "word": "this.",
+          "start": 26.608,
+          "end": 27.36
+        }
+      ]
+    },
+    {
+      "id": "q06",
+      "scene": 2,
+      "speaker": "system",
+      "text": "[excited] Ding! Item obtained: Stone. Rarity: Stone.",
+      "file": "audio/part3/q06_system.mp3",
+      "start": 27.76,
+      "duration": 5.44,
+      "words": [
+        {
+          "word": "Ding!",
+          "start": 28.23,
+          "end": 28.4
+        },
+        {
+          "word": "Item",
+          "start": 28.528,
+          "end": 29.04
+        },
+        {
+          "word": "obtained:",
+          "start": 29.102,
+          "end": 30.08
+        },
+        {
+          "word": "Stone.",
+          "start": 30.173,
+          "end": 31.2
+        },
+        {
+          "word": "Rarity:",
+          "start": 31.28,
+          "end": 32.32
+        },
+        {
+          "word": "Stone.",
+          "start": 32.413,
+          "end": 33.2
+        }
+      ]
+    },
+    {
+      "id": "q07",
+      "scene": 2,
+      "speaker": "narrator",
+      "text": "[pause] ...Thanks.",
+      "file": "audio/part3/q07_narrator.mp3",
+      "start": 33.6,
+      "duration": 2.96,
+      "words": [
+        {
+          "word": "...Thanks.",
+          "start": 35.54,
+          "end": 36.0
+        }
+      ]
+    },
+    {
+      "id": "q08",
+      "scene": 3,
+      "speaker": "narrator",
+      "text": "[screams] I DIDN'T AIM!",
+      "file": "audio/part3/q08_narrator.mp3",
+      "start": 40.46,
+      "duration": 1.84,
+      "words": [
+        {
+          "word": "I",
+          "start": 40.98,
+          "end": 41.02
+        },
+        {
+          "word": "DIDN'T",
+          "start": 41.08,
+          "end": 41.34
+        },
+        {
+          "word": "AIM!",
+          "start": 41.46,
+          "end": 42.3
+        }
+      ]
+    },
+    {
+      "id": "q09",
+      "scene": 3,
+      "speaker": "protagonist",
+      "text": "[impressed] Brother... you were hiding your strength.",
+      "file": "audio/part3/q09_protagonist.mp3",
+      "start": 43.2,
+      "duration": 3.36,
+      "words": [
+        {
+          "word": "Brother...",
+          "start": 44.124,
+          "end": 44.8
+        },
+        {
+          "word": "you",
+          "start": 44.84,
+          "end": 44.96
+        },
+        {
+          "word": "were",
+          "start": 45.024,
+          "end": 45.28
+        },
+        {
+          "word": "hiding",
+          "start": 45.337,
+          "end": 45.68
+        },
+        {
+          "word": "your",
+          "start": 45.696,
+          "end": 45.76
+        },
+        {
+          "word": "strength.",
+          "start": 45.84,
+          "end": 46.56
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "scene": 3,
+      "speaker": "narrator",
+      "text": "[whispers] I was not.",
+      "file": "audio/part3/q10_narrator.mp3",
+      "start": 46.96,
+      "duration": 1.12,
+      "words": [
+        {
+          "word": "I",
+          "start": 47.11,
+          "end": 47.12
+        },
+        {
+          "word": "was",
+          "start": 47.2,
+          "end": 47.44
+        },
+        {
+          "word": "not.",
+          "start": 47.54,
+          "end": 48.08
+        }
+      ]
+    },
+    {
+      "id": "q11",
+      "scene": 4,
+      "speaker": "young_master",
+      "text": "[laughs] To break the hero, I'll kill his precious brother first!",
+      "file": "audio/part3/q11_young_master.mp3",
+      "start": 50.18,
+      "duration": 4.8,
+      "words": [
+        {
+          "word": "To",
+          "start": 51.247,
+          "end": 51.46
+        },
+        {
+          "word": "break",
+          "start": 51.513,
+          "end": 51.78
+        },
+        {
+          "word": "the",
+          "start": 51.8,
+          "end": 51.86
+        },
+        {
+          "word": "hero,",
+          "start": 51.956,
+          "end": 52.66
+        },
+        {
+          "word": "I'll",
+          "start": 52.74,
+          "end": 52.9
+        },
+        {
+          "word": "kill",
+          "start": 52.948,
+          "end": 53.14
+        },
+        {
+          "word": "his",
+          "start": 53.2,
+          "end": 53.38
+        },
+        {
+          "word": "precious",
+          "start": 53.433,
+          "end": 53.86
+        },
+        {
+          "word": "brother",
+          "start": 53.92,
+          "end": 54.34
+        },
+        {
+          "word": "first!",
+          "start": 54.433,
+          "end": 54.98
+        }
+      ]
+    },
+    {
+      "id": "q12",
+      "scene": 4,
+      "speaker": "narrator",
+      "text": "[deadpan] Of course. [panicked] Of COURSE.",
+      "file": "audio/part3/q12_narrator.mp3",
+      "start": 55.48,
+      "duration": 3.44,
+      "words": [
+        {
+          "word": "Of",
+          "start": 56.427,
+          "end": 56.44
+        },
+        {
+          "word": "course.",
+          "start": 56.497,
+          "end": 57.2
+        },
+        {
+          "word": "Of",
+          "start": 57.627,
+          "end": 57.64
+        },
+        {
+          "word": "COURSE.",
+          "start": 57.704,
+          "end": 58.92
+        }
+      ]
+    },
+    {
+      "id": "q13",
+      "scene": 5,
+      "speaker": "stranger_girl",
+      "text": "[sighs] You too, huh? Not the main character?",
+      "file": "audio/part3/q13_stranger_girl.mp3",
+      "start": 61.42,
+      "duration": 3.2,
+      "words": [
+        {
+          "word": "You",
+          "start": 61.9,
+          "end": 62.14
+        },
+        {
+          "word": "too,",
+          "start": 62.22,
+          "end": 62.54
+        },
+        {
+          "word": "huh?",
+          "start": 62.62,
+          "end": 63.22
+        },
+        {
+          "word": "Not",
+          "start": 63.31,
+          "end": 63.58
+        },
+        {
+          "word": "the",
+          "start": 63.6,
+          "end": 63.66
+        },
+        {
+          "word": "main",
+          "start": 63.708,
+          "end": 63.9
+        },
+        {
+          "word": "character?",
+          "start": 63.956,
+          "end": 64.62
+        }
+      ]
+    },
+    {
+      "id": "q14",
+      "scene": 5,
+      "speaker": "narrator",
+      "text": "[shocked] Wait. You're from Earth?!",
+      "file": "audio/part3/q14_narrator.mp3",
+      "start": 65.02,
+      "duration": 2.24,
+      "words": [
+        {
+          "word": "Wait.",
+          "start": 65.292,
+          "end": 65.42
+        },
+        {
+          "word": "You're",
+          "start": 65.62,
+          "end": 66.38
+        },
+        {
+          "word": "from",
+          "start": 66.428,
+          "end": 66.62
+        },
+        {
+          "word": "Earth?!",
+          "start": 66.713,
+          "end": 67.26
+        }
+      ]
+    },
+    {
+      "id": "q15",
+      "scene": 5,
+      "speaker": "stranger_girl",
+      "text": "[deadpan] I'm the villainess's maid. I die in chapter twelve. [pause] Of the sequel.",
+      "file": "audio/part3/q15_stranger_girl.mp3",
+      "start": 67.66,
+      "duration": 5.04,
+      "words": [
+        {
+          "word": "I'm",
+          "start": 67.81,
+          "end": 67.98
+        },
+        {
+          "word": "the",
+          "start": 68.0,
+          "end": 68.06
+        },
+        {
+          "word": "villainess's",
+          "start": 68.1,
+          "end": 68.62
+        },
+        {
+          "word": "maid.",
+          "start": 68.7,
+          "end": 69.1
+        },
+        {
+          "word": "I",
+          "start": 69.3,
+          "end": 69.5
+        },
+        {
+          "word": "die",
+          "start": 69.56,
+          "end": 69.74
+        },
+        {
+          "word": "in",
+          "start": 69.767,
+          "end": 69.82
+        },
+        {
+          "word": "chapter",
+          "start": 69.86,
+          "end": 70.14
+        },
+        {
+          "word": "twelve.",
+          "start": 70.209,
+          "end": 70.7
+        },
+        {
+          "word": "Of",
+          "start": 71.802,
+          "end": 71.82
+        },
+        {
+          "word": "the",
+          "start": 71.86,
+          "end": 71.98
+        },
+        {
+          "word": "sequel.",
+          "start": 72.06,
+          "end": 72.7
+        }
+      ]
+    },
+    {
+      "id": "q16",
+      "scene": 6,
+      "speaker": "stranger_girl",
+      "text": "Want to survive this story together?",
+      "file": "audio/part3/q16_stranger_girl.mp3",
+      "start": 73.7,
+      "duration": 2.48,
+      "words": [
+        {
+          "word": "Want",
+          "start": 73.7,
+          "end": 74.02
+        },
+        {
+          "word": "to",
+          "start": 74.073,
+          "end": 74.18
+        },
+        {
+          "word": "survive",
+          "start": 74.26,
+          "end": 74.82
+        },
+        {
+          "word": "this",
+          "start": 74.868,
+          "end": 75.06
+        },
+        {
+          "word": "story",
+          "start": 75.113,
+          "end": 75.38
+        },
+        {
+          "word": "together?",
+          "start": 75.433,
+          "end": 76.18
+        }
+      ]
+    },
+    {
+      "id": "q17",
+      "scene": 6,
+      "speaker": "narrator",
+      "text": "[pause] [hopeful] ...Yeah.",
+      "file": "audio/part3/q17_narrator.mp3",
+      "start": 76.58,
+      "duration": 0.72,
+      "words": [
+        {
+          "word": "...Yeah.",
+          "start": 76.725,
+          "end": 77.3
+        }
+      ]
+    }
+  ]
+}
