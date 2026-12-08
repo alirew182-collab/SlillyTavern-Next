@@ -43,6 +43,13 @@ def masks(kp, sc, shape):
     m["mouth"] = mm
     return m
 
+def _rss():
+    try:
+        return int(open("/proc/self/statm").read().split()[1]) * 4096 // 2**20
+    except Exception:
+        return -1
+
+
 def inpaint(base_rgb, mask, prompt, seed, ref, strength):
     """Inpaint a 1024x1024 crop around the mask (upscaled) and paste back with a feathered edge."""
     import torch
@@ -50,7 +57,11 @@ def inpaint(base_rgb, mask, prompt, seed, ref, strength):
     from diffusers import StableDiffusionXLInpaintPipeline
     p = gen.pipe(ipa=False)   # no IP-Adapter here: the surrounding face carries the identity, and it saves ~2 GB RAM
     if "inp" not in gen._P:
-        gen._P["inp"] = StableDiffusionXLInpaintPipeline.from_pipe(p)
+        # build from the shared components directly (from_pipe duplicated ~5 GB of weights on CPU)
+        comp = {k: v for k, v in p.components.items()
+                if k in ("vae", "text_encoder", "text_encoder_2", "tokenizer", "tokenizer_2", "unet", "scheduler")}
+        gen._P["inp"] = StableDiffusionXLInpaintPipeline(**comp)
+        print("    inpaint pipe ready, rss", _rss(), flush=True)
         gen._P["inp"].set_progress_bar_config(disable=True)
         gen._P["inp"].enable_attention_slicing()   # lower peak RAM on CPU
         gen._P["inp"].vae.enable_slicing()
@@ -69,6 +80,7 @@ def inpaint(base_rgb, mask, prompt, seed, ref, strength):
     steps = int(os.environ.get("FAST_STEPS", "8")) if gen.USE_FAST else 24
     cfg = 5.0 if gen.USE_FAST else 6.0
     kw = {"eta": 0.5} if gen.USE_FAST else {}
+    print("    inpaint start, rss", _rss(), flush=True)
     out = ip(prompt=f"{gen.PRE}, {prompt}", negative_prompt=gen.NEG, image=ci, mask_image=mi, width=S, height=S,
              strength=strength, num_inference_steps=max(steps, int(round(steps / strength))), guidance_scale=cfg,
              generator=torch.Generator().manual_seed(seed), **kw).images[0]
