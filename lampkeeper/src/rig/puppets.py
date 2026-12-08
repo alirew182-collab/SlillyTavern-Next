@@ -158,7 +158,8 @@ def inpaint(base_rgb, mask, prompt, seed, ref, strength):
     res[y0:y1, x0:x1] = (o * feather + crop * (1 - feather)).astype(np.uint8)
     return res
 
-NEG_CROP = "cropped, out of frame, cut off, close-up, upper body, feet out of frame"
+NEG_CROP = ("cropped, out of frame, cut off, close-up, upper body, feet out of frame, "
+            "panties, upskirt, bare thighs, miniskirt, cleavage")
 
 
 def _pre(prompt):

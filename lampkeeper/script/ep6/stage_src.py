@@ -43,7 +43,7 @@ PUP = {
     "gushan_palm": ("gushan", FULL + ", palm strike, wind effect, facing left", 6401, False),
     "gushan_fall": ("gushan", FULL + ", tripping and falling backwards, surprised", 6402, False),
     "eel_lunge": ("eel", FULL + ", lunging forward, reaching hand, black water swirling, facing left", 6501, False),
-    "eel_down": ("eel", FULL + ", knocked down, lying on the floor, wet", 6502, False),
+    "eel_down": ("eel", FULL + ", knocked down on his back on the floor, whole body visible, wet black clothes, face visible", 6512, False),
     "diver_lunge": ("diver", FULL + ", lunging with a knife, facing left", 6601, False),
     "diver_fly": ("diver", FULL + ", knocked back, flying backwards, pain", 6602, False),
     "tao_palm": ("tao", FULL + ", jade green palm strike, glowing green, facing left", 6701, False),
