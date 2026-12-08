@@ -952,7 +952,7 @@ def ledger_base(mode):
     d.text((x1 - 420, y0 + 120), "DEFICIT", font=R.font("title", 72), fill=red)
     for yy in range(y0 + 220, y1 - 40, 78):
         d.line((x0 + 40, yy, x1 - 40, yy), fill=(150, 120, 70), width=2)
-    d.line((x0 + 760, y0 + 220, x0 + 760, y1 - 40), fill=(150, 120, 70), width=2)
+    d.line((x0 + 610, y0 + 220, x0 + 610, y1 - 40), fill=(150, 120, 70), width=2)
     rows = [("Hu Lan", "saved", "1 yr 32 days", "withdrawn"), ("Lu Jun", "saved", "Lamp Hall", "withdrawn"),
             ("Lamp Hall", "31 lives", "—", "withdrawn"), ("Tao Mei-Lin", "returned", "14 years", "withdrawn"),
             ("", "", "", ""), ("Ah-Mei", "COLLECTION", "61 years", "Debtor: Bai Ren")]
@@ -961,10 +961,10 @@ def ledger_base(mode):
         yy = y0 + 236 + i * 78
         col = red if a == "Ah-Mei" else ink
         d.text((x0 + 70, yy), a, font=f, fill=col)
-        d.text((x0 + 420, yy), b, font=f, fill=col)
-        d.text((x0 + 790, yy), c, font=f, fill=col)
-        d.text((x1 - 380 if a != "Ah-Mei" else x1 - 420, yy), e, font=R.font("brush", 40), fill=col)
-    d.text((x0 + 70, y1 - 120), "Deficit to be settled by collection.", font=R.font("brush", 42), fill=red)
+        d.text((x0 + 360, yy + (6 if a == "Ah-Mei" else 0)), b, font=R.font("brush", 36) if a == "Ah-Mei" else f, fill=col)
+        d.text((x0 + 640, yy), c, font=f, fill=col)
+        d.text((x1 - 300 if a != "Ah-Mei" else x1 - 330, yy), e, font=R.font("brush", 38), fill=col)
+    d.text((x0 + 70, y0 + 700), "Deficit to be settled by collection.", font=R.font("brush", 42), fill=red)
     return np.asarray(im).astype(np.float32) / 255.0
 
 
