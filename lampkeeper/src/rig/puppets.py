@@ -60,6 +60,9 @@ def inpaint(base_rgb, mask, prompt, seed, ref, strength):
         # build from the shared components directly (from_pipe duplicated ~5 GB of weights on CPU)
         comp = {k: v for k, v in p.components.items()
                 if k in ("vae", "text_encoder", "text_encoder_2", "tokenizer", "tokenizer_2", "unet", "scheduler")}
+        # the inpaint pipe feeds the image to the VAE in the UNet dtype: give it its own bf16 VAE copy (~170 MB)
+        import copy
+        comp["vae"] = copy.deepcopy(p.vae).to(torch.bfloat16)
         gen._P["inp"] = StableDiffusionXLInpaintPipeline(**comp)
         print("    inpaint pipe ready, rss", _rss(), flush=True)
         gen._P["inp"].set_progress_bar_config(disable=True)
