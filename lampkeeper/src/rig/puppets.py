@@ -48,7 +48,7 @@ def inpaint(base_rgb, mask, prompt, seed, ref, strength):
     import torch
     from PIL import Image
     from diffusers import StableDiffusionXLInpaintPipeline
-    p = gen.pipe(ipa=True)
+    p = gen.pipe(ipa=False)   # no IP-Adapter here: the surrounding face carries the identity, and it saves ~2 GB RAM
     if "inp" not in gen._P:
         gen._P["inp"] = StableDiffusionXLInpaintPipeline.from_pipe(p)
         gen._P["inp"].set_progress_bar_config(disable=True)
@@ -64,14 +64,12 @@ def inpaint(base_rgb, mask, prompt, seed, ref, strength):
     S = 768
     ci = Image.fromarray(cv2.resize(crop, (S, S), interpolation=cv2.INTER_LANCZOS4))
     mi = Image.fromarray(cv2.resize(cm, (S, S), interpolation=cv2.INTER_LINEAR))
-    p.set_ip_adapter_scale(0.5)
     steps = int(os.environ.get("FAST_STEPS", "8")) if gen.USE_FAST else 24
     cfg = 5.0 if gen.USE_FAST else 6.0
     kw = {"eta": 0.5} if gen.USE_FAST else {}
     out = ip(prompt=f"{gen.PRE}, {prompt}", negative_prompt=gen.NEG, image=ci, mask_image=mi, width=S, height=S,
              strength=strength, num_inference_steps=max(steps, int(round(steps / strength))), guidance_scale=cfg,
-             generator=torch.Generator().manual_seed(seed), ip_adapter_image=Image.open(ref).convert("RGB"),
-             **kw).images[0]
+             generator=torch.Generator().manual_seed(seed), **kw).images[0]
     o = cv2.resize(np.asarray(out), (x1 - x0, y1 - y0), interpolation=cv2.INTER_AREA)
     feather = cv2.GaussianBlur(cm.astype(np.float32) / 255, (0, 0), max(2, half / 40))[..., None]
     res = base_rgb.copy()
