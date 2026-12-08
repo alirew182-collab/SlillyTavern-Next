@@ -851,7 +851,7 @@ def render_move(key, mv, seg, t):
         seed = zlib.crc32(key.encode()) % 1000
         ca = char_col(mv["a"]["p"]) if mv.get("a") else (1.0, 0.85, 0.5)
         if kind in ("clash", "hit"):
-            da = -1 if mv["a"]["flip"] else 1
+            da = (-1 if mv["a"]["flip"] else 1) if mv.get("a") else (1 if mv["b"]["x"] > 0.5 else -1)
             if kind == "clash":
                 da = 1 if mv["a"]["x"] < 0.5 else -1
             sword_arc(img, age, contact[0], contact[1], ca, da, seed=seed)
@@ -1022,7 +1022,7 @@ def render_frame(seg, t, subs, total):
     pfx = {"mist" if f in ("clouds",) else "embers" if f in ("lanterns",) else f for f in fx}
     pfx -= {"afterimage", "speedlines", "smear", "impact", "sparks", "slowmo", "splash", "beads", "lamps_dim", "banners",
             "jade_rain", "crimson", "blood_drop", "glint", "coins"}
-    if "lanterns" in fx:
+    if "lanterns" in fx and EP >= 7:
         V.lantern_bokeh(img, t)
     if "coins" in fx and not (S.MOVE.get(v) or {}).get("coins_storm"):
         V.coin_storm(img, t, 0.5)
