@@ -76,11 +76,19 @@ def inpaint(base_rgb, mask, prompt, seed, ref, strength):
     res[y0:y1, x0:x1] = (o * feather + crop * (1 - feather)).astype(np.uint8)
     return res
 
+NEG_CROP = "cropped, out of frame, cut off, close-up, upper body, feet out of frame"
+
+
+def _pre(prompt):
+    return "full body, wide shot, whole figure in frame, feet visible, " if "full body" in prompt else ""
+
+
 def base_only(char, prompt, seed, dirname, w=832, h=1216):
     d = OUT / dirname; d.mkdir(parents=True, exist_ok=True)
     if not (d / "base.png").exists():
-        gen.render(d / "base.png", "{" + char + "}" + f", {prompt}, simple background, white background", seed=seed, w=w, h=h,
-                   ref=ROOT / "build" / "refs" / f"{char}.png", scale=0.5)
+        gen.render(d / "base.png", _pre(prompt) + "{" + char + "}" + f", {prompt}, simple background, white background", seed=seed, w=w, h=h,
+                   ref=ROOT / "build" / "refs" / f"{char}.png", scale=0.5,
+                   neg_extra=NEG_CROP if "full body" in prompt else "")
 
 
 def build(char, pose, prompt, seed, w=832, h=1216, only=None, dirname=None):
@@ -89,7 +97,8 @@ def build(char, pose, prompt, seed, w=832, h=1216, only=None, dirname=None):
     tag = "{" + char + "}"
     base = d / "base.png"
     if not base.exists():
-        gen.render(base, f"{tag}, {prompt}, simple background, white background", seed=seed, w=w, h=h, ref=ref, scale=0.5)
+        gen.render(base, _pre(prompt) + f"{tag}, {prompt}, simple background, white background", seed=seed, w=w, h=h, ref=ref, scale=0.5,
+                   neg_extra=NEG_CROP if "full body" in prompt else "")
     if not (d / "det.json").exists():   # ONNX models in a child process: keeps the SDXL process under the RAM limit
         import subprocess
         subprocess.run([sys.executable, str(Path(__file__).with_name("detect.py")), "--save", str(base), str(d)], check=True)
