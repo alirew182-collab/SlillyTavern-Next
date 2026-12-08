@@ -170,9 +170,28 @@ def thumb4_c():
     return big_text(im, [("HIS OWN", None), ("VERDICT.", (150, 180, 255))], 40, 40, 120)
 
 
+def thumb5_a():
+    """Ah-Mei smiling, with her lamp badge — chosen by Heaven."""
+    im = vign(pop(load("am_face", 0.5, 0.42, 1.15), 1.2, 1.12)).convert("RGBA")
+    im = big_text(im, [("HEAVEN", None), ("CHOSE HER.", (235, 235, 255))], 40, 40, 120)
+    return big_text(im, [("I SAID NO.", (255, 190, 90))], 40, 520, 110)
+
+
+def thumb5_b():
+    """The Ferryman rowing under the giant moon — the moon is hungry."""
+    im = vign(pop(load("h5_wushen", 0.5, 0.45, 1.1), 1.25, 1.15)).convert("RGBA")
+    return big_text(im, [("THE MOON", None), ("IS HUNGRY", (235, 235, 255))], TW - 40, 450, 120, align="right")
+
+
+def thumb5_c():
+    """The Whale Gate's young master in the harbor mud with a paper boat on his head."""
+    im = vign(pop(load("pl_boats_head", 0.5, 0.42, 1.15), 1.25, 1.15)).convert("RGBA")
+    return big_text(im, [("EVEN THE TIDE", None), ("PAYS RENT.", (255, 190, 90))], 40, 40, 110)
+
+
 THUMBS = {1: (thumb_a, thumb_b, thumb_c), 2: (thumb2_a, thumb2_b, thumb2_c),
           3: (thumb3_a, thumb3_b, thumb3_c),
-          4: (thumb4_a, thumb4_b, thumb4_c)}
+          4: (thumb4_a, thumb4_b, thumb4_c), 5: (thumb5_a, thumb5_b, thumb5_c)}
 
 
 def main():
