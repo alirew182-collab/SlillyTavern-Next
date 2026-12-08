@@ -269,7 +269,8 @@
   "plan": "tracking",
   "dur": 2.6,
   "ref": null,
-  "kf": "1boy, 1girl, young man and young woman running down a chinese street toward viewer, red light behind them, motion blur, dynamic",
+  "kf": "1boy, 1girl, running toward viewer, holding hands, young man in grey-blue hanfu with hair bun, young woman in beige hanfu and apron, chinese street, red sky behind",
+  "seed": 1717,
   "motion": "2D anime animation. A young man and a young woman run toward the camera down a town street, red ink sweeping behind them, their clothes flapping. Tracking shot moving backward. Clean lineart, cel shading, consistent face, 2D anime.",
   "lines": [
    {
@@ -363,7 +364,8 @@
   "plan": "wide",
   "dur": 1.6,
   "ref": null,
-  "kf": "giant red calligraphy brush in the sky tilting sideways, red ink, dramatic clouds, no humans",
+  "kf": "giant red calligraphy brush hanging in the sky, tilted diagonally, red ink drop at the tip, dramatic clouds, no humans, scenery",
+  "seed": 2323,
   "motion": "2D anime animation. The giant red calligraphy brush in the sky slowly tilts sideways as if thinking it over. Slow push in. Clean lineart, cel shading, consistent face, 2D anime.",
   "lines": [
    {
