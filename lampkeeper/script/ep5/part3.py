@@ -60,6 +60,8 @@ L("Ren", "Form Four. Lampshade.", "strain", ["fire_roar", "bubble"], v="dg_shade
 B(1.8, "dg_shade", ["fire_roar", "water_recede"], cam="pull", fx=["glow", "embers", "bubbles"])
 L("Narrator", "An amber shell, the size of one boy, at the bottom of the sea. Inside it, one breath. Then another. Lampshade, holding its breath for me.", "fast",
   v="dg_shade_in", cam="push", fx=["glow"])
+L("System", "Status! Breath: restored. Flame: under a roof. Thank you for choosing Lampshade!", "cheerful", ["ui_tick"], v="dg_shade_in",
+  win={"kind": "status", "title": "STATUS", "rows": ["Breath: restored", "Flame: under a roof", "Thank you for choosing Lampshade"]})
 L("Eel", "A candle in a jar. How long do you think it lasts down here, Keeper?", "whisper", v="dg_eel_water", cam="push", fx=["bubbles"])
 L("Narrator", "Long enough to notice something. Underwater, every breath is visible.", "cold", v="dg_eel_bubbles", cam="push",
   fx=["bubbles", "slowmo"])
@@ -78,6 +80,8 @@ L("WuShen", "Last Crossing.", "gravel", ["water_split", "impact_big"], v="dg_wus
 B(1.6, "dg_split", ["water_roar", "impact_big"], cam="shake", fx=["flash", "speed", "bubbles"])
 L("Narrator", "The Ferryman cut the sea in half. For three breaths there was a road of dry stone between two walls of water. He couldn't see it. I walked him down it by the hand.", "fast",
   v="dg_road", cam="pull", fx=["mist", "drips"])
+L("WuShen", "Three breaths, Keeper. I can't see. Tell me where the road goes.", "gravel", v="dg_road")
+L("Ren", "Straight ahead, Ferryman. Mind the step.", "strain", v="dg_road", cam="push")
 B(1.6, "dg_eel_down", ["drip", "thud"], cam="push", fx=["drips"])
 L("Eel", "The kind one's mother is inside, Keeper. Go on. The Patriarch left the door open for you. He always does.", "whisper",
   v="dg_eel_down", cam="push")

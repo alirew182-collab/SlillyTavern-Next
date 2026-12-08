@@ -7,6 +7,8 @@ B(1.4, "h5_sea", ["low_drone", "water_splash_big"], cam="pull", fx=["mist", "rai
 L("WuShen", "Last chance to get off, Keeper. Past the third buoy, the water learns your name.", "gravel", v="h5_wushen", cam="push",
   fx=["rain", "mist"])
 L("Ren", "Row.", "cold", v="h5_ren", cam="push", fx=["rain"])
+L("Narrator", "The Third Tide of the Drowned Moon, rowing me to the bottom of the sea. A month ago, he'd tried to drown everyone I loved.", "cold",
+  v="h5_sea", cam="pull", fx=["rain", "mist"])
 L("System", "Notice! You are now leaving Heaven's sight. Your flame is very imp...", "cheerful", ["glitch"], v="h5_moon",
   fx=["glitch"], win={"kind": "glitch", "title": "NOTICE",
                       "rows": ["LEAVING HEAVEN'S SIGHT", "Signal: weak", "Your flame is very imp█"]})

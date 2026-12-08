@@ -144,6 +144,34 @@
   {
    "id": "L004",
    "scene": "s01",
+   "speaker": "Narrator",
+   "text": "The Third Tide of the Drowned Moon, rowing me to the bottom of the sea.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "h5_sea",
+   "cam": "pull",
+   "fx": [
+    "rain",
+    "mist"
+   ]
+  },
+  {
+   "id": "L005",
+   "scene": "s01",
+   "speaker": "Narrator",
+   "text": "A month ago, he'd tried to drown everyone I loved.",
+   "emotion": "cold",
+   "sfx": [],
+   "v": "h5_sea",
+   "cam": "pull",
+   "fx": [
+    "rain",
+    "mist"
+   ]
+  },
+  {
+   "id": "L006",
+   "scene": "s01",
    "speaker": "System",
    "text": "Notice! You are now leaving Heaven's sight. Your flame is very imp...",
    "emotion": "cheerful",
@@ -165,7 +193,7 @@
    }
   },
   {
-   "id": "L005",
+   "id": "L007",
    "scene": "s01",
    "speaker": "Narrator",
    "text": "The Ferryman had offered me the truth about the moon. In my old life, I never asked.",
@@ -178,7 +206,7 @@
    ]
   },
   {
-   "id": "L006",
+   "id": "L008",
    "scene": "s01",
    "speaker": "Narrator",
    "text": "In this one, I would have paid anything not to know.",
@@ -192,7 +220,7 @@
    ]
   },
   {
-   "id": "L007",
+   "id": "L009",
    "scene": "s01",
    "speaker": "none",
    "text": "",
@@ -210,7 +238,7 @@
    ]
   },
   {
-   "id": "L008",
+   "id": "L010",
    "scene": "s01",
    "speaker": "none",
    "text": "",
@@ -225,7 +253,7 @@
    ]
   },
   {
-   "id": "L009",
+   "id": "L011",
    "scene": "s02",
    "speaker": "none",
    "text": "",
@@ -239,7 +267,7 @@
    "cam": "title"
   },
   {
-   "id": "L010",
+   "id": "L012",
    "scene": "s03",
    "speaker": "none",
    "text": "",
@@ -261,7 +289,7 @@
    }
   },
   {
-   "id": "L011",
+   "id": "L013",
    "scene": "s03",
    "speaker": "Narrator",
    "text": "Eight days until the Nine Peaks qualifiers.",
@@ -274,7 +302,7 @@
    ]
   },
   {
-   "id": "L012",
+   "id": "L014",
    "scene": "s03",
    "speaker": "Narrator",
    "text": "Eight days until a woman I'd never met woke up at the bottom of the sea. Once.",
@@ -287,7 +315,7 @@
    ]
   },
   {
-   "id": "L013",
+   "id": "L015",
    "scene": "s03",
    "speaker": "Narrator",
    "text": "Every morning since the jade rain, Tao Ming poured the tea. Left hand. New gloves. He'd stopped humming.",
@@ -300,7 +328,7 @@
    ]
   },
   {
-   "id": "L014",
+   "id": "L016",
    "scene": "s03",
    "speaker": "Lan",
    "text": "Brat. You've got the face.",
@@ -310,7 +338,7 @@
    "cam": "push"
   },
   {
-   "id": "L015",
+   "id": "L017",
    "scene": "s03",
    "speaker": "Ren",
    "text": "What face, Master?",
@@ -319,7 +347,7 @@
    "v": "ed_ren"
   },
   {
-   "id": "L016",
+   "id": "L018",
    "scene": "s03",
    "speaker": "Lan",
    "text": "The one you make right before you do something stupid and noble.",
@@ -329,7 +357,7 @@
    "cam": "push"
   },
   {
-   "id": "L017",
+   "id": "L019",
    "scene": "s03",
    "speaker": "Lan",
    "text": "You made it at six, right before you fought a goose.",
@@ -339,7 +367,7 @@
    "cam": "push"
   },
   {
-   "id": "L018",
+   "id": "L020",
    "scene": "s03",
    "speaker": "Jun",
    "text": "He lost to the goose.",
@@ -349,7 +377,7 @@
    "cam": "push"
   },
   {
-   "id": "L019",
+   "id": "L021",
    "scene": "s03",
    "speaker": "Ren",
    "text": "It was a big goose.",
@@ -358,7 +386,7 @@
    "v": "ed_ren"
   },
   {
-   "id": "L020",
+   "id": "L022",
    "scene": "s03",
    "speaker": "Lan",
    "text": "It was a duckling, brat.",
@@ -368,7 +396,7 @@
    "cam": "push"
   },
   {
-   "id": "L021",
+   "id": "L023",
    "scene": "s03",
    "speaker": "Narrator",
    "text": "She ate with her left hand too. Her right still wouldn't rise above her shoulder.",
@@ -382,7 +410,7 @@
    }
   },
   {
-   "id": "L022",
+   "id": "L024",
    "scene": "s03",
    "speaker": "Narrator",
    "text": "A year of borrowed oil doesn't give you back your arm.",
@@ -392,7 +420,7 @@
    "cam": "push"
   },
   {
-   "id": "L023",
+   "id": "L025",
    "scene": "s03",
    "speaker": "Jun",
    "text": "Big news. I've solved the wet talisman problem. I waxed it. Nine Heavens Thunder Talisman. Waterproof edition.",
@@ -402,7 +430,7 @@
    "cam": "push"
   },
   {
-   "id": "L024",
+   "id": "L026",
    "scene": "s03",
    "speaker": "Lan",
    "text": "That's a candle, Jun.",
@@ -411,7 +439,7 @@
    "v": "mt_lan"
   },
   {
-   "id": "L025",
+   "id": "L027",
    "scene": "s03",
    "speaker": "Jun",
    "text": "It's a candle with a duck on it. Which makes it a weapon.",
@@ -420,7 +448,7 @@
    "v": "ed_jun_wax"
   },
   {
-   "id": "L026",
+   "id": "L028",
    "scene": "s03",
    "speaker": "Lan",
    "text": "And the qualifiers, brat. Seven days.",
@@ -430,7 +458,7 @@
    "cam": "push"
   },
   {
-   "id": "L027",
+   "id": "L029",
    "scene": "s03",
    "speaker": "Lan",
    "text": "The Censorate withdrew the fine, the Crane sent a letter of support, and somebody has paid our entry fee anonymously. Somebody with a very large horse.",
@@ -440,7 +468,7 @@
    "cam": "push"
   },
   {
-   "id": "L028",
+   "id": "L030",
    "scene": "s03",
    "speaker": "Ren",
    "text": "Feng Tai.",
@@ -449,7 +477,7 @@
    "v": "ed_ren"
   },
   {
-   "id": "L029",
+   "id": "L031",
    "scene": "s03",
    "speaker": "Lan",
    "text": "I said anonymously. Which means you'll thank him in person and pretend you don't know.",
@@ -458,7 +486,7 @@
    "v": "mt_lan"
   },
   {
-   "id": "L030",
+   "id": "L032",
    "scene": "s03",
    "speaker": "none",
    "text": "",
@@ -475,7 +503,7 @@
    ]
   },
   {
-   "id": "L031",
+   "id": "L033",
    "scene": "s03",
    "speaker": "Narrator",
    "text": "After breakfast I found Tao at the well, rinsing cups that were already clean.",
@@ -485,7 +513,7 @@
    "cam": "push"
   },
   {
-   "id": "L032",
+   "id": "L034",
    "scene": "s03",
    "speaker": "Ren",
    "text": "Eight days, Senior Brother.",
@@ -494,7 +522,7 @@
    "v": "ed_ren_well"
   },
   {
-   "id": "L033",
+   "id": "L035",
    "scene": "s03",
    "speaker": "Tao",
    "text": "Seven and a half. I count in halves now. It makes it feel longer.",
@@ -503,7 +531,7 @@
    "v": "ed_tao_well"
   },
   {
-   "id": "L034",
+   "id": "L036",
    "scene": "s03",
    "speaker": "Ren",
    "text": "Where is she? Exactly.",
@@ -513,7 +541,7 @@
    "cam": "push"
   },
   {
-   "id": "L035",
+   "id": "L037",
    "scene": "s03",
    "speaker": "Tao",
    "text": "The Drowned Hall. Under the sea past Willow Ferry, where the cliffs go down forever.",
@@ -523,7 +551,7 @@
    "cam": "push"
   },
   {
-   "id": "L036",
+   "id": "L038",
    "scene": "s03",
    "speaker": "Tao",
    "text": "Nobody swims there. You can only be carried.",
@@ -533,7 +561,7 @@
    "cam": "push"
   },
   {
-   "id": "L037",
+   "id": "L039",
    "scene": "s03",
    "speaker": "Tao",
    "text": "One boat makes that crossing. It belongs to the Third Tide.",
@@ -542,7 +570,7 @@
    "v": "ed_tao_close"
   },
   {
-   "id": "L038",
+   "id": "L040",
    "scene": "s03",
    "speaker": "Ren",
    "text": "The Ferryman.",
@@ -551,7 +579,7 @@
    "v": "ed_ren_well"
   },
   {
-   "id": "L039",
+   "id": "L041",
    "scene": "s03",
    "speaker": "Tao",
    "text": "He's loyal, Ren. The only truly loyal man the Patriarch has. He'd never row you down there.",
@@ -560,7 +588,7 @@
    "v": "ed_tao_close"
   },
   {
-   "id": "L040",
+   "id": "L042",
    "scene": "s03",
    "speaker": "Ren",
    "text": "He owes me a crossing.",
@@ -570,7 +598,7 @@
    "cam": "push"
   },
   {
-   "id": "L041",
+   "id": "L043",
    "scene": "s03",
    "speaker": "Narrator",
    "text": "Tao dried a cup. Then the same cup again. His gloves left a damp ring on the stone.",
@@ -583,7 +611,7 @@
    ]
   },
   {
-   "id": "L042",
+   "id": "L044",
    "scene": "s03",
    "speaker": "Narrator",
    "text": "Damp gloves. I noticed it, and I filed it away. That's what you do with the people you've already forgiven.",
@@ -592,7 +620,7 @@
    "v": "ed_gloves"
   },
   {
-   "id": "L043",
+   "id": "L045",
    "scene": "s03",
    "speaker": "System",
    "text": "New main quest! The Ferry Goes Back. Bring Tao Mei-Lin home. Time limit: eight days. Failure: we'd rather not say!",
@@ -613,7 +641,7 @@
    }
   },
   {
-   "id": "L044",
+   "id": "L046",
    "scene": "s04",
    "speaker": "none",
    "text": "",
@@ -631,7 +659,7 @@
    ]
   },
   {
-   "id": "L045",
+   "id": "L047",
    "scene": "s04",
    "speaker": "none",
    "text": "",
@@ -648,7 +676,7 @@
    ]
   },
   {
-   "id": "L046",
+   "id": "L048",
    "scene": "s04",
    "speaker": "Narrator",
    "text": "That night, something came up the well. Against the current. Wells don't have currents.",
@@ -661,7 +689,7 @@
    ]
   },
   {
-   "id": "L047",
+   "id": "L049",
    "scene": "s04",
    "speaker": "none",
    "text": "",
@@ -674,7 +702,7 @@
    "cam": "push"
   },
   {
-   "id": "L048",
+   "id": "L050",
    "scene": "s04",
    "speaker": "Narrator",
    "text": "A paper boat, folded by small hands. Inside, in an old man's careful brush:",
@@ -683,7 +711,7 @@
    "v": "pb_open"
   },
   {
-   "id": "L049",
+   "id": "L051",
    "scene": "s04",
    "speaker": "WuShen",
    "text": "The ferry still owes one crossing. Willow Ferry. Tomorrow's evening tide. Come alone. Bring salt.",
@@ -696,7 +724,7 @@
    ]
   },
   {
-   "id": "L050",
+   "id": "L052",
    "scene": "s04",
    "speaker": "Narrator",
    "text": "I hadn't written to him. I hadn't told anyone where I wanted to go. Anyone but Tao.",
@@ -706,7 +734,7 @@
    "cam": "push"
   },
   {
-   "id": "L051",
+   "id": "L053",
    "scene": "s04",
    "speaker": "none",
    "text": "",
@@ -722,7 +750,7 @@
    ]
   },
   {
-   "id": "L052",
+   "id": "L054",
    "scene": "s04",
    "speaker": "Ren",
    "text": "Senior Brother. I'm going to Willow Ferry. The day after tomorrow, on the dawn tide.",
@@ -732,7 +760,7 @@
    "cam": "push"
   },
   {
-   "id": "L053",
+   "id": "L055",
    "scene": "s04",
    "speaker": "Tao",
    "text": "Why are you telling me this?",
@@ -741,7 +769,7 @@
    "v": "pb_tao"
   },
   {
-   "id": "L054",
+   "id": "L056",
    "scene": "s04",
    "speaker": "Ren",
    "text": "Because he'll ask you. And if you lie to him, she pays for it.",
@@ -751,7 +779,7 @@
    "cam": "push"
   },
   {
-   "id": "L055",
+   "id": "L057",
    "scene": "s04",
    "speaker": "Ren",
    "text": "So don't lie. Tell him exactly what I said.",
@@ -761,7 +789,7 @@
    "cam": "push"
   },
   {
-   "id": "L056",
+   "id": "L058",
    "scene": "s04",
    "speaker": "Narrator",
    "text": "Tao looked at me for a long time.",
@@ -771,7 +799,7 @@
    "cam": "push"
   },
   {
-   "id": "L057",
+   "id": "L059",
    "scene": "s04",
    "speaker": "Narrator",
    "text": "Then he did something I hadn't seen since the jade rain. He smiled with his eyes.",
@@ -781,7 +809,7 @@
    "cam": "push"
   },
   {
-   "id": "L058",
+   "id": "L060",
    "scene": "s04",
    "speaker": "Tao",
    "text": "The day after tomorrow. The dawn tide. I'll remember it exactly.",
@@ -790,7 +818,7 @@
    "v": "pb_tao_smile"
   },
   {
-   "id": "L059",
+   "id": "L061",
    "scene": "s04",
    "speaker": "Narrator",
    "text": "The paper boat said tomorrow evening. I've never been a good liar. But I'd learned to be precise.",
@@ -799,7 +827,7 @@
    "v": "pb_ren"
   },
   {
-   "id": "L060",
+   "id": "L062",
    "scene": "s04",
    "speaker": "none",
    "text": "",
@@ -816,7 +844,7 @@
    ]
   },
   {
-   "id": "L061",
+   "id": "L063",
    "scene": "s04",
    "speaker": "Lan",
    "text": "Going somewhere with four bags of my kitchen salt, brat?",
@@ -826,7 +854,7 @@
    "cam": "push"
   },
   {
-   "id": "L062",
+   "id": "L064",
    "scene": "s04",
    "speaker": "Ren",
    "text": "Fishing, Master.",
@@ -835,7 +863,7 @@
    "v": "pb_ren_bag"
   },
   {
-   "id": "L063",
+   "id": "L065",
    "scene": "s04",
    "speaker": "Lan",
    "text": "Fishing. With salt. You're going to pickle them alive?",
@@ -844,7 +872,7 @@
    "v": "pb_lan_door"
   },
   {
-   "id": "L064",
+   "id": "L066",
    "scene": "s04",
    "speaker": "Lan",
    "text": "Take the idiot. He's useless here and dangerous on his own.",
@@ -854,7 +882,7 @@
    "cam": "push"
   },
   {
-   "id": "L065",
+   "id": "L067",
    "scene": "s04",
    "speaker": "Lan",
    "text": "And if you're not back for the qualifiers, I'm entering you in the cooking contest.",
@@ -864,7 +892,7 @@
    "cam": "push"
   },
   {
-   "id": "L066",
+   "id": "L068",
    "scene": "s04",
    "speaker": "Narrator",
    "text": "She didn't ask where. She never asked where.",
@@ -877,7 +905,7 @@
    ]
   },
   {
-   "id": "L067",
+   "id": "L069",
    "scene": "s04",
    "speaker": "Narrator",
    "text": "She just stood in the doorway until I was out of sight, so I'd know she was standing there.",
@@ -890,7 +918,7 @@
    ]
   },
   {
-   "id": "L068",
+   "id": "L070",
    "scene": "s05",
    "speaker": "none",
    "text": "",
@@ -913,7 +941,7 @@
    }
   },
   {
-   "id": "L069",
+   "id": "L071",
    "scene": "s05",
    "speaker": "Narrator",
    "text": "Willow Ferry. A river mouth, forty boats and one rich family.",
@@ -926,7 +954,7 @@
    ]
   },
   {
-   "id": "L070",
+   "id": "L072",
    "scene": "s05",
    "speaker": "Narrator",
    "text": "The last time I came here, I was twenty-seven, and I came for a grave.",
@@ -939,7 +967,7 @@
    ]
   },
   {
-   "id": "L071",
+   "id": "L073",
    "scene": "s05",
    "speaker": "Jun",
    "text": "Remind me why we're dressed as salt merchants?",
@@ -949,7 +977,7 @@
    "cam": "push"
   },
   {
-   "id": "L072",
+   "id": "L074",
    "scene": "s05",
    "speaker": "Ren",
    "text": "Because we're carrying salt.",
@@ -958,7 +986,7 @@
    "v": "wf_ren"
   },
   {
-   "id": "L073",
+   "id": "L075",
    "scene": "s05",
    "speaker": "Jun",
    "text": "That's not a disguise. That's just a description.",
@@ -967,7 +995,7 @@
    "v": "wf_jun"
   },
   {
-   "id": "L074",
+   "id": "L076",
    "scene": "s05",
    "speaker": "none",
    "text": "",
@@ -984,7 +1012,7 @@
    ]
   },
   {
-   "id": "L075",
+   "id": "L077",
    "scene": "s05",
    "speaker": "PeiLang",
    "text": "Whose boat is this? No flag, no rent. The Whale Gate owns this harbor, old man. Even the tide pays us.",
@@ -994,7 +1022,7 @@
    "cam": "push"
   },
   {
-   "id": "L076",
+   "id": "L078",
    "scene": "s05",
    "speaker": "Boatman",
    "text": "Young Master Pei, please. It's my brother's boat. He drowned last spring. I'm only keeping it dry for him.",
@@ -1004,7 +1032,7 @@
    "cam": "push"
   },
   {
-   "id": "L077",
+   "id": "L079",
    "scene": "s05",
    "speaker": "PeiLang",
    "text": "Then your brother owes two seasons. Pay, or sink.",
@@ -1014,7 +1042,7 @@
    "cam": "push"
   },
   {
-   "id": "L078",
+   "id": "L080",
    "scene": "s05",
    "speaker": "none",
    "text": "",
@@ -1031,7 +1059,7 @@
    ]
   },
   {
-   "id": "L079",
+   "id": "L081",
    "scene": "s05",
    "speaker": "none",
    "text": "",
@@ -1048,7 +1076,7 @@
    ]
   },
   {
-   "id": "L080",
+   "id": "L082",
    "scene": "s05",
    "speaker": "Narrator",
    "text": "He kicked a basket into the water. It was full of paper boats.",
@@ -1058,7 +1086,7 @@
    "cam": "push"
   },
   {
-   "id": "L081",
+   "id": "L083",
    "scene": "s05",
    "speaker": "Narrator",
    "text": "A little girl in blue watched them sink, one by one.",
@@ -1068,7 +1096,7 @@
    "cam": "push"
   },
   {
-   "id": "L082",
+   "id": "L084",
    "scene": "s05",
    "speaker": "Ren",
    "text": "Pick them up.",
@@ -1078,7 +1106,7 @@
    "cam": "push"
   },
   {
-   "id": "L083",
+   "id": "L085",
    "scene": "s05",
    "speaker": "PeiLang",
    "text": "Excuse me?",
@@ -1087,7 +1115,7 @@
    "v": "pl_close"
   },
   {
-   "id": "L084",
+   "id": "L086",
    "scene": "s05",
    "speaker": "Ren",
    "text": "The boats. Pick them up. All of them.",
@@ -1096,7 +1124,7 @@
    "v": "wf_ren_step"
   },
   {
-   "id": "L085",
+   "id": "L087",
    "scene": "s05",
    "speaker": "PeiLang",
    "text": "Do you know who my father is, salt boy?",
@@ -1106,7 +1134,7 @@
    "cam": "push"
   },
   {
-   "id": "L086",
+   "id": "L088",
    "scene": "s05",
    "speaker": "Ren",
    "text": "Pei Hong. Master of the Whale Gate.",
@@ -1116,7 +1144,7 @@
    "cam": "push"
   },
   {
-   "id": "L087",
+   "id": "L089",
    "scene": "s05",
    "speaker": "Ren",
    "text": "In nine years, he sells this harbor to the Drowned Moon for one string of black pearls.",
@@ -1126,7 +1154,7 @@
    "cam": "push"
   },
   {
-   "id": "L088",
+   "id": "L090",
    "scene": "s05",
    "speaker": "Ren",
    "text": "Tell him not to.",
@@ -1135,7 +1163,7 @@
    "v": "wf_ren_step"
   },
   {
-   "id": "L089",
+   "id": "L091",
    "scene": "s05",
    "speaker": "System",
    "text": "Opponent! Pei Lang, Whale Gate Sect. Ember Bone realm, upper. Ego: Torch realm.",
@@ -1155,7 +1183,7 @@
    }
   },
   {
-   "id": "L090",
+   "id": "L092",
    "scene": "s05",
    "speaker": "PeiLang",
    "text": "Whale Breaker Fist!",
@@ -1171,7 +1199,7 @@
    ]
   },
   {
-   "id": "L091",
+   "id": "L093",
    "scene": "s05",
    "speaker": "Narrator",
    "text": "A whale fist is a big fist. Big fists have big wind-ups.",
@@ -1183,7 +1211,7 @@
    ]
   },
   {
-   "id": "L092",
+   "id": "L094",
    "scene": "s05",
    "speaker": "Narrator",
    "text": "I could see his breath gutter like a candle in a doorway.",
@@ -1195,7 +1223,7 @@
    ]
   },
   {
-   "id": "L093",
+   "id": "L095",
    "scene": "s05",
    "speaker": "Ren",
    "text": "Wick Step.",
@@ -1211,7 +1239,7 @@
    ]
   },
   {
-   "id": "L094",
+   "id": "L096",
    "scene": "s05",
    "speaker": "none",
    "text": "",
@@ -1228,7 +1256,7 @@
    ]
   },
   {
-   "id": "L095",
+   "id": "L097",
    "scene": "s05",
    "speaker": "PeiLang",
    "text": "Stand still! Whale Breaker Fist, second form! Breaching Whale!",
@@ -1243,7 +1271,7 @@
    ]
   },
   {
-   "id": "L096",
+   "id": "L098",
    "scene": "s05",
    "speaker": "none",
    "text": "",
@@ -1261,7 +1289,7 @@
    ]
   },
   {
-   "id": "L097",
+   "id": "L099",
    "scene": "s05",
    "speaker": "Narrator",
    "text": "The second form is the first form, but louder. He put a hole in a fish stall.",
@@ -1271,7 +1299,7 @@
    "cam": "push"
   },
   {
-   "id": "L098",
+   "id": "L100",
    "scene": "s05",
    "speaker": "Narrator",
    "text": "The fish seller didn't look surprised. He'd been paying rent too.",
@@ -1281,7 +1309,7 @@
    "cam": "push"
   },
   {
-   "id": "L099",
+   "id": "L101",
    "scene": "s05",
    "speaker": "Ren",
    "text": "Snuff.",
@@ -1298,7 +1326,7 @@
    ]
   },
   {
-   "id": "L100",
+   "id": "L102",
    "scene": "s05",
    "speaker": "none",
    "text": "",
@@ -1314,7 +1342,7 @@
    ]
   },
   {
-   "id": "L101",
+   "id": "L103",
    "scene": "s05",
    "speaker": "none",
    "text": "",
@@ -1331,7 +1359,7 @@
    ]
   },
   {
-   "id": "L102",
+   "id": "L104",
    "scene": "s05",
    "speaker": "Narrator",
    "text": "The whale went into the water. The harbor mud at Willow Ferry is famous.",
@@ -1341,7 +1369,7 @@
    "cam": "push"
   },
   {
-   "id": "L103",
+   "id": "L105",
    "scene": "s05",
    "speaker": "Narrator",
    "text": "Knee-deep, black, and it smells like four hundred years of fish.",
@@ -1351,7 +1379,7 @@
    "cam": "push"
   },
   {
-   "id": "L104",
+   "id": "L106",
    "scene": "s05",
    "speaker": "none",
    "text": "",
@@ -1368,7 +1396,7 @@
    ]
   },
   {
-   "id": "L105",
+   "id": "L107",
    "scene": "s05",
    "speaker": "Jun",
    "text": "He's got a paper boat on his head. He's got a paper boat on his head!",
@@ -1378,7 +1406,7 @@
    "cam": "push"
   },
   {
-   "id": "L106",
+   "id": "L108",
    "scene": "s05",
    "speaker": "Boatman",
    "text": "Heh. First time the Whale Gate ever paid the tide.",
@@ -1387,7 +1415,7 @@
    "v": "wf_boatman"
   },
   {
-   "id": "L107",
+   "id": "L109",
    "scene": "s05",
    "speaker": "PeiLang",
    "text": "You're dead, salt boy! The Whale Gate will be at the qualifiers. I'll find you!",
@@ -1397,7 +1425,7 @@
    "cam": "push"
   },
   {
-   "id": "L108",
+   "id": "L110",
    "scene": "s05",
    "speaker": "Ren",
    "text": "Bring the boats when you come.",
@@ -1406,7 +1434,7 @@
    "v": "wf_ren_turn"
   },
   {
-   "id": "L109",
+   "id": "L111",
    "scene": "s05",
    "speaker": "System",
    "text": "Side quest complete! Low Tide Rent. Reward: one harbor's worth of goodwill. Also, a lifelong enemy! Two for one!",
@@ -1426,7 +1454,7 @@
    }
   },
   {
-   "id": "L110",
+   "id": "L112",
    "scene": "s06",
    "speaker": "none",
    "text": "",
@@ -1444,7 +1472,7 @@
    ]
   },
   {
-   "id": "L111",
+   "id": "L113",
    "scene": "s06",
    "speaker": "none",
    "text": "",
@@ -1460,7 +1488,7 @@
    ]
   },
   {
-   "id": "L112",
+   "id": "L114",
    "scene": "s06",
    "speaker": "none",
    "text": "",
@@ -1481,7 +1509,7 @@
    }
   },
   {
-   "id": "L113",
+   "id": "L115",
    "scene": "s06",
    "speaker": "none",
    "text": "",
@@ -1502,7 +1530,7 @@
    }
   },
   {
-   "id": "L114",
+   "id": "L116",
    "scene": "s06",
    "speaker": "none",
    "text": "",
@@ -1518,7 +1546,7 @@
    ]
   },
   {
-   "id": "L115",
+   "id": "L117",
    "scene": "s06",
    "speaker": "none",
    "text": "",
@@ -1534,7 +1562,7 @@
    ]
   },
   {
-   "id": "L116",
+   "id": "L118",
    "scene": "s06",
    "speaker": "none",
    "text": "",
@@ -1550,7 +1578,7 @@
    ]
   },
   {
-   "id": "L117",
+   "id": "L119",
    "scene": "s06",
    "speaker": "WuShen",
    "text": "She makes them for the dead. So they have something to ride.",
@@ -1563,7 +1591,7 @@
    ]
   },
   {
-   "id": "L118",
+   "id": "L120",
    "scene": "s06",
    "speaker": "Narrator",
    "text": "Row seven. Number one hundred and twelve.",
@@ -1572,7 +1600,7 @@
    "v": "am_girl_smile"
   },
   {
-   "id": "L119",
+   "id": "L121",
    "scene": "s06",
    "speaker": "Narrator",
    "text": "In my old life, her lamp went out in a kitchen, under the rice barrels, waiting for her father.",
@@ -1581,7 +1609,7 @@
    "v": "am_girl_smile"
   },
   {
-   "id": "L120",
+   "id": "L122",
    "scene": "s06",
    "speaker": "Narrator",
    "text": "In this one, she'd just given me a boat.",
@@ -1591,7 +1619,7 @@
    "cam": "push"
   },
   {
-   "id": "L121",
+   "id": "L123",
    "scene": "s06",
    "speaker": "AhMei",
    "text": "You knocked the whale man in the mud.",
@@ -1601,7 +1629,7 @@
    "cam": "push"
   },
   {
-   "id": "L122",
+   "id": "L124",
    "scene": "s06",
    "speaker": "AhMei",
    "text": "Papa says I'm not allowed to laugh at people in the mud. So I laughed inside.",
@@ -1611,7 +1639,7 @@
    "cam": "push"
   },
   {
-   "id": "L123",
+   "id": "L125",
    "scene": "s06",
    "speaker": "WuShen",
    "text": "Ah-Mei. Go and fold. Eleven more before the tide.",
@@ -1620,7 +1648,7 @@
    "v": "am_wushen"
   },
   {
-   "id": "L124",
+   "id": "L126",
    "scene": "s06",
    "speaker": "AhMei",
    "text": "Eleven. Yes, Papa.",
@@ -1629,7 +1657,7 @@
    "v": "am_run"
   },
   {
-   "id": "L125",
+   "id": "L127",
    "scene": "s06",
    "speaker": "WuShen",
    "text": "Keeper.",
@@ -1639,7 +1667,7 @@
    "cam": "push"
   },
   {
-   "id": "L126",
+   "id": "L128",
    "scene": "s06",
    "speaker": "Ren",
    "text": "Ferryman. You wrote before I asked.",
@@ -1648,7 +1676,7 @@
    "v": "ws_ren"
   },
   {
-   "id": "L127",
+   "id": "L129",
    "scene": "s06",
    "speaker": "WuShen",
    "text": "Everyone on your mountain talks near water. Wells. Basins. Tea. The Patriarch hears most of it. I hear the rest.",
@@ -1658,7 +1686,7 @@
    "cam": "push"
   },
   {
-   "id": "L128",
+   "id": "L130",
    "scene": "s06",
    "speaker": "WuShen",
    "text": "A son asking how to reach his mother. A boy saying he's owed a crossing. It isn't hard to put together.",
@@ -1667,7 +1695,7 @@
    "v": "ws_close"
   },
   {
-   "id": "L129",
+   "id": "L131",
    "scene": "s06",
    "speaker": "Ren",
    "text": "Then you know what I want.",
@@ -1677,7 +1705,7 @@
    "cam": "push"
   },
   {
-   "id": "L130",
+   "id": "L132",
    "scene": "s06",
    "speaker": "WuShen",
    "text": "The Drowned Hall isn't a crossing, boy. It's a funeral with a long walk in front of it.",
@@ -1686,7 +1714,7 @@
    "v": "ws_close"
   },
   {
-   "id": "L131",
+   "id": "L133",
    "scene": "s06",
    "speaker": "WuShen",
    "text": "Ferryman's rule. The ferry doesn't carry anyone who can't stand on it.",
@@ -1696,7 +1724,7 @@
    "cam": "push"
   },
   {
-   "id": "L132",
+   "id": "L134",
    "scene": "s06",
    "speaker": "WuShen",
    "text": "Get on my boat. Stay on it until the incense burns down. Then we'll talk about funerals.",
@@ -1705,7 +1733,7 @@
    "v": "ws_oar"
   },
   {
-   "id": "L133",
+   "id": "L135",
    "scene": "s07",
    "speaker": "none",
    "text": "",
@@ -1723,7 +1751,7 @@
    ]
   },
   {
-   "id": "L134",
+   "id": "L136",
    "scene": "s07",
    "speaker": "Narrator",
    "text": "One stick of incense. About two hundred breaths.",
@@ -1736,7 +1764,7 @@
    ]
   },
   {
-   "id": "L135",
+   "id": "L137",
    "scene": "s07",
    "speaker": "Narrator",
    "text": "On a boat the length of a coffin, against the Third Tide of the Drowned Moon.",
@@ -1749,7 +1777,7 @@
    ]
   },
   {
-   "id": "L136",
+   "id": "L138",
    "scene": "s07",
    "speaker": "System",
    "text": "Opponent! Wu Shen, the Ferryman. Third Tide Lord, Bonfire realm. Previous meetings: one. Previous result: you were carried out.",
@@ -1770,7 +1798,7 @@
    }
   },
   {
-   "id": "L137",
+   "id": "L139",
    "scene": "s07",
    "speaker": "Ren",
    "text": "I wasn't carried. I was helped.",
@@ -1780,7 +1808,7 @@
    "cam": "push"
   },
   {
-   "id": "L138",
+   "id": "L140",
    "scene": "s07",
    "speaker": "WuShen",
    "text": "Low Tide.",
@@ -1796,7 +1824,7 @@
    ]
   },
   {
-   "id": "L139",
+   "id": "L141",
    "scene": "s07",
    "speaker": "none",
    "text": "",
@@ -1813,7 +1841,7 @@
    ]
   },
   {
-   "id": "L140",
+   "id": "L142",
    "scene": "s07",
    "speaker": "Narrator",
    "text": "He didn't swing at me. He swung at the sea. The boat stood up on its end like a door.",
@@ -1823,7 +1851,7 @@
    "cam": "shake"
   },
   {
-   "id": "L141",
+   "id": "L143",
    "scene": "s07",
    "speaker": "Ren",
    "text": "Wick Step.",
@@ -1839,7 +1867,7 @@
    ]
   },
   {
-   "id": "L142",
+   "id": "L144",
    "scene": "s07",
    "speaker": "Narrator",
    "text": "Wick Step needs an enemy's breath to hide in. Wu Shen breathed like a tide.",
@@ -1848,7 +1876,7 @@
    "v": "sb_wick"
   },
   {
-   "id": "L143",
+   "id": "L145",
    "scene": "s07",
    "speaker": "Narrator",
    "text": "Long and slow, and every gap was a mile wide and an hour away.",
@@ -1857,7 +1885,7 @@
    "v": "sb_wick"
   },
   {
-   "id": "L144",
+   "id": "L146",
    "scene": "s07",
    "speaker": "none",
    "text": "",
@@ -1873,7 +1901,7 @@
    ]
   },
   {
-   "id": "L145",
+   "id": "L147",
    "scene": "s07",
    "speaker": "none",
    "text": "",
@@ -1889,7 +1917,7 @@
    ]
   },
   {
-   "id": "L146",
+   "id": "L148",
    "scene": "s07",
    "speaker": "WuShen",
    "text": "Your feet are wet, Keeper. That's half off.",
@@ -1899,7 +1927,7 @@
    "cam": "push"
   },
   {
-   "id": "L147",
+   "id": "L149",
    "scene": "s07",
    "speaker": "Ren",
    "text": "Half on.",
@@ -1908,7 +1936,7 @@
    "v": "sb_ren_hang"
   },
   {
-   "id": "L148",
+   "id": "L150",
    "scene": "s07",
    "speaker": "System",
    "text": "Status! Balance: questionable. Incense: one third. Dignity: in the water!",
@@ -1928,7 +1956,7 @@
    }
   },
   {
-   "id": "L149",
+   "id": "L151",
    "scene": "s07",
    "speaker": "WuShen",
    "text": "Low Tide. Second wave.",
@@ -1944,7 +1972,7 @@
    ]
   },
   {
-   "id": "L150",
+   "id": "L152",
    "scene": "s07",
    "speaker": "none",
    "text": "",
@@ -1962,7 +1990,7 @@
    ]
   },
   {
-   "id": "L151",
+   "id": "L153",
    "scene": "s07",
    "speaker": "Narrator",
    "text": "Snuff needs a wick. Every technique has one, the point the whole thing hangs from.",
@@ -1971,7 +1999,7 @@
    "v": "sb_oar_close"
   },
   {
-   "id": "L152",
+   "id": "L154",
    "scene": "s07",
    "speaker": "Narrator",
    "text": "Low Tide's was the blade of the oar. I couldn't get near it.",
@@ -1980,7 +2008,7 @@
    "v": "sb_oar_close"
   },
   {
-   "id": "L153",
+   "id": "L155",
    "scene": "s07",
    "speaker": "Narrator",
    "text": "But the oar wasn't the technique. The boat was.",
@@ -1990,7 +2018,7 @@
    "cam": "push"
   },
   {
-   "id": "L154",
+   "id": "L156",
    "scene": "s07",
    "speaker": "Ren",
    "text": "Snuff.",
@@ -2008,7 +2036,7 @@
    ]
   },
   {
-   "id": "L155",
+   "id": "L157",
    "scene": "s07",
    "speaker": "none",
    "text": "",
@@ -2026,7 +2054,7 @@
    ]
   },
   {
-   "id": "L156",
+   "id": "L158",
    "scene": "s07",
    "speaker": "Narrator",
    "text": "I pinched the keel. The sea let go of it.",
@@ -2035,7 +2063,7 @@
    "v": "sb_flat"
   },
   {
-   "id": "L157",
+   "id": "L159",
    "scene": "s07",
    "speaker": "Narrator",
    "text": "For one breath, the most dangerous boat in the world was just a boat.",
@@ -2044,7 +2072,7 @@
    "v": "sb_flat"
   },
   {
-   "id": "L158",
+   "id": "L160",
    "scene": "s07",
    "speaker": "WuShen",
    "text": "Hm. Good. Now. Last Crossing. Quarter strength.",
@@ -2060,7 +2088,7 @@
    ]
   },
   {
-   "id": "L159",
+   "id": "L161",
    "scene": "s07",
    "speaker": "Narrator",
    "text": "Quarter strength. In my old life, a quarter of Last Crossing cut a war junk in half.",
@@ -2069,7 +2097,7 @@
    "v": "sb_lastcross"
   },
   {
-   "id": "L160",
+   "id": "L162",
    "scene": "s07",
    "speaker": "Narrator",
    "text": "Last Crossing leaves him blind for three breaths. I knew that.",
@@ -2078,7 +2106,7 @@
    "v": "sb_lastcross"
   },
   {
-   "id": "L161",
+   "id": "L163",
    "scene": "s07",
    "speaker": "Narrator",
    "text": "He knew I knew. So he wasn't swinging at me. He was asking me something.",
@@ -2087,7 +2115,7 @@
    "v": "sb_lastcross"
   },
   {
-   "id": "L162",
+   "id": "L164",
    "scene": "s07",
    "speaker": "none",
    "text": "",
@@ -2105,7 +2133,7 @@
    ]
   },
   {
-   "id": "L163",
+   "id": "L165",
    "scene": "s07",
    "speaker": "Ren",
    "text": "One.",
@@ -2118,7 +2146,7 @@
    ]
   },
   {
-   "id": "L164",
+   "id": "L166",
    "scene": "s07",
    "speaker": "Ren",
    "text": "Two.",
@@ -2131,7 +2159,7 @@
    ]
   },
   {
-   "id": "L165",
+   "id": "L167",
    "scene": "s07",
    "speaker": "Narrator",
    "text": "I could have hit him. Three breaths, blind, open throat.",
@@ -2141,7 +2169,7 @@
    "cam": "push"
   },
   {
-   "id": "L166",
+   "id": "L168",
    "scene": "s07",
    "speaker": "Narrator",
    "text": "My hand knew the way. It had done it before, in another life.",
@@ -2151,7 +2179,7 @@
    "cam": "push"
   },
   {
-   "id": "L167",
+   "id": "L169",
    "scene": "s07",
    "speaker": "none",
    "text": "",
@@ -2169,7 +2197,7 @@
    ]
   },
   {
-   "id": "L168",
+   "id": "L170",
    "scene": "s07",
    "speaker": "Narrator",
    "text": "I put two fingers on his oar instead. Gently. Like knocking on a door.",
@@ -2179,7 +2207,7 @@
    "cam": "push"
   },
   {
-   "id": "L169",
+   "id": "L171",
    "scene": "s07",
    "speaker": "Ren",
    "text": "Three. I'm still on your boat, Ferryman.",
@@ -2188,7 +2216,7 @@
    "v": "sb_touch"
   },
   {
-   "id": "L170",
+   "id": "L172",
    "scene": "s07",
    "speaker": "none",
    "text": "",
@@ -2204,7 +2232,7 @@
    ]
   },
   {
-   "id": "L171",
+   "id": "L173",
    "scene": "s07",
    "speaker": "WuShen",
    "text": "So you are. And you knocked.",
@@ -2214,7 +2242,7 @@
    "cam": "push"
   },
   {
-   "id": "L172",
+   "id": "L174",
    "scene": "s07",
    "speaker": "WuShen",
    "text": "The last man who stood on this boat for a whole stick of incense was me.",
@@ -2223,7 +2251,7 @@
    "v": "sb_wushen_smile"
   },
   {
-   "id": "L173",
+   "id": "L175",
    "scene": "s07",
    "speaker": "WuShen",
    "text": "I was nineteen. I'd just buried a wife who didn't die.",
@@ -2232,7 +2260,7 @@
    "v": "sb_wushen_smile"
   },
   {
-   "id": "L174",
+   "id": "L176",
    "scene": "s07",
    "speaker": "System",
    "text": "Side quest complete! Stand On It. Reward: passage. One crossing, one return. Fare: unknown!",
@@ -2253,7 +2281,7 @@
    }
   },
   {
-   "id": "L175",
+   "id": "L177",
    "scene": "s08",
    "speaker": "none",
    "text": "",
@@ -2271,7 +2299,7 @@
    ]
   },
   {
-   "id": "L176",
+   "id": "L178",
    "scene": "s08",
    "speaker": "Narrator",
    "text": "We sat on the jetty and waited for the tide. Jun taught Ah-Mei to draw ducks.",
@@ -2284,7 +2312,7 @@
    ]
   },
   {
-   "id": "L177",
+   "id": "L179",
    "scene": "s08",
    "speaker": "Narrator",
    "text": "She taught him to fold them into boats. They both thought they were winning.",
@@ -2297,7 +2325,7 @@
    ]
   },
   {
-   "id": "L178",
+   "id": "L180",
    "scene": "s08",
    "speaker": "Jun",
    "text": "See, the duck is the talisman. The boat is the delivery system.",
@@ -2306,7 +2334,7 @@
    "v": "mk_jun_ahmei"
   },
   {
-   "id": "L179",
+   "id": "L181",
    "scene": "s08",
    "speaker": "AhMei",
    "text": "Papa says ducks are for the living. Boats are for the dead.",
@@ -2316,7 +2344,7 @@
    "cam": "push"
   },
   {
-   "id": "L180",
+   "id": "L182",
    "scene": "s08",
    "speaker": "Jun",
    "text": "Then this is a duck in a boat. It's for everyone.",
@@ -2325,7 +2353,7 @@
    "v": "mk_jun_ahmei"
   },
   {
-   "id": "L181",
+   "id": "L183",
    "scene": "s08",
    "speaker": "WuShen",
    "text": "Watch her palm, Keeper. When the moon comes out of the clouds.",
@@ -2335,7 +2363,7 @@
    "cam": "push"
   },
   {
-   "id": "L182",
+   "id": "L184",
    "scene": "s08",
    "speaker": "none",
    "text": "",
@@ -2352,7 +2380,7 @@
    ]
   },
   {
-   "id": "L183",
+   "id": "L185",
    "scene": "s08",
    "speaker": "none",
    "text": "",
@@ -2370,7 +2398,7 @@
    ]
   },
   {
-   "id": "L184",
+   "id": "L186",
    "scene": "s08",
    "speaker": "Narrator",
    "text": "A crescent of white light opened in the middle of her hand. Like an eye.",
@@ -2383,7 +2411,7 @@
    ]
   },
   {
-   "id": "L185",
+   "id": "L187",
    "scene": "s08",
    "speaker": "WuShen",
    "text": "A moon mark. Heaven chooses one in ten thousand. The temples call it the highest honour under the sky.",
@@ -2392,7 +2420,7 @@
    "v": "mk_wushen"
   },
   {
-   "id": "L186",
+   "id": "L188",
    "scene": "s08",
    "speaker": "WuShen",
    "text": "At the full moon, the chosen go up. A pillar of light. The whole village kneels. Lit by Heaven.",
@@ -2402,7 +2430,7 @@
    "cam": "push"
   },
   {
-   "id": "L187",
+   "id": "L189",
    "scene": "s08",
    "speaker": "Ren",
    "text": "Ascension.",
@@ -2412,7 +2440,7 @@
    "cam": "push"
   },
   {
-   "id": "L188",
+   "id": "L190",
    "scene": "s08",
    "speaker": "WuShen",
    "text": "Her mother had the same mark.",
@@ -2426,7 +2454,7 @@
    ]
   },
   {
-   "id": "L189",
+   "id": "L191",
    "scene": "s08",
    "speaker": "WuShen",
    "text": "Twenty years ago, on this jetty, I held her hand until the light pulled it out of mine.",
@@ -2440,7 +2468,7 @@
    ]
   },
   {
-   "id": "L190",
+   "id": "L192",
    "scene": "s08",
    "speaker": "WuShen",
    "text": "The village sang. The priests wept for joy. And I watched her face all the way up.",
@@ -2454,7 +2482,7 @@
    ]
   },
   {
-   "id": "L191",
+   "id": "L193",
    "scene": "s08",
    "speaker": "WuShen",
    "text": "She was screaming, Keeper.",
@@ -2468,7 +2496,7 @@
    ]
   },
   {
-   "id": "L192",
+   "id": "L194",
    "scene": "s08",
    "speaker": "none",
    "text": "",
@@ -2484,7 +2512,7 @@
    ]
   },
   {
-   "id": "L193",
+   "id": "L195",
    "scene": "s08",
    "speaker": "WuShen",
    "text": "Nobody else heard it. Only me.",
@@ -2493,7 +2521,7 @@
    "v": "mk_wushen_close"
   },
   {
-   "id": "L194",
+   "id": "L196",
    "scene": "s08",
    "speaker": "WuShen",
    "text": "And one man who came to me a month later, with black water in his hands, and said: I heard it too. I'll tell you why she screamed.",
@@ -2502,7 +2530,7 @@
    "v": "mk_wushen_close"
   },
   {
-   "id": "L195",
+   "id": "L197",
    "scene": "s08",
    "speaker": "Ren",
    "text": "Yan Shu.",
@@ -2511,7 +2539,7 @@
    "v": "mk_ren"
   },
   {
-   "id": "L196",
+   "id": "L198",
    "scene": "s08",
    "speaker": "WuShen",
    "text": "The full moon is in seven days. The same night your friend's mother wakes up under the sea.",
@@ -2521,7 +2549,7 @@
    "cam": "push"
   },
   {
-   "id": "L197",
+   "id": "L199",
    "scene": "s08",
    "speaker": "Narrator",
    "text": "Seven days. The qualifiers. Tao's mother. Ah-Mei.",
@@ -2531,7 +2559,7 @@
    "cam": "push"
   },
   {
-   "id": "L198",
+   "id": "L200",
    "scene": "s08",
    "speaker": "Narrator",
    "text": "Everything I cared about had decided to happen on the same night. That's never a coincidence. That's a schedule.",
@@ -2541,7 +2569,7 @@
    "cam": "push"
   },
   {
-   "id": "L199",
+   "id": "L201",
    "scene": "s08",
    "speaker": "none",
    "text": "",
@@ -2561,7 +2589,7 @@
    }
   },
   {
-   "id": "L200",
+   "id": "L202",
    "scene": "s08",
    "speaker": "Narrator",
    "text": "His lamp said seven days too. I didn't ask what he planned to do on the full moon if I failed.",
@@ -2570,7 +2598,7 @@
    "v": "mk_wushen_lamp"
   },
   {
-   "id": "L201",
+   "id": "L203",
    "scene": "s08",
    "speaker": "Narrator",
    "text": "He'd walked into the sea once already, in another life.",
@@ -2579,7 +2607,7 @@
    "v": "mk_wushen_lamp"
   },
   {
-   "id": "L202",
+   "id": "L204",
    "scene": "s08",
    "speaker": "WuShen",
    "text": "Here's my fare, Keeper. I'll row you to the Drowned Hall, and I'll bring you back.",
@@ -2589,7 +2617,7 @@
    "cam": "push"
   },
   {
-   "id": "L203",
+   "id": "L205",
    "scene": "s08",
    "speaker": "WuShen",
    "text": "And on the full moon, you'll do what you did in the rain, for the man in the black gloves.",
@@ -2599,7 +2627,7 @@
    "cam": "push"
   },
   {
-   "id": "L204",
+   "id": "L206",
    "scene": "s08",
    "speaker": "Ren",
    "text": "Lampshade.",
@@ -2608,7 +2636,7 @@
    "v": "mk_ren"
   },
   {
-   "id": "L205",
+   "id": "L207",
    "scene": "s08",
    "speaker": "WuShen",
    "text": "You hid a flame from a storm. Hide hers from the sky.",
@@ -2618,7 +2646,7 @@
    "cam": "push"
   },
   {
-   "id": "L206",
+   "id": "L208",
    "scene": "s08",
    "speaker": "Ren",
    "text": "And if Heaven looks harder?",
@@ -2627,7 +2655,7 @@
    "v": "mk_ren"
   },
   {
-   "id": "L207",
+   "id": "L209",
    "scene": "s08",
    "speaker": "WuShen",
    "text": "Then you'll be the second man who heard something scream.",
@@ -2636,7 +2664,7 @@
    "v": "mk_wushen_close"
   },
   {
-   "id": "L208",
+   "id": "L210",
    "scene": "s08",
    "speaker": "System",
    "text": "Hidden quest unlocked! Hide a flame from Heaven. Reward: classified. Penalty: also classified. We're as surprised as you are!",
@@ -2660,7 +2688,7 @@
    }
   },
   {
-   "id": "L209",
+   "id": "L211",
    "scene": "s08",
    "speaker": "Narrator",
    "text": "The System has never been surprised by anything. I filed that away too.",
@@ -2669,7 +2697,7 @@
    "v": "mk_ren_think"
   },
   {
-   "id": "L210",
+   "id": "L212",
    "scene": "s09",
    "speaker": "none",
    "text": "",
@@ -2686,7 +2714,7 @@
    ]
   },
   {
-   "id": "L211",
+   "id": "L213",
    "scene": "s09",
    "speaker": "Tao",
    "text": "Patriarch. He goes to Willow Ferry the day after tomorrow, on the dawn tide. He told me himself.",
@@ -2699,7 +2727,7 @@
    ]
   },
   {
-   "id": "L212",
+   "id": "L214",
    "scene": "s09",
    "speaker": "YanShu",
    "text": "I know he did, Ming. He told you so that you could tell me.",
@@ -2709,7 +2737,7 @@
    "cam": "push"
   },
   {
-   "id": "L213",
+   "id": "L215",
    "scene": "s09",
    "speaker": "YanShu",
    "text": "It's a kindness. He's very kind. It's his worst habit.",
@@ -2719,7 +2747,7 @@
    "cam": "push"
   },
   {
-   "id": "L214",
+   "id": "L216",
    "scene": "s09",
    "speaker": "Tao",
    "text": "Then you know he lied.",
@@ -2728,7 +2756,7 @@
    "v": "th_tao"
   },
   {
-   "id": "L215",
+   "id": "L217",
    "scene": "s09",
    "speaker": "YanShu",
    "text": "About the hour. The Keeper lies about the hour, never about the place. People who love the truth lie very precisely.",
@@ -2737,7 +2765,7 @@
    "v": "v_yanshu"
   },
   {
-   "id": "L216",
+   "id": "L218",
    "scene": "s09",
    "speaker": "YanShu",
    "text": "It doesn't matter. Hours are for men who wait on docks. I'll wait at the door.",
@@ -2747,7 +2775,7 @@
    "cam": "push"
   },
   {
-   "id": "L217",
+   "id": "L219",
    "scene": "s09",
    "speaker": "YanShu",
    "text": "Besides. Willow Ferry has many boats. And every man with a drowned brother is a man I can talk to.",
@@ -2760,7 +2788,7 @@
    ]
   },
   {
-   "id": "L218",
+   "id": "L220",
    "scene": "s09",
    "speaker": "none",
    "text": "",
@@ -2778,7 +2806,7 @@
    ]
   },
   {
-   "id": "L219",
+   "id": "L221",
    "scene": "s09",
    "speaker": "Boatman",
    "text": "Tonight, Patriarch. The evening tide. The Ferryman's boat. I'll light the blue lantern. And my brother?",
@@ -2788,7 +2816,7 @@
    "cam": "push"
   },
   {
-   "id": "L220",
+   "id": "L222",
    "scene": "s09",
    "speaker": "YanShu",
    "text": "Is sleeping very peacefully. Light the lantern, Gao.",
@@ -2797,7 +2825,7 @@
    "v": "ty_boatman"
   },
   {
-   "id": "L221",
+   "id": "L223",
    "scene": "s09",
    "speaker": "Tao",
    "text": "Patriarch. My mother.",
@@ -2807,7 +2835,7 @@
    "cam": "push"
   },
   {
-   "id": "L222",
+   "id": "L224",
    "scene": "s09",
    "speaker": "YanShu",
    "text": "Is the bait, Ming. You don't hurt bait. You keep it very fresh.",
@@ -2816,7 +2844,7 @@
    "v": "v_yanshu"
   },
   {
-   "id": "L223",
+   "id": "L225",
    "scene": "s09",
    "speaker": "YanShu",
    "text": "Let the Keeper come. Let him see the Hall.",
@@ -2826,7 +2854,7 @@
    "cam": "push"
   },
   {
-   "id": "L224",
+   "id": "L226",
    "scene": "s09",
    "speaker": "YanShu",
    "text": "I don't need to beat him, Ming. I only need him to look up.",
@@ -2836,7 +2864,7 @@
    "cam": "push"
   },
   {
-   "id": "L225",
+   "id": "L227",
    "scene": "s09",
    "speaker": "none",
    "text": "",
@@ -2853,7 +2881,7 @@
    ]
   },
   {
-   "id": "L226",
+   "id": "L228",
    "scene": "s09",
    "speaker": "Narrator",
    "text": "When the bowl went still, Tao pulled his gloves back on.",
@@ -2863,7 +2891,7 @@
    "cam": "push"
   },
   {
-   "id": "L227",
+   "id": "L229",
    "scene": "s09",
    "speaker": "Narrator",
    "text": "Wet. Then he did something the Patriarch didn't see. He started running.",
@@ -2873,7 +2901,7 @@
    "cam": "push"
   },
   {
-   "id": "L228",
+   "id": "L230",
    "scene": "s10",
    "speaker": "none",
    "text": "",
@@ -2890,7 +2918,7 @@
    ]
   },
   {
-   "id": "L229",
+   "id": "L231",
    "scene": "s10",
    "speaker": "Narrator",
    "text": "We left on the evening tide. Jun stayed on the jetty with Ah-Mei and forty paper ducks.",
@@ -2903,7 +2931,7 @@
    ]
   },
   {
-   "id": "L230",
+   "id": "L232",
    "scene": "s10",
    "speaker": "Narrator",
    "text": "He said he was guarding her. She said she was guarding him.",
@@ -2916,7 +2944,7 @@
    ]
   },
   {
-   "id": "L231",
+   "id": "L233",
    "scene": "s10",
    "speaker": "Jun",
    "text": "If you're not back by morning, I'm coming down there with a waterproof candle!",
@@ -2925,7 +2953,7 @@
    "v": "cr_jun_ahmei"
   },
   {
-   "id": "L232",
+   "id": "L234",
    "scene": "s10",
    "speaker": "none",
    "text": "",
@@ -2941,7 +2969,7 @@
    ]
   },
   {
-   "id": "L233",
+   "id": "L235",
    "scene": "s10",
    "speaker": "Narrator",
    "text": "I poured a line of salt along the jetty before we left. Old fisherman's habit. The drowned can't cross salt.",
@@ -2950,7 +2978,7 @@
    "v": "cr_salt"
   },
   {
-   "id": "L234",
+   "id": "L236",
    "scene": "s10",
    "speaker": "none",
    "text": "",
@@ -2966,7 +2994,7 @@
    ]
   },
   {
-   "id": "L235",
+   "id": "L237",
    "scene": "s10",
    "speaker": "Narrator",
    "text": "Old Gao from the harbor came down to wish us luck. He walked the long way around the salt.",
@@ -2975,7 +3003,7 @@
    "v": "cr_boatman_walk"
   },
   {
-   "id": "L236",
+   "id": "L238",
    "scene": "s10",
    "speaker": "Narrator",
    "text": "His sleeves were wet on a dry evening. I thought he was being polite.",
@@ -2984,7 +3012,7 @@
    "v": "cr_boatman_walk"
   },
   {
-   "id": "L237",
+   "id": "L239",
    "scene": "s10",
    "speaker": "none",
    "text": "",
@@ -3001,7 +3029,7 @@
    ]
   },
   {
-   "id": "L238",
+   "id": "L240",
    "scene": "s10",
    "speaker": "Narrator",
    "text": "Behind us, on the dark harbor, somebody lit a lantern. It was blue.",
@@ -3011,7 +3039,7 @@
    "cam": "push"
   },
   {
-   "id": "L239",
+   "id": "L241",
    "scene": "s10",
    "speaker": "none",
    "text": "",
@@ -3029,7 +3057,7 @@
    ]
   },
   {
-   "id": "L240",
+   "id": "L242",
    "scene": "s10",
    "speaker": "WuShen",
    "text": "Third buoy. From here, the water learns your name. Don't tell it anything else.",
@@ -3043,7 +3071,7 @@
    ]
   },
   {
-   "id": "L241",
+   "id": "L243",
    "scene": "s10",
    "speaker": "none",
    "text": "",
@@ -3061,7 +3089,7 @@
    ]
   },
   {
-   "id": "L242",
+   "id": "L244",
    "scene": "s10",
    "speaker": "YinYu",
    "text": "Evening, Ferryman. Evening, Keeper. Lovely night to go somewhere you can't come back from.",
@@ -3075,7 +3103,7 @@
    ]
   },
   {
-   "id": "L243",
+   "id": "L245",
    "scene": "s10",
    "speaker": "Ren",
    "text": "Do you have a letter for me?",
@@ -3084,7 +3112,7 @@
    "v": "h5_ren"
   },
   {
-   "id": "L244",
+   "id": "L246",
    "scene": "s10",
    "speaker": "YinYu",
    "text": "Not tonight. Tonight I'm only watching. The ferry always goes back. That's the trouble with ferries. They remember the way.",
@@ -3098,7 +3126,7 @@
    ]
   },
   {
-   "id": "L245",
+   "id": "L247",
    "scene": "s10",
    "speaker": "Narrator",
    "text": "When I looked again, the buoy was empty. And the lamp in my sleeve had gone cold.",
@@ -3108,7 +3136,7 @@
    "cam": "push"
   },
   {
-   "id": "L246",
+   "id": "L248",
    "scene": "s10",
    "speaker": "none",
    "text": "",
@@ -3126,7 +3154,7 @@
    ]
   },
   {
-   "id": "L247",
+   "id": "L249",
    "scene": "s10",
    "speaker": "Narrator",
    "text": "Then the Ferryman leaned on his oar, the sea opened like a trapdoor, and the boat went down a staircase made of water.",
@@ -3140,7 +3168,7 @@
    ]
   },
   {
-   "id": "L248",
+   "id": "L250",
    "scene": "s11",
    "speaker": "none",
    "text": "",
@@ -3158,7 +3186,7 @@
    ]
   },
   {
-   "id": "L249",
+   "id": "L251",
    "scene": "s11",
    "speaker": "Narrator",
    "text": "At the bottom of the stairs there was a gate made of black coral, and a bubble of air the size of a temple, and the sea pressing on it from every side like a hand on a lid.",
@@ -3171,7 +3199,7 @@
    ]
   },
   {
-   "id": "L250",
+   "id": "L252",
    "scene": "s11",
    "speaker": "none",
    "text": "",
@@ -3188,7 +3216,7 @@
    ]
   },
   {
-   "id": "L251",
+   "id": "L253",
    "scene": "s11",
    "speaker": "Eel",
    "text": "You're early, Keeper. The Patriarch said you'd lie about the hour. He said, don't wait for the hour. Wait at the door.",
@@ -3198,7 +3226,7 @@
    "cam": "push"
   },
   {
-   "id": "L252",
+   "id": "L254",
    "scene": "s11",
    "speaker": "Narrator",
    "text": "A wet sleeve on a dry evening. A man who walked around the salt. A blue lantern.",
@@ -3210,7 +3238,7 @@
    ]
   },
   {
-   "id": "L253",
+   "id": "L255",
    "scene": "s11",
    "speaker": "Narrator",
    "text": "I'd lied very precisely to the wrong person.",
@@ -3220,7 +3248,7 @@
    "cam": "push"
   },
   {
-   "id": "L254",
+   "id": "L256",
    "scene": "s11",
    "speaker": "none",
    "text": "",
@@ -3238,7 +3266,7 @@
    ]
   },
   {
-   "id": "L255",
+   "id": "L257",
    "scene": "s11",
    "speaker": "System",
    "text": "Opponent! The Eel. Hearth realm, peak. Meetings: four. Escorts: drowned. Many.",
@@ -3259,7 +3287,7 @@
    }
   },
   {
-   "id": "L256",
+   "id": "L258",
    "scene": "s11",
    "speaker": "WuShen",
    "text": "The drowned are mine, Keeper. They were my crew once. I'll ferry them.",
@@ -3269,7 +3297,7 @@
    "cam": "push"
   },
   {
-   "id": "L257",
+   "id": "L259",
    "scene": "s11",
    "speaker": "WuShen",
    "text": "Low Tide.",
@@ -3285,7 +3313,7 @@
    ]
   },
   {
-   "id": "L258",
+   "id": "L260",
    "scene": "s11",
    "speaker": "none",
    "text": "",
@@ -3303,7 +3331,7 @@
    ]
   },
   {
-   "id": "L259",
+   "id": "L261",
    "scene": "s11",
    "speaker": "Eel",
    "text": "Black Undertow!",
@@ -3319,7 +3347,7 @@
    ]
   },
   {
-   "id": "L260",
+   "id": "L262",
    "scene": "s11",
    "speaker": "none",
    "text": "",
@@ -3336,7 +3364,7 @@
    ]
   },
   {
-   "id": "L261",
+   "id": "L263",
    "scene": "s11",
    "speaker": "Ren",
    "text": "Wick Step.",
@@ -3352,7 +3380,7 @@
    ]
   },
   {
-   "id": "L262",
+   "id": "L264",
    "scene": "s11",
    "speaker": "Narrator",
    "text": "Three coils. Then five. The Eel had been practicing since the bell. You could tell. He'd stopped talking with his mouth open.",
@@ -3361,7 +3389,7 @@
    "v": "dg_ren_dodge"
   },
   {
-   "id": "L263",
+   "id": "L265",
    "scene": "s11",
    "speaker": "Ren",
    "text": "Kindle.",
@@ -3376,7 +3404,7 @@
    ]
   },
   {
-   "id": "L264",
+   "id": "L266",
    "scene": "s11",
    "speaker": "none",
    "text": "",
@@ -3394,7 +3422,7 @@
    ]
   },
   {
-   "id": "L265",
+   "id": "L267",
    "scene": "s11",
    "speaker": "Narrator",
    "text": "Nothing. In the rain, fire needs a roof.",
@@ -3403,7 +3431,7 @@
    "v": "dg_kindle_fail"
   },
   {
-   "id": "L266",
+   "id": "L268",
    "scene": "s11",
    "speaker": "Narrator",
    "text": "At the bottom of the sea, fire needs air, and every breath of it belonged to the Eel.",
@@ -3412,7 +3440,7 @@
    "v": "dg_kindle_fail"
   },
   {
-   "id": "L267",
+   "id": "L269",
    "scene": "s11",
    "speaker": "none",
    "text": "",
@@ -3430,7 +3458,7 @@
    ]
   },
   {
-   "id": "L268",
+   "id": "L270",
    "scene": "s11",
    "speaker": "Eel",
    "text": "How's the head, Keeper? The bell sends its regards. So does the boy who sat on me for six hours.",
@@ -3440,7 +3468,7 @@
    "cam": "push"
   },
   {
-   "id": "L269",
+   "id": "L271",
    "scene": "s11",
    "speaker": "none",
    "text": "",
@@ -3458,7 +3486,7 @@
    ]
   },
   {
-   "id": "L270",
+   "id": "L272",
    "scene": "s11",
    "speaker": "Narrator",
    "text": "Behind me, the drowned had the Ferryman by the arms. Six of them.",
@@ -3468,7 +3496,7 @@
    "cam": "push"
   },
   {
-   "id": "L271",
+   "id": "L273",
    "scene": "s11",
    "speaker": "Narrator",
    "text": "Grey faces, open eyes. He wasn't fighting them. He was saying their names.",
@@ -3478,7 +3506,7 @@
    "cam": "push"
   },
   {
-   "id": "L272",
+   "id": "L274",
    "scene": "s11",
    "speaker": "WuShen",
    "text": "Old Pan. Little Shu. Han, who burned the rice every morning. I'm sorry. I rowed you down here. Go home now.",
@@ -3491,7 +3519,7 @@
    ]
   },
   {
-   "id": "L273",
+   "id": "L275",
    "scene": "s11",
    "speaker": "none",
    "text": "",
@@ -3509,7 +3537,7 @@
    ]
   },
   {
-   "id": "L274",
+   "id": "L276",
    "scene": "s11",
    "speaker": "Narrator",
    "text": "One by one, they let go of him. The drowned forget their names.",
@@ -3518,7 +3546,7 @@
    "v": "dg_drowned_fade"
   },
   {
-   "id": "L275",
+   "id": "L277",
    "scene": "s11",
    "speaker": "Narrator",
    "text": "That's how the moon keeps them. He'd never let himself forget a single one.",
@@ -3527,7 +3555,7 @@
    "v": "dg_drowned_fade"
   },
   {
-   "id": "L276",
+   "id": "L278",
    "scene": "s11",
    "speaker": "Eel",
    "text": "Something in your sleeve is warm, Keeper. Something small. Something that ticks like a heart.",
@@ -3537,7 +3565,7 @@
    "cam": "push"
   },
   {
-   "id": "L277",
+   "id": "L279",
    "scene": "s11",
    "speaker": "none",
    "text": "",
@@ -3554,7 +3582,7 @@
    ]
   },
   {
-   "id": "L278",
+   "id": "L280",
    "scene": "s11",
    "speaker": "Narrator",
    "text": "His webbed glove closed on my sleeve. On my lamp.",
@@ -3566,7 +3594,7 @@
    ]
   },
   {
-   "id": "L279",
+   "id": "L281",
    "scene": "s11",
    "speaker": "Narrator",
    "text": "The one thing I'd kept away from every basin and every well for three weeks.",
@@ -3578,7 +3606,7 @@
    ]
   },
   {
-   "id": "L280",
+   "id": "L282",
    "scene": "s11",
    "speaker": "Ren",
    "text": "Not that.",
@@ -3594,7 +3622,7 @@
    ]
   },
   {
-   "id": "L281",
+   "id": "L283",
    "scene": "s11",
    "speaker": "none",
    "text": "",
@@ -3611,7 +3639,7 @@
    ]
   },
   {
-   "id": "L282",
+   "id": "L284",
    "scene": "s11",
    "speaker": "Narrator",
    "text": "I learned that from Jun. It isn't a technique. It's a forehead.",
@@ -3621,7 +3649,7 @@
    "cam": "push"
   },
   {
-   "id": "L283",
+   "id": "L285",
    "scene": "s11",
    "speaker": "Eel",
    "text": "Then drown with it. Black Undertow. Drowning Lantern.",
@@ -3638,7 +3666,7 @@
    ]
   },
   {
-   "id": "L284",
+   "id": "L286",
    "scene": "s11",
    "speaker": "none",
    "text": "",
@@ -3656,7 +3684,7 @@
    ]
   },
   {
-   "id": "L285",
+   "id": "L287",
    "scene": "s11",
    "speaker": "Narrator",
    "text": "He popped the bubble. All of it.",
@@ -3666,7 +3694,7 @@
    "cam": "shake"
   },
   {
-   "id": "L286",
+   "id": "L288",
    "scene": "s11",
    "speaker": "Narrator",
    "text": "A temple's worth of air went up like a sigh, and the whole sea sat down on top of us.",
@@ -3676,7 +3704,7 @@
    "cam": "shake"
   },
   {
-   "id": "L287",
+   "id": "L289",
    "scene": "s11",
    "speaker": "none",
    "text": "",
@@ -3695,7 +3723,7 @@
    ]
   },
   {
-   "id": "L288",
+   "id": "L290",
    "scene": "s11",
    "speaker": "System",
    "text": "Status! Breath: twelve seconds. Flame: wet. Recommended action: please hold.",
@@ -3718,7 +3746,7 @@
    }
   },
   {
-   "id": "L289",
+   "id": "L291",
    "scene": "s11",
    "speaker": "Narrator",
    "text": "Twelve seconds. In my old life, I'd drowned once. It takes much longer than twelve seconds, and none of it is useful.",
@@ -3732,7 +3760,7 @@
    ]
   },
   {
-   "id": "L290",
+   "id": "L292",
    "scene": "s11",
    "speaker": "Narrator",
    "text": "Lampshade keeps the rain out. A roof is a roof. If it keeps water out, it keeps air in.",
@@ -3744,7 +3772,7 @@
    ]
   },
   {
-   "id": "L291",
+   "id": "L293",
    "scene": "s11",
    "speaker": "Ren",
    "text": "Form Four. Lampshade.",
@@ -3762,7 +3790,7 @@
    ]
   },
   {
-   "id": "L292",
+   "id": "L294",
    "scene": "s11",
    "speaker": "none",
    "text": "",
@@ -3781,7 +3809,7 @@
    ]
   },
   {
-   "id": "L293",
+   "id": "L295",
    "scene": "s11",
    "speaker": "Narrator",
    "text": "An amber shell, the size of one boy, at the bottom of the sea.",
@@ -3794,7 +3822,7 @@
    ]
   },
   {
-   "id": "L294",
+   "id": "L296",
    "scene": "s11",
    "speaker": "Narrator",
    "text": "Inside it, one breath. Then another. Lampshade, holding its breath for me.",
@@ -3807,7 +3835,27 @@
    ]
   },
   {
-   "id": "L295",
+   "id": "L297",
+   "scene": "s11",
+   "speaker": "System",
+   "text": "Status! Breath: restored. Flame: under a roof. Thank you for choosing Lampshade!",
+   "emotion": "cheerful",
+   "sfx": [
+    "ui_tick"
+   ],
+   "v": "dg_shade_in",
+   "win": {
+    "kind": "status",
+    "title": "STATUS",
+    "rows": [
+     "Breath: restored",
+     "Flame: under a roof",
+     "Thank you for choosing Lampshade"
+    ]
+   }
+  },
+  {
+   "id": "L298",
    "scene": "s11",
    "speaker": "Eel",
    "text": "A candle in a jar. How long do you think it lasts down here, Keeper?",
@@ -3820,7 +3868,7 @@
    ]
   },
   {
-   "id": "L296",
+   "id": "L299",
    "scene": "s11",
    "speaker": "Narrator",
    "text": "Long enough to notice something. Underwater, every breath is visible.",
@@ -3834,7 +3882,7 @@
    ]
   },
   {
-   "id": "L297",
+   "id": "L300",
    "scene": "s11",
    "speaker": "Narrator",
    "text": "The Eel breathed in bubbles. Every gap between his breaths floated up past my face like a lantern.",
@@ -3846,7 +3894,7 @@
    ]
   },
   {
-   "id": "L298",
+   "id": "L301",
    "scene": "s11",
    "speaker": "Narrator",
    "text": "He'd never fought anyone who could read them.",
@@ -3858,7 +3906,7 @@
    ]
   },
   {
-   "id": "L299",
+   "id": "L302",
    "scene": "s11",
    "speaker": "Ren",
    "text": "Wick Step.",
@@ -3875,7 +3923,7 @@
    ]
   },
   {
-   "id": "L300",
+   "id": "L303",
    "scene": "s11",
    "speaker": "none",
    "text": "",
@@ -3892,7 +3940,7 @@
    ]
   },
   {
-   "id": "L301",
+   "id": "L304",
    "scene": "s11",
    "speaker": "Eel",
    "text": "Where...",
@@ -3901,7 +3949,7 @@
    "v": "dg_eel_miss"
   },
   {
-   "id": "L302",
+   "id": "L305",
    "scene": "s11",
    "speaker": "Eel",
    "text": "Stand still! Stand still and drown like a decent person!",
@@ -3917,7 +3965,7 @@
    ]
   },
   {
-   "id": "L303",
+   "id": "L306",
    "scene": "s11",
    "speaker": "Narrator",
    "text": "The wick of Black Undertow was never in his hands.",
@@ -3930,7 +3978,7 @@
    ]
   },
   {
-   "id": "L304",
+   "id": "L307",
    "scene": "s11",
    "speaker": "Narrator",
    "text": "It was the tattoo on his throat, the eel that drank the water for him.",
@@ -3943,7 +3991,7 @@
    ]
   },
   {
-   "id": "L305",
+   "id": "L308",
    "scene": "s11",
    "speaker": "Ren",
    "text": "Snuff.",
@@ -3961,7 +4009,7 @@
    ]
   },
   {
-   "id": "L306",
+   "id": "L309",
    "scene": "s11",
    "speaker": "none",
    "text": "",
@@ -3979,7 +4027,7 @@
    ]
   },
   {
-   "id": "L307",
+   "id": "L310",
    "scene": "s11",
    "speaker": "none",
    "text": "",
@@ -3996,7 +4044,7 @@
    ]
   },
   {
-   "id": "L308",
+   "id": "L311",
    "scene": "s11",
    "speaker": "WuShen",
    "text": "Last Crossing.",
@@ -4013,7 +4061,7 @@
    ]
   },
   {
-   "id": "L309",
+   "id": "L312",
    "scene": "s11",
    "speaker": "none",
    "text": "",
@@ -4032,7 +4080,7 @@
    ]
   },
   {
-   "id": "L310",
+   "id": "L313",
    "scene": "s11",
    "speaker": "Narrator",
    "text": "The Ferryman cut the sea in half. For three breaths there was a road of dry stone between two walls of water.",
@@ -4046,7 +4094,7 @@
    ]
   },
   {
-   "id": "L311",
+   "id": "L314",
    "scene": "s11",
    "speaker": "Narrator",
    "text": "He couldn't see it. I walked him down it by the hand.",
@@ -4060,7 +4108,26 @@
    ]
   },
   {
-   "id": "L312",
+   "id": "L315",
+   "scene": "s11",
+   "speaker": "WuShen",
+   "text": "Three breaths, Keeper. I can't see. Tell me where the road goes.",
+   "emotion": "gravel",
+   "sfx": [],
+   "v": "dg_road"
+  },
+  {
+   "id": "L316",
+   "scene": "s11",
+   "speaker": "Ren",
+   "text": "Straight ahead, Ferryman. Mind the step.",
+   "emotion": "strain",
+   "sfx": [],
+   "v": "dg_road",
+   "cam": "push"
+  },
+  {
+   "id": "L317",
    "scene": "s11",
    "speaker": "none",
    "text": "",
@@ -4077,7 +4144,7 @@
    ]
   },
   {
-   "id": "L313",
+   "id": "L318",
    "scene": "s11",
    "speaker": "Eel",
    "text": "The kind one's mother is inside, Keeper. Go on. The Patriarch left the door open for you. He always does.",
@@ -4087,7 +4154,7 @@
    "cam": "push"
   },
   {
-   "id": "L314",
+   "id": "L319",
    "scene": "s11",
    "speaker": "System",
    "text": "Opponent defeated! The Eel. Meetings: four. Wins: four. He should really stop coming.",
@@ -4107,7 +4174,7 @@
    }
   },
   {
-   "id": "L315",
+   "id": "L320",
    "scene": "s12",
    "speaker": "none",
    "text": "",
@@ -4126,7 +4193,7 @@
    ]
   },
   {
-   "id": "L316",
+   "id": "L321",
    "scene": "s12",
    "speaker": "Narrator",
    "text": "I'd expected a prison. Chains. Cells. It was a hall of lamps.",
@@ -4139,7 +4206,7 @@
    ]
   },
   {
-   "id": "L317",
+   "id": "L322",
    "scene": "s12",
    "speaker": "Narrator",
    "text": "Like ours. Except every lamp hung over a sleeper in a bubble of air.",
@@ -4152,7 +4219,7 @@
    ]
   },
   {
-   "id": "L318",
+   "id": "L323",
    "scene": "s12",
    "speaker": "Narrator",
    "text": "Hundreds of them. Fishermen. Farmers. A monk. A girl Ah-Mei's age. All asleep.",
@@ -4165,7 +4232,7 @@
    ]
   },
   {
-   "id": "L319",
+   "id": "L324",
    "scene": "s12",
    "speaker": "Narrator",
    "text": "All smiling a little, like people who'd been told a good secret.",
@@ -4178,7 +4245,7 @@
    ]
   },
   {
-   "id": "L320",
+   "id": "L325",
    "scene": "s12",
    "speaker": "none",
    "text": "",
@@ -4195,7 +4262,7 @@
    ]
   },
   {
-   "id": "L321",
+   "id": "L326",
    "scene": "s12",
    "speaker": "Narrator",
    "text": "And every one of them had a white crescent in the palm of their hand.",
@@ -4208,7 +4275,7 @@
    ]
   },
   {
-   "id": "L322",
+   "id": "L327",
    "scene": "s12",
    "speaker": "Ren",
    "text": "They're not prisoners.",
@@ -4218,7 +4285,7 @@
    "cam": "push"
   },
   {
-   "id": "L323",
+   "id": "L328",
    "scene": "s12",
    "speaker": "WuShen",
    "text": "They're hidden. Every soul here was chosen by Heaven.",
@@ -4228,7 +4295,7 @@
    "cam": "push"
   },
   {
-   "id": "L324",
+   "id": "L329",
    "scene": "s12",
    "speaker": "WuShen",
    "text": "The Patriarch drowned them before their full moon. Heaven can't see under the sea.",
@@ -4238,7 +4305,7 @@
    "cam": "push"
   },
   {
-   "id": "L325",
+   "id": "L330",
    "scene": "s12",
    "speaker": "WuShen",
    "text": "He calls it saving them. The temples call it murder. Down here, it's very quiet, and nobody screams.",
@@ -4247,7 +4314,7 @@
    "v": "dh_wushen"
   },
   {
-   "id": "L326",
+   "id": "L331",
    "scene": "s12",
    "speaker": "none",
    "text": "",
@@ -4263,7 +4330,7 @@
    ]
   },
   {
-   "id": "L327",
+   "id": "L332",
    "scene": "s12",
    "speaker": "Narrator",
    "text": "Row three. A fisherman with old Gao's nose and old Gao's hands. Drowned last spring. Sleeping very peacefully.",
@@ -4273,7 +4340,7 @@
    "cam": "push"
   },
   {
-   "id": "L328",
+   "id": "L333",
    "scene": "s12",
    "speaker": "Narrator",
    "text": "Gao hadn't sold us for silver. He'd sold us so his brother could keep sleeping.",
@@ -4282,7 +4349,7 @@
    "v": "dh_brother"
   },
   {
-   "id": "L329",
+   "id": "L334",
    "scene": "s12",
    "speaker": "Narrator",
    "text": "I wasn't sure I'd have done anything different.",
@@ -4291,7 +4358,7 @@
    "v": "dh_brother"
   },
   {
-   "id": "L330",
+   "id": "L335",
    "scene": "s12",
    "speaker": "none",
    "text": "",
@@ -4312,7 +4379,7 @@
    }
   },
   {
-   "id": "L331",
+   "id": "L336",
    "scene": "s12",
    "speaker": "Narrator",
    "text": "And at the end of the last row, an old woman with no mark on her palm at all, holding a lamp with seven days in it.",
@@ -4322,7 +4389,7 @@
    "cam": "push"
   },
   {
-   "id": "L332",
+   "id": "L337",
    "scene": "s12",
    "speaker": "Narrator",
    "text": "The only one down here who'd never been chosen by anyone. Except her son.",
@@ -4332,7 +4399,7 @@
    "cam": "push"
   },
   {
-   "id": "L333",
+   "id": "L338",
    "scene": "s12",
    "speaker": "none",
    "text": "",
@@ -4350,7 +4417,7 @@
    ]
   },
   {
-   "id": "L334",
+   "id": "L339",
    "scene": "s12",
    "speaker": "YanShu",
    "text": "Welcome to my house, Keeper. Please don't wake the guests.",
@@ -4363,7 +4430,7 @@
    ]
   },
   {
-   "id": "L335",
+   "id": "L340",
    "scene": "s12",
    "speaker": "Ren",
    "text": "Yan Shu.",
@@ -4373,7 +4440,7 @@
    "cam": "push"
   },
   {
-   "id": "L336",
+   "id": "L341",
    "scene": "s12",
    "speaker": "YanShu",
    "text": "A reflection of him. I'm a long way above you, drinking tea.",
@@ -4383,7 +4450,7 @@
    "cam": "push"
   },
   {
-   "id": "L337",
+   "id": "L342",
    "scene": "s12",
    "speaker": "YanShu",
    "text": "Take her. Truly. She was only ever the hook, and you've already swallowed it.",
@@ -4393,7 +4460,7 @@
    "cam": "push"
   },
   {
-   "id": "L338",
+   "id": "L343",
    "scene": "s12",
    "speaker": "YanShu",
    "text": "I didn't bring you here for the Tao woman. I brought you here to see the others.",
@@ -4402,7 +4469,7 @@
    "v": "dh_avatar_close"
   },
   {
-   "id": "L339",
+   "id": "L344",
    "scene": "s12",
    "speaker": "YanShu",
    "text": "You've called me a monster in two lifetimes, Keeper. I drown them. Yes. Heaven was going to eat them.",
@@ -4412,7 +4479,7 @@
    "cam": "push"
   },
   {
-   "id": "L340",
+   "id": "L345",
    "scene": "s12",
    "speaker": "Ren",
    "text": "Eat.",
@@ -4421,7 +4488,7 @@
    "v": "dh_ren"
   },
   {
-   "id": "L341",
+   "id": "L346",
    "scene": "s12",
    "speaker": "YanShu",
    "text": "You've seen the lamps go out, Keeper. Four hundred in one night, in your old life.",
@@ -4431,7 +4498,7 @@
    "cam": "push"
   },
   {
-   "id": "L342",
+   "id": "L347",
    "scene": "s12",
    "speaker": "YanShu",
    "text": "Did you ever wonder where the oil went? Oil is conserved. Your little lamp told you that itself.",
@@ -4441,7 +4508,7 @@
    "cam": "push"
   },
   {
-   "id": "L343",
+   "id": "L348",
    "scene": "s12",
    "speaker": "YanShu",
    "text": "Ask your little lamp. It's very important to it, your flame. Ask it why.",
@@ -4451,7 +4518,7 @@
    "cam": "push"
   },
   {
-   "id": "L344",
+   "id": "L349",
    "scene": "s12",
    "speaker": "YanShu",
    "text": "And Third Tide. You brought the Keeper into my house. You're relieved of your oar.",
@@ -4461,7 +4528,7 @@
    "cam": "push"
   },
   {
-   "id": "L345",
+   "id": "L350",
    "scene": "s12",
    "speaker": "WuShen",
    "text": "Then I'll row with my hands, Patriarch.",
@@ -4471,7 +4538,7 @@
    "cam": "push"
   },
   {
-   "id": "L346",
+   "id": "L351",
    "scene": "s12",
    "speaker": "YanShu",
    "text": "You always did. Go home, both of you. Look up when you reach the surface.",
@@ -4481,7 +4548,7 @@
    "cam": "push"
   },
   {
-   "id": "L347",
+   "id": "L352",
    "scene": "s12",
    "speaker": "YanShu",
    "text": "Two bays north, a man named Lu Hai is about to be honoured.",
@@ -4491,7 +4558,7 @@
    "cam": "push"
   },
   {
-   "id": "L348",
+   "id": "L353",
    "scene": "s12",
    "speaker": "none",
    "text": "",
@@ -4508,7 +4575,7 @@
    ]
   },
   {
-   "id": "L349",
+   "id": "L354",
    "scene": "s13",
    "speaker": "none",
    "text": "",
@@ -4526,7 +4593,7 @@
    ]
   },
   {
-   "id": "L350",
+   "id": "L355",
    "scene": "s13",
    "speaker": "Narrator",
    "text": "The ferry came up the staircase at midnight with three passengers and a lamp with seven days in it.",
@@ -4539,7 +4606,7 @@
    ]
   },
   {
-   "id": "L351",
+   "id": "L356",
    "scene": "s13",
    "speaker": "none",
    "text": "",
@@ -4556,7 +4623,7 @@
    ]
   },
   {
-   "id": "L352",
+   "id": "L357",
    "scene": "s13",
    "speaker": "Mother",
    "text": "Ming? Is it raining up there?",
@@ -4566,7 +4633,7 @@
    "cam": "push"
   },
   {
-   "id": "L353",
+   "id": "L358",
    "scene": "s13",
    "speaker": "Ren",
    "text": "No, ma'am. It's clear tonight. You can see the moon.",
@@ -4576,7 +4643,7 @@
    "cam": "push"
   },
   {
-   "id": "L354",
+   "id": "L359",
    "scene": "s13",
    "speaker": "none",
    "text": "",
@@ -4593,7 +4660,7 @@
    ]
   },
   {
-   "id": "L355",
+   "id": "L360",
    "scene": "s13",
    "speaker": "Narrator",
    "text": "There was someone running down the jetty. White and teal. No gloves. He'd run from Moonwell since the night before.",
@@ -4603,7 +4670,7 @@
    "cam": "push"
   },
   {
-   "id": "L356",
+   "id": "L361",
    "scene": "s13",
    "speaker": "Tao",
    "text": "You told me a tide, Ren. I know your tides. I taught you to read them.",
@@ -4613,7 +4680,7 @@
    "cam": "push"
   },
   {
-   "id": "L357",
+   "id": "L362",
    "scene": "s13",
    "speaker": "none",
    "text": "",
@@ -4631,7 +4698,7 @@
    ]
   },
   {
-   "id": "L358",
+   "id": "L363",
    "scene": "s13",
    "speaker": "Narrator",
    "text": "He didn't say anything else. He held her the way you'd hold a lamp in the wind. With both hands. Without gloves.",
@@ -4644,7 +4711,7 @@
    ]
   },
   {
-   "id": "L359",
+   "id": "L364",
    "scene": "s13",
    "speaker": "Mother",
    "text": "Ming. You've stopped humming.",
@@ -4653,7 +4720,7 @@
    "v": "su_mother_wake"
   },
   {
-   "id": "L360",
+   "id": "L365",
    "scene": "s13",
    "speaker": "Tao",
    "text": "I'll start again, Mother. Tomorrow. I promise.",
@@ -4663,7 +4730,7 @@
    "cam": "push"
   },
   {
-   "id": "L361",
+   "id": "L366",
    "scene": "s13",
    "speaker": "Tao",
    "text": "Ren. What do I owe you?",
@@ -4672,7 +4739,7 @@
    "v": "su_tao_cry"
   },
   {
-   "id": "L362",
+   "id": "L367",
    "scene": "s13",
    "speaker": "Ren",
    "text": "Pour the tea tomorrow. With your right hand.",
@@ -4682,7 +4749,7 @@
    "cam": "push"
   },
   {
-   "id": "L363",
+   "id": "L368",
    "scene": "s13",
    "speaker": "Narrator",
    "text": "He'd poured with his left for three years, to keep the brand away from the cups.",
@@ -4695,7 +4762,7 @@
    ]
   },
   {
-   "id": "L364",
+   "id": "L369",
    "scene": "s13",
    "speaker": "Narrator",
    "text": "He laughed. It was the first real sound he'd made in a month.",
@@ -4708,7 +4775,7 @@
    ]
   },
   {
-   "id": "L365",
+   "id": "L370",
    "scene": "s13",
    "speaker": "none",
    "text": "",
@@ -4724,7 +4791,7 @@
    ]
   },
   {
-   "id": "L366",
+   "id": "L371",
    "scene": "s13",
    "speaker": "Narrator",
    "text": "Old Gao was at the end of the jetty with an unlit blue lantern. He'd been waiting to hear that we'd drowned.",
@@ -4734,7 +4801,7 @@
    "cam": "push"
   },
   {
-   "id": "L367",
+   "id": "L372",
    "scene": "s13",
    "speaker": "Ren",
    "text": "Your brother is sleeping very peacefully, Gao. He looks like you.",
@@ -4743,7 +4810,7 @@
    "v": "su_ren_gao"
   },
   {
-   "id": "L368",
+   "id": "L373",
    "scene": "s13",
    "speaker": "Boatman",
    "text": "I'm sorry. I'm sorry, Keeper. He was chosen. They were going to take him up.",
@@ -4753,7 +4820,7 @@
    "cam": "push"
   },
   {
-   "id": "L369",
+   "id": "L374",
    "scene": "s13",
    "speaker": "Ren",
    "text": "Next time, ask me first. Then light whatever you want.",
@@ -4762,7 +4829,7 @@
    "v": "su_ren_gao"
   },
   {
-   "id": "L370",
+   "id": "L375",
    "scene": "s13",
    "speaker": "Jun",
    "text": "Morning! Is it morning? I've got a waterproof candle and I'm not afraid to use it.",
@@ -4772,7 +4839,7 @@
    "cam": "push"
   },
   {
-   "id": "L371",
+   "id": "L376",
    "scene": "s13",
    "speaker": "System",
    "text": "Main quest complete! The Ferry Goes Back. Tao Mei-Lin, returned. Reward: Memory Oil, one year. The ferry thanks you for travelling!",
@@ -4792,7 +4859,7 @@
    }
   },
   {
-   "id": "L372",
+   "id": "L377",
    "scene": "s14",
    "speaker": "none",
    "text": "",
@@ -4809,7 +4876,7 @@
    ]
   },
   {
-   "id": "L373",
+   "id": "L378",
    "scene": "s14",
    "speaker": "Narrator",
    "text": "Two bays north, a light came on.",
@@ -4819,7 +4886,7 @@
    "cam": "push"
   },
   {
-   "id": "L374",
+   "id": "L379",
    "scene": "s14",
    "speaker": "none",
    "text": "",
@@ -4837,7 +4904,7 @@
    ]
   },
   {
-   "id": "L375",
+   "id": "L380",
    "scene": "s14",
    "speaker": "Narrator",
    "text": "A pillar of white, from the beach to the moon.",
@@ -4850,7 +4917,7 @@
    ]
   },
   {
-   "id": "L376",
+   "id": "L381",
    "scene": "s14",
    "speaker": "Narrator",
    "text": "Thin as a needle from where we stood. On the shore, I could hear a whole village singing.",
@@ -4863,7 +4930,7 @@
    ]
   },
   {
-   "id": "L377",
+   "id": "L382",
    "scene": "s14",
    "speaker": "WuShen",
    "text": "Don't watch it with your eyes, Keeper. Watch it with your lamp.",
@@ -4873,7 +4940,7 @@
    "cam": "push"
   },
   {
-   "id": "L378",
+   "id": "L383",
    "scene": "s14",
    "speaker": "none",
    "text": "",
@@ -4889,7 +4956,7 @@
    ]
   },
   {
-   "id": "L379",
+   "id": "L384",
    "scene": "s14",
    "speaker": "none",
    "text": "",
@@ -4911,7 +4978,7 @@
    }
   },
   {
-   "id": "L380",
+   "id": "L385",
    "scene": "s14",
    "speaker": "Narrator",
    "text": "Lu Hai. Forty-three years of oil. I watched it leave him.",
@@ -4924,7 +4991,7 @@
    ]
   },
   {
-   "id": "L381",
+   "id": "L386",
    "scene": "s14",
    "speaker": "Narrator",
    "text": "Not in a pillar. In a thread, the way a wick drinks.",
@@ -4937,7 +5004,7 @@
    ]
   },
   {
-   "id": "L382",
+   "id": "L387",
    "scene": "s14",
    "speaker": "none",
    "text": "",
@@ -4957,7 +5024,7 @@
    }
   },
   {
-   "id": "L383",
+   "id": "L388",
    "scene": "s14",
    "speaker": "none",
    "text": "",
@@ -4978,7 +5045,7 @@
    }
   },
   {
-   "id": "L384",
+   "id": "L389",
    "scene": "s14",
    "speaker": "none",
    "text": "",
@@ -4995,7 +5062,7 @@
    ]
   },
   {
-   "id": "L385",
+   "id": "L390",
    "scene": "s14",
    "speaker": "Narrator",
    "text": "Up the thread, all the way up. And the moon got a little brighter.",
@@ -5005,7 +5072,7 @@
    "cam": "push"
   },
   {
-   "id": "L386",
+   "id": "L391",
    "scene": "s14",
    "speaker": "System",
    "text": "Ascension complete! Oil received: forty-three years. Thank you for your contribution to Heaven's Lantern!",
@@ -5025,7 +5092,7 @@
    }
   },
   {
-   "id": "L387",
+   "id": "L392",
    "scene": "s14",
    "speaker": "Ren",
    "text": "Contribution.",
@@ -5035,7 +5102,7 @@
    "cam": "push"
   },
   {
-   "id": "L388",
+   "id": "L393",
    "scene": "s14",
    "speaker": "System",
    "text": "Your flame is very important to us!",
@@ -5044,7 +5111,7 @@
    "v": "hv_ren_close"
   },
   {
-   "id": "L389",
+   "id": "L394",
    "scene": "s14",
    "speaker": "Narrator",
    "text": "It always had been. I'd just never asked who us was.",
@@ -5053,7 +5120,7 @@
    "v": "hv_ren_close"
   },
   {
-   "id": "L390",
+   "id": "L395",
    "scene": "s14",
    "speaker": "none",
    "text": "",
@@ -5070,7 +5137,7 @@
    ]
   },
   {
-   "id": "L391",
+   "id": "L396",
    "scene": "s14",
    "speaker": "Narrator",
    "text": "On the jetty, Ah-Mei was asleep on Jun's coat with a paper boat in her hand. Her palm was glowing.",
@@ -5080,7 +5147,7 @@
    "cam": "push"
   },
   {
-   "id": "L392",
+   "id": "L397",
    "scene": "s14",
    "speaker": "System",
    "text": "Reminder! Upcoming Ascension. Ah-Mei. Sixty-one years. Scheduled: seven days. We look forward to serving you!",
@@ -5105,7 +5172,7 @@
    }
   },
   {
-   "id": "L393",
+   "id": "L398",
    "scene": "s14",
    "speaker": "Ren",
    "text": "You knew. You've always known.",
@@ -5115,7 +5182,7 @@
    "cam": "push"
   },
   {
-   "id": "L394",
+   "id": "L399",
    "scene": "s14",
    "speaker": "SystemLan",
    "text": "Chin up, br...",
@@ -5129,7 +5196,7 @@
    ]
   },
   {
-   "id": "L395",
+   "id": "L400",
    "scene": "s14",
    "speaker": "System",
    "text": "We regret to inform you that this question is outside our service area. Mind the flame, Keeper.",
@@ -5141,7 +5208,7 @@
    ]
   },
   {
-   "id": "L396",
+   "id": "L401",
    "scene": "s14",
    "speaker": "Narrator",
    "text": "Heaven doesn't take the worthy. It takes the full ones.",
@@ -5155,7 +5222,7 @@
    ]
   },
   {
-   "id": "L397",
+   "id": "L402",
    "scene": "s14",
    "speaker": "Narrator",
    "text": "And in seven days, it was coming for a little girl who folded boats for the dead.",
@@ -5169,7 +5236,7 @@
    ]
   },
   {
-   "id": "L398",
+   "id": "L403",
    "scene": "s14",
    "speaker": "none",
    "text": "",
@@ -5181,7 +5248,7 @@
    "dur": 1.0
   },
   {
-   "id": "L399",
+   "id": "L404",
    "scene": "s15",
    "speaker": "Narrator",
    "text": "One mother home. One daughter scheduled.",
@@ -5191,7 +5258,7 @@
    "cam": "title"
   },
   {
-   "id": "L400",
+   "id": "L405",
    "scene": "s15",
    "speaker": "Narrator",
    "text": "Next time, Nine Peaks: Qualifiers. Subscribe, and mind the flame.",
@@ -5200,7 +5267,7 @@
    "v": "endcard"
   },
   {
-   "id": "L401",
+   "id": "L406",
    "scene": "s15",
    "speaker": "none",
    "text": "",
@@ -5210,5 +5277,5 @@
    "dur": 9.0
   }
  ],
- "word_count": 3697
+ "word_count": 3752
 }
