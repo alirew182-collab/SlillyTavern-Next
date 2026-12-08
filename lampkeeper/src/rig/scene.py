@@ -213,6 +213,16 @@ def face_world(p, act):
     return (act["x"] * PW - p.w * s / 2 + nose[0] * s, act["y"] * PH - p.h * s + nose[1] * s, p.h * s, s)
 
 
+def head_top(act):
+    """World y of the top of the hair (first opaque row of the drawing)."""
+    p = puppet(act["p"], act["flip"])
+    if not hasattr(p, "_top"):
+        rows = np.where(p.alpha.max(1) > 0.3)[0]
+        p._top = int(rows[0]) if len(rows) else 0
+    s = act["h"] * PH / p.h
+    return act["y"] * PH - p.h * s + p._top * s
+
+
 def shadow(img, M, p, strength=0.45):
     """Soft contact shadow under a full-body drawing."""
     feet = np.array([p.w / 2, p.h * 0.97, 1], np.float32) @ M.T
@@ -415,12 +425,12 @@ def frame_actor_cam(stage, actors, speaker_idx, cam, u, line_idx):
         cx = (xs[i] + xs[j]) / 2
         vw = max(abs(xs[i] - xs[j]) * 1.9, PW * 0.6)
         # both heads inside the frame with headroom (a tall adult beside a child must not lose the forehead)
-        ytop = min(infos[k][1] - infos[k][2] * 0.13 for k in (i, j))
+        ytop = min(head_top(actors[k]) for k in (i, j))
         ybot = max(infos[k][1] for k in (i, j))
         vw = max(vw, (ybot - ytop) / 0.5 * W / H)
         vw = min(vw * (1.02 - 0.03 * u), PW)
         vh = vw * H / W
-        return (cx, ytop - vh * 0.07 + vh / 2, vw)
+        return (cx, ytop - vh * 0.04 + vh / 2, vw)
     # wide / pull / pan / tiltup / shake / title
     cx = (min(xs) + max(xs)) / 2
     vw = PW * 0.98
