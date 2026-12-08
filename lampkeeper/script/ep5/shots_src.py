@@ -72,9 +72,10 @@ img("pl_miss", "no humans, smashed wooden fish stall, splinters, fish flying, ha
 img("pl_angry", "{peilang}, furious, shouting, veins on forehead, harbor, day, upper body", ref="peilang")
 img("pl_fall", "{peilang}, falling backwards off a dock into the sea, huge water splash, shocked face, flailing arms, day", ref="peilang",
     seed=2917, neg=N1 + ", smile, smirk")
-img("pl_mud", "{peilang}, sitting waist-deep in black harbor mud, covered in mud, furious, day", ref="peilang")
-img("pl_boats_head", "{peilang}, close-up, wet hair, small white paper boat on his head, mud on face, humiliated, day",
-    ref="peilang")
+img("pl_mud", "{peilang}, sitting in black mud, splattered with mud all over, soaked, furious, humiliated, day", ref="peilang",
+    seed=2921, neg=N1 + ", smile, smirk, clean")
+img("pl_boats_head", "{peilang}, close-up, wet hair, a small folded white paper boat sitting on top of his head, mud on face, humiliated, day",
+    ref="peilang", scale=0.25, seed=2923, neg=N1 + ", hat, crown, smile")
 img("wf_jun_laugh", "{jun}, laughing hard, pointing, tears in eyes, harbor, day, upper body", ref="jun")
 img("wf_ren_turn", "{ren}, from behind, walking away along a harbor dock, straw hat, salt sack, day", ref="ren")
 # ═════════════ S06 the ferryman's daughter ═════════════
@@ -87,7 +88,8 @@ img("am_ren_kneel", "{ren}, kneeling on a wooden jetty, gentle expression, dusk,
 img("am_wushen", "{wushen}, standing on a jetty at dusk, oar on shoulder, gentle eyes, mist, cowboy shot", ref="wushen")
 img("ws_oar", "{wushen}, planting a giant wooden oar on a jetty, stern, dusk, mist, cowboy shot", ref="wushen")
 # ═════════════ S07 stand on my boat ═════════════
-img("sb_incense", "no humans, single incense stick burning on the bow of a wooden boat, smoke, sea at dusk, close-up", neg="")
+img("sb_incense", "no humans, one thin incense stick in a small bronze holder, thin trail of smoke, wooden boat, sea at dusk, close-up",
+    seed=2925, neg="fire, flames, burning")
 img("sb_wushen", "{wushen}, standing on a small boat at sea, holding a giant oar, dusk, mist, cowboy shot", ref="wushen")
 img("sb_ren", "{ren}, balancing on a small boat at sea, fighting stance, dusk, mist, cowboy shot", ref="ren")
 img("sb_tilt", "no humans, small wooden boat tipped up vertically on a huge wave, sea spray, dusk, dynamic", neg="")

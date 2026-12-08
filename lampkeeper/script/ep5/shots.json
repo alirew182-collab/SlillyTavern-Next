@@ -196,18 +196,18 @@
   "neg": "multiple girls, multiple boys, smile, smirk"
  },
  "pl_mud": {
-  "prompt": "{peilang}, sitting waist-deep in black harbor mud, covered in mud, furious, day",
-  "seed": 14203,
+  "prompt": "{peilang}, sitting in black mud, splattered with mud all over, soaked, furious, humiliated, day",
+  "seed": 2921,
   "ref": "peilang",
   "scale": 0.35,
-  "neg": "multiple girls, multiple boys"
+  "neg": "multiple girls, multiple boys, smile, smirk, clean"
  },
  "pl_boats_head": {
-  "prompt": "{peilang}, close-up, wet hair, small white paper boat on his head, mud on face, humiliated, day",
-  "seed": 14210,
+  "prompt": "{peilang}, close-up, wet hair, a small folded white paper boat sitting on top of his head, mud on face, humiliated, day",
+  "seed": 2923,
   "ref": "peilang",
-  "scale": 0.35,
-  "neg": "multiple girls, multiple boys"
+  "scale": 0.25,
+  "neg": "multiple girls, multiple boys, hat, crown, smile"
  },
  "wf_jun_laugh": {
   "prompt": "{jun}, laughing hard, pointing, tears in eyes, harbor, day, upper body",
@@ -280,11 +280,11 @@
   "neg": "multiple girls, multiple boys"
  },
  "sb_incense": {
-  "prompt": "no humans, single incense stick burning on the bow of a wooden boat, smoke, sea at dusk, close-up",
-  "seed": 14287,
+  "prompt": "no humans, one thin incense stick in a small bronze holder, thin trail of smoke, wooden boat, sea at dusk, close-up",
+  "seed": 2925,
   "ref": null,
   "scale": 0,
-  "neg": ""
+  "neg": "fire, flames, burning"
  },
  "sb_wushen": {
   "prompt": "{wushen}, standing on a small boat at sea, holding a giant oar, dusk, mist, cowboy shot",
