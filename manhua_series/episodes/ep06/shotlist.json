@@ -15,6 +15,7 @@
   "sfx": [
    "pencil_scratch"
   ],
+  "fx": "sketch_wipe",
   "overlay": null
  },
  {
@@ -110,7 +111,8 @@
   "overlay": "sys_warning",
   "sfx": [
    "ding"
-  ]
+  ],
+  "fx": "sketch_edges"
  },
  {
   "id": "s08",
@@ -201,8 +203,8 @@
   "plan": "extreme wide",
   "dur": 3.0,
   "ref": null,
-  "kf": "giant red fountain pen nib descending from a torn sky above a small chinese town, red ink dripping, dramatic clouds, no humans, scenery",
-  "motion": "2D anime animation. The sky above a small town tears open like paper and a giant red fountain pen nib slowly descends through the tear, red ink drips fall, clouds swirl around it. Slow tilt up. Clean lineart, cel shading, consistent face, 2D anime.",
+  "kf": "giant red calligraphy brush descending from a torn sky above a small chinese town, red ink dripping from the brush tip, dramatic clouds, no humans, scenery",
+  "motion": "2D anime animation. The sky above a small town tears open like paper and a giant red calligraphy brush slowly descends through the tear, red ink drips fall, clouds swirl around it. Slow tilt up. Clean lineart, cel shading, consistent face, 2D anime.",
   "lines": [
    {
     "who": "editor",
@@ -332,8 +334,8 @@
   "plan": "wide",
   "dur": 2.0,
   "ref": null,
-  "kf": "giant red fountain pen nib frozen in the sky, single drop of red ink trembling at its tip, quiet, no humans",
-  "motion": "2D anime animation. A giant red pen nib hangs frozen in the sky, a single drop of red ink trembles at its tip and does not fall. Everything else is still except slow clouds. Static camera. Clean lineart, cel shading, consistent face, 2D anime.",
+  "kf": "giant red calligraphy brush frozen in the sky, single drop of red ink trembling at its tip, quiet, no humans",
+  "motion": "2D anime animation. A giant red calligraphy brush hangs frozen in the sky, a single drop of red ink trembles at its tip and does not fall. Everything else is still except slow clouds. Static camera. Clean lineart, cel shading, consistent face, 2D anime.",
   "lines": [],
   "sfx": [
    "silence"
@@ -361,8 +363,8 @@
   "plan": "wide",
   "dur": 1.6,
   "ref": null,
-  "kf": "giant red fountain pen nib in the sky tilting sideways, red ink, dramatic clouds, no humans",
-  "motion": "2D anime animation. The giant red pen nib in the sky slowly tilts sideways as if thinking it over. Slow push in. Clean lineart, cel shading, consistent face, 2D anime.",
+  "kf": "giant red calligraphy brush in the sky tilting sideways, red ink, dramatic clouds, no humans",
+  "motion": "2D anime animation. The giant red calligraphy brush in the sky slowly tilts sideways as if thinking it over. Slow push in. Clean lineart, cel shading, consistent face, 2D anime.",
   "lines": [
    {
     "who": "editor",
@@ -429,8 +431,8 @@
   "plan": "wide",
   "dur": 3.0,
   "ref": null,
-  "kf": "giant red fountain pen nib in a sunset sky above a small noodle shop, red ink dripping slowly, ominous, no humans, scenery",
-  "motion": "2D anime animation. At sunset, the giant red pen nib waits in the sky above a small noodle shop, red ink drips slowly, the lanterns of the shop sway. Slow pull back. Clean lineart, cel shading, consistent face, 2D anime.",
+  "kf": "giant red calligraphy brush in a sunset sky above a small noodle shop, red ink dripping slowly, ominous, no humans, scenery",
+  "motion": "2D anime animation. At sunset, the giant red calligraphy brush waits in the sky above a small noodle shop, red ink drips slowly, the lanterns of the shop sway. Slow pull back. Clean lineart, cel shading, consistent face, 2D anime.",
   "lines": [],
   "overlay": "endcard",
   "sfx": [

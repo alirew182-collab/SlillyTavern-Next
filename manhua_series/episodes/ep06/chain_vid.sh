@@ -1,6 +1,9 @@
 #!/bin/bash
 cd /home/user/SlillyTavern-Next/manhua_series
 until grep -q KF_DONE episodes/ep06/kf.log; do sleep 20; done
+rm -f episodes/ep06/keyframes/s21.png episodes/ep06/keyframes/s23.png episodes/ep06/keyframes/s27.png
+FAST=1 python3 tools/produce.py kf 6 2>&1 | grep -E "png|Error|Traceback"
+echo KF2_DONE
 python3 - <<'P'
 import json
 d=json.load(open('episodes/test/prompts.json'));s=json.load(open('episodes/ep06/shotlist.json'))

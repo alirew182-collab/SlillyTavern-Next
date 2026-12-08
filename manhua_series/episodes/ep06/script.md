@@ -23,7 +23,7 @@
 > **protagonist:** [calm] Brother. The world is wrong around you.  
 **s12** _close-up, 1.9s_ — a young man with black hair in a messy bun and a plain grey-blue robe gives an unimpressed deadpan look, sighs, his shoulders drop, and he says a short line. Static camera.  
 > **narrator:** [sighs] Thanks. Very helpful.  
-**s13** _extreme wide, 3.0s_ — The sky above a small town tears open like paper and a giant red fountain pen nib slowly descends through the tear, red ink drips fall, clouds swirl around it. Slow tilt up.  
+**s13** _extreme wide, 3.0s_ — The sky above a small town tears open like paper and a giant red calligraphy brush slowly descends through the tear, red ink drips fall, clouds swirl around it. Slow tilt up.  
 > **editor:** [cold] Unscripted character detected.  
 **s14** _medium two-shot, 3.4s_ — A young man and a young woman look up at the sky in shock, red light flickers on their faces, the wind blows their hair and clothes. Slow push in.  
 > **editor:** [polite] Ink is expensive. Scheduling deletion.  
@@ -37,10 +37,10 @@
 > **narrator:** [determined] Wait! If you delete me...  
 **s20** _close-up, 2.2s_ — Close-up of a young man with black hair in a messy bun and a plain grey-blue robe shouting up at the sky with all his strength, wind and red light hitting his face, hair whipping. Static camera.  
 > **narrator:** [shouts] ...who feeds your main character?!  
-**s21** _wide, 2.0s_ — A giant red pen nib hangs frozen in the sky, a single drop of red ink trembles at its tip and does not fall. Everything else is still except slow clouds. Static camera.  
+**s21** _wide, 2.0s_ — A giant red calligraphy brush hangs frozen in the sky, a single drop of red ink trembles at its tip and does not fall. Everything else is still except slow clouds. Static camera.  
 **s22** _medium, 2.4s_ — a young man with a very long black ponytail, golden eyes and a white robe with gold trim strokes his chin thoughtfully and nods slowly, then says a short line, his ponytail moving in the wind. Static camera.  
 > **protagonist:** [thoughtful] ...He does make good noodles.  
-**s23** _wide, 1.6s_ — The giant red pen nib in the sky slowly tilts sideways as if thinking it over. Slow push in.  
+**s23** _wide, 1.6s_ — The giant red calligraphy brush in the sky slowly tilts sideways as if thinking it over. Slow push in.  
 > **editor:** [pause] Hm. Fine.  
 **s24** _medium close-up, 3.2s_ — A red stamp slams onto the chest of a young man with black hair in a messy bun and a plain grey-blue robe's robe, he jolts back from the impact and looks down at the stamp, stunned. Quick zoom in then settle.  
 > **editor:** One chapter. Prove you're worth the ink.  
@@ -48,4 +48,4 @@
 > **system:** [excited] Ding! New quest: Be Worth The Ink. Failure: deletion!  
 **s26** _close-up, 2.0s_ — a young man with black hair in a messy bun and a plain grey-blue robe closes his eyes, exhales a long tired breath and says a short line, his shoulders sag. Wind moves his hair. Static camera.  
 > **narrator:** [tired] I hate this genre.  
-**s27** _wide, 3.0s_ — At sunset, the giant red pen nib waits in the sky above a small noodle shop, red ink drips slowly, the lanterns of the shop sway. Slow pull back.  
+**s27** _wide, 3.0s_ — At sunset, the giant red calligraphy brush waits in the sky above a small noodle shop, red ink drips slowly, the lanterns of the shop sway. Slow pull back.  

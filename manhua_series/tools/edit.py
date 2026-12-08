@@ -183,6 +183,41 @@ def draw_subs(frame, shots, t):
                 return
 
 
+# ───────────────────────── fx ─────────────────────────
+PAPER = np.array([244, 240, 230], np.float32)
+
+
+def pencil(img):
+    """Colour frame -> graphite sketch on paper (colour-dodge of the blurred negative)."""
+    g = np.asarray(img.convert("L"), np.float32)
+    blur = np.asarray(Image.fromarray((255 - g).astype(np.uint8)).filter(ImageFilter.GaussianBlur(10)), np.float32)
+    sk = np.clip(g * 255.0 / np.maximum(1.0, 255.0 - blur), 0, 255) / 255.0
+    sk = sk ** 2.2
+    return sk[..., None] * PAPER + (1 - sk[..., None]) * np.array([60, 58, 66], np.float32)
+
+
+_GRID = {}
+
+
+def apply_fx(frame, fx, p):
+    """p = 0..1 progress through the shot. Returns RGB image with the sketch spreading."""
+    if "g" not in _GRID:
+        yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
+        _GRID["g"] = (yy / H, xx / W, np.sqrt(((xx - W / 2) / (W / 2)) ** 2 + ((yy - H * 0.45) / (H / 2)) ** 2))
+    yn, xn, r = _GRID["g"]
+    if fx == "sketch_wipe":          # creeps down from the fingertips (top) to ~65% of the frame
+        edge = 0.08 + 0.6 * min(1.0, p * 1.3)
+        m = np.clip((edge - yn + 0.03 * np.sin(xn * 20)) / 0.06, 0, 1)
+    elif fx == "sketch_edges":       # the room drains to pencil from the edges, he stays in colour
+        edge = 1.45 - 0.75 * min(1.0, p * 1.2)
+        m = np.clip((r - edge) / 0.12, 0, 1)
+    else:
+        return frame
+    c = np.asarray(frame.convert("RGB"), np.float32)
+    out = c * (1 - m[..., None]) + pencil(frame) * m[..., None]
+    return Image.fromarray(out.astype(np.uint8))
+
+
 # ───────────────────────── video ─────────────────────────
 def clip_frames(epd, s):
     p = epd / "shots" / f"{s['id']}.mp4"
@@ -210,7 +245,10 @@ def render_video(epd, shots, total, out):
         for i in range(nd):
             t = s["t0"] + i / FPS
             src = frames[min(N - 1, int(i * N / nd)) if nd > N else i]
-            f = src.resize((W, H), Image.LANCZOS).filter(ImageFilter.UnsharpMask(2, 60, 2)).convert("RGBA")
+            f = src.resize((W, H), Image.LANCZOS).filter(ImageFilter.UnsharpMask(2, 60, 2))
+            if s.get("fx"):
+                f = apply_fx(f, s["fx"], i / nd)
+            f = f.convert("RGBA")
             draw_overlay(f, s, i / FPS)
             draw_subs(f, shots, t)
             if prev:
