@@ -14,6 +14,8 @@ Voice bible (keep identical across episodes):
   YanShu    bm_george 0.86 velvet, slow, pitched down 1 st, cathedral tail
   WuShen    am_fenrir 0.86 gravel, pitched down 2 st
   Eel       am_echo  1.02  hissing whisper, pitched up, wet
+  XueNing   af_kore  0.90  calm, low, precise (Golden Ledger swordswoman, ep6+)
+  Announcer am_eric  0.95  arena elder through a horn, big hall reverb
 User recordings / ElevenLabs takes in assets/voice/<line_id>.wav replace synthesis.
 """
 import re
@@ -54,6 +56,8 @@ CAST = {
     "AhMei": ("af_heart", 1.04, "en-us"),
     "PeiLang": ("bm_daniel", 1.02, "en-gb"),
     "Boatman": ("am_santa", 0.9, "en-us"),
+    "XueNing": ("af_kore", 0.9, "en-us"),
+    "Announcer": ("am_eric", 0.95, "en-us"),
 }
 
 EMO_SPEED = {"panic": 1.1, "urgent": 1.08, "fast": 1.12, "shout": 1.03, "scream": 1.0, "roar": 0.95,
@@ -105,7 +109,7 @@ def trim(x, thr_db=-48, pre=0.02, post=0.06):
 PRON = {"Bai Ren": "Bye Ren", "Hu Lan": "Hoo Lahn", "Yan Shu": "Yahn Shoo", "Wu Shen": "Woo Shen",
         "Feng Tai": "Fung Tie", "Ah-Mei": "Ah May", "Lu Jun": "Loo Joon", "Jun": "Joon", "Ren": "Ren",
         "taels": "tails", "dantian": "dan tee en", "qi": "chee", "Pei": "Pay", "Gao": "Gow", "Su": "Soo",
-        "Jin Hao": "Jin How", "Mo Ling": "Mo Ling", "Xiao Bo": "Shyao Bo", "Moon-Dew": "Moon Dew", "Feng Wuji": "Fung Woo Jee", "Wuji": "Woo Jee", "Gu Shan": "Goo Shahn", "Tao Ming": "Tao Ming", "Mei-Lin": "May Lin", "Pei Lang": "Pay Lahng", "Willow Ferry": "Willow Ferry"}
+        "Jin Hao": "Jin How", "Mo Ling": "Mo Ling", "Xiao Bo": "Shyao Bo", "Moon-Dew": "Moon Dew", "Feng Wuji": "Fung Woo Jee", "Wuji": "Woo Jee", "Gu Shan": "Goo Shahn", "Tao Ming": "Tao Ming", "Mei-Lin": "May Lin", "Pei Lang": "Pay Lahng", "Willow Ferry": "Willow Ferry", "Xue Ning": "Shweh Ning", "Cloudstep": "Cloud step", "Hong Dao": "Hong Dow", "Shi Bao": "Shir Bao", "Zhao Pin": "Jao Pin", "Mei-Lin": "May Lin"}
 
 
 def tts_text(text):
@@ -190,6 +194,12 @@ def chain_for(speaker, emotion=""):
     if speaker == "Boatman":
         return Pedalboard([PitchShift(-1), HighpassFilter(70), COMP, Distortion(3), LowpassFilter(7000),
                            Reverb(room_size=0.4, damping=0.6, wet_level=0.12, dry_level=0.95)])
+    if speaker == "XueNing":
+        return Pedalboard([PitchShift(-0.7), HighpassFilter(120), COMP, PeakFilter(2500, 2, 1.0), HighShelfFilter(8000, -2),
+                           Reverb(room_size=0.25, damping=0.7, wet_level=0.08, dry_level=1.0)])
+    if speaker == "Announcer":
+        return Pedalboard([HighpassFilter(200), LowpassFilter(6500), COMP, PeakFilter(1500, 4, 1.0), Distortion(2),
+                           Reverb(room_size=0.9, damping=0.4, wet_level=0.25, dry_level=0.9)])
     if speaker == "Eel":
         return Pedalboard([PitchShift(1.5), HighpassFilter(250), PeakFilter(5000, 5, 1.0), COMP,
                            Chorus(rate_hz=4, depth=0.2, mix=0.25),

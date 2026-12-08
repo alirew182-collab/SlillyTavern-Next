@@ -241,6 +241,13 @@ def frames(tl, f0=0):
             bare = dict(seg, v=fl, lines=[{k: v for k, v in l.items() if k not in ("win", "lamp")}
                                           for l in seg["lines"]])
             base = R.render_frame(bare, t, []) * 0.55 if fl else np.zeros((R.H, R.W, 3), np.float32)
+        elif EPN >= 6:   # rig animation (src/rig/scene.py)
+            from rig import scene as SC
+            l0 = {k: v for k, v in ln.items() if k not in ("win", "lamp", "overlay")}
+            if ln.get("vid"):
+                l0["id"] = ln["vid"]
+            sg = dict(seg, line=l0, olines=[], idx=segs.index(seg))
+            base = SC.render_frame(sg, t, [], tl["total"])
         else:
             bare = dict(seg, lines=[{k: v for k, v in l.items() if k not in ("win", "lamp")} for l in seg["lines"]])
             base = R.render_frame(bare, t, [])

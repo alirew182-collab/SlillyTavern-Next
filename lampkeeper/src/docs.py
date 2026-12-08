@@ -26,7 +26,45 @@ MOOD = {"hook": "Hook theme — gong, low drone, solo erhu plays the Lamp motif 
         "battle_final": "Final battle — taiko 144 bpm, choir swells growing with the fight, gongs every 16 beats",
         "resolve": "Aftermath — sad erhu Lamp motif, slow guzheng",
         "cliff": "Cliffhanger — music-box Lamp motif over drone, riser, hard cut to silence",
-        "endcard": "End card — taiko + erhu Lamp motif", "none": "silence"}
+        "endcard": "End card — taiko + erhu Lamp motif", "none": "silence",
+        "fight": "Battle theme — taiko 138 bpm, low string ostinato, erhu Lamp motif",
+        "boss": "Final battle — taiko 144 bpm, choir swells growing with the fight, gongs every 16 beats",
+        "journey": "Journey — guzheng chords, dizi Lamp motif in major, soft pulse drum",
+        "lament": "Lament — solo erhu Lamp motif over a slow pad"}
+STAGE = None
+if (SDIR / "stage_src.py").exists():   # ep6+: rig animation staging
+    _sp = importlib.util.spec_from_file_location("stage_src", SDIR / "stage_src.py")
+    STAGE = importlib.util.module_from_spec(_sp)
+    _sp.loader.exec_module(STAGE)
+
+
+def rig_desc(v, cam, fx):
+    """IMAGE + ANIMATION text for a rig-animated shot."""
+    S = STAGE
+    def pup(k):
+        c, pr, _, face = S.PUP[k]
+        return f"puppet `{k}` = [{CAST[c]['full']}], {pr}" + (" (+ replacement eyes half/closed, mouths mid/open)" if face else "")
+    if v in S.STAGE:
+        st = S.STAGE[v]
+        img = f"background `{st['bg']}`: {S.BG[st['bg']][0]}"
+        if st["actors"]:
+            img += " · " + " · ".join(pup(a["p"]) + f" at x={a['x']:.2f}" + (" (mirrored)" if a["flip"] else "") for a in st["actors"])
+        anim = (f"cut-out rig, {CAMW.get(cam, cam or 'auto framing on the speaker')}, light `{st['light']}`: breathing, blinks, "
+                "lip flap from the voice on twos, head turns/nods, hair and cloth secondary motion")
+    elif v in S.MOVE and S.MOVE[v]["kind"] in ("pose", "dash", "clash", "hit"):
+        mv = S.MOVE[v]
+        img = f"background `{mv['bg']}`: {S.BG[mv['bg']][0]} · " + " · ".join(pup(mv[n]["p"]) for n in ("a", "b", "c") if mv.get(n))
+        anim = {"pose": "held key pose with drift", "dash": "key pose travelling with smear, afterimages and speed lines",
+                "clash": "two key poses meet: impact frame, sparks, shake, recoil",
+                "hit": "strike pose + victim knocked back with spin, impact frame, sparks"}[mv["kind"]]
+    elif v in getattr(S, "LEDGER", {}):
+        img, anim = "designed frame: the Moon Account ledger page (typeset, gold paper, red ink)", "slow push / reveal, lamp flicker"
+    else:
+        k = v if v in S.INS else (S.MOVE.get(v, {}).get("img") or S.MOVE.get(v, {}).get("bg") or v)
+        src = S.INS.get(k) or S.BG.get(k)
+        img = src[0] if src else f"designed frame `{v}`"
+        anim = "insert, slow push-in" + (" (paper duck cut-out, scale-in + wobble + glow)" if "duck" in v or v == "f2_frog" else "")
+    return img, anim + (f"; FX: {', '.join(fx)}" if fx else "")
 CAMW = {"push": "slow push-in", "pull": "slow pull-out", "panl": "pan left", "panr": "pan right",
         "tiltup": "tilt up", "tiltdown": "tilt down", "drift": "gentle drift", "shake": "impact camera shake",
         "title": "slow scale", None: "slow drift"}
@@ -45,6 +83,8 @@ def script_md():
            f"Runtime {tc(TL['total'])} · {SCRIPT['word_count']} spoken words · 1920x1080 · 24 fps", "",
            "Format per scene: timecode · visuals · music/SFX · lines with emotion tags · image prompt and animation "
            "prompt per shot (character descriptions are written out in full every time).", ""]
+    if STAGE is not None:
+        out[2] = out[2].replace("Format", "Animation: 2D cut-out rig (src/rig), no AI video. Format")
     for sc in TL["scenes"]:
         lines = [l for l in TL["lines"] if l["scene"] == sc["scene"]]
         out += [f"## [{tc(sc['start'])}–{tc(sc['end'])}] {sc['scene'].upper()} — {sc['title']}", "",
@@ -62,6 +102,10 @@ def script_md():
             fx = sorted({f for l in ls for f in l.get("fx", [])})
             if "prog" in vw:
                 img = f"(designed frame: {vw['prog']})"
+            elif STAGE is not None:
+                img, anim = rig_desc(v, cam, fx)
+                out += [f"- `{v}` @ {tc(ls[0]['start'])}", f"  - IMAGE: {img}", f"  - ANIMATION: {anim}"]
+                continue
             else:
                 img = expand(SHOTS[src]["prompt"])
                 if src != v:

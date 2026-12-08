@@ -455,6 +455,131 @@ def sfx_misc(name):
     return None
 
 
+def sfx_extra(name):
+    """Ep6+ additions (arena, crowds, blades, ledger)."""
+    def clicks(n_hits, spread, f=2600, level=0.5, seed=1):
+        r = np.random.default_rng(seed)
+        x = np.zeros(int((spread + 0.3) * SR), np.float32)
+        for _ in range(n_hits):
+            k = int(0.03 * SR)
+            c = bpf(noise(k), f * 0.7, f * 1.6) * env(k, 0.0005, 0.012)
+            put(x, c * r.uniform(0.5, 1.0), r.uniform(0, spread))
+        return norm(x, level)
+    alias = {"body_fall": "thud", "cart_wheels": "wheels", "duck_quack": "quack", "paper_rustle": "paper", "brush": "paper",
+             "wood_crash": "crash", "water_rush": "water_surge", "water_collapse": "splash", "flame_roar": "fire_roar",
+             "glass_ring": "sword_ring", "thunder_far": "thunder", "dust_burst": "whoosh_heavy"}
+    if name in alias:
+        x = sfx(alias[name])
+        return None if x is None else (x * 0.4 if name == "thunder_far" else x)
+    if name in ("impact_med", "impact_small"):
+        return sfx_impact(False) * (0.75 if name == "impact_med" else 0.5)
+    if name == "whoosh_thin":
+        return sfx_whoosh(0.32, 1500, 7000)
+    if name == "cloth_snap":
+        n = int(0.18 * SR)
+        return norm(bpf(noise(n), 800, 5000) * env(n, 0.002, 0.06), 0.6)
+    if name == "cloth_tear":
+        n = int(0.7 * SR)
+        g = (np.random.default_rng(3).random(n) > 0.7).astype(np.float32)
+        return norm(bpf(noise(n), 1200, 6000) * lp(g, 200) * env(n, 0.01, 0.4), 0.6)
+    if name in ("sword_clash", "cut"):
+        n = int(1.6 * SR)
+        ring = sum(tone(f, 1.6, ((1, 1),), 0.35 if name == "sword_clash" else 0.15) * a
+                   for f, a in ((2150, 1), (3420, .6), (5110, .35)))
+        hit = bpf(noise(n), 1500, 9000) * env(n, 0.0005, 0.05)
+        x = ring[:n] * 0.6 + hit * (1.0 if name == "sword_clash" else 0.5)
+        if name == "sword_clash":
+            x += sfx_impact(False)[:n] * 0.4 if len(sfx_impact(False)) >= n else 0
+        return norm(x, 0.85 if name == "sword_clash" else 0.6)
+    if name in ("sword_draw", "sword_sheathe"):
+        d = 0.7 if name == "sword_draw" else 0.5
+        n = int(d * SR)
+        x = bpf(noise(n), 2500, 9000) * np.linspace(0.3, 1, n) * env(n, 0.02, d * 0.6)
+        x += tone(2900, d, ((1, 1), (1.5, .4)), 0.4)[:n] * 0.3 * np.linspace(0, 1, n)
+        if name == "sword_sheathe":
+            x[-int(0.08 * SR):] += clicks(1, 0.01, 900, 0.8)[:int(0.08 * SR)]
+        return norm(x, 0.6)
+    if name == "bead_click":
+        return clicks(2, 0.03, 2200, 0.55)
+    if name == "beads_scatter":
+        return clicks(140, 1.8, 2600, 0.6)
+    if name == "coins":
+        x = np.zeros(int(1.0 * SR), np.float32)
+        r = np.random.default_rng(5)
+        for i in range(6):
+            put(x, tone(r.uniform(3800, 6200), 0.5, ((1, 1), (2.7, .3)), 0.12) * r.uniform(0.3, 0.7), r.uniform(0, 0.5))
+        return norm(x, 0.4)
+    if name == "wood_knock":
+        n = int(0.25 * SR)
+        return norm(tone(420, 0.25, ((1, 1), (2.3, .4)), 0.05) + bpf(noise(n), 400, 2500) * env(n, 0.001, 0.03), 0.7)
+    if name == "pop":
+        n = int(0.3 * SR)
+        return norm(sweep(900, 200, 0.3) * env(n, 0.001, 0.08) + bpf(noise(n), 500, 4000) * env(n, 0.001, 0.03), 0.7)
+    if name == "foot_slide":
+        n = int(0.8 * SR)
+        return norm(bpf(noise(n), 300, 3000) * env(n, 0.02, 0.5), 0.5)
+    if name == "land_heavy":
+        return norm(sfx("thud") + sfx_impact(True)[:len(sfx("thud"))] * 0.4 if len(sfx_impact(True)) >= len(sfx("thud")) else sfx("thud"), 0.85)
+    if name == "water_whip":
+        return norm(np.concatenate([sfx_whoosh(0.35, 400, 3000), np.zeros(int(0.1 * SR), np.float32)]) + 0, 0.6)
+    if name == "jade_chime":
+        x = np.zeros(int(1.6 * SR), np.float32)
+        for i, f in enumerate((1568.0, 1975.5, 2349.3)):
+            put(x, tone(f, 1.2, ((1, 1), (2.76, .2)), 0.5), i * 0.06)
+        return norm(x, 0.45)
+    if name == "teapot":
+        n = int(1.8 * SR)
+        return norm(bpf(noise(n), 600, 2400) * (0.6 + 0.4 * np.sin(np.linspace(0, 40, n))) * env(n, 0.1, 1.2), 0.3)
+    if name == "birds":
+        x = np.zeros(int(2.5 * SR), np.float32)
+        r = np.random.default_rng(9)
+        for i in range(7):
+            f0 = r.uniform(2800, 4200)
+            put(x, sweep(f0, f0 * r.uniform(1.1, 1.4), 0.09) * env(int(0.09 * SR), 0.005, 0.04), r.uniform(0, 2.2))
+        return norm(x, 0.25)
+    if name == "crickets":
+        x = np.zeros(int(2.5 * SR), np.float32)
+        t = 0.0
+        while t < 2.3:
+            put(x, tone(4300, 0.05, decay=0.02), t); t += 0.22
+        return norm(x, 0.15)
+    if name in ("rain", "rain_light"):
+        n = int(3 * SR)
+        return norm(bpf(noise(n), 1500, 7000) * np.sin(np.linspace(0, np.pi, n)), 0.3 if name == "rain" else 0.15)
+    if name in ("crowd_roar", "crowd_laugh", "crowd_hush", "crowd_far", "crowd_muffle"):
+        d = {"crowd_roar": 2.6, "crowd_laugh": 2.2, "crowd_hush": 2.0, "crowd_far": 3.0, "crowd_muffle": 3.0}[name]
+        n = int(d * SR)
+        r = np.random.default_rng(len(name))
+        base = bpf(noise(n), 250, 2600)
+        if name == "crowd_laugh":
+            mod = np.zeros(n, np.float32)
+            for i in range(26):
+                s0 = int(r.uniform(0, d - 0.4) * SR); k = int(0.35 * SR)
+                ha = (np.sin(np.linspace(0, 2 * np.pi * r.uniform(5, 8) * 0.35, k)) > 0).astype(np.float32)
+                mod[s0:s0 + k] += lp(ha, 30) * r.uniform(0.3, 1)
+            x = base * mod + bpf(noise(n), 300, 1200) * 0.2
+        elif name == "crowd_roar":
+            x = base * env(n, 0.25, d * 0.6, 0.6) + lp(noise(n), 400) * env(n, 0.3, d * 0.6) * 0.5
+        elif name == "crowd_hush":
+            x = bpf(noise(n), 2000, 7000) * env(n, 0.1, 0.9) * 0.6 + base * np.linspace(0.6, 0.0, n)
+        else:
+            x = lp(base, 900 if name == "crowd_far" else 500) * (0.8 + 0.2 * np.sin(np.linspace(0, 9, n)))
+        return norm(x * np.sin(np.linspace(0, np.pi, n)) ** 0.3, {"crowd_roar": 0.8, "crowd_laugh": 0.6}.get(name, 0.35))
+    if name in ("drums", "drums_far"):
+        b = np.zeros(int(3.2 * SR), np.float32)
+        for k, lv in enumerate([1, .6, .8, .5, 1, .6, .9, 1]):
+            put(b, taiko(lv, k % 4 == 0), k * 0.36)
+        return lp(b, 600) * 0.5 if name == "drums_far" else b
+    if name == "gong":
+        return gong(0.7, 5)
+    if name == "child_gasp":
+        n = int(0.4 * SR)
+        return norm(bpf(noise(n), 1500, 6000) * env(n, 0.02, 0.2), 0.4)
+    if name == "blood_drop":
+        return sfx("drip")
+    return None
+
+
 _SFX = {}
 
 
@@ -465,6 +590,8 @@ def sfx(name):
             x = sfx_fire(name)
         if x is None:
             x = sfx_misc(name)
+        if x is None:
+            x = sfx_extra(name)
         _SFX[name] = x
     return _SFX[name]
 
@@ -692,6 +819,19 @@ def music_for(mood, dur, seed=0):
             put(b, woodblock(0.08), k * 0.517)
             k += 1
         put(b, sfx_misc("riser") * 0.35, max(0, dur - 3.2))
+    elif mood in ("fight", "boss"):
+        return music_for({"fight": "battle", "boss": "battle_final"}[mood], dur, seed)
+    elif mood == "journey":
+        chords(b, dur, MAJOR_CH, 4, 1500, 0.12)
+        drums_pattern(b, dur, 96, "pulse", 0.25)
+        t = 2.0
+        while t < dur - 6:
+            t = melody(b, LAMP_MAJ, t, 0.8, "dizi", 0.2) + 3.0
+    elif mood == "lament":
+        chords(b, dur, [["D3", "A3", "F4"], ["Bb2", "F3", "D4"]], 7, 800, 0.1)
+        t = 1.5
+        while t < dur - 5:
+            t = melody(b, LAMP, t, 1.9, "erhu", 0.2) + 4.0
     elif mood in ("battle", "battle_dark", "battle_final"):
         bpm = {"battle": 138, "battle_dark": 120, "battle_final": 144}[mood]
         prog = MINOR_CH
@@ -746,10 +886,24 @@ def music_for(mood, dur, seed=0):
 
 
 # ───────────────────────────── 6. ambience ─────────────────────────────
+AMB_ALIAS = {"mountain_wind": "mountain_day", "night_rain": "rain_yard", "night_calm": "night_roof",
+             "dawn_calm": "interior_dawn", "teahouse": "interior_day"}
+CROWDED = {"arena_wind": 0.10, "arena_dusk": 0.06, "hall_crowd": 0.14, "market": 0.12}
+
+
 def ambience(kind, dur):
     n = int(dur * SR)
     if kind == "none":
         return np.zeros(n, np.float32)
+    if kind in CROWDED:
+        base = ambience("mountain_day" if kind != "hall_crowd" else "interior_day", dur)
+        crowd = lp(bpf(noise(n), 250, 2200), 1200) * (0.8 + 0.2 * np.sin(np.linspace(0, dur / 2.5, n)))
+        return (base + crowd * CROWDED[kind]).astype(np.float32)
+    if kind in AMB_ALIAS:
+        x = ambience(AMB_ALIAS[kind], dur)
+        if kind == "teahouse":
+            x = x + bpf(noise(n), 1500, 7000) * 0.04
+        return x
     x = np.zeros(n, np.float32)
     if kind in ("storm_sea", "flood_night"):
         x += lp(noise(n), 700) * 0.5 + bpf(noise(n), 2000, 8000) * 0.12   # rain + surf
