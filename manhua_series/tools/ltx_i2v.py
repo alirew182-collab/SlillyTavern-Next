@@ -25,15 +25,25 @@ def fit(img, w, h):
     return img.crop((x, y, x + w, y + h))
 
 
+_P = {}
+
+
+def get_pipe():
+    if "p" not in _P:
+        torch.set_num_threads(os.cpu_count() or 4)
+        t0 = time.time()
+        tr = LTXVideoTransformer3DModel.from_single_file(CKPT, torch_dtype=torch.bfloat16)
+        vae = AutoencoderKLLTXVideo.from_single_file(CKPT, torch_dtype=torch.bfloat16)
+        sch = FlowMatchEulerDiscreteScheduler.from_pretrained("Lightricks/LTX-Video-0.9.5", subfolder="scheduler")
+        _P["p"] = LTXConditionPipeline(scheduler=sch, vae=vae, text_encoder=None, tokenizer=None, transformer=tr)
+        _P["p"].set_progress_bar_config(disable=True)
+        print(f"loaded {time.time() - t0:.0f}s", flush=True)
+    return _P["p"]
+
+
 def main(emb, key, first, out, frames=49, w=512, h=768, seed=0, last=None):
-    torch.set_num_threads(os.cpu_count() or 4)
-    t0 = time.time()
-    tr = LTXVideoTransformer3DModel.from_single_file(CKPT, torch_dtype=torch.bfloat16)
-    vae = AutoencoderKLLTXVideo.from_single_file(CKPT, torch_dtype=torch.bfloat16)
-    sch = FlowMatchEulerDiscreteScheduler.from_pretrained("Lightricks/LTX-Video-0.9.5", subfolder="scheduler")
-    pipe = LTXConditionPipeline(scheduler=sch, vae=vae, text_encoder=None, tokenizer=None, transformer=tr)
-    print(f"loaded {time.time() - t0:.0f}s", flush=True)
-    E = torch.load(emb)
+    pipe = get_pipe()
+    E = torch.load(emb) if isinstance(emb, str) else emb
     pe, pm = E[key]
     ne, nm = E["__neg__"]
     conds = [LTXVideoCondition(image=fit(Image.open(first).convert("RGB"), w, h), frame_index=0)]
@@ -45,7 +55,9 @@ def main(emb, key, first, out, frames=49, w=512, h=768, seed=0, last=None):
              timesteps=STEPS, num_inference_steps=len(STEPS), guidance_scale=1.0, decode_timestep=0.05,
              decode_noise_scale=0.025, image_cond_noise_scale=0.0,
              generator=torch.Generator().manual_seed(seed), output_type="pil").frames[0]
-    export_to_video(v, out, fps=24)
+    tmp = str(out).replace(".mp4", ".tmp.mp4")
+    export_to_video(v, tmp, fps=24)
+    os.replace(tmp, out)
     print(f"GEN {out} {frames}f {w}x{h} {time.time() - t1:.0f}s", flush=True)
 
 

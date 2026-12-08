@@ -40,5 +40,11 @@
     "name": "Roger",
     "description": "Tired adult male, 30s, sleepy and casual, mumbling to himself, slightly booming like a voice from the sky",
     "source": "premade fallback (Voice Design needs a paid ElevenLabs plan). Delete this entry and audio/part4/r*_author.* to regenerate with a designed voice."
+  },
+  "editor": {
+    "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+    "name": "Alice",
+    "description": "Calm polite British woman, cold corporate editor who deletes characters",
+    "source": "premade, added Season 2"
   }
 }

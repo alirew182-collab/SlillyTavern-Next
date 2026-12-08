@@ -1,0 +1,134 @@
+{
+ "s01_0": {
+  "who": "narrator",
+  "text": "[deadpan] Season two, day one. My hand is a pencil sketch.",
+  "engine": "kokoro",
+  "dur": 3.704
+ },
+ "s02_0": {
+  "who": "narrator",
+  "text": "[panicked] That's... not a good sign.",
+  "engine": "kokoro",
+  "dur": 1.474
+ },
+ "s04_0": {
+  "who": "stranger_girl",
+  "text": "[deadpan] That's new.",
+  "engine": "kokoro",
+  "dur": 1.313
+ },
+ "s05_0": {
+  "who": "narrator",
+  "text": "[nervous] Is it bad?",
+  "engine": "kokoro",
+  "dur": 0.879
+ },
+ "s06_0": {
+  "who": "stranger_girl",
+  "text": "[flat] It means nobody's drawing you anymore.",
+  "engine": "kokoro",
+  "dur": 2.71
+ },
+ "s07_0": {
+  "who": "system",
+  "text": "[excited] Ding! Warning: host has no script. Background budget: zero!",
+  "engine": "kokoro",
+  "dur": 3.894
+ },
+ "s08_0": {
+  "who": "narrator",
+  "text": "[flat] I'm not your host.",
+  "engine": "kokoro",
+  "dur": 1.276
+ },
+ "s09_0": {
+  "who": "young_master",
+  "text": "[laughs] Ha! Even the art team forgot you!",
+  "engine": "kokoro",
+  "dur": 2.798
+ },
+ "s10_0": {
+  "who": "young_master",
+  "text": "[shocked] My crown!",
+  "engine": "kokoro",
+  "dur": 1.375
+ },
+ "s11_0": {
+  "who": "protagonist",
+  "text": "[calm] Brother. The world is wrong around you.",
+  "engine": "kokoro",
+  "dur": 2.341
+ },
+ "s12_0": {
+  "who": "narrator",
+  "text": "[sighs] Thanks. Very helpful.",
+  "engine": "kokoro",
+  "dur": 1.421
+ },
+ "s13_0": {
+  "who": "editor",
+  "text": "[cold] Unscripted character detected.",
+  "engine": "kokoro",
+  "dur": 2.059
+ },
+ "s14_0": {
+  "who": "editor",
+  "text": "[polite] Ink is expensive. Scheduling deletion.",
+  "engine": "kokoro",
+  "dur": 2.611
+ },
+ "s16_0": {
+  "who": "stranger_girl",
+  "text": "[urgent] Run!",
+  "engine": "kokoro",
+  "dur": 0.839
+ },
+ "s17_0": {
+  "who": "narrator",
+  "text": "[panting] Why is it always running?",
+  "engine": "kokoro",
+  "dur": 1.616
+ },
+ "s19_0": {
+  "who": "narrator",
+  "text": "[determined] Wait! If you delete me...",
+  "engine": "kokoro",
+  "dur": 1.489
+ },
+ "s20_0": {
+  "who": "narrator",
+  "text": "[shouts] ...who feeds your main character?!",
+  "engine": "kokoro",
+  "dur": 1.763
+ },
+ "s22_0": {
+  "who": "protagonist",
+  "text": "[thoughtful] ...He does make good noodles.",
+  "engine": "kokoro",
+  "dur": 1.91
+ },
+ "s23_0": {
+  "who": "editor",
+  "text": "[pause] Hm. Fine.",
+  "engine": "kokoro",
+  "dur": 1.333
+ },
+ "s24_0": {
+  "who": "editor",
+  "text": "One chapter. Prove you're worth the ink.",
+  "engine": "kokoro",
+  "dur": 2.243
+ },
+ "s25_0": {
+  "who": "system",
+  "text": "[excited] Ding! New quest: Be Worth The Ink. Failure: deletion!",
+  "engine": "kokoro",
+  "dur": 3.387
+ },
+ "s26_0": {
+  "who": "narrator",
+  "text": "[tired] I hate this genre.",
+  "engine": "kokoro",
+  "dur": 1.348
+ }
+}
