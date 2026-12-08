@@ -159,7 +159,8 @@ def inpaint(base_rgb, mask, prompt, seed, ref, strength):
     return res
 
 NEG_CROP = ("cropped, out of frame, cut off, close-up, upper body, feet out of frame, "
-            "panties, upskirt, bare thighs, miniskirt, cleavage")
+            "panties, upskirt, bare thighs, miniskirt, cleavage, "
+            "energy effects, swirling, smoke, particles, speed lines, scenery, detailed background")
 
 
 def _pre(prompt):
