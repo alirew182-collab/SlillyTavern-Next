@@ -10,7 +10,7 @@ h = drawing height as a fraction of the plate height.
 """
 
 TALK = "cowboy shot, standing, facing viewer, looking at viewer, arms at sides, closed mouth"
-FULL = "full body, dynamic pose, action"
+FULL = "full body, dynamic pose"
 
 PUP = {
     # dialogue puppets (with eye + mouth replacements)

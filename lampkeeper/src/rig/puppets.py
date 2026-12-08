@@ -82,7 +82,7 @@ NEG_CROP = "cropped, out of frame, cut off, close-up, upper body, feet out of fr
 
 
 def _pre(prompt):
-    return "full body, very wide shot, standing on ground, shoes, simple background, white background, " if "full body" in prompt else ""
+    return "full body, standing on ground, shoes, plain white background, " if "full body" in prompt else ""
 
 
 def base_only(char, prompt, seed, dirname, w=832, h=1216):
