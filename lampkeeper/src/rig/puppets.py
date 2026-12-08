@@ -78,6 +78,13 @@ def inpaint(base_rgb, mask, prompt, seed, ref, strength):
     res[y0:y1, x0:x1] = (o * feather + crop * (1 - feather)).astype(np.uint8)
     return res
 
+def base_only(char, prompt, seed, dirname, w=832, h=1216):
+    d = OUT / dirname; d.mkdir(parents=True, exist_ok=True)
+    if not (d / "base.png").exists():
+        gen.render(d / "base.png", "{" + char + "}" + f", {prompt}, simple background, white background", seed=seed, w=w, h=h,
+                   ref=ROOT / "build" / "refs" / f"{char}.png", scale=0.5)
+
+
 def build(char, pose, prompt, seed, w=832, h=1216, only=None, dirname=None):
     d = OUT / (dirname or f"{char}_{pose}"); d.mkdir(parents=True, exist_ok=True)
     ref = ROOT / "build" / "refs" / f"{char}.png"

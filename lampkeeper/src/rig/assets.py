@@ -27,6 +27,24 @@ def stage_src():
     return m
 
 
+PHASE = "parts" if "--parts" in sys.argv else "bases"
+
+
+def detect_all():
+    """Phase 2 (no SDXL in RAM): cut-out + keypoints for every puppet base."""
+    from rig import detect
+    import cv2, json
+    S = stage_src()
+    for k in S.PUP:
+        d = ROOT / "build" / "puppets" / k
+        if (d / "base.png").exists() and not (d / "det.json").exists():
+            rgb, a, kp, sc, box = detect.analyse(str(d / "base.png"))
+            cv2.imwrite(str(d / "alpha.png"), (a * 255).astype("uint8"))
+            (d / "det.json").write_text(json.dumps({"kp": kp.tolist(), "score": sc.tolist(), "box": [int(v) for v in box]}))
+            print("  det", k, flush=True)
+    print("DETECT_DONE", flush=True)
+
+
 def main():
     import gen
     from rig import puppets
@@ -48,6 +66,8 @@ def main():
         jobs.sort(key=lambda j: 0 if j[1] in first or (j[0] == "ref") else 1)
     if only:
         jobs = [j for j in jobs if j[1] in only]
+    if PHASE == "parts":
+        jobs = [j for j in jobs if j[0] == "pup"]
     t0 = time.time()
     for i, (kind, k, v) in enumerate(jobs):
         try:
@@ -59,8 +79,10 @@ def main():
                 d = puppets.OUT / k
                 if (d / "rig.json").exists():
                     continue
-                pose = k.split("_", 1)[1]
-                puppets.build(char, pose, pr, seed, only=None if face else [], dirname=k)
+                if PHASE == "bases":
+                    puppets.base_only(char, pr, seed, k)
+                else:   # parts: det.json must exist (phase --detect)
+                    puppets.build(char, k.split("_", 1)[1], pr, seed, only=None if face else [], dirname=k)
             elif kind in ("bg", "ins"):
                 out = RAW / f"{k}.png"
                 if out.exists():
@@ -93,4 +115,9 @@ def plates():
 
 
 if __name__ == "__main__":
-    plates() if "--plates" in sys.argv else main()
+    if "--plates" in sys.argv:
+        plates()
+    elif "--detect" in sys.argv:
+        detect_all()
+    else:
+        main()
