@@ -58,7 +58,7 @@ PUP = {
     "moqiu_fan": ("moqiu", FULL + ", attacking with an open folding fan, solo, facing left", 7251, False),
     "moqiu_fall": ("moqiu", FULL + ", falling backwards, arms flailing, shocked, solo", 7252, False),
     "coll_stance": ("collector", FULL + ", standing tall, arms at sides, solo, facing left", 7261, False),
-    "coll_whip": ("collector", FULL + ", one arm raised high, whipping motion, solo, facing left", 7262, False),
+    "coll_whip": ("collector", FULL + ", one arm raised high, whipping motion, solo, facing left", 7267, False),
     "coll_leap": ("collector", FULL + ", jumping in midair, robe flowing, solo, facing left", 7263, False),
     "coll_hit": ("collector", FULL + ", staggering backwards, hit, solo, facing left", 7264, False),
     "coll_down": ("collector", FULL + ", kneeling on one knee, head bowed, defeated, solo", 7265, False),
