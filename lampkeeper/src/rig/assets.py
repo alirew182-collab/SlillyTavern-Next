@@ -77,7 +77,8 @@ def main():
             elif kind == "pup":
                 char, pr, seed, face = v
                 d = puppets.OUT / k
-                if (d / "rig.json").exists():
+                if (d / "rig.json").exists() and (PHASE == "bases" or not face or
+                                                  all((d / f"{n}.png").exists() for n in puppets.VAR)):
                     continue
                 if PHASE == "bases":
                     puppets.base_only(char, pr, seed, k)
