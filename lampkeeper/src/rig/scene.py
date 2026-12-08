@@ -401,11 +401,11 @@ def frame_actor_cam(stage, actors, speaker_idx, cam, u, line_idx):
     if cam in ("close", "push") and foc is not None:
         fx, fy, ah, s = infos[foc]
         vw_min = W * s / 1.55
-        vw = max(vw_min, ah * 1.15 * W / H)
+        vw = max(vw_min, ah * 0.52 * W / H)
         if cam == "push":
             vw *= 1.12 - 0.12 * ease(u)
         vw = min(vw, PW)
-        return (fx, fy + vw * H / W * 0.18, vw)
+        return (fx, fy + vw * H / W * 0.16, vw)
     if cam == "two" and len(actors) >= 2:
         if foc is None:
             i, j = 0, 1

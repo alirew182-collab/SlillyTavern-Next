@@ -170,17 +170,19 @@ class Puppet:
 
     def draw(self, t, st):
         """Return (rgb float32 HxWx3, alpha HxW) for time t."""
-        img = self.layers["base"].astype(np.float32)
+        img = self.layers["base"].astype(np.float32) * (1 / 255.0)
         e = st.get("eyes", "open"); m = st.get("mouth", "closed")
         if e != "open" and f"eyes_{e}" in self.layers:
-            img = img * (1 - self.m_eyes) + self.layers[f"eyes_{e}"] * self.m_eyes
+            img = img * (1 - self.m_eyes) + self.layers[f"eyes_{e}"] * (self.m_eyes / 255.0)
         if m != "closed" and f"mouth_{m}" in self.layers:
-            img = img * (1 - self.m_mouth) + self.layers[f"mouth_{m}"] * self.m_mouth
+            img = img * (1 - self.m_mouth) + self.layers[f"mouth_{m}"] * (self.m_mouth / 255.0)
         dx, dy = self.pose(t, st)
         s = self.grid[2]
         DX = cv2.resize(dx, (self.w + 2 * s, self.h + 2 * s), interpolation=cv2.INTER_CUBIC)[:self.h, :self.w]
         DY = cv2.resize(dy, (self.w + 2 * s, self.h + 2 * s), interpolation=cv2.INTER_CUBIC)[:self.h, :self.w]
-        gy, gx = np.mgrid[0:self.h, 0:self.w].astype(np.float32)
+        if not hasattr(self, "_g"):
+            self._g = np.mgrid[0:self.h, 0:self.w].astype(np.float32)
+        gy, gx = self._g
         mx, my = gx - DX, gy - DY
         rgb = cv2.remap(img, mx, my, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE)
         al = cv2.remap(self.alpha, mx, my, cv2.INTER_LINEAR, borderMode=cv2.BORDER_CONSTANT, borderValue=0)
