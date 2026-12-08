@@ -16,7 +16,7 @@ def bg_mask(rgb, lum_t=0.86, sat_t=0.14):
     return bg
 
 
-def edge_fade(shape, frac=0.035):
+def edge_fade(shape, frac=0.08):
     h, w = shape
     r = max(4, int(min(h, w) * frac))
     y = np.minimum(np.arange(h), np.arange(h)[::-1])[:, None]

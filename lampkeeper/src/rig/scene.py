@@ -11,6 +11,7 @@ afterimages, speed lines, impact frames, sparks and qi. Overlays/subtitles/post 
 import importlib.util
 import json
 import math
+import zlib
 import os
 import subprocess
 import sys
@@ -191,7 +192,7 @@ def blit(img, rgb, al, M, alpha_mul=1.0):
     return (x0, y0, x1, y1)
 
 
-def actor_M(p, act, cam, dx=0.0, dy=0.0, rot=0.0, sc=1.0, shake=(0, 0)):
+def actor_M(p, act, cam, dx=0.0, dy=0.0, rot=0.0, sc=1.0, shake=(0, 0), sx=1.0, sy=1.0):
     """Matrix puppet-pixels → screen for an actor spec (x, y = bottom-centre in plate fractions, h = height fraction)."""
     k, x0, y0 = world_to_screen(cam)
     s = act["h"] * PH / p.h * sc
@@ -200,8 +201,8 @@ def actor_M(p, act, cam, dx=0.0, dy=0.0, rot=0.0, sc=1.0, shake=(0, 0)):
     c, sn = math.cos(math.radians(rot)), math.sin(math.radians(rot))
     # rotate around the puppet centre
     pcx, pcy = p.w / 2, p.h / 2
-    M = np.float32([[A * c, -A * sn, 0], [A * sn, A * c, 0]])
-    centre_world = (bx, by - p.h * s / 2)
+    M = np.float32([[A * c * sx, -A * sn * sy, 0], [A * sn * sx, A * c * sy, 0]])
+    centre_world = (bx, by - p.h * s * sy / 2)
     M[0, 2] = (centre_world[0] - x0) * k - (M[0, 0] * pcx + M[0, 1] * pcy) + shake[0]
     M[1, 2] = (centre_world[1] - y0) * k - (M[1, 0] * pcx + M[1, 1] * pcy) + shake[1]
     return M
@@ -324,6 +325,77 @@ def qi_stream(img, t, tx, ty, col, n=60):
         ph = (t * 0.9 + r.random()) % 1.0
         x = sx + (tx - sx) * ph ** 1.5; y = sy + (ty - sy) * ph ** 1.5
         cv2.circle(img, (int(x), int(y)), 3, col, -1, cv2.LINE_AA)
+
+
+CHAR_COL = {"ren": (1.0, 0.78, 0.42), "xn": (1.0, 0.9, 0.55), "xuening": (1.0, 0.9, 0.55), "tao": (0.45, 1.0, 0.7),
+            "lan": (1.0, 0.32, 0.28), "gushan": (0.75, 0.85, 1.0), "eel": (0.35, 0.6, 1.0), "diver": (0.35, 0.6, 1.0),
+            "hong": (1.0, 0.55, 0.25), "jun": (1.0, 0.95, 0.45), "shibao": (0.9, 0.9, 0.9), "zhaopin": (0.8, 0.7, 1.0)}
+
+
+def char_col(pname):
+    return CHAR_COL.get(pname.split("_")[0], (1.0, 0.85, 0.5))
+
+
+def sword_arc(img, age, cx, cy, col, dirn=1, r=260, seed=0):
+    """Crescent sword trail sweeping through the contact point (anime 'slash arc'), additive with glow."""
+    if age < -0.14 or age > 0.16:
+        return
+    k = (age + 0.14) / 0.3                      # 0..1 over the swing
+    rng = np.random.default_rng(seed)
+    tilt = rng.uniform(-35, 35)
+    a0 = 200 if dirn > 0 else -20
+    sweep = 150 * min(1.0, k * 1.6)
+    fade = 1.0 if age < 0.02 else max(0.0, 1 - (age - 0.02) / 0.14)
+    over = np.zeros_like(img)
+    c = (int(cx - dirn * r * 0.35), int(cy))
+    for i, (th, br) in enumerate(((34, 0.35), (20, 0.7), (9, 1.0), (3, 1.0))):
+        lo = a0 + (sweep * 0.35 if i < 2 else sweep * 0.15) * dirn
+        hi = a0 + sweep * dirn
+        cv2.ellipse(over, c, (int(r), int(r * 0.55)), tilt, min(lo, hi), max(lo, hi),
+                    tuple(float(v) * br if i < 3 else 1.0 for v in col), th, cv2.LINE_AA)
+    img += cv2.GaussianBlur(over, (0, 0), 7) * 1.2 * fade + over * 0.8 * fade
+
+
+def shockwave(img, age, cx, cy, col=(1.0, 0.95, 0.85), ground=True, big=1.0):
+    if age < 0 or age > 0.38:
+        return
+    k = age / 0.38
+    over = np.zeros_like(img)
+    rad = int((40 + 420 * ease_out(k)) * big)
+    th = max(2, int(14 * (1 - k) * big))
+    cv2.ellipse(over, (int(cx), int(cy)), (rad, int(rad * (0.32 if ground else 0.9))), 0, 0, 360, col, th, cv2.LINE_AA)
+    img += cv2.GaussianBlur(over, (0, 0), 6) * (1 - k) * 1.0 + over * (1 - k) * 0.35
+
+
+def debris(img, age, cx, gy, seed=0, n=22, col=(0.16, 0.13, 0.11)):
+    """Stone chips with gravity + a dust cloud rolling out at ground level."""
+    if age < 0 or age > 1.1:
+        return
+    r = np.random.default_rng(seed)
+    dust = np.zeros((H // 4, W // 4), np.float32)
+    for i in range(14):
+        dxs = r.uniform(-1, 1)
+        x = cx + dxs * (120 + 520 * ease_out(min(1, age / 0.8)))
+        cv2.circle(dust, (int(x / 4), int((gy - r.uniform(0, 60) * age) / 4)), int((20 + 70 * age) * r.uniform(0.6, 1.2) / 4) + 1,
+                   float(r.uniform(0.25, 0.5)), -1, cv2.LINE_AA)
+    d = cv2.resize(cv2.GaussianBlur(dust, (0, 0), 4), (W, H))[..., None] * max(0.0, 1 - age / 1.1)
+    img[:] = img * (1 - d * 0.6) + np.array([0.62, 0.56, 0.5], np.float32) * d * 0.6
+    for i in range(n):
+        ang = r.uniform(-np.pi * 0.95, -np.pi * 0.05); v = r.uniform(400, 1300)
+        x = cx + math.cos(ang) * v * age; y = gy + math.sin(ang) * v * age + 2400 * age * age
+        if y > gy + 40:
+            continue
+        s_ = r.uniform(5, 15)
+        pts = np.array([[x + s_ * math.cos(a_ + age * 9), y + s_ * math.sin(a_ + age * 9)]
+                        for a_ in (0, 2.1, 4.0)], np.int32)
+        cv2.fillConvexPoly(img, pts, col, cv2.LINE_AA)
+
+
+def dutch(img, deg, zoom=1.04):
+    if abs(deg) < 0.05 and zoom == 1.0:
+        return img
+    Mr = cv2.getRotationMatrix2D((W / 2, H / 2), deg, zoom)
+    return cv2.warpAffine(img, Mr, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
 
 
 def slash_line(img, age, col=(1, 1, 1)):
@@ -539,6 +611,13 @@ def render_move(key, mv, seg, t):
         sh = (a_ * math.sin((lt - t_imp) * 71), a_ * math.cos((lt - t_imp) * 57))
     if ln.get("cam") == "shake" and t_imp is None:
         sh = shake_at(seg, t)
+    # hit-stop: on contact the world holds for three frames (the impact flash keeps playing), camera punches in
+    age_imp = (lt - t_imp) if (t_imp is not None and not mv.get("miss")) else None
+    if age_imp is not None and age_imp >= 0:
+        HS = 3 / FPS
+        lt = t_imp if age_imp < HS else lt - HS
+        u = min(1.0, lt / dur)
+        cam = (cam[0], cam[1], cam[2] / (1 + 0.085 * math.exp(-age_imp * 9)))
     moving = kind == "dash" and u < 0.75
     img = draw_bg(mv["bg"], cam, blur=0.0, shake=sh)
     if moving or "speedlines" in fxs:
@@ -551,48 +630,86 @@ def render_move(key, mv, seg, t):
     for n, a in specs:
         p = puppet(a["p"], a["flip"])
         dx = dy = rot = 0.0
-        tq = math.floor(t * 12) / 12
+        tq = math.floor((seg["t0"] + lt) * 12) / 12
         chan = {"breath": 0.6, "wind": 1.0, "head": 0.0, "nod": 0.0, "eyes": "open", "phase": 0}
         ghost = []
+        sx = sy = 1.0
+        flash = 0.0
         if kind == "dash" and n == "a":
+            # anticipation (crouch + lean back) → stretched travel (lean in) → squash on arrival
             x0, x1 = a["x"], mv["x1"]
-            k = ease_in(u / 0.75) if not mv.get("slide") else ease_out(u / 0.75)
-            dx = (x1 - x0) * k
+            dirn = 1 if x1 >= x0 else -1
+            UA = 0.0 if mv.get("slide") else 0.12
+            if u < UA:
+                e = ease(u / UA)
+                dx = -0.022 * dirn * e; sx, sy = 1 + 0.05 * e, 1 - 0.07 * e; rot = -5 * dirn * e
+                k = 0.0
+            else:
+                uu = min(1.0, (u - UA) / (0.75 - UA))
+                k = ease_in(uu) if not mv.get("slide") else ease_out(uu)
+                dx = (x1 - x0) * k - 0.022 * dirn * (1 - ease_out(min(1, uu * 4)))
+                if uu < 1:
+                    sx, sy = 1.13, 0.94; rot = 7 * dirn
+                else:
+                    e = max(0.0, 1 - (u - 0.75) / 0.12)
+                    sx, sy = 1 - 0.07 * e, 1 + 0.05 * e; rot = 3 * dirn * e
             if "y1" in mv:
                 dy = (mv["y1"] - a["y"]) * math.sin(min(1, u / 0.75) * math.pi / 2)
-            rot = mv.get("spin", 0) * k
-            if moving:
-                for g, al_ in ((0.06, 0.32), (0.12, 0.18), (0.18, 0.1)):
-                    kk = ease_in(max(0, u - g / dur) / 0.75)
+            rot += mv.get("spin", 0) * k
+            if moving and u >= UA:
+                for g, al_ in ((0.05, 0.38), (0.1, 0.24), (0.15, 0.14), (0.2, 0.07)):
+                    kk = ease_in(max(0, (u - g / dur) - UA) / (0.75 - UA))
                     ghost.append(((x1 - x0) * kk, al_))
         elif kind == "clash":
             side = -1 if n == "a" else 1
             meet = mv.get("stop", 0.45)
-            k = ease_in(min(1, u / meet))
             target = 0.5 + side * 0.12
-            dx = (target - a["x"]) * k
-            if u > meet:
-                dx += side * 0.05 * ease_out((u - meet) / 0.3)
-            if u < meet:
-                ghost = [((target - a["x"]) * ease_in(max(0, u - g / dur) / meet), al_) for g, al_ in ((0.05, 0.3), (0.1, 0.16))]
+            dirn = 1 if target >= a["x"] else -1
+            UA = min(0.1, meet * 0.3)
+            if u < UA:
+                e = ease(u / UA)
+                dx = -0.02 * dirn * e; sx, sy = 1 + 0.05 * e, 1 - 0.06 * e; rot = -5 * dirn * e
+            else:
+                k = ease_in(min(1, (u - UA) / (meet - UA)))
+                dx = (target - a["x"]) * k
+                if u < meet:
+                    sx, sy = 1.1, 0.95; rot = 6 * dirn
+                    ghost = [((target - a["x"]) * ease_in(max(0, u - g / dur - UA) / (meet - UA)), al_)
+                             for g, al_ in ((0.05, 0.34), (0.1, 0.2), (0.15, 0.1))]
+                else:
+                    e = max(0.0, 1 - (u - meet) / 0.15)
+                    dx += side * 0.05 * ease_out((u - meet) / 0.3)
+                    sx, sy = 1 - 0.08 * e, 1 + 0.05 * e; rot = -4 * dirn * e
         elif kind == "hit" and n == "b":
             push = mv.get("push", 0.3)
             k = ease_out(max(0, lt - 0.05) / max(0.2, dur * 0.8))
             dx = push * k
             rot = mv.get("spin", 0) * k
             dy = -0.03 * math.sin(min(1, k) * math.pi) if abs(push) > 0.1 else 0
+            if age_imp is not None and 0 <= age_imp < 0.16:      # body crumples on the hit, white hit-flash
+                e = 1 - age_imp / 0.16
+                sx, sy = 1 - 0.12 * e, 1 + 0.06 * e
+                flash = 1.0 if age_imp < 2.5 / FPS else 0.0
         elif kind == "hit" and n == "a":
-            dx = 0.02 * (1 if not a["flip"] else -1) * ease_out(lt / 0.1)
+            dirn = -1 if a["flip"] else 1
+            if lt < 0.06:
+                e = lt / 0.06; sx, sy = 1.1 * e + (1 - e), 0.95 * e + (1 - e); rot = 6 * dirn * e
+            else:
+                dx = 0.02 * dirn * ease_out(lt / 0.1)
+                e = max(0.0, 1 - (lt - 0.06) / 0.2); sx, sy = 1 + 0.08 * e, 1 - 0.04 * e; rot = 6 * dirn * e
         elif kind == "pose" and mv.get("drop") and n == "a":
             dy = -0.6 * (1 - ease_out(lt / 0.35))
         if "slowmo" in fxs:
             tq = seg["t0"] + (tq - seg["t0"]) * 0.3
         rgb, al = p.draw(tq, chan)
         rgb = light_layer(rgb, al, light)
+        if flash:
+            rgb = rgb * 0.25 + 0.75
+        gcol = np.array(char_col(a["p"]), np.float32) * 1.1
         for gdx, galpha in ghost:
-            Mg = actor_M(p, a, cam, dx=gdx, dy=dy, rot=rot, shake=sh)
-            blit(img, rgb * np.array([1.15, 0.9, 0.6], np.float32), al, Mg, galpha)
-        M = actor_M(p, a, cam, dx=dx, dy=dy, rot=rot, shake=sh)
+            Mg = actor_M(p, a, cam, dx=gdx, dy=dy, rot=rot, shake=sh, sx=sx, sy=sy)
+            blit(img, rgb * 0.35 + gcol * 0.65, al, Mg, galpha)
+        M = actor_M(p, a, cam, dx=dx, dy=dy, rot=rot, shake=sh, sx=sx, sy=sy)
         if not mv.get("sky") and not (kind == "hit" and n == "b") and kind != "dash":
             shadow(img, M, p, 0.35)
         if moving and n == "a" and "smear" in fxs:
@@ -620,10 +737,26 @@ def render_move(key, mv, seg, t):
             contact = (float(ctr[0]), float(ctr[1]))
     if kind == "clash":
         contact = (W / 2, H * (0.42 if not mv.get("sky") else 0.5))
-    if t_imp is not None and not mv.get("miss"):
-        age = lt - t_imp
+    if age_imp is not None:
+        age = age_imp
+        seed = zlib.crc32(key.encode()) % 1000
+        ca = char_col(mv["a"]["p"]) if mv.get("a") else (1.0, 0.85, 0.5)
+        if kind in ("clash", "hit"):
+            da = -1 if mv["a"]["flip"] else 1
+            if kind == "clash":
+                da = 1 if mv["a"]["x"] < 0.5 else -1
+            sword_arc(img, age, contact[0], contact[1], ca, da, seed=seed)
+            if kind == "clash" and mv.get("b"):
+                sword_arc(img, age - 0.03, contact[0], contact[1] + 30, char_col(mv["b"]["p"]), -da, r=220, seed=seed + 1)
+        shockwave(img, age, contact[0], contact[1], col=tuple(min(1.0, v * 0.5 + 0.55) for v in ca),
+                  ground=False, big=1.2 if kind == "clash" else 0.9)
+        heavy = kind == "clash" or abs(mv.get("push", 0)) > 0.2 or mv.get("land") or mv.get("drop")
+        if heavy and not mv.get("sky"):
+            gy = H * 0.9
+            shockwave(img, age - 0.02, contact[0], gy, ground=True, big=0.8)
+            debris(img, age, contact[0], gy, seed=seed)
         impact_frame(img, age, *contact)
-        sparks(img, age, *contact, col=mv.get("qi", (1.0, 0.85, 0.5)), seed=hash(key) % 1000)
+        sparks(img, age, *contact, col=mv.get("qi", ca), seed=seed)
         if mv.get("splash") == "ink":
             ink_burst(img, age, contact[0], H * 0.75)
     if mv.get("miss") and 0 <= lt < 0.6:
@@ -635,6 +768,15 @@ def render_move(key, mv, seg, t):
         Mh = actor_M(p, mv["a"], cam)
         hand = np.array([p.w * 0.55, p.h * 0.35, 1], np.float32) @ Mh.T
         qi_stream(img, t, hand[0], hand[1], (1.0, 0.75, 0.35))
+    # fight atmosphere: drifting embers in the arena, dust motes indoors
+    R.particles(img, ["embers"] if mv["bg"].startswith("arena") else ["dust"], t, 0.55)
+    if kind in ("clash", "hit", "dash"):
+        # dutch angle for fight shots; a twist of the frame on impact
+        base = mv.get("tilt", 2.2 if zlib.crc32(key.encode()) % 2 else -2.2)
+        kick = 0.0
+        if age_imp is not None and 0 <= age_imp < 0.4:
+            kick = 2.5 * (1 - age_imp / 0.4) ** 2 * math.sin(age_imp * 40)
+        img = dutch(img, base * (0.6 + 0.4 * u) + kick, 1.045)
     return img
 
 
