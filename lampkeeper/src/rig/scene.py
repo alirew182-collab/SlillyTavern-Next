@@ -287,8 +287,10 @@ def sparks(img, age, cx, cy, col=(1.0, 0.85, 0.5), n=34, seed=0, spread=1.0):
 
 
 def glow_layer(img, al_screen, col, strength=1.0):
+    # outer glow only: the fighter stays readable, the qi sits around the silhouette
     g = cv2.GaussianBlur(al_screen, (0, 0), 22)
-    img += g[..., None] * np.array(col, np.float32) * 0.9 * strength
+    g = np.clip(g * 1.6 - al_screen * 1.2, 0, 1)
+    img += g[..., None] * np.array(col, np.float32) * 0.55 * strength
 
 
 def ink_burst(img, age, cx, cy, col=(0.03, 0.03, 0.05), seed=1):

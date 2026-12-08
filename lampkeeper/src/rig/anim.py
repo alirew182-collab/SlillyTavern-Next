@@ -44,6 +44,9 @@ class Puppet:
             if (d / f"{p}.png").exists():
                 self.layers[p] = rd(f"{p}.png")
         a = cv2.imread(str(d / "alpha.png"), 0).astype(np.float32) / 255.0
+        if not name.endswith("_talk"):   # full-body drawings: drop pale painted swirls, soften canvas-edge cuts
+            from rig.whitekey import refine
+            a = refine(self.layers["base"], a)
         kp = np.array(rig["kp"], np.float32)
         self.score = np.array(rig["score"], np.float32)
         me = cv2.imread(str(d / "mask_eyes.png"), 0)

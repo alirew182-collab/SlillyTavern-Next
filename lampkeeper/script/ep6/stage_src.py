@@ -45,7 +45,7 @@ PUP = {
     "eel_lunge": ("eel", FULL + ", lunging forward, reaching hand, facing left", 6521, False),
     "eel_down": ("eel", FULL + ", knocked down on his back on the floor, whole body visible, wet black clothes, face visible", 6512, False),
     "diver_lunge": ("diver", FULL + ", lunging with a knife, facing left", 6601, False),
-    "diver_fly": ("diver", FULL + ", knocked back, flying backwards, pain", 6602, False),
+    "diver_fly": ("diver", FULL + ", man falling backwards, arms flailing, face visible, solo", 6622, False),
     "tao_palm": ("tao", FULL + ", open palm strike, facing left", 6721, False),
     "lan_kick": ("lan", FULL + ", high kick, one arm behind back, facing left", 6702, False),
     "jun_throw": ("jun", FULL + ", throwing a paper talisman, facing right", 6703, False),
