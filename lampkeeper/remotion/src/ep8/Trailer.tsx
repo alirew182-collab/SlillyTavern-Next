@@ -17,15 +17,15 @@ type Beat = {line?: string; scene?: string; off?: number; dur: number; cx?: numb
 const BEATS: Beat[] = [
   {line: 'Then the rain started running uphill.', dur: 3.0, cx: 960, caption: 'IN HIS FIRST LIFE, HIS FRIEND DIED ON THESE STAIRS', capTop: 40},
   {line: 'Schedule update! Lu Jun', dur: 4.6, cx: 960, caption: 'NOW IT HAPPENS IN 3 NIGHTS'},
-  {line: 'Three days? But I was rich', dur: 2.4, cx: 960},
+  {line: 'Three days? But I was rich', dur: 2.4, cx: 820},
   {line: 'Straight into the duck pond', dur: 2.6, cx: 960},
   {line: "You've grown, boy. Then let us finish", dur: 4.4, cx: 960},
   {line: 'Ah-Mei needs a father who can see.', dur: 2.6, cx: 960},
   {line: 'I had only opened the door two years early.', dur: 3.4, cx: 960, caption: 'HE CAUSED IT'},
   {line: "It's already in, isn't it.", dur: 2.2, cx: 1040},
-  {line: "Boy. That's my sword.", dur: 2.8, cx: 960},
-  {line: 'Okay. Okay. Last one. The big door.', dur: 3.6, cx: 900},
-  {line: 'Did they remember my name?', dur: 4.2, cx: 1100},
+  {line: "Boy. That's my sword.", dur: 2.8, cx: 880},
+  {line: 'Okay. Okay. Last one. The big door.', dur: 3.6, cx: 1100},
+  {line: 'Did they remember my name?', dur: 4.2, cx: 790},
   {line: 'Three days.', dur: 3.0, cx: 1100, caption: 'HU LAN · OIL: 3 DAYS'},
 ];
 

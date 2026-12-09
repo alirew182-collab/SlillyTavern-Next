@@ -40,7 +40,7 @@ export const Thumb8: React.FC<ThumbProps> = ({src, zoom, cx, cy, top, big, badge
 };
 
 export const THUMBS8: Record<string, ThumbProps> = {
-  A: {src: 88100, zoom: 1.35, cx: 1190, cy: 470, top: 'He saved his best friend.', big: 'HIS MASTER PAID FOR IT', badge: 'HU LAN · OIL: 3 DAYS', side: 'left', tint: '#ff6a5a'},
-  B: {src: 66960, zoom: 1.3, cx: 1150, cy: 500, top: 'Every night, at the well', big: 'HE WAS THE TRAITOR', badge: 'ASCENSION: TONIGHT', side: 'left', tint: '#3fd0c0'},
+  A: {src: 89136, zoom: 1.35, cx: 1190, cy: 470, top: 'He saved his best friend.', big: 'HIS MASTER PAID FOR IT', badge: 'HU LAN · OIL: 3 DAYS', side: 'left', tint: '#ff6a5a'},
+  B: {src: 67106, zoom: 1.3, cx: 1150, cy: 500, top: 'Every night, at the well', big: 'HE WAS THE TRAITOR', badge: 'ASCENSION: TONIGHT', side: 'left', tint: '#3fd0c0'},
   C: {src: 4640, zoom: 1.4, cx: 700, cy: 430, top: 'His friend dies here', big: 'IN 3 NIGHTS', badge: 'LU JUN · OIL: 3 DAYS', side: 'right', tint: '#7ee07a'},
 };

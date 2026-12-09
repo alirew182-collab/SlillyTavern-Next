@@ -177,7 +177,7 @@ def episode():
     fx.sfx("splash", 0.9, at=fx.cur + 0.8)
     fx.cur += 1.2
     fx.sfx("crowd_laugh", 0.5)
-    fx.say("Jun", "fast", "Straight into the duck pond! Mop him! Mop him!", hold=False)
+    fx.cur = fx.say("Jun", "fast", "Straight into the duck pond! Mop him! Mop him!", hold=False) + 0.3
     fx.guard(0.6)
     fx.end(0.2)
 
@@ -519,14 +519,15 @@ def episode():
     fx.attack("qiao", "ren", "swing", "fall", d=0.5, push=120, power=2.2, color="#3fb8a8")
     fx.sys("STATUS", ["FLAME: 54%", "Opponent's sword:", "very sharp. Sorry!"], d=3.8, glitch=True)
     fx.guard(0.8)
-    fx.say("WuShen", "shout", "Keeper! The drowned are on the stairs! Dozens!", hold=False)
-    fx.say("Tao", "shout", "And the Alliance is at the gate! Gu Sheng's brought the whole Hall!", hold=False)
+    fx.cur = fx.say("WuShen", "shout", "Keeper! The drowned are on the stairs! Dozens!", hold=False) + 0.2
+    te = fx.say("Tao", "shout", "And the Alliance is at the gate! Gu Sheng's brought the whole Hall!", hold=False)
     fx.rise("ren", d=0.8)
     # Lan enters bare-handed
     t = fx.cur
     side = -1 if fx.pos["qiao"] > fx.pos["ren"] else 1
     fx.jump("lan", fx.pos["ren"] + side * 220, h=420, d=0.8)
     fx.fx("land", fx.cur, fx.pos["lan"], y=0, c=QI["lan"])
+    fx.cur = max(fx.cur, te + 0.3)
     fx.say("Lan", "firm", "Boy. That's my sword. You're holding it wrong.", hold=True)
     fx.attack("lan", "qiao", "palm", "hit", d=0.38, push=90, power=1.8, color=QI["lan"], name="Red Kite: Empty Hand")
     fx.trade("lan", "qiao", n=6, d=0.25)
@@ -561,13 +562,14 @@ def episode():
     fx.attack("qiao", "ren", "thrust", "fall", d=0.5, push=140, power=2.6, color="#3fb8a8")
     fx.sys("STATUS", ["FLAME: 19%", "Kindle: unavailable.", "Have you tried not dying?"], d=4.0, glitch=True)
     fx.guard(1.0)
-    fx.say("Narrator", "heavy", "No borrowed fire. Nineteen percent of my own. And a broom.", hold=False)
+    fx.cur = fx.say("Narrator", "heavy", "No borrowed fire. Nineteen percent of my own. And a broom.", hold=False) + 0.2
     fx.rise("ren", d=0.9)
     fx.say("Ren", "cold", "That's enough.", hold=True)
     fx.phase("ren", "qiao", 18, seed=846)
-    fx.say("Jun", "shout", "Nine Heavens Thunder Talisman! Forty of them!", hold=False)
-    fx.say("Narrator", "cold", "His voice came from above. From the north stairs. Where he had promised not to be.", hold=False)
+    fx.cur = fx.say("Jun", "shout", "Nine Heavens Thunder Talisman! Forty of them!", hold=False) + 0.3
+    ne = fx.say("Narrator", "cold", "His voice came from above. From the north stairs. Where he had promised not to be.", hold=False)
     fx.phase("qiao", "ren", 6, seed=847)
+    fx.cur = max(fx.cur, ne + 0.3)
     fx.say("Ren", "hard", "Jun! Get inside!", hold=True)
     fx.end(0.0)
 
@@ -631,7 +633,7 @@ def episode():
     fx.sys("WICK LOCATED", ["Inside QIAO BAI.", "One drop of the Drowned Moon.", "Snuffing it will hurt. A lot!"], d=4.8)
     fx.say("System", "cheerful", "Wick located! One drop of the Drowned Moon, inside Qiao Bai. Snuffing it will hurt. A lot!", hold=True, circle=0)
     fx.lock("ren", "qiao", d=1.6)
-    fx.say("GaoTide", "roar", "You will kill the boy!", hold=False)
+    fx.cur = fx.say("GaoTide", "roar", "You will kill the boy!", hold=False) + 0.2
     fx.say("Ren", "cold", "He told me to stop him. I don't owe him. He doesn't owe me.", hold=False)
     fx.snuff("ren", "qiao", d=2.6, name="Snuff")
     fx.fx("rain", fx.cur - 0.6, 960, d=F(4.0), c="#3fb8a8")
