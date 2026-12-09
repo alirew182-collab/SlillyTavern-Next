@@ -255,10 +255,13 @@ export const TalkScene: React.FC<{s: SceneData}> = ({s}) => {
 
 /** Set by the vertical trailer: System windows sit outside its 9:16 crop, and their text is already the trailer's subtitle. */
 export const HideSystemWindows = React.createContext(false);
+/** Set by thumbnails: Life Lamp tags would collide with the big text (the badge repeats them anyway). */
+export const HideLampTags = React.createContext(false);
 
 /** System windows + Life Lamp tags of a scene (screen space). */
 export const Overlays: React.FC<{s: SceneData; f: number; st: Record<string, ActorState>; cam: Cam}> = ({s, f, st, cam}) => {
   const hideSys = React.useContext(HideSystemWindows);
+  const hideLamp = React.useContext(HideLampTags);
   return (
   <>
     {s.events
@@ -267,7 +270,7 @@ export const Overlays: React.FC<{s: SceneData; f: number; st: Record<string, Act
         <SystemWindow key={`s${i}`} title={e.title as string} lines={e.lines as string[]} age={f - e.f} dur={e.d as number} glitch={e.glitch as boolean} x={1380} y={230} w={820} scale={0.9} />
       ))}
     {s.events
-      .filter((e) => e.k === 'lamp' && f >= e.f && f < e.f + (e.d as number))
+      .filter((e) => e.k === 'lamp' && !hideLamp && f >= e.f && f < e.f + (e.d as number))
       .map((e, i) => {
         const who = e.who as string;
         const a = st[who];

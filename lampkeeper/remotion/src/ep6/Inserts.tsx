@@ -419,7 +419,7 @@ export const Insert: React.FC<{what: string; age: number; dur: number}> = ({what
     }
     case 'year23': {
       // a Ledger page burning from the edges: YEAR 23 · SU QINGHE, with a sketch of a broom and a sword crossed
-      const burn = clamp((age - 10) / (dur - 10), 0, 1);
+      const burn = clamp((age - 30) / Math.max(60, dur * 1.6), 0, 0.85);
       return (
         <AbsoluteFill style={{background: '#0a0708'}}>
           <Push k={k} from={1.02} to={1.1}>

@@ -3,7 +3,7 @@ import {AbsoluteFill, Sequence} from 'remotion';
 import data from '../gen/ep7.json';
 import {LINES} from '../gen/ep7_lines';
 import {Episode6Scene} from '../ep6/Episode';
-import {SceneData, setActiveLines} from '../ep6/TalkScene';
+import {HideLampTags, SceneData, setActiveLines} from '../ep6/TalkScene';
 import {P} from '../lib/palette';
 import {ThumbProps} from '../ep6/Thumb';
 import {FONT} from '../lib/fonts';
@@ -20,7 +20,9 @@ export const Thumb7: React.FC<ThumbProps> = ({src, zoom, cx, cy, top, big, badge
     <AbsoluteFill style={{background: '#000', overflow: 'hidden'}}>
       <AbsoluteFill style={{width: 1920, height: 1080, transformOrigin: '0 0', transform: `translate(${640 - cx * k}px, ${360 - cy * k}px) scale(${k})`}}>
         <Sequence from={s.from - src} layout="none">
-          <Episode6Scene s={s} />
+          <HideLampTags.Provider value>
+            <Episode6Scene s={s} />
+          </HideLampTags.Provider>
         </Sequence>
       </AbsoluteFill>
       {/* readability: dark gradient on the text side + warm vignette */}
@@ -38,7 +40,7 @@ export const Thumb7: React.FC<ThumbProps> = ({src, zoom, cx, cy, top, big, badge
 };
 
 export const THUMBS7: Record<string, ThumbProps> = {
-  A: {src: 0, zoom: 1.4, cx: 960, cy: 520, top: 'He won the tournament', big: 'NOW HE HAS 41 DAYS', badge: 'ASCENSION: 41 DAYS', side: 'left', tint: '#ff6a5a'},
-  B: {src: 0, zoom: 1.3, cx: 960, cy: 540, top: 'The Elder was never human', big: 'THE SEA HAS NO WICK', badge: 'WICK: NOT FOUND', side: 'right', tint: '#5fd6e8'},
-  C: {src: 0, zoom: 1.4, cx: 960, cy: 520, top: 'His second life had a price', big: 'SHE WAS THE PRICE', badge: 'YEAR 23 · BURNED', side: 'left', tint: '#ffd36a'},
+  A: {src: 90000, zoom: 1.3, cx: 900, cy: 430, top: 'He won the tournament.', big: 'NOW HE HAS 41 DAYS', badge: 'ASCENSION: 41 DAYS', side: 'right', tint: '#ff6a5a'},
+  B: {src: 78600, zoom: 1.35, cx: 1080, cy: 520, top: 'The Elder was never human', big: 'THE SEA HAS NO WICK', badge: 'WICK: NOT FOUND', side: 'right', tint: '#5fd6e8'},
+  C: {src: 88200, zoom: 1.4, cx: 900, cy: 470, top: 'His second life had a price', big: 'SHE WAS THE PRICE', badge: 'YEAR 23 · BURNED', side: 'left', tint: '#ffd36a'},
 };
