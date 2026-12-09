@@ -89,7 +89,9 @@ def main(cue_path):
     # duck music/ambience under dialogue
     env = np.abs(voice)
     k = int(0.25 * SR)
-    env = np.convolve(env, np.ones(k) / k, mode="same")
+    cs = np.concatenate([[0.0], np.cumsum(env, dtype=np.float64)])
+    lo = np.clip(np.arange(len(env)) - k // 2, 0, len(env)); hi = np.clip(np.arange(len(env)) + (k - k // 2), 0, len(env))
+    env = ((cs[hi] - cs[lo]) / k).astype(np.float32)
     duck = 1.0 - 0.55 * np.clip(env / (env.max() + 1e-9) * 6, 0, 1)
     mixm = voice * 1.0 + fx * 0.85 + amb * 0.55 * duck + mus * 0.6 * duck
     mixm = mixm[: int(dur * SR)]
