@@ -6,7 +6,7 @@ import {BalconyBack, CourtyardBack, CourtyardFloor, Railing} from '../bg/Courtya
 import {GodRays, Particles} from '../fx/Fx';
 import {P} from '../lib/palette';
 
-export type SetSpec = {kind: string; tod?: Tod; view?: string; lanterns?: boolean; thread?: boolean; after?: boolean};
+export type SetSpec = {kind: string; tod?: Tod; view?: string; lanterns?: boolean; thread?: boolean; threads?: boolean; after?: boolean; next?: string};
 
 const svg = (c: React.ReactNode) => (
   <svg width="100%" height="100%" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice" style={{overflow: 'visible'}}>
@@ -50,7 +50,19 @@ export const MoonThread: React.FC<{t: number; x: number; y: number; k: number; c
 };
 
 /** All background planes of a set (rendered inside a CameraProvider). */
-export const SetBack: React.FC<{set: SetSpec; t: number; tc: number; rise?: number; drain?: number; crack?: number}> = ({set, t, tc, rise = 0, drain = 0, crack = 0}) => {
+/** Ep7 finale: three thousand household threads coming down over the stands (k grows over the scene; cut snaps them all). */
+const THREAD_X = [-420, -120, 180, 470, 1480, 1760, 2050, 2340];
+export const MassThreads: React.FC<{t: number; cut: number}> = ({t, cut}) => (
+  <>
+    {THREAD_X.map((x, i) => (
+      <div key={i} style={{position: 'absolute', inset: 0}}>
+        <MoonThread t={t + i * 0.7} x={x} y={560 + (i % 3) * 40} k={Math.min(1, Math.max(0, (t - 0.4 - (i % 4) * 0.35) / 3.5))} cut={cut} />
+      </div>
+    ))}
+  </>
+);
+
+export const SetBack: React.FC<{set: SetSpec; t: number; tc: number; rise?: number; drain?: number; crack?: number; cut?: number}> = ({set, t, tc, rise = 0, drain = 0, crack = 0, cut = 0}) => {
   const tod: Tod = set.tod ?? 'night';
   if (set.kind === 'cliff')
     return (
@@ -133,6 +145,11 @@ export const SetBack: React.FC<{set: SetSpec; t: number; tc: number; rise?: numb
       {set.view !== 'plaza' && set.view !== 'desk' && (
         <Layer depth={0.5}>
           <Stands t={t} tod={tod} crowd={set.view === 'ring' ? 1 : 0.4} lanterns={night || tod === 'dusk'} />
+        </Layer>
+      )}
+      {set.threads && (
+        <Layer depth={0.55}>
+          <MassThreads t={t} cut={cut} />
         </Layer>
       )}
       {set.lanterns && (

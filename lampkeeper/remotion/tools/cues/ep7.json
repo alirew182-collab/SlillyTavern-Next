@@ -1,0 +1,11771 @@
+{
+ "name": "ep7",
+ "dur": 1554.22,
+ "music": [
+  {
+   "mood": "tension",
+   "at": 0.0,
+   "dur": 27.62,
+   "gain": 0.42,
+   "seed": 7
+  },
+  {
+   "mood": "fight",
+   "at": 26.42,
+   "dur": 35.85,
+   "gain": 0.6,
+   "seed": 14
+  },
+  {
+   "mood": "mystery",
+   "at": 61.07,
+   "dur": 36.71,
+   "gain": 0.45,
+   "seed": 21
+  },
+  {
+   "mood": "hook",
+   "at": 96.58,
+   "dur": 8.7,
+   "gain": 0.55,
+   "seed": 28
+  },
+  {
+   "mood": "system",
+   "at": 104.08,
+   "dur": 41.16,
+   "gain": 0.42,
+   "seed": 35
+  },
+  {
+   "mood": "mystery",
+   "at": 144.04,
+   "dur": 72.57,
+   "gain": 0.38,
+   "seed": 42
+  },
+  {
+   "mood": "family",
+   "at": 215.41,
+   "dur": 52.06,
+   "gain": 0.42,
+   "seed": 49
+  },
+  {
+   "mood": "journey",
+   "at": 266.27,
+   "dur": 49.28,
+   "gain": 0.58,
+   "seed": 56
+  },
+  {
+   "mood": "family",
+   "at": 314.35,
+   "dur": 19.72,
+   "gain": 0.42,
+   "seed": 63
+  },
+  {
+   "mood": "villain",
+   "at": 332.88,
+   "dur": 30.37,
+   "gain": 0.42,
+   "seed": 70
+  },
+  {
+   "mood": "battle",
+   "at": 362.05,
+   "dur": 147.64,
+   "gain": 0.6,
+   "seed": 77
+  },
+  {
+   "mood": "lament",
+   "at": 508.49,
+   "dur": 30.16,
+   "gain": 0.42,
+   "seed": 84
+  },
+  {
+   "mood": "villain",
+   "at": 537.45,
+   "dur": 83.86,
+   "gain": 0.46,
+   "seed": 91
+  },
+  {
+   "mood": "tension",
+   "at": 620.11,
+   "dur": 52.12,
+   "gain": 0.4,
+   "seed": 98
+  },
+  {
+   "mood": "lament",
+   "at": 671.04,
+   "dur": 43.1,
+   "gain": 0.55,
+   "seed": 105
+  },
+  {
+   "mood": "family",
+   "at": 712.94,
+   "dur": 34.92,
+   "gain": 0.4,
+   "seed": 112
+  },
+  {
+   "mood": "mystery",
+   "at": 746.66,
+   "dur": 48.19,
+   "gain": 0.4,
+   "seed": 119
+  },
+  {
+   "mood": "villain_light",
+   "at": 793.64,
+   "dur": 58.82,
+   "gain": 0.42,
+   "seed": 126
+  },
+  {
+   "mood": "battle_final",
+   "at": 851.26,
+   "dur": 136.87,
+   "gain": 0.6,
+   "seed": 133
+  },
+  {
+   "mood": "tension",
+   "at": 986.94,
+   "dur": 51.34,
+   "gain": 0.42,
+   "seed": 140
+  },
+  {
+   "mood": "villain_light",
+   "at": 1037.07,
+   "dur": 59.03,
+   "gain": 0.42,
+   "seed": 147
+  },
+  {
+   "mood": "battle",
+   "at": 1094.9,
+   "dur": 42.33,
+   "gain": 0.6,
+   "seed": 154
+  },
+  {
+   "mood": "battle_final",
+   "at": 1136.02,
+   "dur": 261.44,
+   "gain": 0.62,
+   "seed": 161
+  },
+  {
+   "mood": "family",
+   "at": 1396.26,
+   "dur": 44.8,
+   "gain": 0.42,
+   "seed": 168
+  },
+  {
+   "mood": "cliff",
+   "at": 1439.86,
+   "dur": 74.31,
+   "gain": 0.48,
+   "seed": 175
+  },
+  {
+   "mood": "villain",
+   "at": 1512.98,
+   "dur": 19.63,
+   "gain": 0.45,
+   "seed": 182
+  },
+  {
+   "mood": "cliff",
+   "at": 1531.41,
+   "dur": 5.2,
+   "gain": 0.5,
+   "seed": 189
+  },
+  {
+   "mood": "endcard",
+   "at": 1535.41,
+   "dur": 19.51,
+   "gain": 0.55,
+   "seed": 196
+  }
+ ],
+ "amb": [
+  {
+   "kind": "night_calm",
+   "at": 0.0,
+   "dur": 27.02,
+   "gain": 0.55
+  },
+  {
+   "kind": "night_calm",
+   "at": 26.42,
+   "dur": 35.25,
+   "gain": 0.55
+  },
+  {
+   "kind": "night_calm",
+   "at": 61.07,
+   "dur": 36.11,
+   "gain": 0.55
+  },
+  {
+   "kind": "arena_wind",
+   "at": 104.08,
+   "dur": 40.56,
+   "gain": 0.55
+  },
+  {
+   "kind": "arena_wind",
+   "at": 144.04,
+   "dur": 71.97,
+   "gain": 0.55
+  },
+  {
+   "kind": "arena_wind",
+   "at": 215.41,
+   "dur": 51.46,
+   "gain": 0.55
+  },
+  {
+   "kind": "arena_wind",
+   "at": 266.27,
+   "dur": 48.68,
+   "gain": 0.55
+  },
+  {
+   "kind": "arena_wind",
+   "at": 314.35,
+   "dur": 19.12,
+   "gain": 0.55
+  },
+  {
+   "kind": "arena_wind",
+   "at": 332.88,
+   "dur": 29.77,
+   "gain": 0.55
+  },
+  {
+   "kind": "arena_wind",
+   "at": 362.05,
+   "dur": 147.04,
+   "gain": 0.55
+  },
+  {
+   "kind": "arena_wind",
+   "at": 508.49,
+   "dur": 29.56,
+   "gain": 0.55
+  },
+  {
+   "kind": "night_calm",
+   "at": 537.45,
+   "dur": 83.26,
+   "gain": 0.55
+  },
+  {
+   "kind": "arena_wind",
+   "at": 620.11,
+   "dur": 51.52,
+   "gain": 0.55
+  },
+  {
+   "kind": "arena_dusk",
+   "at": 671.04,
+   "dur": 42.5,
+   "gain": 0.55
+  },
+  {
+   "kind": "arena_dusk",
+   "at": 712.94,
+   "dur": 34.32,
+   "gain": 0.55
+  },
+  {
+   "kind": "arena_dusk",
+   "at": 746.66,
+   "dur": 47.59,
+   "gain": 0.55
+  },
+  {
+   "kind": "arena_dusk",
+   "at": 793.64,
+   "dur": 58.22,
+   "gain": 0.55
+  },
+  {
+   "kind": "arena_dusk",
+   "at": 851.26,
+   "dur": 136.27,
+   "gain": 0.55
+  },
+  {
+   "kind": "arena_dusk",
+   "at": 986.94,
+   "dur": 50.74,
+   "gain": 0.55
+  },
+  {
+   "kind": "arena_dusk",
+   "at": 1037.07,
+   "dur": 58.43,
+   "gain": 0.55
+  },
+  {
+   "kind": "arena_dusk",
+   "at": 1094.9,
+   "dur": 41.73,
+   "gain": 0.55
+  },
+  {
+   "kind": "arena_dusk",
+   "at": 1136.02,
+   "dur": 260.84,
+   "gain": 0.55
+  },
+  {
+   "kind": "arena_dusk",
+   "at": 1396.26,
+   "dur": 44.2,
+   "gain": 0.55
+  },
+  {
+   "kind": "arena_dusk",
+   "at": 1439.86,
+   "dur": 73.71,
+   "gain": 0.55
+  },
+  {
+   "kind": "night_calm",
+   "at": 1512.98,
+   "dur": 19.03,
+   "gain": 0.55
+  }
+ ],
+ "sfx": [
+  {
+   "name": "wind",
+   "at": 0.0,
+   "gain": 0.4
+  },
+  {
+   "name": "drip",
+   "at": 13.503,
+   "gain": 0.8
+  },
+  {
+   "name": "drip",
+   "at": 14.503,
+   "gain": 0.9
+  },
+  {
+   "name": "whoosh",
+   "at": 27.321,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 27.673,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 27.808,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 28.051,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 28.391,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 28.511,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 28.801,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 28.885,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 29.121,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 29.205,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 29.441,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 29.525,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 29.761,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 29.845,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 30.081,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 30.165,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 30.401,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 30.485,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 30.763,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 30.898,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 31.253,
+   "gain": 0.55
+  },
+  {
+   "name": "impact_med",
+   "at": 31.388,
+   "gain": 0.7
+  },
+  {
+   "name": "riser",
+   "at": 32.031,
+   "gain": 0.4
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 32.481,
+   "gain": 0.8
+  },
+  {
+   "name": "low_boom",
+   "at": 32.831,
+   "gain": 0.7
+  },
+  {
+   "name": "whoosh",
+   "at": 33.246,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 33.324,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 33.546,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 33.624,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 33.846,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 33.924,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 34.146,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 34.224,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 34.456,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 34.546,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 34.796,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 34.886,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 35.136,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 35.226,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 35.476,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 35.566,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 35.816,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 35.906,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 36.156,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 36.246,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 36.496,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 36.586,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 37.328,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 37.409,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 37.638,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 37.719,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 37.948,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 38.029,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 38.258,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 38.339,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 38.568,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 38.649,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 38.878,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 38.959,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 39.188,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 39.269,
+   "gain": 0.6
+  },
+  {
+   "name": "riser",
+   "at": 39.431,
+   "gain": 0.4
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 39.881,
+   "gain": 0.8
+  },
+  {
+   "name": "impact",
+   "at": 40.231,
+   "gain": 0.8
+  },
+  {
+   "name": "whoosh",
+   "at": 40.681,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 40.801,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 41.021,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 41.361,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 41.481,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 41.766,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 41.844,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 42.066,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 42.144,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 42.366,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 42.444,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 42.666,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 42.744,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 42.966,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 43.044,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 43.313,
+   "gain": 0.55
+  },
+  {
+   "name": "impact_med",
+   "at": 43.448,
+   "gain": 0.7
+  },
+  {
+   "name": "whoosh",
+   "at": 44.151,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 44.223,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 44.431,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 44.503,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 44.711,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 44.783,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 44.991,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 45.063,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 45.271,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 45.343,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 45.556,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 45.634,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 45.856,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 45.934,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 46.156,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 46.234,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 47.003,
+   "gain": 0.55
+  },
+  {
+   "name": "impact",
+   "at": 47.138,
+   "gain": 0.85
+  },
+  {
+   "name": "riser",
+   "at": 47.891,
+   "gain": 0.4
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 48.341,
+   "gain": 0.8
+  },
+  {
+   "name": "low_boom",
+   "at": 48.691,
+   "gain": 0.7
+  },
+  {
+   "name": "whoosh",
+   "at": 49.106,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 49.184,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 49.406,
+   "gain": 0.55
+  },
+  {
+   "name": "impact_med",
+   "at": 49.484,
+   "gain": 0.7
+  },
+  {
+   "name": "whoosh",
+   "at": 49.706,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 49.784,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 50.006,
+   "gain": 0.55
+  },
+  {
+   "name": "impact_med",
+   "at": 50.084,
+   "gain": 0.7
+  },
+  {
+   "name": "whoosh",
+   "at": 50.306,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 50.384,
+   "gain": 0.6
+  },
+  {
+   "name": "cloth_snap",
+   "at": 51.441,
+   "gain": 0.6
+  },
+  {
+   "name": "wood_knock",
+   "at": 51.791,
+   "gain": 0.7
+  },
+  {
+   "name": "land_heavy",
+   "at": 52.141,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 52.306,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 52.384,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 52.606,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 52.684,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 52.906,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 52.984,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 53.206,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 53.284,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 53.506,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 53.584,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 53.831,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 53.939,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 54.231,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 54.339,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 54.631,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 54.739,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 54.941,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 55.256,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 55.346,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 55.596,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 55.686,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 55.936,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 56.026,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 56.276,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 56.366,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 56.616,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 56.706,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 57.006,
+   "gain": 0.55
+  },
+  {
+   "name": "impact",
+   "at": 57.156,
+   "gain": 0.85
+  },
+  {
+   "name": "land_heavy",
+   "at": 57.706,
+   "gain": 0.7
+  },
+  {
+   "name": "quack",
+   "at": 58.031,
+   "gain": 0.8
+  },
+  {
+   "name": "thunder",
+   "at": 58.681,
+   "gain": 0.8
+  },
+  {
+   "name": "whoosh",
+   "at": 59.431,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 59.783,
+   "gain": 0.55
+  },
+  {
+   "name": "impact",
+   "at": 59.918,
+   "gain": 0.85
+  },
+  {
+   "name": "land_heavy",
+   "at": 60.468,
+   "gain": 0.7
+  },
+  {
+   "name": "bubble",
+   "at": 69.613,
+   "gain": 0.8
+  },
+  {
+   "name": "water_whip",
+   "at": 69.613,
+   "gain": 0.4
+  },
+  {
+   "name": "glitch",
+   "at": 71.013,
+   "gain": 0.55
+  },
+  {
+   "name": "lamp_chime",
+   "at": 86.711,
+   "gain": 0.4
+  },
+  {
+   "name": "gong",
+   "at": 96.578,
+   "gain": 0.8
+  },
+  {
+   "name": "chime3",
+   "at": 96.778,
+   "gain": 0.5
+  },
+  {
+   "name": "chime",
+   "at": 105.078,
+   "gain": 0.55
+  },
+  {
+   "name": "chime",
+   "at": 125.592,
+   "gain": 0.55
+  },
+  {
+   "name": "bead_click",
+   "at": 144.335,
+   "gain": 0.6
+  },
+  {
+   "name": "footsteps",
+   "at": 195.325,
+   "gain": 0.4
+  },
+  {
+   "name": "teapot",
+   "at": 199.626,
+   "gain": 0.5
+  },
+  {
+   "name": "crowd_roar",
+   "at": 266.271,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 277.545,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 277.898,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 278.033,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 278.275,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 278.615,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 278.735,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 279.023,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 279.104,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 279.333,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 279.414,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 279.643,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 279.724,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 279.953,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 280.034,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 280.263,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 280.344,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 280.573,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 280.654,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 280.928,
+   "gain": 0.55
+  },
+  {
+   "name": "impact_med",
+   "at": 281.063,
+   "gain": 0.7
+  },
+  {
+   "name": "whoosh",
+   "at": 282.27,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 282.348,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 282.57,
+   "gain": 0.55
+  },
+  {
+   "name": "impact_med",
+   "at": 282.648,
+   "gain": 0.7
+  },
+  {
+   "name": "whoosh",
+   "at": 282.87,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 282.948,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 283.18,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 283.27,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 283.52,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 283.61,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 283.86,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 283.95,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 284.2,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 284.29,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 284.54,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 284.63,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 284.918,
+   "gain": 0.55
+  },
+  {
+   "name": "impact",
+   "at": 285.053,
+   "gain": 0.85
+  },
+  {
+   "name": "cloth_snap",
+   "at": 285.805,
+   "gain": 0.6
+  },
+  {
+   "name": "wood_knock",
+   "at": 286.23,
+   "gain": 0.7
+  },
+  {
+   "name": "land_heavy",
+   "at": 286.655,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 286.755,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 287.085,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 287.193,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 287.485,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 287.593,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 287.885,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 287.993,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 288.595,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 288.948,
+   "gain": 0.55
+  },
+  {
+   "name": "impact",
+   "at": 289.083,
+   "gain": 0.85
+  },
+  {
+   "name": "whoosh",
+   "at": 289.835,
+   "gain": 0.6
+  },
+  {
+   "name": "sword_ring",
+   "at": 290.055,
+   "gain": 0.6
+  },
+  {
+   "name": "impact_med",
+   "at": 291.255,
+   "gain": 0.8
+  },
+  {
+   "name": "quack",
+   "at": 292.755,
+   "gain": 0.8
+  },
+  {
+   "name": "wind_burst",
+   "at": 292.855,
+   "gain": 0.8
+  },
+  {
+   "name": "thunder",
+   "at": 293.375,
+   "gain": 0.7
+  },
+  {
+   "name": "whoosh",
+   "at": 299.695,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 300.048,
+   "gain": 0.55
+  },
+  {
+   "name": "impact_med",
+   "at": 300.183,
+   "gain": 0.7
+  },
+  {
+   "name": "whoosh",
+   "at": 300.825,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 301.13,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 301.208,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 301.43,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 301.508,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 301.73,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 301.808,
+   "gain": 0.5
+  },
+  {
+   "name": "cloth_snap",
+   "at": 301.965,
+   "gain": 0.6
+  },
+  {
+   "name": "wood_knock",
+   "at": 302.39,
+   "gain": 0.7
+  },
+  {
+   "name": "land_heavy",
+   "at": 302.815,
+   "gain": 0.5
+  },
+  {
+   "name": "cloth_snap",
+   "at": 304.215,
+   "gain": 0.6
+  },
+  {
+   "name": "wood_knock",
+   "at": 304.64,
+   "gain": 0.7
+  },
+  {
+   "name": "land_heavy",
+   "at": 305.065,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 305.865,
+   "gain": 0.6
+  },
+  {
+   "name": "sword_ring",
+   "at": 306.085,
+   "gain": 0.6
+  },
+  {
+   "name": "impact_med",
+   "at": 307.285,
+   "gain": 0.8
+  },
+  {
+   "name": "whoosh",
+   "at": 307.885,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 308.19,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 308.268,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 308.49,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 308.568,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 308.79,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 308.868,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 309.138,
+   "gain": 0.55
+  },
+  {
+   "name": "impact",
+   "at": 309.273,
+   "gain": 0.85
+  },
+  {
+   "name": "whoosh",
+   "at": 309.625,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 309.99,
+   "gain": 0.55
+  },
+  {
+   "name": "impact",
+   "at": 310.14,
+   "gain": 0.85
+  },
+  {
+   "name": "land_heavy",
+   "at": 310.69,
+   "gain": 0.7
+  },
+  {
+   "name": "crowd_roar",
+   "at": 362.053,
+   "gain": 0.6
+  },
+  {
+   "name": "crowd_laugh",
+   "at": 367.133,
+   "gain": 0.5
+  },
+  {
+   "name": "low_drone",
+   "at": 369.653,
+   "gain": 0.6
+  },
+  {
+   "name": "glitch",
+   "at": 371.253,
+   "gain": 0.55
+  },
+  {
+   "name": "whoosh",
+   "at": 377.568,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 377.908,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 378.028,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 378.248,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 378.578,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 378.686,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 378.888,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 379.228,
+   "gain": 0.55
+  },
+  {
+   "name": "impact_med",
+   "at": 379.348,
+   "gain": 0.7
+  },
+  {
+   "name": "whoosh",
+   "at": 379.568,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 379.876,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 379.957,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 380.186,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 380.267,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 380.496,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 380.577,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 380.806,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 380.887,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 381.116,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 381.197,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 381.426,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 381.507,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 381.736,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 381.817,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 382.046,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 382.127,
+   "gain": 0.75
+  },
+  {
+   "name": "riser",
+   "at": 383.188,
+   "gain": 0.4
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 383.638,
+   "gain": 0.8
+  },
+  {
+   "name": "impact",
+   "at": 383.988,
+   "gain": 0.8
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 384.451,
+   "gain": 0.55
+  },
+  {
+   "name": "impact",
+   "at": 384.586,
+   "gain": 0.85
+  },
+  {
+   "name": "cloth_snap",
+   "at": 385.338,
+   "gain": 0.6
+  },
+  {
+   "name": "wood_knock",
+   "at": 385.763,
+   "gain": 0.7
+  },
+  {
+   "name": "land_heavy",
+   "at": 386.188,
+   "gain": 0.5
+  },
+  {
+   "name": "riser",
+   "at": 386.288,
+   "gain": 0.4
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 386.738,
+   "gain": 0.8
+  },
+  {
+   "name": "low_boom",
+   "at": 387.088,
+   "gain": 0.7
+  },
+  {
+   "name": "whoosh",
+   "at": 387.528,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 387.636,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 387.928,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 388.036,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 388.328,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 388.436,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 388.638,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 388.946,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 389.027,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 389.256,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 389.337,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 389.566,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 389.647,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 389.876,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 389.957,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 390.186,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 390.267,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 390.496,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 390.577,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 390.806,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 390.887,
+   "gain": 0.6
+  },
+  {
+   "name": "riser",
+   "at": 391.048,
+   "gain": 0.4
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 391.498,
+   "gain": 0.8
+  },
+  {
+   "name": "low_boom",
+   "at": 391.848,
+   "gain": 0.7
+  },
+  {
+   "name": "whoosh",
+   "at": 392.266,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 392.347,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 392.576,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 392.657,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 392.886,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 392.967,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 393.196,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 393.277,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 393.551,
+   "gain": 0.55
+  },
+  {
+   "name": "impact_med",
+   "at": 393.686,
+   "gain": 0.7
+  },
+  {
+   "name": "cloth_snap",
+   "at": 394.328,
+   "gain": 0.6
+  },
+  {
+   "name": "wood_knock",
+   "at": 394.753,
+   "gain": 0.7
+  },
+  {
+   "name": "land_heavy",
+   "at": 395.178,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 395.391,
+   "gain": 0.55
+  },
+  {
+   "name": "impact",
+   "at": 395.526,
+   "gain": 0.85
+  },
+  {
+   "name": "whoosh",
+   "at": 396.278,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 396.608,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 396.716,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 397.008,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 397.116,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 397.318,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 397.623,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 397.701,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 397.923,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 398.001,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 398.223,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 398.301,
+   "gain": 0.5
+  },
+  {
+   "name": "cloth_snap",
+   "at": 398.458,
+   "gain": 0.6
+  },
+  {
+   "name": "wood_knock",
+   "at": 398.808,
+   "gain": 0.7
+  },
+  {
+   "name": "land_heavy",
+   "at": 399.158,
+   "gain": 0.5
+  },
+  {
+   "name": "riser",
+   "at": 399.258,
+   "gain": 0.4
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 399.708,
+   "gain": 0.8
+  },
+  {
+   "name": "impact",
+   "at": 400.058,
+   "gain": 0.8
+  },
+  {
+   "name": "whoosh",
+   "at": 404.801,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 405.153,
+   "gain": 0.55
+  },
+  {
+   "name": "impact_med",
+   "at": 405.288,
+   "gain": 0.7
+  },
+  {
+   "name": "whoosh",
+   "at": 406.721,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 406.829,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 407.121,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 407.229,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 407.431,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 407.731,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 407.803,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 408.011,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 408.083,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 408.291,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 408.363,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 408.571,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 408.643,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 408.851,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 408.923,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 409.131,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 409.203,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 409.411,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 409.483,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 409.691,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 409.763,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 410.023,
+   "gain": 0.55
+  },
+  {
+   "name": "impact_med",
+   "at": 410.158,
+   "gain": 0.7
+  },
+  {
+   "name": "whoosh",
+   "at": 411.561,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 411.633,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 411.841,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 411.913,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 412.121,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 412.193,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 412.401,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 412.473,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 412.681,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 412.753,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 412.961,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 413.033,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 414.141,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 414.213,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 414.421,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 414.493,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 414.701,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 414.773,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 414.981,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 415.053,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 415.261,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 415.333,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 415.546,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 415.624,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 415.846,
+   "gain": 0.55
+  },
+  {
+   "name": "impact_med",
+   "at": 415.924,
+   "gain": 0.7
+  },
+  {
+   "name": "whoosh",
+   "at": 416.146,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 416.224,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 416.446,
+   "gain": 0.55
+  },
+  {
+   "name": "impact_med",
+   "at": 416.524,
+   "gain": 0.7
+  },
+  {
+   "name": "whoosh",
+   "at": 416.746,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 416.824,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 417.041,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 417.113,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 417.321,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 417.393,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 417.601,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 417.673,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 417.881,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 417.953,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 418.161,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 418.233,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 418.441,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 418.513,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 418.721,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 418.793,
+   "gain": 0.6
+  },
+  {
+   "name": "riser",
+   "at": 418.941,
+   "gain": 0.4
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 419.441,
+   "gain": 0.8
+  },
+  {
+   "name": "impact",
+   "at": 419.791,
+   "gain": 0.8
+  },
+  {
+   "name": "riser",
+   "at": 420.141,
+   "gain": 0.4
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 420.591,
+   "gain": 0.8
+  },
+  {
+   "name": "low_boom",
+   "at": 420.911,
+   "gain": 0.7
+  },
+  {
+   "name": "whoosh",
+   "at": 421.326,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 421.404,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 421.626,
+   "gain": 0.55
+  },
+  {
+   "name": "impact_med",
+   "at": 421.704,
+   "gain": 0.7
+  },
+  {
+   "name": "whoosh",
+   "at": 421.926,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 422.004,
+   "gain": 0.6
+  },
+  {
+   "name": "riser",
+   "at": 422.161,
+   "gain": 0.4
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 422.611,
+   "gain": 0.8
+  },
+  {
+   "name": "impact",
+   "at": 422.961,
+   "gain": 0.8
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 423.423,
+   "gain": 0.55
+  },
+  {
+   "name": "impact_med",
+   "at": 423.558,
+   "gain": 0.7
+  },
+  {
+   "name": "whoosh",
+   "at": 424.261,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 424.333,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 424.541,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 424.613,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 424.821,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 424.893,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 425.101,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 425.173,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 425.381,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 425.453,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 425.661,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 425.733,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 425.941,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 426.013,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 426.221,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 426.293,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 427.001,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 427.073,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 427.281,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 427.353,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 427.561,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 427.633,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 427.841,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 427.913,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 428.121,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 428.193,
+   "gain": 0.75
+  },
+  {
+   "name": "riser",
+   "at": 428.341,
+   "gain": 0.4
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 428.791,
+   "gain": 0.8
+  },
+  {
+   "name": "impact",
+   "at": 429.141,
+   "gain": 0.8
+  },
+  {
+   "name": "cloth_snap",
+   "at": 429.491,
+   "gain": 0.6
+  },
+  {
+   "name": "wood_knock",
+   "at": 429.916,
+   "gain": 0.7
+  },
+  {
+   "name": "land_heavy",
+   "at": 430.341,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 430.441,
+   "gain": 0.6
+  },
+  {
+   "name": "sword_ring",
+   "at": 430.661,
+   "gain": 0.6
+  },
+  {
+   "name": "impact_med",
+   "at": 431.861,
+   "gain": 0.8
+  },
+  {
+   "name": "cloth_snap",
+   "at": 432.461,
+   "gain": 0.6
+  },
+  {
+   "name": "wood_knock",
+   "at": 432.811,
+   "gain": 0.7
+  },
+  {
+   "name": "land_heavy",
+   "at": 433.161,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 433.321,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 433.393,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 433.601,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 433.673,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 433.881,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 433.953,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 434.161,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 434.233,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 434.441,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 434.513,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 434.721,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 434.793,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 435.001,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 435.073,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 435.286,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 435.364,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 435.586,
+   "gain": 0.55
+  },
+  {
+   "name": "impact_med",
+   "at": 435.664,
+   "gain": 0.7
+  },
+  {
+   "name": "whoosh",
+   "at": 435.886,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 435.964,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 436.186,
+   "gain": 0.55
+  },
+  {
+   "name": "impact_med",
+   "at": 436.264,
+   "gain": 0.7
+  },
+  {
+   "name": "whoosh",
+   "at": 436.486,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 436.564,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 437.233,
+   "gain": 0.55
+  },
+  {
+   "name": "impact",
+   "at": 437.368,
+   "gain": 0.85
+  },
+  {
+   "name": "land_heavy",
+   "at": 437.918,
+   "gain": 0.7
+  },
+  {
+   "name": "lamp_chime",
+   "at": 438.621,
+   "gain": 0.4
+  },
+  {
+   "name": "cloth_snap",
+   "at": 457.125,
+   "gain": 0.6
+  },
+  {
+   "name": "wood_knock",
+   "at": 457.475,
+   "gain": 0.7
+  },
+  {
+   "name": "land_heavy",
+   "at": 457.825,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 458.015,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 458.123,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 458.415,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 458.523,
+   "gain": 0.5
+  },
+  {
+   "name": "cloth_snap",
+   "at": 458.725,
+   "gain": 0.6
+  },
+  {
+   "name": "wood_knock",
+   "at": 459.15,
+   "gain": 0.7
+  },
+  {
+   "name": "land_heavy",
+   "at": 459.575,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 460.44,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 460.518,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 460.74,
+   "gain": 0.55
+  },
+  {
+   "name": "impact_med",
+   "at": 460.818,
+   "gain": 0.7
+  },
+  {
+   "name": "whoosh",
+   "at": 461.04,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 461.118,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 461.34,
+   "gain": 0.55
+  },
+  {
+   "name": "impact_med",
+   "at": 461.418,
+   "gain": 0.7
+  },
+  {
+   "name": "whoosh",
+   "at": 461.643,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 461.724,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 461.953,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 462.034,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 462.263,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 462.344,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 462.573,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 462.654,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 462.883,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 462.964,
+   "gain": 0.75
+  },
+  {
+   "name": "cloth_snap",
+   "at": 463.125,
+   "gain": 0.6
+  },
+  {
+   "name": "wood_knock",
+   "at": 463.475,
+   "gain": 0.7
+  },
+  {
+   "name": "land_heavy",
+   "at": 463.825,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 463.99,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 464.068,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 464.29,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 464.368,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 464.59,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 464.668,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 464.89,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 464.968,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 465.2,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 465.29,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 465.54,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 465.63,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 465.88,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 465.97,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 466.22,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 466.31,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 466.55,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 466.628,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 466.85,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 466.928,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 467.15,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 467.228,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 467.45,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 467.528,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 467.775,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 467.883,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 468.175,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 468.283,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 468.575,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 468.683,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 469.285,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 469.59,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 469.668,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 469.89,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 469.968,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 470.19,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 470.268,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 470.49,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 470.568,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 470.79,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 470.868,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 471.138,
+   "gain": 0.55
+  },
+  {
+   "name": "impact",
+   "at": 471.273,
+   "gain": 0.85
+  },
+  {
+   "name": "whoosh",
+   "at": 472.425,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 472.725,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 472.797,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 473.005,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 473.077,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 473.285,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 473.357,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 473.565,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 473.637,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 473.845,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 473.917,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 474.125,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 474.197,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 474.405,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 474.477,
+   "gain": 0.6
+  },
+  {
+   "name": "riser",
+   "at": 474.625,
+   "gain": 0.4
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 475.075,
+   "gain": 0.8
+  },
+  {
+   "name": "impact",
+   "at": 475.425,
+   "gain": 0.8
+  },
+  {
+   "name": "cloth_snap",
+   "at": 475.775,
+   "gain": 0.6
+  },
+  {
+   "name": "wood_knock",
+   "at": 476.125,
+   "gain": 0.7
+  },
+  {
+   "name": "land_heavy",
+   "at": 476.475,
+   "gain": 0.5
+  },
+  {
+   "name": "riser",
+   "at": 476.575,
+   "gain": 0.4
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 477.025,
+   "gain": 0.8
+  },
+  {
+   "name": "low_boom",
+   "at": 477.375,
+   "gain": 0.7
+  },
+  {
+   "name": "cloth_snap",
+   "at": 477.725,
+   "gain": 0.6
+  },
+  {
+   "name": "wood_knock",
+   "at": 478.15,
+   "gain": 0.7
+  },
+  {
+   "name": "land_heavy",
+   "at": 478.575,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 478.765,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 478.873,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 479.165,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 479.273,
+   "gain": 0.5
+  },
+  {
+   "name": "riser",
+   "at": 479.475,
+   "gain": 0.4
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 479.925,
+   "gain": 0.8
+  },
+  {
+   "name": "low_boom",
+   "at": 480.275,
+   "gain": 0.7
+  },
+  {
+   "name": "whoosh",
+   "at": 480.625,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 480.93,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 481.008,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 481.23,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 481.308,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 481.53,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 481.608,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 481.83,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 481.908,
+   "gain": 0.75
+  },
+  {
+   "name": "riser",
+   "at": 482.065,
+   "gain": 0.4
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 482.515,
+   "gain": 0.8
+  },
+  {
+   "name": "low_boom",
+   "at": 482.865,
+   "gain": 0.7
+  },
+  {
+   "name": "whoosh",
+   "at": 483.305,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 483.413,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 483.705,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 483.813,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 484.105,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 484.213,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 484.415,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 484.72,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 484.798,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 485.02,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 485.098,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 485.32,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 485.398,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 485.62,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 485.698,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 485.92,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 485.998,
+   "gain": 0.75
+  },
+  {
+   "name": "riser",
+   "at": 488.431,
+   "gain": 0.7
+  },
+  {
+   "name": "low_drone",
+   "at": 488.431,
+   "gain": 0.6
+  },
+  {
+   "name": "chime",
+   "at": 490.831,
+   "gain": 0.55
+  },
+  {
+   "name": "whoosh",
+   "at": 497.687,
+   "gain": 0.6
+  },
+  {
+   "name": "heartbeat",
+   "at": 497.887,
+   "gain": 0.6
+  },
+  {
+   "name": "snuff",
+   "at": 499.707,
+   "gain": 1.0
+  },
+  {
+   "name": "low_boom",
+   "at": 499.707,
+   "gain": 0.8
+  },
+  {
+   "name": "whoosh",
+   "at": 501.142,
+   "gain": 0.55
+  },
+  {
+   "name": "impact_med",
+   "at": 501.208,
+   "gain": 0.7
+  },
+  {
+   "name": "whoosh",
+   "at": 501.402,
+   "gain": 0.55
+  },
+  {
+   "name": "impact_med",
+   "at": 501.468,
+   "gain": 0.7
+  },
+  {
+   "name": "whoosh",
+   "at": 501.662,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 501.728,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 501.922,
+   "gain": 0.55
+  },
+  {
+   "name": "impact_med",
+   "at": 501.988,
+   "gain": 0.7
+  },
+  {
+   "name": "whoosh",
+   "at": 502.182,
+   "gain": 0.55
+  },
+  {
+   "name": "impact_med",
+   "at": 502.248,
+   "gain": 0.7
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 502.5,
+   "gain": 0.55
+  },
+  {
+   "name": "impact",
+   "at": 502.635,
+   "gain": 0.85
+  },
+  {
+   "name": "bubble",
+   "at": 502.987,
+   "gain": 0.9
+  },
+  {
+   "name": "whoosh",
+   "at": 502.987,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 503.352,
+   "gain": 0.55
+  },
+  {
+   "name": "impact",
+   "at": 503.502,
+   "gain": 0.85
+  },
+  {
+   "name": "land_heavy",
+   "at": 504.052,
+   "gain": 0.7
+  },
+  {
+   "name": "crowd_roar",
+   "at": 505.277,
+   "gain": 0.8
+  },
+  {
+   "name": "lamp_chime",
+   "at": 505.277,
+   "gain": 0.4
+  },
+  {
+   "name": "teapot",
+   "at": 675.037,
+   "gain": 0.4
+  },
+  {
+   "name": "lamp_chime",
+   "at": 688.037,
+   "gain": 0.4
+  },
+  {
+   "name": "snuff",
+   "at": 692.737,
+   "gain": 0.45
+  },
+  {
+   "name": "lamp_chime",
+   "at": 785.988,
+   "gain": 0.4
+  },
+  {
+   "name": "crowd_roar",
+   "at": 851.264,
+   "gain": 0.8
+  },
+  {
+   "name": "whoosh",
+   "at": 859.844,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 860.184,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 860.304,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 860.614,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 860.722,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 860.924,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 861.229,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 861.307,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 861.529,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 861.607,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 861.829,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 861.907,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 862.129,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 862.207,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 862.429,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 862.507,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 862.729,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 862.807,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 863.029,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 863.107,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 863.329,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 863.407,
+   "gain": 0.75
+  },
+  {
+   "name": "cloth_snap",
+   "at": 863.564,
+   "gain": 0.6
+  },
+  {
+   "name": "wood_knock",
+   "at": 863.989,
+   "gain": 0.7
+  },
+  {
+   "name": "land_heavy",
+   "at": 864.414,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 864.514,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 864.844,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 864.952,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 865.244,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 865.352,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 865.644,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 865.752,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 865.954,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 866.269,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 866.359,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 866.609,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 866.699,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 866.949,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 867.039,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 867.289,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 867.379,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 867.629,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 867.719,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 867.969,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 868.059,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 868.309,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 868.399,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 868.649,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 868.739,
+   "gain": 0.75
+  },
+  {
+   "name": "cloth_snap",
+   "at": 868.914,
+   "gain": 0.6
+  },
+  {
+   "name": "wood_knock",
+   "at": 869.339,
+   "gain": 0.7
+  },
+  {
+   "name": "land_heavy",
+   "at": 869.764,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 869.864,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 870.194,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 870.302,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 870.594,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 870.702,
+   "gain": 0.5
+  },
+  {
+   "name": "cloth_snap",
+   "at": 870.904,
+   "gain": 0.6
+  },
+  {
+   "name": "wood_knock",
+   "at": 871.254,
+   "gain": 0.7
+  },
+  {
+   "name": "land_heavy",
+   "at": 871.604,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 872.217,
+   "gain": 0.55
+  },
+  {
+   "name": "impact",
+   "at": 872.352,
+   "gain": 0.85
+  },
+  {
+   "name": "whoosh",
+   "at": 873.104,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 873.409,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 873.487,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 873.709,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 873.787,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 874.009,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 874.087,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 874.309,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 874.387,
+   "gain": 0.75
+  },
+  {
+   "name": "cloth_snap",
+   "at": 874.544,
+   "gain": 0.6
+  },
+  {
+   "name": "wood_knock",
+   "at": 874.969,
+   "gain": 0.7
+  },
+  {
+   "name": "land_heavy",
+   "at": 875.394,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 875.584,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 875.692,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 875.984,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 876.092,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 876.294,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 876.599,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 876.677,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 876.899,
+   "gain": 0.55
+  },
+  {
+   "name": "impact_med",
+   "at": 876.977,
+   "gain": 0.7
+  },
+  {
+   "name": "whoosh",
+   "at": 877.199,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 877.277,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 877.499,
+   "gain": 0.55
+  },
+  {
+   "name": "impact_med",
+   "at": 877.577,
+   "gain": 0.7
+  },
+  {
+   "name": "cloth_snap",
+   "at": 877.734,
+   "gain": 0.6
+  },
+  {
+   "name": "wood_knock",
+   "at": 878.084,
+   "gain": 0.7
+  },
+  {
+   "name": "land_heavy",
+   "at": 878.434,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 878.624,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 878.732,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 879.024,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 879.132,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 879.424,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 879.532,
+   "gain": 0.5
+  },
+  {
+   "name": "riser",
+   "at": 880.134,
+   "gain": 0.4
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 880.584,
+   "gain": 0.8
+  },
+  {
+   "name": "low_boom",
+   "at": 880.934,
+   "gain": 0.7
+  },
+  {
+   "name": "whoosh",
+   "at": 882.184,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 882.484,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 882.556,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 882.764,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 882.836,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 883.044,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 883.116,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 883.324,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 883.396,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 883.604,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 883.676,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 883.884,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 883.956,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 884.164,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 884.236,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 884.444,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 884.516,
+   "gain": 0.75
+  },
+  {
+   "name": "cloth_snap",
+   "at": 884.664,
+   "gain": 0.6
+  },
+  {
+   "name": "wood_knock",
+   "at": 885.089,
+   "gain": 0.7
+  },
+  {
+   "name": "land_heavy",
+   "at": 885.514,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 886.514,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 886.829,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 886.919,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 887.169,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 887.259,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 887.509,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 887.599,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 887.849,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 887.939,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 888.189,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 888.279,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 888.529,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 888.619,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 888.869,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 888.959,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 889.224,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 889.332,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 889.624,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 889.732,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 890.024,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 890.132,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 890.334,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 890.639,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 890.717,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 890.939,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 891.017,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 891.239,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 891.317,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 891.539,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 891.617,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 891.839,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 891.917,
+   "gain": 0.75
+  },
+  {
+   "name": "riser",
+   "at": 892.474,
+   "gain": 0.4
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 892.924,
+   "gain": 0.8
+  },
+  {
+   "name": "low_boom",
+   "at": 893.274,
+   "gain": 0.7
+  },
+  {
+   "name": "whoosh",
+   "at": 893.714,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 893.822,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 894.114,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 894.222,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 894.514,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 894.622,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 895.224,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 895.529,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 895.607,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 895.829,
+   "gain": 0.55
+  },
+  {
+   "name": "impact_med",
+   "at": 895.907,
+   "gain": 0.7
+  },
+  {
+   "name": "whoosh",
+   "at": 896.129,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 896.207,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 896.429,
+   "gain": 0.55
+  },
+  {
+   "name": "impact_med",
+   "at": 896.507,
+   "gain": 0.7
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 896.777,
+   "gain": 0.55
+  },
+  {
+   "name": "impact",
+   "at": 896.912,
+   "gain": 0.85
+  },
+  {
+   "name": "whoosh",
+   "at": 898.064,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 898.364,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 898.436,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 898.644,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 898.716,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 898.924,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 898.996,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 899.204,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 899.276,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 899.484,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 899.556,
+   "gain": 0.75
+  },
+  {
+   "name": "cloth_snap",
+   "at": 899.704,
+   "gain": 0.6
+  },
+  {
+   "name": "wood_knock",
+   "at": 900.054,
+   "gain": 0.7
+  },
+  {
+   "name": "land_heavy",
+   "at": 900.404,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 900.504,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 900.809,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 900.887,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 901.109,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 901.187,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 901.409,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 901.487,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 901.709,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 901.787,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 902.009,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 902.087,
+   "gain": 0.75
+  },
+  {
+   "name": "wind_burst",
+   "at": 902.244,
+   "gain": 0.8
+  },
+  {
+   "name": "cloth_snap",
+   "at": 902.244,
+   "gain": 0.5
+  },
+  {
+   "name": "land_heavy",
+   "at": 903.144,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 903.257,
+   "gain": 0.55
+  },
+  {
+   "name": "impact",
+   "at": 903.392,
+   "gain": 0.85
+  },
+  {
+   "name": "cloth_snap",
+   "at": 914.157,
+   "gain": 0.6
+  },
+  {
+   "name": "wood_knock",
+   "at": 914.582,
+   "gain": 0.7
+  },
+  {
+   "name": "land_heavy",
+   "at": 915.007,
+   "gain": 0.5
+  },
+  {
+   "name": "cloth_snap",
+   "at": 915.607,
+   "gain": 0.6
+  },
+  {
+   "name": "wood_knock",
+   "at": 916.032,
+   "gain": 0.7
+  },
+  {
+   "name": "land_heavy",
+   "at": 916.457,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 916.557,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 916.857,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 916.929,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 917.137,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 917.209,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 917.417,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 917.489,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 917.697,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 917.769,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 917.977,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 918.049,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 918.257,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 918.329,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 918.567,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 918.675,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 918.967,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 919.075,
+   "gain": 0.5
+  },
+  {
+   "name": "riser",
+   "at": 919.277,
+   "gain": 0.4
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 919.727,
+   "gain": 0.8
+  },
+  {
+   "name": "impact",
+   "at": 920.077,
+   "gain": 0.8
+  },
+  {
+   "name": "cloth_snap",
+   "at": 920.427,
+   "gain": 0.6
+  },
+  {
+   "name": "wood_knock",
+   "at": 920.852,
+   "gain": 0.7
+  },
+  {
+   "name": "land_heavy",
+   "at": 921.277,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 921.377,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 921.707,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 921.815,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 922.107,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 922.215,
+   "gain": 0.5
+  },
+  {
+   "name": "cloth_snap",
+   "at": 922.417,
+   "gain": 0.6
+  },
+  {
+   "name": "wood_knock",
+   "at": 922.842,
+   "gain": 0.7
+  },
+  {
+   "name": "land_heavy",
+   "at": 923.267,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 923.767,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 924.119,
+   "gain": 0.55
+  },
+  {
+   "name": "impact",
+   "at": 924.254,
+   "gain": 0.85
+  },
+  {
+   "name": "whoosh",
+   "at": 925.007,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 925.307,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 925.379,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 925.587,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 925.659,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 925.867,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 925.939,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 926.147,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 926.219,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 926.427,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 926.499,
+   "gain": 0.75
+  },
+  {
+   "name": "riser",
+   "at": 926.647,
+   "gain": 0.4
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 927.097,
+   "gain": 0.8
+  },
+  {
+   "name": "impact",
+   "at": 927.447,
+   "gain": 0.8
+  },
+  {
+   "name": "whoosh",
+   "at": 927.864,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 927.945,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 928.174,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 928.255,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 928.484,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 928.565,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 928.794,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 928.875,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 929.104,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 929.185,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 929.414,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 929.495,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 929.724,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 929.805,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 930.034,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 930.115,
+   "gain": 0.75
+  },
+  {
+   "name": "sword_ring",
+   "at": 930.277,
+   "gain": 0.6
+  },
+  {
+   "name": "impact_med",
+   "at": 931.877,
+   "gain": 0.8
+  },
+  {
+   "name": "whoosh",
+   "at": 932.477,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 932.777,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 932.849,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 933.057,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 933.129,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 933.337,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 933.409,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 933.617,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 933.689,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 933.897,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 933.969,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 934.177,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 934.249,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 934.457,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 934.529,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 934.737,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 934.809,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 935.047,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 935.155,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 935.447,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 935.555,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 935.847,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 935.955,
+   "gain": 0.5
+  },
+  {
+   "name": "cloth_snap",
+   "at": 936.157,
+   "gain": 0.6
+  },
+  {
+   "name": "wood_knock",
+   "at": 936.507,
+   "gain": 0.7
+  },
+  {
+   "name": "land_heavy",
+   "at": 936.857,
+   "gain": 0.5
+  },
+  {
+   "name": "riser",
+   "at": 936.957,
+   "gain": 0.4
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 937.407,
+   "gain": 0.8
+  },
+  {
+   "name": "low_boom",
+   "at": 937.757,
+   "gain": 0.7
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 938.219,
+   "gain": 0.55
+  },
+  {
+   "name": "impact_med",
+   "at": 938.354,
+   "gain": 0.7
+  },
+  {
+   "name": "riser",
+   "at": 938.997,
+   "gain": 0.4
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 939.447,
+   "gain": 0.8
+  },
+  {
+   "name": "low_boom",
+   "at": 939.797,
+   "gain": 0.7
+  },
+  {
+   "name": "whoosh",
+   "at": 940.847,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 941.199,
+   "gain": 0.55
+  },
+  {
+   "name": "impact",
+   "at": 941.334,
+   "gain": 0.85
+  },
+  {
+   "name": "cloth_snap",
+   "at": 942.087,
+   "gain": 0.6
+  },
+  {
+   "name": "wood_knock",
+   "at": 942.512,
+   "gain": 0.7
+  },
+  {
+   "name": "land_heavy",
+   "at": 942.937,
+   "gain": 0.5
+  },
+  {
+   "name": "riser",
+   "at": 943.037,
+   "gain": 0.4
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 943.487,
+   "gain": 0.8
+  },
+  {
+   "name": "low_boom",
+   "at": 943.837,
+   "gain": 0.7
+  },
+  {
+   "name": "whoosh",
+   "at": 944.752,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 944.83,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 945.052,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 945.13,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 945.352,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 945.43,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 945.652,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 945.73,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 945.952,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 946.03,
+   "gain": 0.75
+  },
+  {
+   "name": "riser",
+   "at": 946.187,
+   "gain": 0.4
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 946.637,
+   "gain": 0.8
+  },
+  {
+   "name": "impact",
+   "at": 946.987,
+   "gain": 0.8
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 947.449,
+   "gain": 0.55
+  },
+  {
+   "name": "impact_med",
+   "at": 947.584,
+   "gain": 0.7
+  },
+  {
+   "name": "riser",
+   "at": 948.227,
+   "gain": 0.4
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 948.677,
+   "gain": 0.8
+  },
+  {
+   "name": "low_boom",
+   "at": 949.027,
+   "gain": 0.7
+  },
+  {
+   "name": "whoosh",
+   "at": 950.277,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 950.582,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 950.66,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 950.882,
+   "gain": 0.55
+  },
+  {
+   "name": "impact_med",
+   "at": 950.96,
+   "gain": 0.7
+  },
+  {
+   "name": "whoosh",
+   "at": 951.182,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 951.26,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 951.482,
+   "gain": 0.55
+  },
+  {
+   "name": "impact_med",
+   "at": 951.56,
+   "gain": 0.7
+  },
+  {
+   "name": "whoosh",
+   "at": 951.784,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 951.865,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 952.094,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 952.175,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 952.404,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 952.485,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 952.714,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 952.795,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 953.024,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 953.105,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 953.334,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 953.415,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 953.644,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 953.725,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 953.954,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 954.035,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 955.164,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 955.245,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 955.474,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 955.555,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 955.784,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 955.865,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 956.094,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 956.175,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 956.404,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 956.485,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 956.737,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 956.845,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 957.137,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 957.245,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 957.537,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 957.645,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 957.847,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 958.152,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 958.23,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 958.452,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 958.53,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 958.752,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 958.83,
+   "gain": 0.75
+  },
+  {
+   "name": "riser",
+   "at": 958.987,
+   "gain": 0.4
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 959.437,
+   "gain": 0.8
+  },
+  {
+   "name": "impact",
+   "at": 959.787,
+   "gain": 0.8
+  },
+  {
+   "name": "whoosh",
+   "at": 960.137,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 960.444,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 960.525,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 960.754,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 960.835,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 961.064,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 961.145,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 961.374,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 961.455,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 961.684,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 961.765,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 961.994,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 962.075,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 962.304,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 962.385,
+   "gain": 0.6
+  },
+  {
+   "name": "cloth_snap",
+   "at": 962.547,
+   "gain": 0.6
+  },
+  {
+   "name": "wood_knock",
+   "at": 962.972,
+   "gain": 0.7
+  },
+  {
+   "name": "land_heavy",
+   "at": 963.397,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 963.997,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 964.304,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 964.385,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 964.614,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 964.695,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 964.924,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 965.005,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 965.234,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 965.315,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 965.542,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 965.62,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 965.842,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 965.92,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 966.142,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 966.22,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 966.442,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 966.52,
+   "gain": 0.75
+  },
+  {
+   "name": "riser",
+   "at": 973.49,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 974.36,
+   "gain": 0.55
+  },
+  {
+   "name": "impact_med",
+   "at": 974.444,
+   "gain": 0.7
+  },
+  {
+   "name": "whoosh",
+   "at": 974.68,
+   "gain": 0.55
+  },
+  {
+   "name": "impact_med",
+   "at": 974.764,
+   "gain": 0.7
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 975.035,
+   "gain": 0.55
+  },
+  {
+   "name": "impact",
+   "at": 975.161,
+   "gain": 0.85
+  },
+  {
+   "name": "land_heavy",
+   "at": 975.711,
+   "gain": 0.7
+  },
+  {
+   "name": "crowd_hush",
+   "at": 975.5,
+   "gain": 0.6
+  },
+  {
+   "name": "gong",
+   "at": 982.56,
+   "gain": 0.9
+  },
+  {
+   "name": "crowd_roar",
+   "at": 982.56,
+   "gain": 0.9
+  },
+  {
+   "name": "footsteps",
+   "at": 1004.211,
+   "gain": 0.6
+  },
+  {
+   "name": "gong",
+   "at": 1037.373,
+   "gain": 0.7
+  },
+  {
+   "name": "chime",
+   "at": 1039.073,
+   "gain": 0.55
+  },
+  {
+   "name": "crowd_hush",
+   "at": 1054.316,
+   "gain": 0.6
+  },
+  {
+   "name": "drip",
+   "at": 1065.283,
+   "gain": 0.9
+  },
+  {
+   "name": "low_drone",
+   "at": 1082.344,
+   "gain": 0.8
+  },
+  {
+   "name": "water_whip",
+   "at": 1082.344,
+   "gain": 0.8
+  },
+  {
+   "name": "sword_draw",
+   "at": 1098.697,
+   "gain": 0.9
+  },
+  {
+   "name": "whoosh",
+   "at": 1099.297,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 1099.617,
+   "gain": 0.55
+  },
+  {
+   "name": "impact_med",
+   "at": 1099.713,
+   "gain": 0.7
+  },
+  {
+   "name": "whoosh",
+   "at": 1099.897,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1100.227,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 1100.335,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1100.602,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 1100.68,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1100.902,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 1100.98,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1101.202,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 1101.28,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1101.502,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 1101.58,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1101.802,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 1101.88,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1102.102,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 1102.18,
+   "gain": 0.75
+  },
+  {
+   "name": "cloth_snap",
+   "at": 1102.337,
+   "gain": 0.6
+  },
+  {
+   "name": "sword_clash",
+   "at": 1102.687,
+   "gain": 0.7
+  },
+  {
+   "name": "land_heavy",
+   "at": 1103.037,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 1103.204,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 1103.285,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1103.514,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 1103.595,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1103.824,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 1103.905,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1104.134,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 1104.215,
+   "gain": 0.6
+  },
+  {
+   "name": "cloth_snap",
+   "at": 1104.377,
+   "gain": 0.6
+  },
+  {
+   "name": "sword_clash",
+   "at": 1104.727,
+   "gain": 0.7
+  },
+  {
+   "name": "land_heavy",
+   "at": 1105.077,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 1105.289,
+   "gain": 0.55
+  },
+  {
+   "name": "impact_med",
+   "at": 1105.424,
+   "gain": 0.7
+  },
+  {
+   "name": "whoosh",
+   "at": 1106.067,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1106.372,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 1106.45,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1106.672,
+   "gain": 0.55
+  },
+  {
+   "name": "impact_med",
+   "at": 1106.75,
+   "gain": 0.7
+  },
+  {
+   "name": "whoosh",
+   "at": 1106.972,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 1107.05,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1107.272,
+   "gain": 0.55
+  },
+  {
+   "name": "impact_med",
+   "at": 1107.35,
+   "gain": 0.7
+  },
+  {
+   "name": "whoosh",
+   "at": 1107.597,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 1107.705,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 1107.997,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 1108.105,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 1108.307,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1108.612,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 1108.69,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1108.912,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 1108.99,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1109.212,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 1109.29,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 1109.512,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 1109.59,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1109.812,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 1109.89,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1110.047,
+   "gain": 0.6
+  },
+  {
+   "name": "sword_ring",
+   "at": 1110.267,
+   "gain": 0.6
+  },
+  {
+   "name": "impact_med",
+   "at": 1111.467,
+   "gain": 0.8
+  },
+  {
+   "name": "whoosh",
+   "at": 1112.467,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 1112.819,
+   "gain": 0.55
+  },
+  {
+   "name": "impact_med",
+   "at": 1112.954,
+   "gain": 0.7
+  },
+  {
+   "name": "whoosh",
+   "at": 1113.597,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1113.912,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 1114.002,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1114.252,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 1114.342,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1114.592,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 1114.682,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1114.932,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 1115.022,
+   "gain": 0.6
+  },
+  {
+   "name": "cloth_snap",
+   "at": 1115.197,
+   "gain": 0.6
+  },
+  {
+   "name": "sword_clash",
+   "at": 1115.622,
+   "gain": 0.7
+  },
+  {
+   "name": "land_heavy",
+   "at": 1116.047,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 1116.147,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1116.462,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 1116.552,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1116.802,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 1116.892,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1117.142,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 1117.232,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1117.482,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 1117.572,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1117.822,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 1117.912,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1118.162,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 1118.252,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1118.502,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 1118.592,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1118.842,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 1118.932,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 1119.219,
+   "gain": 0.55
+  },
+  {
+   "name": "impact",
+   "at": 1119.354,
+   "gain": 0.85
+  },
+  {
+   "name": "whoosh",
+   "at": 1120.107,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1120.412,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 1120.49,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1120.712,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 1120.79,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1121.012,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 1121.09,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1121.312,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 1121.39,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1121.612,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 1121.69,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 1121.959,
+   "gain": 0.55
+  },
+  {
+   "name": "impact",
+   "at": 1122.094,
+   "gain": 0.85
+  },
+  {
+   "name": "whoosh",
+   "at": 1122.847,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1123.147,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 1123.219,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1123.427,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 1123.499,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1123.707,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 1123.779,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1123.987,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 1124.059,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1124.267,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 1124.339,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1124.577,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 1124.685,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 1124.977,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 1125.085,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 1125.287,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1125.627,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 1125.747,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 1126.527,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 1126.599,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1126.807,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 1126.879,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1127.087,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 1127.159,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1127.367,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 1127.439,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1127.647,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 1127.719,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1127.927,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 1127.999,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1128.207,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 1128.279,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1128.517,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 1128.625,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 1128.917,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 1129.025,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 1129.317,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 1129.425,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 1129.627,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 1129.979,
+   "gain": 0.55
+  },
+  {
+   "name": "impact",
+   "at": 1130.114,
+   "gain": 0.85
+  },
+  {
+   "name": "whoosh",
+   "at": 1130.867,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 1131.207,
+   "gain": 0.55
+  },
+  {
+   "name": "impact",
+   "at": 1131.327,
+   "gain": 0.85
+  },
+  {
+   "name": "land_heavy",
+   "at": 1131.877,
+   "gain": 0.7
+  },
+  {
+   "name": "whoosh",
+   "at": 1131.657,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 1132.002,
+   "gain": 0.55
+  },
+  {
+   "name": "impact",
+   "at": 1132.128,
+   "gain": 0.85
+  },
+  {
+   "name": "land_heavy",
+   "at": 1132.678,
+   "gain": 0.7
+  },
+  {
+   "name": "riser",
+   "at": 1136.223,
+   "gain": 0.8
+  },
+  {
+   "name": "glitch",
+   "at": 1136.623,
+   "gain": 0.55
+  },
+  {
+   "name": "riser",
+   "at": 1149.312,
+   "gain": 0.4
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 1149.912,
+   "gain": 0.8
+  },
+  {
+   "name": "impact",
+   "at": 1150.312,
+   "gain": 0.8
+  },
+  {
+   "name": "riser",
+   "at": 1150.662,
+   "gain": 0.4
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 1151.162,
+   "gain": 0.8
+  },
+  {
+   "name": "low_boom",
+   "at": 1151.512,
+   "gain": 0.7
+  },
+  {
+   "name": "whoosh",
+   "at": 1151.862,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 1152.215,
+   "gain": 0.55
+  },
+  {
+   "name": "impact",
+   "at": 1152.35,
+   "gain": 0.85
+  },
+  {
+   "name": "whoosh",
+   "at": 1152.702,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 1153.055,
+   "gain": 0.55
+  },
+  {
+   "name": "impact_med",
+   "at": 1153.19,
+   "gain": 0.7
+  },
+  {
+   "name": "whoosh",
+   "at": 1154.232,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1154.537,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1154.615,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1154.837,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1154.915,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1155.137,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 1155.215,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 1155.432,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 1155.504,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1155.712,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1155.784,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1155.992,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1156.064,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1156.272,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 1156.344,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1157.082,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 1157.19,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 1157.482,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 1157.59,
+   "gain": 0.5
+  },
+  {
+   "name": "riser",
+   "at": 1157.792,
+   "gain": 0.4
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 1158.242,
+   "gain": 0.8
+  },
+  {
+   "name": "low_boom",
+   "at": 1158.592,
+   "gain": 0.7
+  },
+  {
+   "name": "whoosh",
+   "at": 1158.942,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1159.247,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1159.325,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1159.547,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 1159.625,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1159.847,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1159.925,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1160.147,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 1160.225,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1160.447,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1160.525,
+   "gain": 0.75
+  },
+  {
+   "name": "sword_ring",
+   "at": 1160.682,
+   "gain": 0.6
+  },
+  {
+   "name": "impact_med",
+   "at": 1162.282,
+   "gain": 0.8
+  },
+  {
+   "name": "cloth_snap",
+   "at": 1162.882,
+   "gain": 0.6
+  },
+  {
+   "name": "wood_knock",
+   "at": 1163.307,
+   "gain": 0.7
+  },
+  {
+   "name": "land_heavy",
+   "at": 1163.732,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 1164.332,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1164.662,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 1164.77,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 1165.062,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 1165.17,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 1165.462,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 1165.57,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 1177.438,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1177.743,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 1177.821,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1178.043,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1178.121,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1178.343,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1178.421,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1178.643,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 1178.721,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1178.943,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1179.021,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1179.243,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1179.321,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1179.543,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 1179.621,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1179.843,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1179.921,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1180.143,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1180.221,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1180.443,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1180.521,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1180.743,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 1180.821,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 1181.043,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1181.121,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1181.343,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1181.421,
+   "gain": 0.75
+  },
+  {
+   "name": "cloth_snap",
+   "at": 1181.578,
+   "gain": 0.6
+  },
+  {
+   "name": "wood_knock",
+   "at": 1182.003,
+   "gain": 0.7
+  },
+  {
+   "name": "land_heavy",
+   "at": 1182.428,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 1182.528,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1182.836,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 1182.917,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1183.146,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1183.227,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1183.456,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1183.537,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1183.766,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 1183.847,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1184.076,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1184.157,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1184.386,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1184.467,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1184.718,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 1184.826,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 1185.118,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 1185.226,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 1185.428,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 1185.781,
+   "gain": 0.55
+  },
+  {
+   "name": "impact_med",
+   "at": 1185.916,
+   "gain": 0.7
+  },
+  {
+   "name": "cloth_snap",
+   "at": 1186.958,
+   "gain": 0.6
+  },
+  {
+   "name": "wood_knock",
+   "at": 1187.308,
+   "gain": 0.7
+  },
+  {
+   "name": "land_heavy",
+   "at": 1187.658,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 1188.458,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1188.763,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1188.841,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1189.063,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1189.141,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1189.363,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 1189.441,
+   "gain": 0.5
+  },
+  {
+   "name": "riser",
+   "at": 1189.598,
+   "gain": 0.4
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 1190.048,
+   "gain": 0.8
+  },
+  {
+   "name": "low_boom",
+   "at": 1190.398,
+   "gain": 0.7
+  },
+  {
+   "name": "cloth_snap",
+   "at": 1190.748,
+   "gain": 0.6
+  },
+  {
+   "name": "wood_knock",
+   "at": 1191.173,
+   "gain": 0.7
+  },
+  {
+   "name": "land_heavy",
+   "at": 1191.598,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 1191.773,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 1191.863,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1192.113,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1192.203,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1192.453,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1192.543,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1192.793,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 1192.883,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1193.133,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1193.223,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 1193.511,
+   "gain": 0.55
+  },
+  {
+   "name": "impact_med",
+   "at": 1193.646,
+   "gain": 0.7
+  },
+  {
+   "name": "whoosh",
+   "at": 1194.288,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1194.596,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 1194.677,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1194.906,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1194.987,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1195.216,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1195.297,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1195.526,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 1195.607,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1195.836,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1195.917,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1196.146,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1196.227,
+   "gain": 0.75
+  },
+  {
+   "name": "cloth_snap",
+   "at": 1196.388,
+   "gain": 0.6
+  },
+  {
+   "name": "wood_knock",
+   "at": 1196.738,
+   "gain": 0.7
+  },
+  {
+   "name": "land_heavy",
+   "at": 1197.088,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 1197.188,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1197.496,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 1197.577,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1197.806,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1197.887,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1198.116,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1198.197,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1198.426,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 1198.507,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1198.736,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1198.817,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1199.043,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1199.121,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1199.343,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 1199.421,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1199.643,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1199.721,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1199.943,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 1200.021,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1200.638,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 1200.71,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1200.918,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1200.99,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1201.198,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1201.27,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1201.478,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 1201.55,
+   "gain": 0.6
+  },
+  {
+   "name": "riser",
+   "at": 1208.133,
+   "gain": 0.4
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 1208.583,
+   "gain": 0.8
+  },
+  {
+   "name": "low_boom",
+   "at": 1208.933,
+   "gain": 0.7
+  },
+  {
+   "name": "cloth_snap",
+   "at": 1209.283,
+   "gain": 0.6
+  },
+  {
+   "name": "wood_knock",
+   "at": 1209.708,
+   "gain": 0.7
+  },
+  {
+   "name": "land_heavy",
+   "at": 1210.133,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 1210.233,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1210.538,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1210.616,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1210.838,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 1210.916,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1211.138,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1211.216,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1211.438,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 1211.516,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1211.738,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1211.816,
+   "gain": 0.75
+  },
+  {
+   "name": "riser",
+   "at": 1211.973,
+   "gain": 0.4
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 1212.423,
+   "gain": 0.8
+  },
+  {
+   "name": "low_boom",
+   "at": 1212.773,
+   "gain": 0.7
+  },
+  {
+   "name": "whoosh",
+   "at": 1213.183,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 1213.255,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1213.463,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1213.535,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1213.743,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1213.815,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1214.023,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 1214.095,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1214.333,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 1214.441,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 1214.733,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 1214.841,
+   "gain": 0.5
+  },
+  {
+   "name": "riser",
+   "at": 1215.043,
+   "gain": 0.4
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 1215.493,
+   "gain": 0.8
+  },
+  {
+   "name": "low_boom",
+   "at": 1215.843,
+   "gain": 0.7
+  },
+  {
+   "name": "whoosh",
+   "at": 1216.193,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1216.498,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1216.576,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1216.798,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 1216.876,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1217.098,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1217.176,
+   "gain": 0.75
+  },
+  {
+   "name": "riser",
+   "at": 1217.333,
+   "gain": 0.4
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 1217.783,
+   "gain": 0.8
+  },
+  {
+   "name": "low_boom",
+   "at": 1218.133,
+   "gain": 0.7
+  },
+  {
+   "name": "whoosh",
+   "at": 1219.473,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 1219.581,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 1219.873,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 1219.981,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 1220.273,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 1220.381,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 1220.583,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1220.888,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1220.966,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1221.188,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1221.266,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1221.488,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 1221.566,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 1221.788,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1221.866,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1222.088,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1222.166,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1222.413,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 1222.521,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 1222.813,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 1222.921,
+   "gain": 0.5
+  },
+  {
+   "name": "riser",
+   "at": 1223.523,
+   "gain": 0.4
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 1223.973,
+   "gain": 0.8
+  },
+  {
+   "name": "low_boom",
+   "at": 1224.323,
+   "gain": 0.7
+  },
+  {
+   "name": "whoosh",
+   "at": 1224.673,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 1225.038,
+   "gain": 0.55
+  },
+  {
+   "name": "impact",
+   "at": 1225.188,
+   "gain": 0.85
+  },
+  {
+   "name": "land_heavy",
+   "at": 1225.738,
+   "gain": 0.7
+  },
+  {
+   "name": "glitch",
+   "at": 1225.563,
+   "gain": 0.55
+  },
+  {
+   "name": "wind_burst",
+   "at": 1228.921,
+   "gain": 0.9
+  },
+  {
+   "name": "impact_med",
+   "at": 1230.321,
+   "gain": 0.7
+  },
+  {
+   "name": "whoosh",
+   "at": 1228.921,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1229.226,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1229.304,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1229.526,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1229.604,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1229.826,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 1229.904,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 1230.126,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1230.204,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1230.436,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 1230.526,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1230.776,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1230.866,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1231.116,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1231.206,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1231.456,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 1231.546,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1231.796,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1231.886,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1232.136,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1232.226,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1232.476,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 1232.566,
+   "gain": 0.6
+  },
+  {
+   "name": "cloth_snap",
+   "at": 1232.741,
+   "gain": 0.6
+  },
+  {
+   "name": "wood_knock",
+   "at": 1233.166,
+   "gain": 0.7
+  },
+  {
+   "name": "land_heavy",
+   "at": 1233.591,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 1233.758,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 1233.839,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1234.068,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1234.149,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1234.378,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1234.459,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1234.688,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 1234.769,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1234.998,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1235.079,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1235.308,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1235.389,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1235.618,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 1235.699,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1235.928,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1236.009,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 1236.283,
+   "gain": 0.55
+  },
+  {
+   "name": "impact_med",
+   "at": 1236.418,
+   "gain": 0.7
+  },
+  {
+   "name": "cloth_snap",
+   "at": 1237.061,
+   "gain": 0.6
+  },
+  {
+   "name": "wood_knock",
+   "at": 1237.411,
+   "gain": 0.7
+  },
+  {
+   "name": "land_heavy",
+   "at": 1237.761,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 1237.951,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 1238.059,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 1238.351,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 1238.459,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 1238.661,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1238.966,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1239.044,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1239.266,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 1239.344,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1239.566,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1239.644,
+   "gain": 0.75
+  },
+  {
+   "name": "cloth_snap",
+   "at": 1240.501,
+   "gain": 0.6
+  },
+  {
+   "name": "wood_knock",
+   "at": 1240.926,
+   "gain": 0.7
+  },
+  {
+   "name": "land_heavy",
+   "at": 1241.351,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 1241.516,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 1241.594,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1241.816,
+   "gain": 0.55
+  },
+  {
+   "name": "impact_med",
+   "at": 1241.894,
+   "gain": 0.7
+  },
+  {
+   "name": "whoosh",
+   "at": 1242.116,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 1242.194,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1242.416,
+   "gain": 0.55
+  },
+  {
+   "name": "impact_med",
+   "at": 1242.494,
+   "gain": 0.7
+  },
+  {
+   "name": "cloth_snap",
+   "at": 1243.551,
+   "gain": 0.6
+  },
+  {
+   "name": "wood_knock",
+   "at": 1243.976,
+   "gain": 0.7
+  },
+  {
+   "name": "land_heavy",
+   "at": 1244.401,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 1244.576,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 1244.666,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1244.916,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1245.006,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1245.256,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1245.346,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1245.596,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 1245.686,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1245.936,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1246.026,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1246.276,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1246.366,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1246.616,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 1246.706,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1246.956,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1247.046,
+   "gain": 0.75
+  },
+  {
+   "name": "cloth_snap",
+   "at": 1247.221,
+   "gain": 0.6
+  },
+  {
+   "name": "wood_knock",
+   "at": 1247.571,
+   "gain": 0.7
+  },
+  {
+   "name": "land_heavy",
+   "at": 1247.921,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 1248.021,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1248.351,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 1248.459,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 1248.751,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 1248.859,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 1249.061,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1249.366,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 1249.444,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1249.666,
+   "gain": 0.55
+  },
+  {
+   "name": "impact_med",
+   "at": 1249.744,
+   "gain": 0.7
+  },
+  {
+   "name": "whoosh",
+   "at": 1249.966,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 1250.044,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1250.266,
+   "gain": 0.55
+  },
+  {
+   "name": "impact_med",
+   "at": 1250.344,
+   "gain": 0.7
+  },
+  {
+   "name": "cloth_snap",
+   "at": 1250.901,
+   "gain": 0.6
+  },
+  {
+   "name": "wood_knock",
+   "at": 1251.326,
+   "gain": 0.7
+  },
+  {
+   "name": "land_heavy",
+   "at": 1251.751,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 1251.851,
+   "gain": 0.6
+  },
+  {
+   "name": "sword_ring",
+   "at": 1252.071,
+   "gain": 0.6
+  },
+  {
+   "name": "impact_med",
+   "at": 1253.271,
+   "gain": 0.8
+  },
+  {
+   "name": "riser",
+   "at": 1253.871,
+   "gain": 0.4
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 1254.321,
+   "gain": 0.8
+  },
+  {
+   "name": "low_boom",
+   "at": 1254.671,
+   "gain": 0.7
+  },
+  {
+   "name": "whoosh",
+   "at": 1255.021,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 1255.373,
+   "gain": 0.55
+  },
+  {
+   "name": "impact_med",
+   "at": 1255.508,
+   "gain": 0.7
+  },
+  {
+   "name": "cloth_snap",
+   "at": 1256.151,
+   "gain": 0.6
+  },
+  {
+   "name": "wood_knock",
+   "at": 1256.576,
+   "gain": 0.7
+  },
+  {
+   "name": "land_heavy",
+   "at": 1257.001,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 1257.191,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 1257.299,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 1257.591,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 1257.699,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 1257.901,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1258.216,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 1258.306,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1258.556,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1258.646,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1258.896,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1258.986,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1259.236,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 1259.326,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1259.576,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1259.666,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1259.916,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1260.006,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1260.256,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 1260.346,
+   "gain": 0.6
+  },
+  {
+   "name": "cloth_snap",
+   "at": 1260.521,
+   "gain": 0.6
+  },
+  {
+   "name": "wood_knock",
+   "at": 1260.871,
+   "gain": 0.7
+  },
+  {
+   "name": "land_heavy",
+   "at": 1261.221,
+   "gain": 0.5
+  },
+  {
+   "name": "riser",
+   "at": 1261.321,
+   "gain": 0.4
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 1261.771,
+   "gain": 0.8
+  },
+  {
+   "name": "impact",
+   "at": 1262.121,
+   "gain": 0.8
+  },
+  {
+   "name": "whoosh",
+   "at": 1262.471,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1262.771,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 1262.843,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1263.051,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1263.123,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1263.331,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1263.403,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1263.611,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 1263.683,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1263.891,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1263.963,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1264.171,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1264.243,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 1264.503,
+   "gain": 0.55
+  },
+  {
+   "name": "impact_med",
+   "at": 1264.638,
+   "gain": 0.7
+  },
+  {
+   "name": "glitch",
+   "at": 1264.881,
+   "gain": 0.55
+  },
+  {
+   "name": "cloth_snap",
+   "at": 1266.281,
+   "gain": 0.6
+  },
+  {
+   "name": "wood_knock",
+   "at": 1266.706,
+   "gain": 0.7
+  },
+  {
+   "name": "land_heavy",
+   "at": 1267.131,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 1267.231,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 1267.583,
+   "gain": 0.55
+  },
+  {
+   "name": "impact",
+   "at": 1267.718,
+   "gain": 0.85
+  },
+  {
+   "name": "whoosh",
+   "at": 1268.471,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1268.801,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 1268.909,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 1269.201,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 1269.309,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 1269.511,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1269.811,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 1269.883,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1270.091,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1270.163,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1270.371,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1270.443,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1270.651,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 1270.723,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1270.931,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1271.003,
+   "gain": 0.75
+  },
+  {
+   "name": "cloth_snap",
+   "at": 1271.151,
+   "gain": 0.6
+  },
+  {
+   "name": "wood_knock",
+   "at": 1271.576,
+   "gain": 0.7
+  },
+  {
+   "name": "land_heavy",
+   "at": 1272.001,
+   "gain": 0.5
+  },
+  {
+   "name": "riser",
+   "at": 1272.101,
+   "gain": 0.4
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 1272.551,
+   "gain": 0.8
+  },
+  {
+   "name": "low_boom",
+   "at": 1272.901,
+   "gain": 0.7
+  },
+  {
+   "name": "whoosh",
+   "at": 1273.251,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1273.581,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 1273.689,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 1273.981,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 1274.089,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 1275.191,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 1275.543,
+   "gain": 0.55
+  },
+  {
+   "name": "impact_med",
+   "at": 1275.678,
+   "gain": 0.7
+  },
+  {
+   "name": "cloth_snap",
+   "at": 1286.869,
+   "gain": 0.6
+  },
+  {
+   "name": "wood_knock",
+   "at": 1287.219,
+   "gain": 0.7
+  },
+  {
+   "name": "land_heavy",
+   "at": 1287.569,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 1287.759,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 1287.867,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 1288.159,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 1288.267,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 1288.559,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 1288.667,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 1289.769,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1290.084,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 1290.174,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1290.424,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1290.514,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1290.764,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1290.854,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1291.104,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 1291.194,
+   "gain": 0.6
+  },
+  {
+   "name": "cloth_snap",
+   "at": 1291.369,
+   "gain": 0.6
+  },
+  {
+   "name": "wood_knock",
+   "at": 1291.719,
+   "gain": 0.7
+  },
+  {
+   "name": "land_heavy",
+   "at": 1292.069,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 1292.229,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 1292.301,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1292.509,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1292.581,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1292.789,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1292.861,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1293.069,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 1293.141,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1293.349,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1293.421,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1293.629,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1293.701,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1293.909,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 1293.981,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1294.189,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1294.261,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 1294.522,
+   "gain": 0.55
+  },
+  {
+   "name": "impact_med",
+   "at": 1294.657,
+   "gain": 0.7
+  },
+  {
+   "name": "whoosh",
+   "at": 1295.389,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 1295.497,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 1295.789,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 1295.897,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 1296.189,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 1296.297,
+   "gain": 0.5
+  },
+  {
+   "name": "riser",
+   "at": 1296.899,
+   "gain": 0.4
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 1297.349,
+   "gain": 0.8
+  },
+  {
+   "name": "impact",
+   "at": 1297.699,
+   "gain": 0.8
+  },
+  {
+   "name": "whoosh",
+   "at": 1298.049,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1298.379,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 1298.487,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 1298.779,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 1298.887,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 1299.179,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 1299.287,
+   "gain": 0.5
+  },
+  {
+   "name": "cloth_snap",
+   "at": 1299.489,
+   "gain": 0.6
+  },
+  {
+   "name": "wood_knock",
+   "at": 1299.914,
+   "gain": 0.7
+  },
+  {
+   "name": "land_heavy",
+   "at": 1300.339,
+   "gain": 0.5
+  },
+  {
+   "name": "low_drone",
+   "at": 1300.839,
+   "gain": 0.8
+  },
+  {
+   "name": "glitch",
+   "at": 1303.039,
+   "gain": 0.55
+  },
+  {
+   "name": "whoosh",
+   "at": 1310.285,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 1310.65,
+   "gain": 0.55
+  },
+  {
+   "name": "impact",
+   "at": 1310.8,
+   "gain": 0.85
+  },
+  {
+   "name": "land_heavy",
+   "at": 1311.35,
+   "gain": 0.7
+  },
+  {
+   "name": "sword_draw",
+   "at": 1312.375,
+   "gain": 0.9
+  },
+  {
+   "name": "cloth_snap",
+   "at": 1312.375,
+   "gain": 0.5
+  },
+  {
+   "name": "land_heavy",
+   "at": 1313.175,
+   "gain": 0.5
+  },
+  {
+   "name": "riser",
+   "at": 1313.175,
+   "gain": 0.4
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 1313.575,
+   "gain": 0.8
+  },
+  {
+   "name": "impact",
+   "at": 1313.925,
+   "gain": 0.9
+  },
+  {
+   "name": "whoosh",
+   "at": 1332.486,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1332.788,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 1332.863,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1333.078,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1333.153,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1333.368,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1333.443,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1333.658,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 1333.733,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1333.948,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1334.023,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1334.238,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1334.313,
+   "gain": 0.75
+  },
+  {
+   "name": "riser",
+   "at": 1334.466,
+   "gain": 0.4
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 1334.866,
+   "gain": 0.8
+  },
+  {
+   "name": "impact",
+   "at": 1335.166,
+   "gain": 0.8
+  },
+  {
+   "name": "whoosh",
+   "at": 1335.606,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 1335.714,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 1336.006,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 1336.114,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 1336.406,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 1336.514,
+   "gain": 0.5
+  },
+  {
+   "name": "riser",
+   "at": 1337.116,
+   "gain": 0.4
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 1337.566,
+   "gain": 0.8
+  },
+  {
+   "name": "impact",
+   "at": 1337.916,
+   "gain": 0.8
+  },
+  {
+   "name": "whoosh",
+   "at": 1338.266,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1338.581,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 1338.671,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1338.921,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1339.011,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1339.261,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1339.351,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1339.601,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 1339.691,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1339.941,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1340.031,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1340.281,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1340.371,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1340.611,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1340.689,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1340.911,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1340.989,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1341.211,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 1341.289,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 1341.511,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1341.589,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 1341.858,
+   "gain": 0.55
+  },
+  {
+   "name": "impact",
+   "at": 1341.993,
+   "gain": 0.85
+  },
+  {
+   "name": "whoosh",
+   "at": 1342.836,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 1342.944,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 1343.236,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 1343.344,
+   "gain": 0.5
+  },
+  {
+   "name": "cloth_snap",
+   "at": 1343.546,
+   "gain": 0.6
+  },
+  {
+   "name": "wood_knock",
+   "at": 1343.971,
+   "gain": 0.7
+  },
+  {
+   "name": "land_heavy",
+   "at": 1344.396,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 1344.956,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 1345.028,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1345.236,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1345.308,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1345.516,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1345.588,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1345.796,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 1345.868,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1346.076,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1346.148,
+   "gain": 0.75
+  },
+  {
+   "name": "cloth_snap",
+   "at": 1346.296,
+   "gain": 0.6
+  },
+  {
+   "name": "wood_knock",
+   "at": 1346.721,
+   "gain": 0.7
+  },
+  {
+   "name": "land_heavy",
+   "at": 1347.146,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 1347.246,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1347.553,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 1347.634,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1347.863,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1347.944,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1348.173,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1348.254,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1348.483,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 1348.564,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1348.793,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1348.874,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1349.103,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1349.184,
+   "gain": 0.75
+  },
+  {
+   "name": "riser",
+   "at": 1349.346,
+   "gain": 0.4
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 1349.796,
+   "gain": 0.8
+  },
+  {
+   "name": "low_boom",
+   "at": 1350.146,
+   "gain": 0.7
+  },
+  {
+   "name": "cloth_snap",
+   "at": 1350.496,
+   "gain": 0.6
+  },
+  {
+   "name": "wood_knock",
+   "at": 1350.921,
+   "gain": 0.7
+  },
+  {
+   "name": "land_heavy",
+   "at": 1351.346,
+   "gain": 0.5
+  },
+  {
+   "name": "riser",
+   "at": 1352.346,
+   "gain": 0.4
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 1352.796,
+   "gain": 0.8
+  },
+  {
+   "name": "low_boom",
+   "at": 1353.146,
+   "gain": 0.7
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 1354.108,
+   "gain": 0.55
+  },
+  {
+   "name": "impact",
+   "at": 1354.243,
+   "gain": 0.85
+  },
+  {
+   "name": "cloth_snap",
+   "at": 1354.996,
+   "gain": 0.6
+  },
+  {
+   "name": "wood_knock",
+   "at": 1355.346,
+   "gain": 0.7
+  },
+  {
+   "name": "land_heavy",
+   "at": 1355.696,
+   "gain": 0.5
+  },
+  {
+   "name": "riser",
+   "at": 1355.796,
+   "gain": 0.4
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 1356.246,
+   "gain": 0.8
+  },
+  {
+   "name": "impact",
+   "at": 1356.596,
+   "gain": 0.8
+  },
+  {
+   "name": "whoosh",
+   "at": 1356.946,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 1357.298,
+   "gain": 0.55
+  },
+  {
+   "name": "impact_med",
+   "at": 1357.433,
+   "gain": 0.7
+  },
+  {
+   "name": "whoosh",
+   "at": 1358.076,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1358.381,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1358.459,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1358.681,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 1358.759,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1358.981,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1359.059,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1359.281,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 1359.359,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1359.581,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1359.659,
+   "gain": 0.75
+  },
+  {
+   "name": "cloth_snap",
+   "at": 1359.816,
+   "gain": 0.6
+  },
+  {
+   "name": "wood_knock",
+   "at": 1360.166,
+   "gain": 0.7
+  },
+  {
+   "name": "land_heavy",
+   "at": 1360.516,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 1360.706,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 1360.814,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 1361.106,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 1361.214,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 1361.416,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 1361.768,
+   "gain": 0.55
+  },
+  {
+   "name": "impact_med",
+   "at": 1361.903,
+   "gain": 0.7
+  },
+  {
+   "name": "cloth_snap",
+   "at": 1362.546,
+   "gain": 0.6
+  },
+  {
+   "name": "wood_knock",
+   "at": 1362.971,
+   "gain": 0.7
+  },
+  {
+   "name": "land_heavy",
+   "at": 1363.396,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 1363.496,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 1363.836,
+   "gain": 0.55
+  },
+  {
+   "name": "wood_knock",
+   "at": 1363.956,
+   "gain": 0.75
+  },
+  {
+   "name": "chime",
+   "at": 1366.576,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 1375.619,
+   "gain": 0.6
+  },
+  {
+   "name": "impact_med",
+   "at": 1377.419,
+   "gain": 0.8
+  },
+  {
+   "name": "whoosh",
+   "at": 1378.019,
+   "gain": 0.6
+  },
+  {
+   "name": "heartbeat",
+   "at": 1378.219,
+   "gain": 0.6
+  },
+  {
+   "name": "snuff",
+   "at": 1380.039,
+   "gain": 1.0
+  },
+  {
+   "name": "low_boom",
+   "at": 1380.039,
+   "gain": 0.8
+  },
+  {
+   "name": "nova",
+   "at": 1380.869,
+   "gain": 0.9
+  },
+  {
+   "name": "low_boom",
+   "at": 1380.919,
+   "gain": 0.9
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 1380.931,
+   "gain": 0.55
+  },
+  {
+   "name": "impact",
+   "at": 1381.066,
+   "gain": 0.85
+  },
+  {
+   "name": "whoosh",
+   "at": 1381.419,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 1381.796,
+   "gain": 0.55
+  },
+  {
+   "name": "impact",
+   "at": 1381.961,
+   "gain": 0.85
+  },
+  {
+   "name": "land_heavy",
+   "at": 1382.511,
+   "gain": 0.7
+  },
+  {
+   "name": "bubble",
+   "at": 1382.759,
+   "gain": 1.0
+  },
+  {
+   "name": "glitch",
+   "at": 1383.959,
+   "gain": 0.55
+  },
+  {
+   "name": "bead_click",
+   "at": 1397.463,
+   "gain": 0.6
+  },
+  {
+   "name": "chime",
+   "at": 1405.937,
+   "gain": 0.55
+  },
+  {
+   "name": "lamp_chime",
+   "at": 1405.937,
+   "gain": 0.4
+  },
+  {
+   "name": "glitch",
+   "at": 1494.881,
+   "gain": 0.55
+  },
+  {
+   "name": "lamp_chime",
+   "at": 1499.052,
+   "gain": 0.4
+  },
+  {
+   "name": "drip",
+   "at": 1513.375,
+   "gain": 0.8
+  },
+  {
+   "name": "bubble",
+   "at": 1513.775,
+   "gain": 0.6
+  },
+  {
+   "name": "bell_far",
+   "at": 1531.408,
+   "gain": 0.7
+  }
+ ],
+ "lines": [
+  {
+   "id": "e7_9bd77cd97c",
+   "speaker": "Narrator",
+   "emotion": "cold",
+   "text": "The night after the Lantern Rite, nobody in Moonwell slept. We just took turns pretending.",
+   "at": 2.0
+  },
+  {
+   "id": "e7_27b49d4e96",
+   "speaker": "Jun",
+   "emotion": "quiet",
+   "text": "She's still warm. That's good, right? Warm is good.",
+   "at": 8.946
+  },
+  {
+   "id": "e7_cbdf895950",
+   "speaker": "Ren",
+   "emotion": "quiet",
+   "text": "Warm is good.",
+   "at": 11.979
+  },
+  {
+   "id": "e7_92dc6866c7",
+   "speaker": "Narrator",
+   "emotion": "cold",
+   "text": "It hadn't rained in a week.",
+   "at": 14.503
+  },
+  {
+   "id": "e7_e3c1c8b3d5",
+   "speaker": "Cultist",
+   "emotion": "whisper",
+   "text": "The child was entered into the schedule, Keeper. Schedules are kept.",
+   "at": 17.682
+  },
+  {
+   "id": "e7_81608a60a1",
+   "speaker": "Ren",
+   "emotion": "cold",
+   "text": "Jun. Ducks.",
+   "at": 23.311
+  },
+  {
+   "id": "e7_fdc650a61d",
+   "speaker": "Jun",
+   "emotion": "fast",
+   "text": "Already holding them.",
+   "at": 24.89
+  },
+  {
+   "id": "e7_45b6ecf73d",
+   "speaker": "Jun",
+   "emotion": "panic",
+   "text": "Why is he wet? Why are they always wet?",
+   "at": 31.141
+  },
+  {
+   "id": "e7_80f359af56",
+   "speaker": "Jun",
+   "emotion": "fast",
+   "text": "Hey! This one bites!",
+   "at": 47.891
+  },
+  {
+   "id": "e7_94ff144bcb",
+   "speaker": "Narrator",
+   "emotion": "cold",
+   "text": "Black Undertow. Last night they had lost a child to me. They had come to collect.",
+   "at": 49.041
+  },
+  {
+   "id": "e7_94940d7d3b",
+   "speaker": "Jun",
+   "emotion": "proud",
+   "text": "Duck!",
+   "at": 59.431
+  },
+  {
+   "id": "e7_27348f0bb0",
+   "speaker": "Cultist",
+   "emotion": "whisper",
+   "text": "You think you won something last night, Keeper?",
+   "at": 61.671
+  },
+  {
+   "id": "e7_9fccfd459d",
+   "speaker": "Cultist",
+   "emotion": "whisper",
+   "text": "You borrowed three thousand flames. Read your bill.",
+   "at": 65.294
+  },
+  {
+   "id": "e7_f959f0a399",
+   "speaker": "System",
+   "emotion": "cheerful",
+   "text": "Invoice! Kindle, three thousand lantern flames, with interest. Charged to your household. Thank you for your business!",
+   "at": 71.013
+  },
+  {
+   "id": "e7_0185978da0",
+   "speaker": "Ren",
+   "emotion": "hard",
+   "text": "My household.",
+   "at": 78.742
+  },
+  {
+   "id": "e7_8a7bdb7130",
+   "speaker": "Narrator",
+   "emotion": "heavy",
+   "text": "Su Qinghe had asked me who pays borrowed flame back. I'd said, whoever's left.",
+   "at": 80.292
+  },
+  {
+   "id": "e7_7fbc4a97f6",
+   "speaker": "Narrator",
+   "emotion": "heavy",
+   "text": "Seven hundred and thirty-one days. Last night. Nine, this morning.",
+   "at": 88.511
+  },
+  {
+   "id": "e7_edda347535",
+   "speaker": "Jun",
+   "emotion": "quiet",
+   "text": "Ren? You're making the coffin face again.",
+   "at": 93.928
+  },
+  {
+   "id": "e7_451cdb6d62",
+   "speaker": "System",
+   "emotion": "cheerful",
+   "text": "Good morning, Keeper! Your balance is due at the final bell. Collection will be automatic!",
+   "at": 105.078
+  },
+  {
+   "id": "e7_7e764521a1",
+   "speaker": "Ren",
+   "emotion": "cold",
+   "text": "Collected from whom?",
+   "at": 110.857
+  },
+  {
+   "id": "e7_1ca7179e22",
+   "speaker": "System",
+   "emotion": "cheerful",
+   "text": "From your household, in order of remaining oil. Lowest first! It's only fair.",
+   "at": 112.615
+  },
+  {
+   "id": "e7_5af717b2ad",
+   "speaker": "Narrator",
+   "emotion": "cold",
+   "text": "Lowest first. Jun had nine days. Ah-Mei had none to give. The Lamp had already done the arithmetic.",
+   "at": 117.875
+  },
+  {
+   "id": "e7_03fe9f15c9",
+   "speaker": "System",
+   "emotion": "cheerful",
+   "text": "Main quest updated! Become champion. Reward: Heaven's Pardon. All debts of the champion's sect, forgiven!",
+   "at": 125.592
+  },
+  {
+   "id": "e7_40e0b3c696",
+   "speaker": "Ren",
+   "emotion": "quiet",
+   "text": "All of them?",
+   "at": 133.109
+  },
+  {
+   "id": "e7_7f54df467e",
+   "speaker": "System",
+   "emotion": "cheerful",
+   "text": "That's what it says!",
+   "at": 134.418
+  },
+  {
+   "id": "e7_d9cb5a7b05",
+   "speaker": "Narrator",
+   "emotion": "cold",
+   "text": "In fifteen years, I had never once heard the Lamp say that's what it says. It always knew exactly what it said.",
+   "at": 135.776
+  },
+  {
+   "id": "e7_7a88fe6d6c",
+   "speaker": "SuQing",
+   "emotion": "cold",
+   "text": "You look terrible, Keeper. Congratulations on the finals.",
+   "at": 145.635
+  },
+  {
+   "id": "e7_acd257bbee",
+   "speaker": "Ren",
+   "emotion": "cold",
+   "text": "Heaven's Pardon. Is it real?",
+   "at": 150.128
+  },
+  {
+   "id": "e7_aa0d6a6b5c",
+   "speaker": "SuQing",
+   "emotion": "cold",
+   "text": "The Jubilee clause. Older than the Alliance. The sect that takes the final bell has every debt struck from the Ledger. Every one.",
+   "at": 152.636
+  },
+  {
+   "id": "e7_6464778ec1",
+   "speaker": "Ren",
+   "emotion": "cold",
+   "text": "Even debts of flame?",
+   "at": 161.029
+  },
+  {
+   "id": "e7_6a78d52fd5",
+   "speaker": "SuQing",
+   "emotion": "quiet",
+   "text": "Including those.",
+   "at": 162.965
+  },
+  {
+   "id": "e7_94dfddd8eb",
+   "speaker": "Ren",
+   "emotion": "cold",
+   "text": "Then why is nobody fighting for it? Every sect on this mountain owes you money.",
+   "at": 165.036
+  },
+  {
+   "id": "e7_8fdd537cce",
+   "speaker": "SuQing",
+   "emotion": "cold",
+   "text": "Because in three hundred years, no champion has ever collected. They light Heaven's Lantern at the closing ceremony. And then they are very, very honored.",
+   "at": 170.899
+  },
+  {
+   "id": "e7_ddfbe9134f",
+   "speaker": "Ren",
+   "emotion": "cold",
+   "text": "Honored in what way?",
+   "at": 181.08
+  },
+  {
+   "id": "e7_aa44098bd9",
+   "speaker": "SuQing",
+   "emotion": "smug",
+   "text": "The Ledger charges for answers, Keeper. You can't afford that one.",
+   "at": 182.776
+  },
+  {
+   "id": "e7_4d21008722",
+   "speaker": "Ren",
+   "emotion": "quiet",
+   "text": "Last night you said I'd said something before. Last time. What last time?",
+   "at": 187.113
+  },
+  {
+   "id": "e7_ed6cd7bd0f",
+   "speaker": "SuQing",
+   "emotion": "quiet",
+   "text": "You really can't afford that one.",
+   "at": 192.702
+  },
+  {
+   "id": "e7_fec975cd87",
+   "speaker": "Gao",
+   "emotion": "velvet",
+   "text": "Miss Su. Young Keeper. A fine morning for a final.",
+   "at": 195.325
+  },
+  {
+   "id": "e7_223af7e01b",
+   "speaker": "SuQing",
+   "emotion": "cold",
+   "text": "Some tea, Elder?",
+   "at": 199.626
+  },
+  {
+   "id": "e7_656aac1bda",
+   "speaker": "Gao",
+   "emotion": "velvet",
+   "text": "Never on duty. Water disagrees with me.",
+   "at": 201.663
+  },
+  {
+   "id": "e7_baeac48691",
+   "speaker": "Narrator",
+   "emotion": "cold",
+   "text": "He walked away across the dust of the plaza. I watched his feet. Everyone else left footprints.",
+   "at": 205.559
+  },
+  {
+   "id": "e7_a7044840b9",
+   "speaker": "Narrator",
+   "emotion": "cold",
+   "text": "He left puddles.",
+   "at": 212.779
+  },
+  {
+   "id": "e7_2ec3bddda1",
+   "speaker": "Jun",
+   "emotion": "warm",
+   "text": "So. How many?",
+   "at": 216.409
+  },
+  {
+   "id": "e7_acb5d1e40b",
+   "speaker": "Ren",
+   "emotion": "quiet",
+   "text": "How many what?",
+   "at": 217.731
+  },
+  {
+   "id": "e7_cb17e47f96",
+   "speaker": "Jun",
+   "emotion": "quiet",
+   "text": "You've been looking at my head all morning like there's a number on it. How many days?",
+   "at": 219.245
+  },
+  {
+   "id": "e7_690b13b671",
+   "speaker": "Ren",
+   "emotion": "quiet",
+   "text": "Nine.",
+   "at": 225.522
+  },
+  {
+   "id": "e7_b29d2ee99c",
+   "speaker": "Jun",
+   "emotion": "warm",
+   "text": "Nine! That's loads. You can do a lot in nine days. I once learned to juggle in three.",
+   "at": 227.856
+  },
+  {
+   "id": "e7_33aa76c0bc",
+   "speaker": "Ren",
+   "emotion": "hard",
+   "text": "It's my debt, Jun. I borrowed the flame. It came out of you.",
+   "at": 233.505
+  },
+  {
+   "id": "e7_871f6f3588",
+   "speaker": "Jun",
+   "emotion": "quiet",
+   "text": "Ah-Mei is asleep and warm because you borrowed it. I'd have lent it. You just didn't ask first. That's rude, but it's not a crime.",
+   "at": 238.111
+  },
+  {
+   "id": "e7_e4c1e3ac13",
+   "speaker": "Lan",
+   "emotion": "firm",
+   "text": "Jun is fighting the Iron Crane boy in the third ring at the second bell.",
+   "at": 246.336
+  },
+  {
+   "id": "e7_c1eb964be1",
+   "speaker": "Ren",
+   "emotion": "hard",
+   "text": "Withdraw him.",
+   "at": 250.456
+  },
+  {
+   "id": "e7_e6f121f85d",
+   "speaker": "Jun",
+   "emotion": "firm",
+   "text": "Nope. Not happening.",
+   "at": 251.933
+  },
+  {
+   "id": "e7_8fe999b7b8",
+   "speaker": "Jun",
+   "emotion": "warm",
+   "text": "If I've got nine days, I'm spending one of them in the ring. With the ducks. You promised you'd tell it right.",
+   "at": 253.44
+  },
+  {
+   "id": "e7_e891c49f20",
+   "speaker": "Lan",
+   "emotion": "warm",
+   "text": "You heard him, brat. He's a Moonwell disciple. He doesn't need your permission to be brave. Only mine.",
+   "at": 259.59
+  },
+  {
+   "id": "e7_b6cbef1fb4",
+   "speaker": "Announcer",
+   "emotion": "shout",
+   "text": "Quarterfinal! Iron Crane's Feng Tai, against Moonwell's Lu Jun! The duck man returns!",
+   "at": 266.571
+  },
+  {
+   "id": "e7_c2ced0afcf",
+   "speaker": "Feng",
+   "emotion": "posh",
+   "text": "I don't throw matches, Lu Jun.",
+   "at": 271.34
+  },
+  {
+   "id": "e7_8808457a49",
+   "speaker": "Jun",
+   "emotion": "fast",
+   "text": "Good. I'd hate to win by charity. I want to win by ducks.",
+   "at": 274.289
+  },
+  {
+   "id": "e7_35d976455a",
+   "speaker": "Jun",
+   "emotion": "shout",
+   "text": "Nine Heavens Thunder Talisman!",
+   "at": 292.255
+  },
+  {
+   "id": "e7_ed7a5b5e8d",
+   "speaker": "Feng",
+   "emotion": "posh",
+   "text": "Cranes fly, Lu Jun.",
+   "at": 293.855
+  },
+  {
+   "id": "e7_cd2def3ec3",
+   "speaker": "Jun",
+   "emotion": "fast",
+   "text": "Ducks also fly! That was the whole point of ducks!",
+   "at": 296.528
+  },
+  {
+   "id": "e7_5c2ae5976a",
+   "speaker": "Announcer",
+   "emotion": "shout",
+   "text": "Lu Jun is down! The Iron Crane advances!",
+   "at": 311.515
+  },
+  {
+   "id": "e7_e1e69c35a3",
+   "speaker": "Feng",
+   "emotion": "posh",
+   "text": "Lu Jun of Moonwell. Your third talisman was a feint. Nobody has feinted me with a duck before.",
+   "at": 314.955
+  },
+  {
+   "id": "e7_e281a95c52",
+   "speaker": "Jun",
+   "emotion": "warm",
+   "text": "Will you remember the name?",
+   "at": 321.472
+  },
+  {
+   "id": "e7_add22767d2",
+   "speaker": "Feng",
+   "emotion": "quiet",
+   "text": "I'll remember the name.",
+   "at": 323.099
+  },
+  {
+   "id": "e7_998c5f817b",
+   "speaker": "Narrator",
+   "emotion": "heavy",
+   "text": "He didn't know why that mattered. I did. In my first life, nobody remembered it at all.",
+   "at": 325.626
+  },
+  {
+   "id": "e7_98342659d4",
+   "speaker": "Gao",
+   "emotion": "velvet",
+   "text": "They're still chanting it, you know. In the lodging houses. Mop. Mop.",
+   "at": 333.879
+  },
+  {
+   "id": "e7_95e3baceda",
+   "speaker": "QiaoBai",
+   "emotion": "furious",
+   "text": "I didn't come to be laughed at, Elder.",
+   "at": 339.089
+  },
+  {
+   "id": "e7_49b8b7d30b",
+   "speaker": "Gao",
+   "emotion": "velvet",
+   "text": "No. You came to be remembered. Heaven pays well for the humiliated, young master. They burn so brightly.",
+   "at": 341.38
+  },
+  {
+   "id": "e7_674c60919e",
+   "speaker": "Gao",
+   "emotion": "velvet",
+   "text": "One drop. Before the semifinal. The Azure Sea, as it was meant to be.",
+   "at": 349.377
+  },
+  {
+   "id": "e7_18c66de535",
+   "speaker": "Narrator",
+   "emotion": "cold",
+   "text": "I didn't see this. Yin Yu did. She told me later, and charged me for it.",
+   "at": 356.357
+  },
+  {
+   "id": "e7_6bbf4dee24",
+   "speaker": "Announcer",
+   "emotion": "shout",
+   "text": "Semifinal! Moonwell's Bai Ren, against Azure Tide's Qiao Bai! The mop, against the sea!",
+   "at": 362.353
+  },
+  {
+   "id": "e7_191bdd5e8c",
+   "speaker": "QiaoBai",
+   "emotion": "cold",
+   "text": "Nobody's laughing after today, frog.",
+   "at": 367.133
+  },
+  {
+   "id": "e7_6abf2b710f",
+   "speaker": "System",
+   "emotion": "cheerful",
+   "text": "Warning! Foreign qi detected. Black Undertow. Source: somebody's lamp. Not his!",
+   "at": 371.253
+  },
+  {
+   "id": "e7_924c6bad91",
+   "speaker": "QiaoBai",
+   "emotion": "roar",
+   "text": "Drowned Tide. First Wave!",
+   "at": 376.768
+  },
+  {
+   "id": "e7_d4591d6d45",
+   "speaker": "Narrator",
+   "emotion": "cold",
+   "text": "Yesterday he was quick. Today he was quick and heavy, and the weight wasn't his. Every blow smelled of low tide.",
+   "at": 379.568
+  },
+  {
+   "id": "e7_3c57a88dc8",
+   "speaker": "Ren",
+   "emotion": "cold",
+   "text": "Who gave it to you?",
+   "at": 400.408
+  },
+  {
+   "id": "e7_96d7b226f2",
+   "speaker": "QiaoBai",
+   "emotion": "furious",
+   "text": "Someone who keeps his promises! Unlike Heaven!",
+   "at": 402.047
+  },
+  {
+   "id": "e7_5622a041b5",
+   "speaker": "Jun",
+   "emotion": "shout",
+   "text": "Ren! His lamp! Look at his lamp!",
+   "at": 438.621
+  },
+  {
+   "id": "e7_51202ac29f",
+   "speaker": "Narrator",
+   "emotion": "heavy",
+   "text": "Ascension, today. The Elder hadn't given him strength. He'd fattened him. Humiliation, rage, black water. Heaven pays well for the ones who burn bright.",
+   "at": 439.621
+  },
+  {
+   "id": "e7_66e488edc7",
+   "speaker": "Ren",
+   "emotion": "hard",
+   "text": "Qiao Bai. Stop. You're burning your own lamp.",
+   "at": 451.371
+  },
+  {
+   "id": "e7_9d4f5293d1",
+   "speaker": "QiaoBai",
+   "emotion": "roar",
+   "text": "Let it burn! As long as you burn first!",
+   "at": 454.767
+  },
+  {
+   "id": "e7_b0a1d7639e",
+   "speaker": "Narrator",
+   "emotion": "cold",
+   "text": "In my first life, he died at the quarterfinals of a fever no physician could name. I'd thought it was luck. It was a schedule.",
+   "at": 474.625
+  },
+  {
+   "id": "e7_bc6f92bddd",
+   "speaker": "QiaoBai",
+   "emotion": "roar",
+   "text": "Ninth Wave. Drowned Moon Dragon!",
+   "at": 486.155
+  },
+  {
+   "id": "e7_847da850e2",
+   "speaker": "System",
+   "emotion": "cheerful",
+   "text": "Wick located! It's inside the user. Snuffing it may hurt him. Proceed?",
+   "at": 490.831
+  },
+  {
+   "id": "e7_b715483800",
+   "speaker": "Ren",
+   "emotion": "cold",
+   "text": "It's going to hurt him either way.",
+   "at": 495.402
+  },
+  {
+   "id": "e7_25faeed732",
+   "speaker": "Ren",
+   "emotion": "cold",
+   "text": "Broom Form.",
+   "at": 500.487
+  },
+  {
+   "id": "e7_08ff683046",
+   "speaker": "Ren",
+   "emotion": "cold",
+   "text": "Wringing.",
+   "at": 500.787
+  },
+  {
+   "id": "e7_7aa16c37dd",
+   "speaker": "Announcer",
+   "emotion": "shout",
+   "text": "Out of the ring! Moonwell's Bai Ren goes to the final!",
+   "at": 505.277
+  },
+  {
+   "id": "e7_1abb2e9ef6",
+   "speaker": "QiaoBai",
+   "emotion": "quiet",
+   "text": "You could have let it eat me. Nobody would have blamed you. Half of them would have cheered.",
+   "at": 509.294
+  },
+  {
+   "id": "e7_6c9939cb0a",
+   "speaker": "Ren",
+   "emotion": "quiet",
+   "text": "Last time, nobody saved you. I didn't even know there was anything to save you from.",
+   "at": 513.37
+  },
+  {
+   "id": "e7_d5aec2edaf",
+   "speaker": "QiaoBai",
+   "emotion": "quiet",
+   "text": "Last time?",
+   "at": 519.251
+  },
+  {
+   "id": "e7_6018c26e33",
+   "speaker": "Ren",
+   "emotion": "cold",
+   "text": "Who gave you the water?",
+   "at": 520.758
+  },
+  {
+   "id": "e7_d942a01db0",
+   "speaker": "QiaoBai",
+   "emotion": "quiet",
+   "text": "Elder Gao. He said the champion's flame belongs to Heaven. He said I'd be remembered.",
+   "at": 522.58
+  },
+  {
+   "id": "e7_e1602c998e",
+   "speaker": "QiaoBai",
+   "emotion": "cold",
+   "text": "And he's meeting the Iron Crane Patriarch on the judges' balcony. Right now. I was supposed to bring him your head.",
+   "at": 527.542
+  },
+  {
+   "id": "e7_40bbe0e756",
+   "speaker": "Ren",
+   "emotion": "cold",
+   "text": "Go home, Qiao Bai. Bring your spear.",
+   "at": 534.06
+  },
+  {
+   "id": "e7_cd79ec95b1",
+   "speaker": "Narrator",
+   "emotion": "cold",
+   "text": "I didn't go to the balcony. I went under it.",
+   "at": 539.055
+  },
+  {
+   "id": "e7_04d18ba60b",
+   "speaker": "Patriarch",
+   "emotion": "cold",
+   "text": "Your semifinal was a disaster, Gao. The Azure boy was supposed to win.",
+   "at": 542.723
+  },
+  {
+   "id": "e7_1a008b21d1",
+   "speaker": "Gao",
+   "emotion": "velvet",
+   "text": "And instead the Moonwell boy will face your son in the final. Either way, Patriarch, a champion is crowned. Either way, the Lantern is lit.",
+   "at": 548.528
+  },
+  {
+   "id": "e7_6ff645a76c",
+   "speaker": "Patriarch",
+   "emotion": "cold",
+   "text": "Explain it again. Plainly. I'm paying for plain.",
+   "at": 558.555
+  },
+  {
+   "id": "e7_1e1e706c1f",
+   "speaker": "Gao",
+   "emotion": "velvet",
+   "text": "Every lantern sent up last night carries a thread back down to the household that lit it. Three thousand threads. Three thousand families.",
+   "at": 562.81
+  },
+  {
+   "id": "e7_a225d94c30",
+   "speaker": "Gao",
+   "emotion": "velvet",
+   "text": "The champion lights Heaven's Lantern with his own flame. One flame, to open every thread at once. The champion is not the winner, Patriarch. He is the wick.",
+   "at": 572.734
+  },
+  {
+   "id": "e7_53a1c16fed",
+   "speaker": "Patriarch",
+   "emotion": "quiet",
+   "text": "And the champion himself?",
+   "at": 583.876
+  },
+  {
+   "id": "e7_b6c3b16d86",
+   "speaker": "Gao",
+   "emotion": "velvet",
+   "text": "Champions are always remembered.",
+   "at": 586.142
+  },
+  {
+   "id": "e7_10379abde8",
+   "speaker": "Patriarch",
+   "emotion": "cold",
+   "text": "If my son wins, I lose a son. If the Moonwell boy wins, I lose nothing.",
+   "at": 589.264
+  },
+  {
+   "id": "e7_93facaa558",
+   "speaker": "Gao",
+   "emotion": "velvet",
+   "text": "Then pray for Moonwell. Heaven keeps the schedule.",
+   "at": 595.357
+  },
+  {
+   "id": "e7_a698c2fd74",
+   "speaker": "Narrator",
+   "emotion": "heavy",
+   "text": "So there it was. If I lost the final, the Lamp collected Jun. If I won it, I lit the harvest of three thousand families with my own hand.",
+   "at": 600.906
+  },
+  {
+   "id": "e7_cc869804b0",
+   "speaker": "Narrator",
+   "emotion": "heavy",
+   "text": "Heaven's Pardon. Every debt forgiven. Of course it was. Nobody would be left to owe anything.",
+   "at": 612.107
+  },
+  {
+   "id": "e7_078a0895ad",
+   "speaker": "Feng",
+   "emotion": "cold",
+   "text": "You were under the balcony. I was on the roof. My father has never once looked up.",
+   "at": 621.115
+  },
+  {
+   "id": "e7_8ceec35d0d",
+   "speaker": "Ren",
+   "emotion": "cold",
+   "text": "Then you heard what he said.",
+   "at": 626.617
+  },
+  {
+   "id": "e7_a984671194",
+   "speaker": "Feng",
+   "emotion": "quiet",
+   "text": "If I lose, I lose nothing. If you win, you light it. If I win, he gets to mourn me in public. He'll be very good at it.",
+   "at": 628.625
+  },
+  {
+   "id": "e7_2bc63b4276",
+   "speaker": "Ren",
+   "emotion": "cold",
+   "text": "I can't lose the final. The Lamp collects Jun at the bell.",
+   "at": 636.428
+  },
+  {
+   "id": "e7_30081c02d8",
+   "speaker": "Feng",
+   "emotion": "cold",
+   "text": "And I won't throw it. I told your duck man so. I don't throw matches.",
+   "at": 640.743
+  },
+  {
+   "id": "e7_de009bfcaf",
+   "speaker": "Ren",
+   "emotion": "quiet",
+   "text": "Good.",
+   "at": 645.737
+  },
+  {
+   "id": "e7_c58e67d45f",
+   "speaker": "Feng",
+   "emotion": "posh",
+   "text": "Good?",
+   "at": 646.813
+  },
+  {
+   "id": "e7_eabc660e84",
+   "speaker": "Ren",
+   "emotion": "cold",
+   "text": "If I can't beat you honestly, I can't beat him at all. Fight me with everything. Whoever wins doesn't light the Lantern.",
+   "at": 648.091
+  },
+  {
+   "id": "e7_b8c77fae75",
+   "speaker": "Feng",
+   "emotion": "posh",
+   "text": "And when the Elder insists?",
+   "at": 656.678
+  },
+  {
+   "id": "e7_a44bdd9959",
+   "speaker": "Ren",
+   "emotion": "cold",
+   "text": "Then he'll have to light it himself. And everybody will see whose hands are wet.",
+   "at": 659.206
+  },
+  {
+   "id": "e7_c0733f11fe",
+   "speaker": "Feng",
+   "emotion": "posh",
+   "text": "Bai Ren. You are the most irritating person I have ever owed my life to. Twice now.",
+   "at": 664.798
+  },
+  {
+   "id": "e7_ce0928e056",
+   "speaker": "Lan",
+   "emotion": "warm",
+   "text": "You're looking at me like I'm a memory again. I'm sitting right here, eating rice crackers. Loudly.",
+   "at": 713.937
+  },
+  {
+   "id": "e7_6915283e7d",
+   "speaker": "Ren",
+   "emotion": "quiet",
+   "text": "Master. If I win tonight, they want me to light the Lantern. If I lose, Jun pays my debt.",
+   "at": 720.273
+  },
+  {
+   "id": "e7_ce53e279c2",
+   "speaker": "Lan",
+   "emotion": "firm",
+   "text": "And you're going to find a third door.",
+   "at": 727.296
+  },
+  {
+   "id": "e7_0016b63635",
+   "speaker": "Ren",
+   "emotion": "quiet",
+   "text": "I don't know if there is one.",
+   "at": 729.725
+  },
+  {
+   "id": "e7_d3c8af20c7",
+   "speaker": "Lan",
+   "emotion": "warm",
+   "text": "There always is. It's usually small, and on fire, and you hate it. Go through it anyway.",
+   "at": 731.741
+  },
+  {
+   "id": "e7_21d2e50b93",
+   "speaker": "Lan",
+   "emotion": "firm",
+   "text": "And Ren. Whatever you lost last night. Year whatever. If it mattered, it'll come back to find you. The things that matter are very rude like that.",
+   "at": 737.481
+  },
+  {
+   "id": "e7_768abb2ba2",
+   "speaker": "YinYu",
+   "emotion": "amused",
+   "text": "Keeper. You owe me for the balcony. And for the pill. I'll put it on your tab. Everyone's putting things on your tab today.",
+   "at": 747.459
+  },
+  {
+   "id": "e7_1581dfea99",
+   "speaker": "Ren",
+   "emotion": "cold",
+   "text": "Last night you said you hadn't decided.",
+   "at": 754.926
+  },
+  {
+   "id": "e7_f40bb703a6",
+   "speaker": "YinYu",
+   "emotion": "quiet",
+   "text": "I've decided.",
+   "at": 757.992
+  },
+  {
+   "id": "e7_30fe47a24a",
+   "speaker": "YinYu",
+   "emotion": "quiet",
+   "text": "Gao Wen drowned in the Black Sea forty years ago. His body was never found. Something wearing him came home a month later, and the Alliance made it an Elder.",
+   "at": 759.953
+  },
+  {
+   "id": "e7_10855da418",
+   "speaker": "Ren",
+   "emotion": "cold",
+   "text": "Something.",
+   "at": 770.153
+  },
+  {
+   "id": "e7_4bb20091e0",
+   "speaker": "YinYu",
+   "emotion": "quiet",
+   "text": "You've met it. Year twenty-three. On an altar, under the moon. You won. That's why it asked the Lamp for that year, of all of them.",
+   "at": 771.417
+  },
+  {
+   "id": "e7_69eed504f6",
+   "speaker": "Ren",
+   "emotion": "hard",
+   "text": "Asked the Lamp?",
+   "at": 779.352
+  },
+  {
+   "id": "e7_8af94d92f6",
+   "speaker": "YinYu",
+   "emotion": "amused",
+   "text": "Who do you think set the price, Keeper? One year of Memory Oil. Not any year. That one.",
+   "at": 780.819
+  },
+  {
+   "id": "e7_26d52153cd",
+   "speaker": "Narrator",
+   "emotion": "cold",
+   "text": "I had paid the price without asking what it bought. The Lamp hadn't just taken a year. It had sold it.",
+   "at": 785.988
+  },
+  {
+   "id": "e7_32f361a2af",
+   "speaker": "Gao",
+   "emotion": "velvet",
+   "text": "Young Keeper. A word before the bell. Between two men who keep schedules.",
+   "at": 794.644
+  },
+  {
+   "id": "e7_dbca0b697a",
+   "speaker": "Ren",
+   "emotion": "cold",
+   "text": "I sweep floors, Elder.",
+   "at": 800.065
+  },
+  {
+   "id": "e7_89d2d2135a",
+   "speaker": "Gao",
+   "emotion": "velvet",
+   "text": "Lose the final. Gracefully. And I will see that the Lu boy's debt is quietly misplaced. The Ledger loses things for me, now and then.",
+   "at": 802.121
+  },
+  {
+   "id": "e7_57259b782b",
+   "speaker": "Ren",
+   "emotion": "cold",
+   "text": "And if I win?",
+   "at": 811.952
+  },
+  {
+   "id": "e7_d4238b7fec",
+   "speaker": "Gao",
+   "emotion": "velvet",
+   "text": "Then you'll light the Lantern, and I'll misplace three thousand families instead. You see? I am not asking you to do anything terrible. Only to choose which terrible thing.",
+   "at": 813.494
+  },
+  {
+   "id": "e7_fe7f33ff6c",
+   "speaker": "Ren",
+   "emotion": "cold",
+   "text": "You'd let Jun go. Just like that.",
+   "at": 824.997
+  },
+  {
+   "id": "e7_3f7944af88",
+   "speaker": "Gao",
+   "emotion": "velvet",
+   "text": "Nine days of a boy who throws ducks? I've eaten better. I want the champion's flame, Keeper. Win or lose, I always get a champion.",
+   "at": 827.769
+  },
+  {
+   "id": "e7_c0f6f8e74d",
+   "speaker": "Narrator",
+   "emotion": "cold",
+   "text": "He wasn't lying. That was the worst part. Every road in his offer ended in his mouth.",
+   "at": 837.497
+  },
+  {
+   "id": "e7_8568dd3dd7",
+   "speaker": "Ren",
+   "emotion": "cold",
+   "text": "Then I'll take the road you didn't build.",
+   "at": 843.879
+  },
+  {
+   "id": "e7_a46dc87ce1",
+   "speaker": "Gao",
+   "emotion": "velvet",
+   "text": "There isn't one.",
+   "at": 846.597
+  },
+  {
+   "id": "e7_92e72d814b",
+   "speaker": "Ren",
+   "emotion": "cold",
+   "text": "There wasn't one last time either.",
+   "at": 848.514
+  },
+  {
+   "id": "e7_7664d35671",
+   "speaker": "Announcer",
+   "emotion": "shout",
+   "text": "The final of the Nine Peaks! The Iron Crane, against the broom! Nine thousand people! One bell!",
+   "at": 851.564
+  },
+  {
+   "id": "e7_842054e26c",
+   "speaker": "Feng",
+   "emotion": "posh",
+   "text": "Everything, Bai Ren.",
+   "at": 856.335
+  },
+  {
+   "id": "e7_7e63b83f37",
+   "speaker": "Ren",
+   "emotion": "cold",
+   "text": "Everything.",
+   "at": 858.715
+  },
+  {
+   "id": "e7_1a2cbfc5c7",
+   "speaker": "Narrator",
+   "emotion": "cold",
+   "text": "Feng Tai fought the way he talked. Precise, a little contemptuous, and kinder than he wanted anyone to notice.",
+   "at": 884.664
+  },
+  {
+   "id": "e7_50f2d3f13d",
+   "speaker": "Feng",
+   "emotion": "cold",
+   "text": "You're holding back. I can tell. Don't insult me in front of my father.",
+   "at": 904.444
+  },
+  {
+   "id": "e7_7c5e20b2a6",
+   "speaker": "Ren",
+   "emotion": "cold",
+   "text": "I'm saving something for after.",
+   "at": 909.239
+  },
+  {
+   "id": "e7_9b4c02f84b",
+   "speaker": "Feng",
+   "emotion": "posh",
+   "text": "There is no after if you lose!",
+   "at": 911.458
+  },
+  {
+   "id": "e7_c62acd5f7f",
+   "speaker": "Lan",
+   "emotion": "shout",
+   "text": "Left shoulder, brat!",
+   "at": 946.187
+  },
+  {
+   "id": "e7_68c97f8e3d",
+   "speaker": "Patriarch",
+   "emotion": "cold",
+   "text": "Feng Tai! Finish it! You are an Iron Crane!",
+   "at": 954.197
+  },
+  {
+   "id": "e7_53ec46551b",
+   "speaker": "Feng",
+   "emotion": "cold",
+   "text": "I know what I am, Father. I just heard what you are.",
+   "at": 966.677
+  },
+  {
+   "id": "e7_38698b66af",
+   "speaker": "Narrator",
+   "emotion": "cold",
+   "text": "I had one technique I had never used in front of anyone. In my first life I learned it from a woman I couldn't remember. I only knew her hands.",
+   "at": 970.721
+  },
+  {
+   "id": "e7_d4cef83500",
+   "speaker": "Ren",
+   "emotion": "cold",
+   "text": "Broom Form. Last Leaf.",
+   "at": 971.521
+  },
+  {
+   "id": "e7_03efcae0da",
+   "speaker": "Feng",
+   "emotion": "quiet",
+   "text": "Last Leaf. That's a Ledger technique, Bai Ren. Who taught it to you?",
+   "at": 976.9
+  },
+  {
+   "id": "e7_80a987414c",
+   "speaker": "Ren",
+   "emotion": "quiet",
+   "text": "I don't know.",
+   "at": 981.426
+  },
+  {
+   "id": "e7_b51d80a659",
+   "speaker": "Announcer",
+   "emotion": "shout",
+   "text": "The final bell! Moonwell! The champion of the Nine Peaks is Moonwell's Bai Ren!",
+   "at": 982.56
+  },
+  {
+   "id": "e7_c5f9d0405e",
+   "speaker": "Lan",
+   "emotion": "firm",
+   "text": "Champion. Wonderful. Now tell me how we stop a ceremony we can't refuse.",
+   "at": 987.736
+  },
+  {
+   "id": "e7_d38781688b",
+   "speaker": "Ren",
+   "emotion": "cold",
+   "text": "I refuse to light it. He'll have to show his hands. When he does, the threads come down on everyone who sent a lantern.",
+   "at": 992.725
+  },
+  {
+   "id": "e7_3a89503921",
+   "speaker": "Tao",
+   "emotion": "soft",
+   "text": "Three thousand people. We're five.",
+   "at": 1001.301
+  },
+  {
+   "id": "e7_13237ca798",
+   "speaker": "QiaoBai",
+   "emotion": "cold",
+   "text": "Six. And forty Azure Tide disciples who are very tired of being laughed at.",
+   "at": 1004.211
+  },
+  {
+   "id": "e7_8b61d65dfb",
+   "speaker": "Jun",
+   "emotion": "fast",
+   "text": "The mop man! He brought the sea!",
+   "at": 1008.693
+  },
+  {
+   "id": "e7_3dc90369d6",
+   "speaker": "QiaoBai",
+   "emotion": "cold",
+   "text": "You told me to bring my spear, frog. I don't owe you. I'm here because he poisoned me in front of nine thousand people, and I'd like to return the favour.",
+   "at": 1010.577
+  },
+  {
+   "id": "e7_96e67a632d",
+   "speaker": "Lan",
+   "emotion": "firm",
+   "text": "Azure Tide takes the western stands. Tao, the east. Jun, the girl. Feng's already on the roof, sulking.",
+   "at": 1018.757
+  },
+  {
+   "id": "e7_4769818c3c",
+   "speaker": "Lan",
+   "emotion": "warm",
+   "text": "And I take the ring, beside you.",
+   "at": 1025.232
+  },
+  {
+   "id": "e7_348e78c6bc",
+   "speaker": "Ren",
+   "emotion": "quiet",
+   "text": "Master, you don't have to.",
+   "at": 1027.633
+  },
+  {
+   "id": "e7_f2c36a8dac",
+   "speaker": "Lan",
+   "emotion": "firm",
+   "text": "Brat. I'm a sword saint's teacher. I've been carrying this sword up and down this mountain for three days. Let me use it.",
+   "at": 1029.664
+  },
+  {
+   "id": "e7_48fc06f954",
+   "speaker": "System",
+   "emotion": "cheerful",
+   "text": "Quest complete! Heaven's Pardon is pending the lighting of the Lantern!",
+   "at": 1039.073
+  },
+  {
+   "id": "e7_3d3cf10e97",
+   "speaker": "Gao",
+   "emotion": "velvet",
+   "text": "Champion. Heaven has waited three hundred years for a flame like yours. Light the Lantern, and every debt on this mountain is forgiven.",
+   "at": 1043.442
+  },
+  {
+   "id": "e7_a25434f118",
+   "speaker": "Ren",
+   "emotion": "cold",
+   "text": "No.",
+   "at": 1053.24
+  },
+  {
+   "id": "e7_c63f22551f",
+   "speaker": "Gao",
+   "emotion": "velvet",
+   "text": "The Pardon cannot be granted unless the champion lights it.",
+   "at": 1054.316
+  },
+  {
+   "id": "e7_ad96b1beed",
+   "speaker": "Ren",
+   "emotion": "cold",
+   "text": "Then light it yourself, Elder. In front of everyone. Your hands are already wet.",
+   "at": 1059.081
+  },
+  {
+   "id": "e7_616fa89edd",
+   "speaker": "Gao",
+   "emotion": "velvet",
+   "text": "Sharp boy. You always were. Year twenty-three, you were very sharp indeed.",
+   "at": 1066.283
+  },
+  {
+   "id": "e7_b468512581",
+   "speaker": "Ren",
+   "emotion": "hard",
+   "text": "You bought my year.",
+   "at": 1071.81
+  },
+  {
+   "id": "e7_bf3ed87f81",
+   "speaker": "Gao",
+   "emotion": "velvet",
+   "text": "I bought the only memory in the world where my face is on a dead man. Thank you for burning it. It saved me so much trouble.",
+   "at": 1073.426
+  },
+  {
+   "id": "e7_867f7890b5",
+   "speaker": "GaoTide",
+   "emotion": "velvet",
+   "text": "Heaven keeps the schedule. I am the schedule.",
+   "at": 1082.344
+  },
+  {
+   "id": "e7_1e4e9aa688",
+   "speaker": "Narrator",
+   "emotion": "heavy",
+   "text": "The Tide Lord of the Drowned Moon. I had killed him on the Moon Altar fifteen years from now. He remembered. I didn't.",
+   "at": 1086.151
+  },
+  {
+   "id": "e7_48ec39cb4c",
+   "speaker": "Cultist",
+   "emotion": "whisper",
+   "text": "The schedule is kept. Give us the child.",
+   "at": 1095.098
+  },
+  {
+   "id": "e7_398d607034",
+   "speaker": "Lan",
+   "emotion": "cold",
+   "text": "Moonwell. Swords.",
+   "at": 1098.697
+  },
+  {
+   "id": "e7_46ae975fb6",
+   "speaker": "Narrator",
+   "emotion": "cold",
+   "text": "In my first life, I never saw my master fight. She died on day forty-one, alone, in a corridor. I had always wondered what it looked like.",
+   "at": 1115.197
+  },
+  {
+   "id": "e7_f92663c9c1",
+   "speaker": "Jun",
+   "emotion": "shout",
+   "text": "Master! Behind you!",
+   "at": 1125.287
+  },
+  {
+   "id": "e7_82b52aee7e",
+   "speaker": "Lan",
+   "emotion": "firm",
+   "text": "It looks like that, brat. Eyes front.",
+   "at": 1133.267
+  },
+  {
+   "id": "e7_d8c87fd0ec",
+   "speaker": "System",
+   "emotion": "cheerful",
+   "text": "Mass Ascension in progress! Three thousand and twelve households. Please remain still!",
+   "at": 1138.623
+  },
+  {
+   "id": "e7_9c4aaa115c",
+   "speaker": "GaoTide",
+   "emotion": "velvet",
+   "text": "Look up, Keeper. Every one of those threads ends in someone you've met.",
+   "at": 1144.102
+  },
+  {
+   "id": "e7_d817b53e07",
+   "speaker": "Narrator",
+   "emotion": "cold",
+   "text": "In my first life, it took three of us to kill one Tide Lord. Two of them didn't come home.",
+   "at": 1152.702
+  },
+  {
+   "id": "e7_722501be9f",
+   "speaker": "GaoTide",
+   "emotion": "velvet",
+   "text": "Do you know what the Drowned Moon is, Keeper? It's a stomach. Every lamp in this world is a meal it hasn't eaten yet.",
+   "at": 1166.672
+  },
+  {
+   "id": "e7_67e836619a",
+   "speaker": "Ren",
+   "emotion": "cold",
+   "text": "Then I'm the man who keeps the lamps.",
+   "at": 1175.024
+  },
+  {
+   "id": "e7_6a50a6238f",
+   "speaker": "GaoTide",
+   "emotion": "velvet",
+   "text": "You fight like you remember me. You don't. I took that year. I know exactly how you won.",
+   "at": 1201.698
+  },
+  {
+   "id": "e7_2fd221f999",
+   "speaker": "Tao",
+   "emotion": "shout",
+   "text": "Eastern stairs are held! Ren, the threads are reaching the crowd!",
+   "at": 1226.563
+  },
+  {
+   "id": "e7_7d46b94953",
+   "speaker": "Jun",
+   "emotion": "shout",
+   "text": "Ah-Mei's thread is back! It's coming for her again!",
+   "at": 1226.563
+  },
+  {
+   "id": "e7_d0f00f5425",
+   "speaker": "Ren",
+   "emotion": "hard",
+   "text": "Feng! The threads!",
+   "at": 1227.463
+  },
+  {
+   "id": "e7_7e34897931",
+   "speaker": "Feng",
+   "emotion": "shout",
+   "text": "Iron Crane Descends! Every thread you can't reach, I'll cut!",
+   "at": 1228.921
+  },
+  {
+   "id": "e7_ad68f343f8",
+   "speaker": "QiaoBai",
+   "emotion": "shout",
+   "text": "Azure Tide! Spears up! Cut every thread above the western stands!",
+   "at": 1249.061
+  },
+  {
+   "id": "e7_063b165047",
+   "speaker": "Narrator",
+   "emotion": "heavy",
+   "text": "Twenty-one percent. My hands knew this feeling. Somewhere in the year I'd lost, I had been exactly this tired, on exactly this kind of night, and someone had stood next to me.",
+   "at": 1265.781
+  },
+  {
+   "id": "e7_23f2187850",
+   "speaker": "GaoTide",
+   "emotion": "velvet",
+   "text": "Moonwell. Forty disciples, one well, four hundred taels. You were always so cheap to buy.",
+   "at": 1276.321
+  },
+  {
+   "id": "e7_abe895041a",
+   "speaker": "Ren",
+   "emotion": "cold",
+   "text": "Three hundred and sixty. The broom paid forty.",
+   "at": 1283.232
+  },
+  {
+   "id": "e7_20b3d868b1",
+   "speaker": "System",
+   "emotion": "cheerful",
+   "text": "Technique detected! Wick, not found. We're as surprised as you are!",
+   "at": 1303.039
+  },
+  {
+   "id": "e7_405c51a929",
+   "speaker": "GaoTide",
+   "emotion": "velvet",
+   "text": "Water has no wick, Keeper.",
+   "at": 1307.463
+  },
+  {
+   "id": "e7_a8b1c72a1c",
+   "speaker": "SuQing",
+   "emotion": "cold",
+   "text": "This is an audit.",
+   "at": 1312.375
+  },
+  {
+   "id": "e7_376b48648d",
+   "speaker": "SuQing",
+   "emotion": "cold",
+   "text": "Gao Wen. Elder of the Alliance. Your entries are fraudulent. Three thousand and twelve households, written into a calendar without their consent.",
+   "at": 1314.775
+  },
+  {
+   "id": "e7_b5ec1584da",
+   "speaker": "GaoTide",
+   "emotion": "velvet",
+   "text": "You have no lamp, auditor. You are nobody's debt. What can the Ledger possibly do to me?",
+   "at": 1323.912
+  },
+  {
+   "id": "e7_eb82a50d70",
+   "speaker": "SuQing",
+   "emotion": "cold",
+   "text": "Strike you out.",
+   "at": 1330.797
+  },
+  {
+   "id": "e7_179fd8b900",
+   "speaker": "Narrator",
+   "emotion": "cold",
+   "text": "For one breath, the most precise sword on the mountain and the most stubborn broom fought on the same side. I had the strangest feeling we had done it before.",
+   "at": 1332.486
+  },
+  {
+   "id": "e7_b6daff20ef",
+   "speaker": "SuQing",
+   "emotion": "cold",
+   "text": "Keeper! Water has no wick. But a debt does. Every thread is a line in his book. Find the first entry!",
+   "at": 1351.446
+  },
+  {
+   "id": "e7_d11797c867",
+   "speaker": "Narrator",
+   "emotion": "heavy",
+   "text": "Three thousand threads. All of them ran up to the Lantern. And one of them ran the other way. Down. Into his sleeve.",
+   "at": 1366.576
+  },
+  {
+   "id": "e7_a674f60642",
+   "speaker": "System",
+   "emotion": "cheerful",
+   "text": "Wick located! The first entry. Gao Wen, drowned forty years ago. Price, one year. Proceed?",
+   "at": 1366.576
+  },
+  {
+   "id": "e7_aaff27c9b2",
+   "speaker": "SuQing",
+   "emotion": "cold",
+   "text": "Put it on the Ledger.",
+   "at": 1373.231
+  },
+  {
+   "id": "e7_6354d99107",
+   "speaker": "Ren",
+   "emotion": "cold",
+   "text": "Proceed.",
+   "at": 1375.219
+  },
+  {
+   "id": "e7_16c65b90e6",
+   "speaker": "GaoTide",
+   "emotion": "roar",
+   "text": "You cannot snuff the sea!",
+   "at": 1378.019
+  },
+  {
+   "id": "e7_2fd88a2f40",
+   "speaker": "System",
+   "emotion": "cheerful",
+   "text": "Mass Ascension, cancelled! We apologize for any convenience!",
+   "at": 1383.959
+  },
+  {
+   "id": "e7_35e050ab7f",
+   "speaker": "GaoTide",
+   "emotion": "whisper",
+   "text": "Delayed, Keeper. Only delayed. Water always comes back down.",
+   "at": 1388.35
+  },
+  {
+   "id": "e7_a7ff0e743d",
+   "speaker": "SuQing",
+   "emotion": "cold",
+   "text": "By the authority of the Golden Ledger, the champion is recognized. The Jubilee clause applies. Moonwell's debts are struck.",
+   "at": 1397.463
+  },
+  {
+   "id": "e7_afac5c48b6",
+   "speaker": "Jun",
+   "emotion": "delighted",
+   "text": "Seven hundred and thirty-one! I'm rich! I can learn to juggle twice!",
+   "at": 1405.937
+  },
+  {
+   "id": "e7_d39a02fb64",
+   "speaker": "AhMei",
+   "emotion": "tiny",
+   "text": "Ren. Your broom is all wet.",
+   "at": 1409.846
+  },
+  {
+   "id": "e7_9baa50bf99",
+   "speaker": "Ren",
+   "emotion": "quiet",
+   "text": "It's been a long day for the broom.",
+   "at": 1411.855
+  },
+  {
+   "id": "e7_bf7fd65f28",
+   "speaker": "Jun",
+   "emotion": "warm",
+   "text": "Ren. You said you'd tell it right. Tell them about the ducks. Feng said I feinted him with a duck. Put that in.",
+   "at": 1414.311
+  },
+  {
+   "id": "e7_f644b0eb34",
+   "speaker": "Ren",
+   "emotion": "quiet",
+   "text": "I'll put that in.",
+   "at": 1420.896
+  },
+  {
+   "id": "e7_0558d91696",
+   "speaker": "Narrator",
+   "emotion": "warm",
+   "text": "Across the ring, the Patriarch of the Iron Crane was telling everyone he had planned this all along. Feng was letting him. Qiao Bai was soaking wet and, for the first time in his life, laughing at himself.",
+   "at": 1422.52
+  },
+  {
+   "id": "e7_3506f1eb34",
+   "speaker": "Narrator",
+   "emotion": "cold",
+   "text": "For about a minute, it felt like winning.",
+   "at": 1436.207
+  },
+  {
+   "id": "e7_15046827f4",
+   "speaker": "Ren",
+   "emotion": "quiet",
+   "text": "Last Leaf. Feng said it was a Ledger technique. I learned it from someone whose face I can't remember.",
+   "at": 1441.261
+  },
+  {
+   "id": "e7_d74b46e699",
+   "speaker": "SuQing",
+   "emotion": "quiet",
+   "text": "You held the broom too low. I told you that every morning for a year.",
+   "at": 1448.75
+  },
+  {
+   "id": "e7_c8947033ee",
+   "speaker": "Ren",
+   "emotion": "hard",
+   "text": "Year twenty-three.",
+   "at": 1455.162
+  },
+  {
+   "id": "e7_8d48fc6c2c",
+   "speaker": "SuQing",
+   "emotion": "quiet",
+   "text": "Year twenty-three. You couldn't remember me before the Rite, either. The Ledger took me first. The Lamp only took the rest.",
+   "at": 1456.79
+  },
+  {
+   "id": "e7_aebc2beef8",
+   "speaker": "Ren",
+   "emotion": "hard",
+   "text": "Took you for what?",
+   "at": 1464.754
+  },
+  {
+   "id": "e7_16583cefbe",
+   "speaker": "SuQing",
+   "emotion": "soft",
+   "text": "For this. You came to the Ledger at the end of the world and asked to go back. Everything has a price, Keeper. I was yours. You agreed.",
+   "at": 1466.291
+  },
+  {
+   "id": "e7_b50924363f",
+   "speaker": "Ren",
+   "emotion": "hard",
+   "text": "Then why are you here? If you were the price, you should be gone.",
+   "at": 1476.192
+  },
+  {
+   "id": "e7_7cf7d9edc0",
+   "speaker": "SuQing",
+   "emotion": "quiet",
+   "text": "I am gone, Keeper. I have no lamp. Nobody can scan me, nobody can schedule me, and nobody remembers me. The Ledger found that useful. It hired me.",
+   "at": 1480.32
+  },
+  {
+   "id": "e7_1271976c82",
+   "speaker": "Narrator",
+   "emotion": "heavy",
+   "text": "I had bought my second life with her. And I had agreed.",
+   "at": 1490.32
+  },
+  {
+   "id": "e7_c256907177",
+   "speaker": "System",
+   "emotion": "cheerful",
+   "text": "Notice! Debts are never destroyed, Keeper. Only transferred!",
+   "at": 1494.881
+  },
+  {
+   "id": "e7_207ed28628",
+   "speaker": "SuQing",
+   "emotion": "quiet",
+   "text": "Forty-one days.",
+   "at": 1501.052
+  },
+  {
+   "id": "e7_fc8b47eeb0",
+   "speaker": "Ren",
+   "emotion": "quiet",
+   "text": "The same day my master died. Last time.",
+   "at": 1503.046
+  },
+  {
+   "id": "e7_3e252c80cd",
+   "speaker": "SuQing",
+   "emotion": "cold",
+   "text": "The Ledger keeps every debt, Keeper. I told you. Even the ones nobody remembers making.",
+   "at": 1506.531
+  },
+  {
+   "id": "e7_ce8fa873a0",
+   "speaker": "GaoTide",
+   "emotion": "whisper",
+   "text": "Forty-one days, Keeper. The schedule is very patient.",
+   "at": 1514.175
+  },
+  {
+   "id": "e7_d6f2babb4e",
+   "speaker": "GaoTide",
+   "emotion": "whisper",
+   "text": "And so is the sea.",
+   "at": 1519.209
+  },
+  {
+   "id": "e7_966546ede6",
+   "speaker": "GaoTide",
+   "emotion": "whisper",
+   "text": "Bring the boy his master's sword, little fish. We have a corridor to prepare. Day forty-one.",
+   "at": 1521.892
+  },
+  {
+   "id": "e7_e61413eb8c",
+   "speaker": "Narrator",
+   "emotion": "cold",
+   "text": "One champion. One drowned Elder. One debt that wouldn't die.",
+   "at": 1536.008
+  },
+  {
+   "id": "e7_5c741dcc71",
+   "speaker": "Narrator",
+   "emotion": "warm",
+   "text": "Next time, The Drowned Moon. Subscribe, and mind the flame.",
+   "at": 1541.055
+  }
+ ]
+}

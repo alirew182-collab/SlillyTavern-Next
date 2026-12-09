@@ -60,6 +60,8 @@ CAST = {
     "Announcer": ("am_eric", 1.0, "en-us"),
     "Ox": ("am_santa", 0.95, "en-us"),
     "Guard": ("am_adam", 0.98, "en-us"),
+    "Cultist": ("am_echo", 0.88, "en-us"),
+    "GaoTide": ("bm_daniel", 0.8, "en-gb"),
 }
 
 EMO_SPEED = {"panic": 1.1, "urgent": 1.08, "fast": 1.12, "shout": 1.03, "scream": 1.0, "roar": 0.95,
@@ -211,6 +213,12 @@ def chain_for(speaker, emotion=""):
     if speaker == "Ox":
         return Pedalboard([PitchShift(-3), HighpassFilter(55), COMP, Distortion(3), LowShelfFilter(130, 3),
                            Reverb(room_size=0.4, damping=0.6, wet_level=0.1, dry_level=0.95)])
+    if speaker == "Cultist":
+        return Pedalboard([PitchShift(-3), HighpassFilter(120), COMP, Chorus(rate_hz=2.5, depth=0.3, mix=0.3),
+                           Reverb(room_size=0.6, damping=0.3, wet_level=0.25, dry_level=0.85)])
+    if speaker == "GaoTide":
+        return Pedalboard([PitchShift(-4), HighpassFilter(50), COMP, LowShelfFilter(140, 3.5), Chorus(rate_hz=1.2, depth=0.35, mix=0.35),
+                           Delay(0.09, 0.2, 0.15), Reverb(room_size=0.85, damping=0.25, wet_level=0.3, dry_level=0.9)])
     if speaker == "Eel":
         return Pedalboard([PitchShift(1.5), HighpassFilter(250), PeakFilter(5000, 5, 1.0), COMP,
                            Chorus(rate_hz=4, depth=0.2, mix=0.25),

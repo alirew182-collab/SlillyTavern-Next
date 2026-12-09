@@ -306,6 +306,10 @@ export const Subtitle: React.FC<{text: string; speaker: string; opacity: number;
     YinYu: '#e0c8ff',
     Announcer: '#ffffff',
     Ox: '#f0c8a0',
+    Cultist: '#9fe8dc',
+    GaoTide: '#9ff0ff',
+    Patriarch: '#eef2fa',
+    Guard: '#d8d0e8',
   };
   if (!text || opacity <= 0.01) return null;
   return (

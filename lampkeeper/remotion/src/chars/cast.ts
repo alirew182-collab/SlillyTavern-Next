@@ -109,4 +109,40 @@ export const LOOKS: Record<string, Look> = {
     inner: '#2a2436', innerShade: '#1a1624', rope: '#c8a35a', ropeShade: '#7d6038', pants: '#22202c', shoe: '#14121a',
     hairStyle: 'tiedBack', build: 'man', headband: '#1a1624',
   },
+  // Black Undertow cultist (ep7): wet black-teal robe, loose hair, sea-green headband
+  cultist: {
+    id: 'cultist', ...SKIN, skin: '#e8d6cc', skinShade: '#b8a49c', skinDeep: '#8a7a74',
+    hair: '#0e1a1e', hairShade: '#060c0e', hairHi: '#2a5a60',
+    iris: '#6fe0d0', irisDeep: '#1e6a64',
+    robe: '#14302f', robeShade: '#0c201f', robeDeep: '#061212', robeHi: '#2f6a66',
+    inner: '#2a4a48', innerShade: '#1a3230', rope: '#3fb8a8', ropeShade: '#1e6a60', pants: '#0c1a1a', shoe: '#060c0c',
+    hairStyle: 'loose', build: 'man', headband: '#3fb8a8',
+  },
+  // Feng Wuji — Patriarch of the Iron Crane (ep7): white-and-silver robe, fur collar, white hair
+  crane: {
+    id: 'crane', ...SKIN,
+    hair: '#eceff4', hairShade: '#b4bac8', hairHi: '#ffffff',
+    iris: '#6a7a9a', irisDeep: '#2a3450',
+    robe: '#d8dee8', robeShade: '#a8b0c4', robeDeep: '#5a6278', robeHi: '#ffffff',
+    inner: '#2a3048', innerShade: '#1a2034', rope: '#c8a35a', ropeShade: '#7d6038', pants: '#3a4058', shoe: '#1a1e2c',
+    hairStyle: 'swept', build: 'elder', furCollar: '#f4f4f8', stubble: true,
+  },
+  // Elder Gao unmasked — the Tide Lord of the Drowned Moon (ep7): sea-black robe, white loose hair, drowned eyes
+  tidelord: {
+    id: 'tidelord', ...SKIN, skin: '#dfe6ea', skinShade: '#aab8c0', skinDeep: '#7a8a94',
+    hair: '#f2f8fa', hairShade: '#a8c8d0', hairHi: '#ffffff',
+    iris: '#9ff0ff', irisDeep: '#2a8a9a',
+    robe: '#0f2a36', robeShade: '#081c26', robeDeep: '#030c12', robeHi: '#2f7a8a',
+    inner: '#5fd6e8', innerShade: '#2a8a9a', rope: '#9ff0ff', ropeShade: '#3a8a9a', pants: '#081c26', shoe: '#030c12',
+    hairStyle: 'loose', build: 'elder', stubble: true, rim: '#5fd6e8',
+  },
+  // Qiao Bai after the Undertow pill (ep7): the Azure robe gone ink-dark, veins of black water
+  qiao_dark: {
+    id: 'qiao_dark', ...SKIN, skin: '#e4dcd8', skinShade: '#b0a6a4', skinDeep: '#7e7674',
+    ...BLACK_HAIR,
+    iris: '#6fe0d0', irisDeep: '#0e4a44',
+    robe: '#16304e', robeShade: '#0e2038', robeDeep: '#060e1c', robeHi: '#3a6a8a',
+    inner: '#1e3a3a', innerShade: '#122424', rope: '#3fb8a8', ropeShade: '#1e6a60', pants: '#0e1828', shoe: '#060a12',
+    hairStyle: 'loose', build: 'man', hairpin: '#3fb8a8',
+  },
 };

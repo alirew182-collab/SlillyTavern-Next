@@ -8,7 +8,14 @@ import {IDLE} from '../chars/Person';
 import {SetBack, SetFront, SetSpec} from './Sets';
 import {Insert} from './Inserts';
 import {EEL_IDLE} from '../chars/Eel';
-import {LINES} from '../gen/ep6_lines';
+import {Line, LINES as LINES6} from '../gen/ep6_lines';
+
+/** The dialogue timeline of the episode being rendered (mouth flaps, who is speaking).
+ *  Each episode's root composition calls setActiveLines() before its scenes render. */
+let LINES: Line[] = LINES6;
+export const setActiveLines = (l: Line[]) => {
+  LINES = l;
+};
 
 export type CastSpec = {x: number; face?: number; s?: number; look?: string; weapon?: string; pose?: string; fighter?: boolean};
 export type Ev = {k: string; f: number; [key: string]: unknown};

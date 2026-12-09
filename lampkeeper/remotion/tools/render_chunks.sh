@@ -5,8 +5,9 @@ set -uo pipefail
 cd "$(dirname "$0")/.."
 comp="$1"; total="$2"; chunk="${3:-3000}"; shift 3 || shift $#
 dir="out/chunks/$comp"; mkdir -p "$dir"
-bundle="out/.bundle"
-[ -f "$bundle/index.html" ] || npx remotion bundle src/index.ts --out-dir="$bundle" --log=error
+bundle="${BUNDLE:-out/.bundle}"
+# PUBLIC_DIR: a slim public folder (hard links) so the bundle does not copy every episode's audio
+[ -f "$bundle/index.html" ] || npx remotion bundle src/index.ts --out-dir="$bundle" --log=error ${PUBLIC_DIR:+--public-dir="$PUBLIC_DIR"}
 for ((a=0; a<total; a+=chunk)); do
   b=$((a+chunk-1)); [ $b -ge $total ] && b=$((total-1))
   f=$(printf "%s/c%06d.mp4" "$dir" "$a")

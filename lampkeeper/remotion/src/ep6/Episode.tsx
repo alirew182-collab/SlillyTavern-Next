@@ -7,7 +7,7 @@ import {TitleText} from '../fx/SystemUI';
 import {Mountains, Sky} from '../bg/Night';
 import {FightEel} from './FightEel';
 import {FightScene} from './FightScene';
-import {SceneData, TalkScene} from './TalkScene';
+import {SceneData, setActiveLines, TalkScene} from './TalkScene';
 import {clamp, FPS, ramp} from '../lib/anim';
 import {P} from '../lib/palette';
 import {FONT, loadSeriesFonts} from '../lib/fonts';
@@ -70,7 +70,7 @@ const EndCard: React.FC<{s: SceneData}> = ({s}) => {
     <AbsoluteFill style={{background: `radial-gradient(ellipse at 50% 55%, #2a2448 0%, ${P.skyTop} 70%)`}}>
       <Particles t={t} kind="embers" count={50} seed={9} area={[0, 200, 1920, 900]} power={0.7} />
       <Lamps t={t} y={860} />
-      <TitleText title="NEXT TIME" sub="Nine Peaks: Finals" age={f} dur={dur} y={400} size={96} />
+      <TitleText title="NEXT TIME" sub={(s.set as unknown as {next?: string}).next ?? 'Nine Peaks: Finals'} age={f} dur={dur} y={400} size={96} />
       <div style={{position: 'absolute', left: 0, right: 0, top: 620, textAlign: 'center', opacity: ramp(f, 90, 120) * (1 - ramp(f, dur - 20, dur))}}>
         <span style={{fontFamily: FONT.title, fontWeight: 700, fontSize: 40, letterSpacing: 6, color: '#fff4dc'}}>SUBSCRIBE · AND MIND THE FLAME</span>
       </div>
@@ -88,6 +88,7 @@ export const Episode6Scene: React.FC<{s: SceneData}> = ({s}) => {
 
 /** The 25-minute episode body (the recap is a separate composition, joined in Episode-06). */
 export const Episode6Body: React.FC = () => {
+  setActiveLines(LINES);
   const f = useCurrentFrame();
   const line = LINES.find((l) => f >= l.from - 3 && f < l.to + 10);
   const sc = SCENES.find((s) => f >= s.from && f < s.to);

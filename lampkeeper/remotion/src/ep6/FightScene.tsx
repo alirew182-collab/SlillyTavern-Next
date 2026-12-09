@@ -71,7 +71,9 @@ const camTarget = (s: SceneData, fr: number): Cam => {
   const cf = onTwos(Math.max(0, fr));
   const ids = fighters(s);
   const st = ids.map((id) => fighterState(s, id, cf));
-  const xs = st.map((a) => a.x);
+  // frame only the fighters on stage (someone waiting to make an entrance stays off-camera)
+  const onStage = st.filter((a) => a.x > -520 && a.x < 2440);
+  const xs = (onStage.length ? onStage : st).map((a) => a.x);
   const mid = xs.reduce((a, b) => a + b, 0) / Math.max(1, xs.length);
   const span = xs.length > 1 ? Math.max(...xs) - Math.min(...xs) : 400;
   const air = Math.min(...st.map((a) => a.y), 0);
@@ -286,15 +288,50 @@ const FxView: React.FC<{s: SceneData; f: number; cf: number}> = ({s, f, cf}) => 
               y: GROUND - 200 - Math.sin(u * Math.PI) * 520 * grow - u * 140 * grow + Math.cos(u * 5 + age / 12) * 40,
             };
           }).slice(0, Math.max(2, Math.floor(36 * grow)));
+          // tapered ribbon body: offset the spine along its normals (tail at the caster, head at the tip)
+          const n = pts.length;
+          const W = (j: number) => (10 + Math.sin(Math.min(1, (j / Math.max(1, n - 1)) * 1.15) * Math.PI * 0.5) * 62) * grow;
+          const nrm = pts.map((p, j) => {
+            const a = pts[Math.max(0, j - 1)];
+            const b = pts[Math.min(n - 1, j + 1)];
+            const dx = b.x - a.x;
+            const dy = b.y - a.y;
+            const l = Math.hypot(dx, dy) || 1;
+            return {x: -dy / l, y: dx / l};
+          });
+          const edge = (sgn: number, k2: number) => pts.map((p, j) => `${(p.x + nrm[j].x * W(j) * k2 * sgn).toFixed(1)},${(p.y + nrm[j].y * W(j) * k2 * sgn).toFixed(1)}`);
+          const ribbon = (k2: number) => `M${edge(1, k2).join(' L')} L${edge(-1, k2).reverse().join(' L')} Z`;
+          const head = pts[n - 1];
+          const hd = nrm[n - 1];
+          const ang = (Math.atan2(hd.x, -hd.y) * 180) / Math.PI;
+          const jaw = 0.5 + 0.5 * Math.sin(age / 7);
           out.push(
             <g key={k} opacity={fade}>
-              {pts.map((pt, j) => (
-                <circle key={j} cx={pt.x} cy={pt.y} r={(30 + Math.sin((j / 35) * Math.PI) * 60) * grow} fill={j % 2 ? c : '#2a7ad0'} opacity={0.75} stroke="#dff2ff" strokeWidth={3} />
-              ))}
-              {pts.length > 2 && (
-                <g transform={`translate(${pts[pts.length - 1].x},${pts[pts.length - 1].y})`}>
-                  <path d="M-70,-40 L80,0 L-70,40 L-30,0 Z" fill="#dff2ff" stroke={c} strokeWidth={6} />
-                  <circle cx={10} cy={-10} r={10} fill="#ffffff" />
+              <path d={ribbon(1.7)} fill={c} opacity={0.16} />
+              <path d={ribbon(1)} fill={c} stroke="#dff2ff" strokeWidth={4} strokeLinejoin="round" opacity={0.92} />
+              <path d={ribbon(0.45)} fill="#bfe8ff" opacity={0.45} />
+              {pts.map((p, j) =>
+                j % 3 === 1 && j < n - 2 ? (
+                  <path key={`s${j}`} d={`M${p.x + nrm[j].x * W(j) * 0.85},${p.y + nrm[j].y * W(j) * 0.85} Q${p.x + (pts[j + 1].x - p.x) * 1.4},${p.y + (pts[j + 1].y - p.y) * 1.4} ${p.x - nrm[j].x * W(j) * 0.85},${p.y - nrm[j].y * W(j) * 0.85}`} stroke="#eaf8ff" strokeWidth={3} fill="none" opacity={0.55} />
+                ) : null,
+              )}
+              {pts.map((p, j) =>
+                j % 4 === 2 && j < n - 3 ? (
+                  <path key={`f${j}`} d={`M${p.x + nrm[j].x * W(j)},${p.y + nrm[j].y * W(j)} l${nrm[j].x * 46 * grow - (pts[j + 1].x - p.x) * 0.8},${nrm[j].y * 46 * grow - (pts[j + 1].y - p.y) * 0.8} L${pts[j + 1].x + nrm[j + 1].x * W(j + 1)},${pts[j + 1].y + nrm[j + 1].y * W(j + 1)} Z`} fill="#eaf8ff" opacity={0.8} />
+                ) : null,
+              )}
+              {pts.map((p, j) =>
+                j % 2 === 0 ? <circle key={`d${j}`} cx={p.x + Math.sin(j * 7 + age / 5) * W(j) * 1.4} cy={p.y + Math.cos(j * 5 + age / 6) * W(j) * 1.2} r={4 + (j % 3) * 2} fill="#ffffff" opacity={0.7} /> : null,
+              )}
+              {n > 2 && (
+                <g transform={`translate(${head.x},${head.y}) rotate(${ang}) scale(${0.7 + grow * 0.6})`}>
+                  <path d="M-46,-30 C-10,-60 70,-46 118,-14 L60,-6 C40,-14 10,-16 -40,-4 Z" fill={c} stroke="#dff2ff" strokeWidth={5} strokeLinejoin="round" />
+                  <path d={`M-40,4 C10,${16 + jaw * 26} 50,${22 + jaw * 30} 100,${18 + jaw * 34} L56,8 C30,6 0,6 -40,4 Z`} fill="#2a7ad0" stroke="#dff2ff" strokeWidth={4} strokeLinejoin="round" />
+                  <path d="M-30,-44 C-60,-90 -100,-96 -130,-80 M-10,-50 C-30,-104 -64,-120 -96,-112" stroke="#eaf8ff" strokeWidth={8} strokeLinecap="round" fill="none" />
+                  <path d="M60,-6 L68,8 L76,-4 L84,10 L92,-2" stroke="#ffffff" strokeWidth={4} fill="none" />
+                  <ellipse cx={30} cy={-30} rx={12} ry={8} fill="#ffffff" />
+                  <circle cx={33} cy={-30} r={4} fill="#06202a" />
+                  <path d="M100,-16 C130,-40 150,-30 170,-50 M96,20 C130,40 150,30 176,48" stroke="#dff2ff" strokeWidth={4} fill="none" opacity={0.8} />
                 </g>
               )}
             </g>,
@@ -467,7 +504,7 @@ export const FightScene: React.FC<{s: SceneData}> = ({s}) => {
   return (
     <AbsoluteFill style={{background: '#000', overflow: 'hidden', filter: heavy ? 'grayscale(1) invert(1) contrast(3) brightness(1.1)' : undefined}}>
       <CameraProvider value={cam}>
-        <SetBack set={s.set} t={t} tc={tc} rise={s.set.lanterns ? 1 : 0} drain={drain} crack={crack} />
+        <SetBack set={s.set} t={t} tc={tc} rise={s.set.lanterns ? 1 : 0} drain={drain} crack={crack} cut={cut} />
         {thread && ahmei && (
           <Layer depth={1}>
             <MoonThread t={t} x={ahmei.x} y={GROUND - 260} k={clamp(f / 300 + 0.4, 0, 1)} cut={cut} />
@@ -512,7 +549,15 @@ export const FightScene: React.FC<{s: SceneData}> = ({s}) => {
       )}
       {slow && <div style={{position: 'absolute', inset: 0, background: 'radial-gradient(ellipse at center, rgba(0,0,0,0) 40%, rgba(10,20,60,0.55) 100%)'}} />}
       <Callout s={s} f={f} />
-      <Overlays s={s} f={f} st={{}} cam={cam} />
+      <Overlays
+        s={s}
+        f={f}
+        st={Object.fromEntries(ids.map((id) => {
+          const fs = fighterState(s, id, cf);
+          return [id, {x: fs.x, face: fs.face, pose: fs.pose, walking: false}];
+        }))}
+        cam={cam}
+      />
     </AbsoluteFill>
   );
 };

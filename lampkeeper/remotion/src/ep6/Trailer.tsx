@@ -3,7 +3,7 @@ import {AbsoluteFill, Audio, Sequence, staticFile, useCurrentFrame} from 'remoti
 import data from '../gen/ep6.json';
 import {LINES} from '../gen/ep6_lines';
 import {Episode6Scene} from './Episode';
-import {HideSystemWindows, SceneData} from './TalkScene';
+import {HideSystemWindows, SceneData, setActiveLines} from './TalkScene';
 import {FilmLook, Particles} from '../fx/Fx';
 import {clamp, ramp} from '../lib/anim';
 import {P} from '../lib/palette';
@@ -71,6 +71,7 @@ const Caption: React.FC<{text: string; age: number; dur: number}> = ({text, age,
 
 /** Vertical YouTube Short (1080×1920): the episode's best beats, re-framed, with the real episode audio. */
 export const Trailer6: React.FC = () => {
+  setActiveLines(LINES);
   const f = useCurrentFrame();
   const cur = PLAN.find((p) => f >= p.at && f < p.at + p.d);
   const line = cur ? LINES.find((l) => cur.src + (f - cur.at) >= l.from && cur.src + (f - cur.at) < l.to) : undefined;
