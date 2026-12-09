@@ -5,6 +5,7 @@ import {TestFight, TEST_FIGHT_FRAMES} from './test/TestFight';
 import {Recap, RECAP_FRAMES} from './ep6/Recap';
 import {Episode6Body, EP6_FRAMES} from './ep6/Episode';
 import {Trailer6, TRAILER_FRAMES} from './ep6/Trailer';
+import {Thumb6, THUMBS} from './ep6/Thumb';
 
 /** Episode 6 as one video: the ~10-minute "previously" recap, then the ~25-minute episode. */
 const Episode06: React.FC = () => (
@@ -22,6 +23,9 @@ export const RemotionRoot: React.FC = () => (
   <>
     <Composition id="Episode-06" component={Episode06} durationInFrames={RECAP_FRAMES + EP6_FRAMES} fps={60} width={1920} height={1080} />
     <Composition id="Episode-06-Body" component={Episode6Body} durationInFrames={EP6_FRAMES} fps={60} width={1920} height={1080} />
+    <Composition id="Thumb-06-A" component={Thumb6} durationInFrames={1} fps={60} width={1280} height={720} defaultProps={THUMBS.A} />
+    <Composition id="Thumb-06-B" component={Thumb6} durationInFrames={1} fps={60} width={1280} height={720} defaultProps={THUMBS.B} />
+    <Composition id="Thumb-06-C" component={Thumb6} durationInFrames={1} fps={60} width={1280} height={720} defaultProps={THUMBS.C} />
     <Composition id="Trailer-06-Shorts" component={Trailer6} durationInFrames={TRAILER_FRAMES} fps={60} width={1080} height={1920} />
     <Composition id="Recap-06" component={Recap} durationInFrames={RECAP_FRAMES} fps={60} width={1920} height={1080} />
     <Composition id="Test-RenKindle" component={TestShot} durationInFrames={TEST_FRAMES} fps={60} width={1920} height={1080} />
