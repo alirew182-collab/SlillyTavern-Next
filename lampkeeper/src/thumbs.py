@@ -190,7 +190,7 @@ def thumb5_c():
 
 
 def frame6(name, cx=0.5, cy=0.5, z=1.0):
-    """Ep6+: thumbnails start from clean rig-rendered frames (scene.py --thumbs → build/ep6/thumb_src_<name>.jpg)."""
+    """Rig episodes: thumbnails start from clean rig-rendered frames (scene.py --thumbs → build/epN/thumb_src_<name>.jpg)."""
     from epcfg import EPB
     im = Image.open(EPB / f"thumb_src_{name}.jpg").convert("RGB")
     w, h = im.size
@@ -200,48 +200,9 @@ def frame6(name, cx=0.5, cy=0.5, z=1.0):
     return im.crop((int(x0), int(y0), int(x0 + cw), int(y0 + ch))).resize((TW, TH), Image.LANCZOS)
 
 
-def thumb6_a():
-    """Xue Ning close-up — the sword that never existed."""
-    im = vign(pop(frame6("A", 0.5, 0.45, 1.0), 1.2, 1.12)).convert("RGBA")
-    im = big_text(im, [("SHE WASN'T", None), ("IN MY", (235, 235, 255))], 40, 40, 118)
-    return big_text(im, [("PAST LIFE.", (255, 190, 90))], 40, 520, 118)
-
-
-def thumb6_b():
-    """Ren catching the third stroke between flaming palms."""
-    im = vign(pop(frame6("B", 0.5, 0.5, 1.0), 1.25, 1.15)).convert("RGBA")
-    return big_text(im, [("THREE", None), ("STRIKES.", (255, 190, 90))], TW - 40, 400, 140, align="right")
-
-
-def thumb6_c():
-    """Gu Shan dripping with registration ink."""
-    im = vign(pop(frame6("C", 0.5, 0.45, 1.0), 1.25, 1.15)).convert("RGBA")
-    return big_text(im, [("PAID IN", None), ("INK.", (255, 190, 90))], 40, 40, 130)
-
-
-def thumb7_a():
-    """Stroke nine hundred — one white cut across the frozen lantern arena."""
-    im = vign(pop(frame6("A", 0.5, 0.45, 1.0), 1.2, 1.12)).convert("RGBA")
-    im = big_text(im, [("STROKE", None), ("NINE", (235, 235, 255))], 40, 40, 128)
-    return big_text(im, [("HUNDRED.", (255, 190, 90))], 40, 520, 128)
-
-
-def thumb7_b():
-    """Ren and the Collector meet in mid-air under falling lanterns."""
-    im = vign(pop(frame6("B", 0.5, 0.5, 1.0), 1.25, 1.15)).convert("RGBA")
-    return big_text(im, [("I OWE", None), ("61 YEARS.", (255, 190, 90))], TW - 40, 400, 132, align="right")
-
-
-def thumb7_c():
-    """The Collector's split coin mask."""
-    im = vign(pop(frame6("C", 0.5, 0.45, 1.0), 1.25, 1.15)).convert("RGBA")
-    return big_text(im, [("PAYMENT", None), ("IS DUE.", (255, 190, 90))], 40, 40, 130)
-
-
 THUMBS = {1: (thumb_a, thumb_b, thumb_c), 2: (thumb2_a, thumb2_b, thumb2_c),
           3: (thumb3_a, thumb3_b, thumb3_c),
-          4: (thumb4_a, thumb4_b, thumb4_c), 5: (thumb5_a, thumb5_b, thumb5_c),
-          6: (thumb6_a, thumb6_b, thumb6_c), 7: (thumb7_a, thumb7_b, thumb7_c)}
+          4: (thumb4_a, thumb4_b, thumb4_c), 5: (thumb5_a, thumb5_b, thumb5_c)}
 
 
 def main():

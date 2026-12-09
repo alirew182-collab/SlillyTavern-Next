@@ -41,7 +41,7 @@ S = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(S)
 
 SPEAKER_CHAR = {"Ren": "ren", "Lan": "lan", "Jun": "jun", "Tao": "tao", "AhMei": "ahmei", "YinYu": "yinyu",
-                "XueNing": "xuening", "JinHao": "jinhao", "GuShan": "gushan", "Eel": "eel", "Announcer": "elder"}
+                "JinHao": "jinhao", "GuShan": "gushan", "Eel": "eel"}
 OUTDOOR = {"road", "gate", "market", "arena", "arena_dusk", "roof", "steps", "well", "inn_ext", "board", "vip"}
 SPEAKER_CHAR.update(getattr(S, "SPEAKER_CHAR", {}))
 OUTDOOR |= set(getattr(S, "OUTDOOR", ()))
@@ -650,7 +650,7 @@ def move_fx(img, mv, mkps, t, lt, u, age_imp, contact, kind):
     A_ = mkps.get("a"); B_ = mkps.get("b")
     if mv.get("chains") and A_:
         a, k = A_
-        fwd = 1 if a["flip"] else -1          # Collector drawings face left unless flipped
+        fwd = 1 if a["flip"] else -1          # drawings face left unless flipped
         hp = hand_pt(k, fwd)
         if B_ and not B_[0]["p"].startswith("coll"):
             tgt = chest_pt(B_[1])
