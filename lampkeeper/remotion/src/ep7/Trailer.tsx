@@ -12,16 +12,16 @@ import {FONT} from '../lib/fonts';
 const SCENES = (data as unknown as {scenes: SceneData[]}).scenes;
 
 /** A beat of the vertical trailer: start at a line (by text) or a scene offset; `cx` = horizontal focus in the 1920 frame. */
-type Beat = {line?: string; scene?: string; off?: number; dur: number; cx?: number; caption?: string};
+type Beat = {line?: string; scene?: string; off?: number; dur: number; cx?: number; caption?: string; capTop?: number};
 
 const BEATS: Beat[] = [
-  {line: 'Invoice! Kindle', dur: 3.6, cx: 960, caption: 'HE SAVED A CHILD. THEN THE BILL CAME.'},
+  {line: 'Invoice! Kindle', dur: 3.6, cx: 960, caption: 'HE SAVED A CHILD. THEN THE BILL CAME.', capTop: 30},
   {line: 'Seven hundred and thirty-one days. Last night', dur: 4.2, cx: 960},
   {line: 'He left puddles.', dur: 2.4, cx: 960},
   {line: 'Drowned Tide. First Wave!', dur: 3.4, cx: 960},
   {line: 'Ninth Wave. Drowned Moon Dragon!', dur: 4.2, cx: 960},
   {line: 'The champion lights Heaven', dur: 4.8, cx: 960, caption: 'WINNING IS THE TRAP'},
-  {line: 'Broom Form. Last Leaf.', dur: 3.4, cx: 960},
+  {line: 'Broom Form. Last Leaf.', dur: 3.4, cx: 960, caption: 'BROOM FORM: LAST LEAF'},
   {line: 'Heaven keeps the schedule. I am the schedule.', dur: 3.8, cx: 960},
   {line: 'This is an audit.', dur: 2.8, cx: 960},
   {line: 'Put it on the Ledger.', dur: 2.6, cx: 960},
@@ -64,9 +64,9 @@ const At: React.FC<{src: number}> = ({src}) => {
   );
 };
 
-const Caption: React.FC<{text: string; age: number; dur: number}> = ({text, age, dur}) => (
-  <div style={{position: 'absolute', left: 60, right: 60, top: 250, textAlign: 'center', opacity: Math.min(ramp(age, 0, 8), 1 - ramp(age, dur - 8, dur))}}>
-    <span style={{fontFamily: FONT.title, fontWeight: 700, fontSize: 74, lineHeight: 1.1, color: '#fff4dc', textShadow: `0 0 20px ${P.amber}, 3px 3px 0 #000`}}>{text}</span>
+const Caption: React.FC<{text: string; age: number; dur: number; top?: number}> = ({text, age, dur, top = 250}) => (
+  <div style={{position: 'absolute', left: 60, right: 60, top, textAlign: 'center', opacity: Math.min(ramp(age, 0, 8), 1 - ramp(age, dur - 8, dur))}}>
+    <span style={{fontFamily: FONT.title, fontWeight: 700, fontSize: 74, lineHeight: 1.3, color: '#fff4dc', textShadow: `0 0 20px ${P.amber}, 3px 3px 0 #000`, background: 'rgba(4,5,12,0.72)', padding: '2px 22px', borderRadius: 14, boxDecorationBreak: 'clone', WebkitBoxDecorationBreak: 'clone'}}>{text}</span>
   </div>
 );
 
@@ -89,10 +89,10 @@ export const Trailer7: React.FC = () => {
           <Audio src={staticFile('ep7/mix.wav')} startFrom={p.src} endAt={p.src + p.d} />
         </Sequence>
       ))}
-      {PLAN.map((p, i) => p.caption && f >= p.at && f < p.at + p.d && <Caption key={`c${i}`} text={p.caption} age={f - p.at} dur={p.d} />)}
+      {PLAN.map((p, i) => p.caption && f >= p.at && f < p.at + p.d && <Caption key={`c${i}`} text={p.caption} age={f - p.at} dur={p.d} top={p.capTop} />)}
       {line && (
         <div style={{position: 'absolute', left: 50, right: 50, bottom: 420, textAlign: 'center'}}>
-          <span style={{fontFamily: 'LKSans', fontWeight: 700, fontSize: 58, color: '#fff', textShadow: '0 0 8px #000, 3px 3px 0 #000, -3px -3px 0 #000'}}>{line.text}</span>
+          <span style={{fontFamily: 'LKSans', fontWeight: 700, fontSize: 58, lineHeight: 1.32, color: '#fff', textShadow: '0 0 8px #000, 3px 3px 0 #000, -3px -3px 0 #000', background: 'rgba(4,5,12,0.62)', padding: '2px 18px', borderRadius: 12, boxDecorationBreak: 'clone', WebkitBoxDecorationBreak: 'clone'}}>{line.text}</span>
         </div>
       )}
       {f >= TRAILER_FRAMES - TITLE && (

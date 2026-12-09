@@ -6,7 +6,7 @@ import {SpeedLines} from '../fx/Fx';
 import {Debris, Shockwave, WaterWhip, whipPoints} from '../fx/Combat';
 import {Actor, ACT, eelHandWorld, eelMove, FullPose, GUARD_POSE, movePose} from './Actor';
 import {SetBack, SetFront, MoonThread} from './Sets';
-import {aim, GROUND, mouthAt, Move, Overlays, project, SceneData} from './TalkScene';
+import {aim, GROUND, HideSystemWindows, mouthAt, Move, Overlays, project, SceneData} from './TalkScene';
 import {FONT} from '../lib/fonts';
 import {IDLE} from '../chars/Person';
 import {P} from '../lib/palette';
@@ -470,8 +470,10 @@ const Ghosts: React.FC<{s: SceneData; f: number}> = ({s, f}) => (
 
 /** Technique name callout in brush lettering. */
 const Callout: React.FC<{s: SceneData; f: number}> = ({s, f}) => {
+  // the vertical trailer crops the 16:9 frame, so it shows technique names as its own captions
+  const hide = React.useContext(HideSystemWindows);
   const m = (s.moves ?? []).filter((x) => x.name && f >= x.f && f < x.f + 80).slice(-1)[0];
-  if (!m) return null;
+  if (!m || hide) return null;
   const a = f - m.f;
   const o = Math.min(1, a / 6) * (1 - clamp((a - 60) / 20, 0, 1));
   return (
