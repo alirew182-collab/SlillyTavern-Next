@@ -3,3 +3,4 @@ out/
 public/**/*.wav
 .remotion/
 public/**/vox/
+public/recap/

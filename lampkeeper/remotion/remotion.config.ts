@@ -10,4 +10,4 @@ Config.setConcurrency(4);
 Config.setCodec('h264');
 Config.setCrf(17);
 Config.setPixelFormat('yuv420p');
-Config.setChromiumOpenGlRenderer('swangle');
+Config.setChromiumOpenGlRenderer('swiftshader');

@@ -1,0 +1,536 @@
+{
+ "name": "recap6",
+ "dur": 594.34,
+ "music": [
+  {
+   "mood": "lament",
+   "at": 0.0,
+   "dur": 267.45,
+   "gain": 0.42,
+   "seed": 61
+  },
+  {
+   "mood": "mystery",
+   "at": 266.45,
+   "dur": 327.88,
+   "gain": 0.42,
+   "seed": 62
+  }
+ ],
+ "amb": [
+  {
+   "kind": "night_calm",
+   "at": 0.0,
+   "dur": 594.34,
+   "gain": 0.35
+  }
+ ],
+ "sfx": [
+  {
+   "name": "chime",
+   "at": 54.13,
+   "gain": 0.5
+  },
+  {
+   "name": "chime",
+   "at": 101.77,
+   "gain": 0.5
+  },
+  {
+   "name": "chime",
+   "at": 197.5,
+   "gain": 0.5
+  },
+  {
+   "name": "chime",
+   "at": 271.68,
+   "gain": 0.5
+  },
+  {
+   "name": "chime",
+   "at": 310.85,
+   "gain": 0.5
+  },
+  {
+   "name": "chime",
+   "at": 536.42,
+   "gain": 0.5
+  },
+  {
+   "name": "chime",
+   "at": 562.67,
+   "gain": 0.5
+  },
+  {
+   "name": "bell_far",
+   "at": 8.5,
+   "gain": 0.5
+  },
+  {
+   "name": "bell_far",
+   "at": 79.45,
+   "gain": 0.5
+  },
+  {
+   "name": "bell_far",
+   "at": 193.6,
+   "gain": 0.5
+  },
+  {
+   "name": "bell_far",
+   "at": 266.9,
+   "gain": 0.5
+  },
+  {
+   "name": "bell_far",
+   "at": 332.58,
+   "gain": 0.5
+  },
+  {
+   "name": "bell_far",
+   "at": 415.82,
+   "gain": 0.5
+  },
+  {
+   "name": "bell_far",
+   "at": 579.23,
+   "gain": 0.5
+  }
+ ],
+ "lines": [
+  {
+   "id": "r6_01",
+   "speaker": "Narrator",
+   "emotion": "cold",
+   "text": "Fifteen years from now, every lamp in Moonwell's Hall of Lamps goes out in one night. I watched all of them.",
+   "at": 9.7
+  },
+  {
+   "id": "r6_02",
+   "speaker": "Narrator",
+   "emotion": "cold",
+   "text": "Four hundred and eleven soul lamps. One for every disciple. I was the servant who kept them lit.",
+   "at": 17.98
+  },
+  {
+   "id": "r6_03",
+   "speaker": "Narrator",
+   "emotion": "cold",
+   "text": "I watched them go out one by one, the Drowning Night. Master Hu Lan's had gone out long before. Lu Jun's on the north stairs. Then everyone else's.",
+   "at": 25.62
+  },
+  {
+   "id": "r6_04",
+   "speaker": "Narrator",
+   "emotion": "cold",
+   "text": "My name is Bai Ren. In my first life, they called me the Lampless Blade. I had a cracked dantian and nothing left to lose.",
+   "at": 36.654
+  },
+  {
+   "id": "r6_05",
+   "speaker": "Narrator",
+   "emotion": "cold",
+   "text": "I burned my own life on the Moon Altar to kill Patriarch Yan Shu, the man who drowned my sect.",
+   "at": 46.409
+  },
+  {
+   "id": "r6_06",
+   "speaker": "Narrator",
+   "emotion": "cold",
+   "text": "Then I woke up. Sixteen years old again. Fifteen years in the past.",
+   "at": 54.334
+  },
+  {
+   "id": "r6_07",
+   "speaker": "Narrator",
+   "emotion": "cold",
+   "text": "Same grey servant robe. Same rope belt. Same cracked dantian. But I remembered fifteen years of everyone's mistakes. Including mine.",
+   "at": 59.739
+  },
+  {
+   "id": "r6_08",
+   "speaker": "Narrator",
+   "emotion": "cold",
+   "text": "Above the head of everyone who mattered, I could see a lamp. And a number. How many days they had left, in the life I remembered.",
+   "at": 70.614
+  },
+  {
+   "id": "r6_09",
+   "speaker": "Narrator",
+   "emotion": "cold",
+   "text": "Episode one. Forty-one days.",
+   "at": 80.244
+  },
+  {
+   "id": "r6_10",
+   "speaker": "Narrator",
+   "emotion": "cold",
+   "text": "Master Hu Lan raised me from the age of six. Red Kite sword. Crimson hair. A voice that could crack a roof tile.",
+   "at": 83.89
+  },
+  {
+   "id": "r6_11",
+   "speaker": "Narrator",
+   "emotion": "cold",
+   "text": "In my first life she was poisoned at the Iron Crane banquet. Forty-one days after the morning I woke up.",
+   "at": 93.378
+  },
+  {
+   "id": "r6_12",
+   "speaker": "Narrator",
+   "emotion": "cold",
+   "text": "The Lamp came back with me. A cheerful System that speaks like the clerk of an ancient inn, and runs on Memory Oil. Years of my future.",
+   "at": 101.967
+  },
+  {
+   "id": "r6_13",
+   "speaker": "Narrator",
+   "emotion": "cold",
+   "text": "On the first day I humiliated Feng Tai, heir of the Iron Crane Clan, with a broom. His left foot plants before the third wing beat. It always has.",
+   "at": 112.265
+  },
+  {
+   "id": "r6_14",
+   "speaker": "Narrator",
+   "emotion": "cold",
+   "text": "Senior Brother Tao Ming poured everyone's tea and never once complained. White and teal. A jade pin. Black gloves he never took off.",
+   "at": 124.131
+  },
+  {
+   "id": "r6_15",
+   "speaker": "Narrator",
+   "emotion": "cold",
+   "text": "Lu Jun, my best friend, sold talismans that were mostly drawings of ducks. In my first life he held the north stairs alone, at nineteen.",
+   "at": 134.373
+  },
+  {
+   "id": "r6_16",
+   "speaker": "Narrator",
+   "emotion": "cold",
+   "text": "A Night Courier in a fox mask, Yin Yu, had no lamp at all. My System couldn't read her. She said, you said that last time too.",
+   "at": 145.725
+  },
+  {
+   "id": "r6_17",
+   "speaker": "Narrator",
+   "emotion": "cold",
+   "text": "On the Drowning Night, two years early, the Ferryman came for the Hall of Lamps. Wu Shen, Third Tide Lord. I spared him.",
+   "at": 155.893
+  },
+  {
+   "id": "r6_19",
+   "speaker": "Narrator",
+   "emotion": "cold",
+   "text": "I let him walk away, because in my first life he had found his daughter's lamp among the dead, and walked into the sea. I didn't want to see that twice.",
+   "at": 171.888
+  },
+  {
+   "id": "r6_20",
+   "speaker": "Narrator",
+   "emotion": "cold",
+   "text": "And at the end of that night there was a new lamp in the hall. My name on it, in my master's handwriting. Thirty-two days of oil. Exactly the days she lost.",
+   "at": 182.259
+  },
+  {
+   "id": "r6_21",
+   "speaker": "Narrator",
+   "emotion": "cold",
+   "text": "Episode two. Nine days.",
+   "at": 194.4
+  },
+  {
+   "id": "r6_22",
+   "speaker": "Narrator",
+   "emotion": "cold",
+   "text": "I tried to pour the stolen oil back into her lamp. The Lamp said no. Then it showed me rule four.",
+   "at": 197.695
+  },
+  {
+   "id": "r6_23",
+   "speaker": "Narrator",
+   "emotion": "cold",
+   "text": "Day by day, I counted. Nine days to the banquet. Nine days to the cup.",
+   "at": 205.178
+  },
+  {
+   "id": "r6_24",
+   "speaker": "Narrator",
+   "emotion": "cold",
+   "text": "Tao Ming asked me a kind question every day. Where I'd learned to fight. Where I went at night. I answered every one with a lie.",
+   "at": 211.5
+  },
+  {
+   "id": "r6_25",
+   "speaker": "Narrator",
+   "emotion": "cold",
+   "text": "The Drowned Bride of the cult came to Moonwell for one lamp. Mine. She left with less water than she came with.",
+   "at": 220.743
+  },
+  {
+   "id": "r6_26",
+   "speaker": "Narrator",
+   "emotion": "cold",
+   "text": "The cult sent scouts too. The Eel. Masked, wet, always low to the ground. Black Undertow, a whip of water with silver foam in it.",
+   "at": 229.23
+  },
+  {
+   "id": "r6_27",
+   "speaker": "Narrator",
+   "emotion": "cold",
+   "text": "A Golden Ledger heir came to buy our sect's children against our debts. He learned that a servant's broom has three forms.",
+   "at": 239.35
+  },
+  {
+   "id": "r6_28",
+   "speaker": "Narrator",
+   "emotion": "cold",
+   "text": "And the Patriarch began to change his questions. He read ahead, the way I did. He just read a different book.",
+   "at": 248.726
+  },
+  {
+   "id": "r6_29",
+   "speaker": "Narrator",
+   "emotion": "cold",
+   "text": "And on day nine, Yin Yu delivered a letter from a sender who doesn't exist yet. It was in my handwriting. It said, don't give it back.",
+   "at": 256.959
+  },
+  {
+   "id": "r6_30",
+   "speaker": "Narrator",
+   "emotion": "cold",
+   "text": "Episode three. The Iron Crane Banquet.",
+   "at": 267.692
+  },
+  {
+   "id": "r6_31",
+   "speaker": "Narrator",
+   "emotion": "cold",
+   "text": "I took my master's seat at the banquet. Her sword. Her cup. The System warned me it was lethal.",
+   "at": 271.89
+  },
+  {
+   "id": "r6_32",
+   "speaker": "Narrator",
+   "emotion": "cold",
+   "text": "I drank it anyway. Then I drugged her tea, so she would stay home and live.",
+   "at": 279.263
+  },
+  {
+   "id": "r6_33",
+   "speaker": "Narrator",
+   "emotion": "cold",
+   "text": "Then I rode to the Crane's gate with her Red Kite sword on my back and seven hours to live.",
+   "at": 285.207
+  },
+  {
+   "id": "r6_34",
+   "speaker": "Narrator",
+   "emotion": "cold",
+   "text": "Lu Jun held the stairs of a flooded inn with a fistful of paper ducks. Feng Tai brought a fourth wing to an honourable duel.",
+   "at": 292.35
+  },
+  {
+   "id": "r6_35",
+   "speaker": "Narrator",
+   "emotion": "cold",
+   "text": "Years ago my master had beaten Feng Tai's father in a duel, and given him back his sword. The Crane remembered that.",
+   "at": 302.224
+  },
+  {
+   "id": "r6_36",
+   "speaker": "Narrator",
+   "emotion": "cold",
+   "text": "And when her lamp ran down to four minutes, the answer came from the last person I expected. A Crane doesn't get robbed, he said. A Crane gives.",
+   "at": 311.045
+  },
+  {
+   "id": "r6_37",
+   "speaker": "Narrator",
+   "emotion": "cold",
+   "text": "She lived past the day she died. But the hand that poured her poison wore a black glove. On our mountain, only one man wears black gloves.",
+   "at": 322.207
+  },
+  {
+   "id": "r6_38",
+   "speaker": "Narrator",
+   "emotion": "cold",
+   "text": "Episode four. Jade Rain.",
+   "at": 333.376
+  },
+  {
+   "id": "r6_39",
+   "speaker": "Narrator",
+   "emotion": "cold",
+   "text": "Senior Brother Tao Ming. The kindest man on the mountain. He taught me to sweep.",
+   "at": 336.822
+  },
+  {
+   "id": "r6_40",
+   "speaker": "Narrator",
+   "emotion": "cold",
+   "text": "A Censor's nephew learned not to stand on a servant's path. Two buckets. One very wet afternoon.",
+   "at": 343.104
+  },
+  {
+   "id": "r6_41",
+   "speaker": "Narrator",
+   "emotion": "cold",
+   "text": "I built a trap out of three lies. Somebody else turned it into a choice. Save my best friend, or catch my brother.",
+   "at": 351.044
+  },
+  {
+   "id": "r6_42",
+   "speaker": "Narrator",
+   "emotion": "cold",
+   "text": "Lu Jun guarded a lamp that wasn't there, at the top of a bell tower, against the Eel.",
+   "at": 359.832
+  },
+  {
+   "id": "r6_44",
+   "speaker": "Narrator",
+   "emotion": "cold",
+   "text": "At midnight the rain stopped in the air, and turned to jade. My brother fought me with everything he had.",
+   "at": 373.225
+  },
+  {
+   "id": "r6_46",
+   "speaker": "Narrator",
+   "emotion": "cold",
+   "text": "I won. I forgave him. I didn't know yet why he'd done it.",
+   "at": 389.188
+  },
+  {
+   "id": "r6_48",
+   "speaker": "Narrator",
+   "emotion": "cold",
+   "text": "His mother. Asleep in a bubble of air at the bottom of the sea, held hostage by Yan Shu.",
+   "at": 401.046
+  },
+  {
+   "id": "r6_49",
+   "speaker": "Narrator",
+   "emotion": "cold",
+   "text": "Nine days, the Patriarch told him. At the Nine Peaks qualifiers, bring me the Keeper's lamp.",
+   "at": 408.306
+  },
+  {
+   "id": "r6_50",
+   "speaker": "Narrator",
+   "emotion": "cold",
+   "text": "Episode five. The Ferry Goes Back.",
+   "at": 416.616
+  },
+  {
+   "id": "r6_51",
+   "speaker": "Narrator",
+   "emotion": "cold",
+   "text": "Only one boat could reach the bottom of the sea. It belonged to the man who once drowned our Hall of Lamps.",
+   "at": 420.492
+  },
+  {
+   "id": "r6_52",
+   "speaker": "Narrator",
+   "emotion": "cold",
+   "text": "At Willow Ferry I met a little girl who folds paper boats for the dead. Ah-Mei. The Ferryman's daughter.",
+   "at": 428.605
+  },
+  {
+   "id": "r6_53",
+   "speaker": "Narrator",
+   "emotion": "cold",
+   "text": "Wu Shen wanted a duel on a boat the length of a coffin. I stood on his boat until he took me where I needed to go.",
+   "at": 436.868
+  },
+  {
+   "id": "r6_56",
+   "speaker": "Narrator",
+   "emotion": "cold",
+   "text": "Last Crossing. His strongest stroke leaves him blind for three breaths. I knew that. I used two of them to talk.",
+   "at": 459.776
+  },
+  {
+   "id": "r6_57",
+   "speaker": "Narrator",
+   "emotion": "cold",
+   "text": "Under the Drowned Gate there was a hall of lamps, like ours. Hundreds of sleepers. Every one with a white crescent on their palm.",
+   "at": 467.977
+  },
+  {
+   "id": "r6_59",
+   "speaker": "Narrator",
+   "emotion": "cold",
+   "text": "The Patriarch drowns the chosen before their full moon. Heaven can't see under the sea. He calls it saving them.",
+   "at": 484.771
+  },
+  {
+   "id": "r6_60",
+   "speaker": "Narrator",
+   "emotion": "cold",
+   "text": "Old Gao, the harbor man, had sold us to the cult. Not for silver. So his chosen brother could keep sleeping under the sea.",
+   "at": 493.548
+  },
+  {
+   "id": "r6_62",
+   "speaker": "Narrator",
+   "emotion": "cold",
+   "text": "We brought Tao's mother home. He held her like a lamp in the wind. With both hands. Without gloves.",
+   "at": 509.948
+  },
+  {
+   "id": "r6_63",
+   "speaker": "Narrator",
+   "emotion": "cold",
+   "text": "He asked what he owed me. I said, pour the tea tomorrow, with your right hand. For three years he'd poured with his left, to keep the cult's brand away from the cups.",
+   "at": 517.246
+  },
+  {
+   "id": "r6_64",
+   "speaker": "Narrator",
+   "emotion": "cold",
+   "text": "Then, two bays north, a pillar of white light went up from the beach to the moon. Ascension. An honour.",
+   "at": 528.625
+  },
+  {
+   "id": "r6_65",
+   "speaker": "Narrator",
+   "emotion": "cold",
+   "text": "A fisherman named Lu Hai. Forty-three years of oil. I watched it leave him, in a thread, the way a wick drinks. And the moon got a little brighter.",
+   "at": 536.611
+  },
+  {
+   "id": "r6_66",
+   "speaker": "Narrator",
+   "emotion": "cold",
+   "text": "Heaven doesn't take the worthy. It takes the full ones.",
+   "at": 547.246
+  },
+  {
+   "id": "r6_67",
+   "speaker": "Narrator",
+   "emotion": "cold",
+   "text": "Contribution, the Lamp called it. Thank you for your contribution. It always said my flame was very important to it. I'd never asked who us was.",
+   "at": 551.851
+  },
+  {
+   "id": "r6_68",
+   "speaker": "Narrator",
+   "emotion": "cold",
+   "text": "And on the jetty, Ah-Mei was asleep with a paper boat in her hand. Her palm was glowing.",
+   "at": 562.861
+  },
+  {
+   "id": "r6_69",
+   "speaker": "Narrator",
+   "emotion": "cold",
+   "text": "Sixty-one years of oil in one small girl. Seven days. Now six. And the cult wants my lamp before the day is out.",
+   "at": 569.81
+  },
+  {
+   "id": "r6_70",
+   "speaker": "Narrator",
+   "emotion": "cold",
+   "text": "That was yesterday. Today the Nine Peaks qualifiers begin. And Heaven keeps its appointments.",
+   "at": 580.73
+  }
+ ]
+}

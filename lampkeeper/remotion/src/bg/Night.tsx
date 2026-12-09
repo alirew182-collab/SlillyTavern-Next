@@ -1,4 +1,5 @@
 import React from 'react';
+import {staticFile} from 'remotion';
 import {P} from '../lib/palette';
 import {rand, wind} from '../lib/anim';
 
@@ -191,33 +192,31 @@ export const Cliff: React.FC<{t: number; rim?: number; y?: number}> = ({t, rim =
   );
 };
 
-/** Layer 5 — out-of-focus foreground: pine branch silhouettes + lantern bokeh (put on a blurred Layer). */
+/** Layer 5 — out-of-focus foreground: pre-blurred sprites (depth of field without per-frame blur) + bokeh. */
 export const Foreground: React.FC<{t: number; side?: 'left' | 'right' | 'both'}> = ({t, side = 'both'}) => {
   const sw = wind(t, 5) * 6;
   return (
     <svg width="100%" height="100%" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice" style={{overflow: 'visible'}}>
       {(side === 'left' || side === 'both') && (
-        <g transform={`rotate(${sw * 0.4} -100 -50)`}>
-          <path d="M-200,-60 Q200,40 520,10 Q300,80 60,90 Q260,120 420,170 Q160,170 -200,120 Z" fill="#05060c" />
-          {Array.from({length: 14}, (_, i) => (
-            <path key={i} d={`M${-100 + i * 36},${60 + (i % 3) * 20} l${30},${-40 - (i % 4) * 8}`} stroke="#05060c" strokeWidth={10} strokeLinecap="round" />
-          ))}
-        </g>
+        <image href={staticFile('sprites/fg_branch.png')} x={-260} y={-120} width={900} height={700} transform={`rotate(${sw * 0.4} -100 -50)`} />
       )}
       {(side === 'right' || side === 'both') && (
-        <g transform={`translate(0,${sw})`}>
-          <path d="M1700,1180 Q1760,900 1840,860 Q1900,840 2100,880 L2200,1200 Z" fill="#05060c" />
-          <path d="M1760,1100 Q1790,960 1850,930" stroke="#05060c" strokeWidth={26} />
-        </g>
+        <image href={staticFile('sprites/fg_rock.png')} x={1500} y={500 + sw} width={700} height={900} />
       )}
-      {[
-        [180, 820, 60, P.amber],
-        [1780, 210, 44, P.amber],
-        [1640, 940, 70, '#7fa0ff'],
-        [90, 300, 36, '#7fa0ff'],
-      ].map(([x, y, r, c], i) => (
-        <circle key={i} cx={x as number} cy={(y as number) + Math.sin(t + i) * 8} r={r as number} fill={c as string} opacity={0.22} />
+      {(
+        [
+          [180, 820, 120, 'bokeh_amber'],
+          [1780, 210, 90, 'bokeh_amber'],
+          [1640, 940, 140, 'bokeh_blue'],
+          [90, 300, 80, 'bokeh_blue'],
+        ] as [number, number, number, string][]
+      ).map(([x, y, r, img], i) => (
+        <image key={i} href={staticFile(`sprites/${img}.png`)} x={x - r} y={y - r + Math.sin(t + i) * 8} width={r * 2} height={r * 2} opacity={0.45} />
       ))}
     </svg>
   );
 };
+
+/** Atmospheric haze between depth planes — stands in for background blur (cheap, flat alpha). */
+export const Haze: React.FC<{amount: number; color?: string}> = ({amount, color = '#7f8cc4'}) =>
+  amount > 0.01 ? <div style={{position: 'absolute', inset: 0, background: color, opacity: amount}} /> : null;

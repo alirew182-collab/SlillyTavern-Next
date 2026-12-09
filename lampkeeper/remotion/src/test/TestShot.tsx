@@ -2,7 +2,7 @@ import React from 'react';
 import {AbsoluteFill, Audio, staticFile, useCurrentFrame} from 'remotion';
 import {Cam, CameraProvider, Layer} from '../lib/Camera';
 import {FPS, onTwos, OUT, ramp, shake, springStep, track, sumShake, BACK} from '../lib/anim';
-import {Cliff, Foreground, LampHall, Mountains, Sky} from '../bg/Night';
+import {Cliff, Foreground, Haze, LampHall, Mountains, Sky} from '../bg/Night';
 import {Ren, REN_IDLE, RenPose, renHand} from '../chars/Ren';
 import {DashLines, FilmLook, Flash, GodRays, LensFlare, Letterbox, Particles, QiFlame, SpeedLines, Subtitle} from '../fx/Fx';
 import {loadSeriesFonts} from '../lib/fonts';
@@ -99,6 +99,8 @@ export const TestShot: React.FC = () => {
         <Layer depth={0.45} blur={0.8 + dof * 0.5}>
           <LampHall t={t} glow={1 + burst * 0.6} />
         </Layer>
+        {/* atmospheric depth instead of per-frame blur */}
+        <Haze amount={0.05 + dof * 0.035} />
         <Layer depth={0.62} blur={dof * 0.3}>
           <Particles t={t} kind="fireflies" count={26} seed={4} area={[-100, 380, 2100, 420]} />
         </Layer>

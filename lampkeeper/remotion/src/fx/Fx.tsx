@@ -2,6 +2,7 @@ import React from 'react';
 import {AbsoluteFill, Img, staticFile} from 'remotion';
 import {P} from '../lib/palette';
 import {noise1, rand, wind} from '../lib/anim';
+import {PERF} from '../lib/perf';
 
 const svgProps = {
   width: '100%',
@@ -41,7 +42,7 @@ export const QiFlame: React.FC<{x: number; y: number; s: number; t: number; powe
           <stop offset="100%" stopColor="#fff1c4" stopOpacity={0.6} />
         </linearGradient>
       </defs>
-      <circle cx={0} cy={-50} r={160 * power} fill={`url(#${id}halo)`} style={{mixBlendMode: 'screen'}} />
+      <circle cx={0} cy={-50} r={160 * power} fill={`url(#${id}halo)`} style={{mixBlendMode: PERF.noBlend ? undefined : 'screen'}} />
       <path d={tongue(1, 150 * power, 34, 0)} fill={`url(#${id}outer)`} opacity={0.92} />
       <path d={tongue(2, 110 * power, 26, 1.7)} fill={P.amberHot} opacity={0.95} />
       <path d={tongue(3, 70 * power, 16, 3.1)} fill={P.flameBlue} />
@@ -120,7 +121,7 @@ export const LensFlare: React.FC<{x: number; y: number; power: number; color?: s
   const cy = 540;
   const ghosts = [0.35, 0.7, 1.15, 1.5, 1.9];
   return (
-    <svg {...svgProps} style={{overflow: 'visible', mixBlendMode: 'screen'}}>
+    <svg {...svgProps} style={{overflow: 'visible', mixBlendMode: PERF.noBlend ? undefined : 'screen'}}>
       <defs>
         <radialGradient id="lfCore">
           <stop offset="0%" stopColor="#ffffff" stopOpacity={1} />
@@ -161,7 +162,7 @@ export const LensFlare: React.FC<{x: number; y: number; power: number; color?: s
 
 /** God rays from a light source (moon), slowly breathing. */
 export const GodRays: React.FC<{x: number; y: number; t: number; power?: number; color?: string}> = ({x, y, t, power = 1, color = '#c9d4ff'}) => (
-  <svg {...svgProps} style={{overflow: 'visible', mixBlendMode: 'screen'}}>
+  <svg {...svgProps} style={{overflow: 'visible', mixBlendMode: PERF.noBlend ? undefined : 'screen'}}>
     <defs>
       <radialGradient id="rayFade" cx={x / 1920} cy={y / 1080} r="1" gradientUnits="objectBoundingBox">
         <stop offset="0%" stopColor={color} stopOpacity={0.5} />
@@ -257,15 +258,14 @@ export const FilmLook: React.FC<{f: number; grain?: number; vignette?: number}> 
           background: `radial-gradient(ellipse at center, rgba(0,0,0,0) 45%, rgba(4,4,12,${vignette}) 100%)`,
         }}
       />
-      <AbsoluteFill
+      {!PERF.noGrain && <AbsoluteFill
         style={{
           backgroundImage: `url(${staticFile(`grain/g${tile}.png`)})`,
           backgroundPosition: `${ox}px ${oy}px`,
           backgroundSize: '512px 512px',
-          mixBlendMode: 'overlay',
-          opacity: grain * 3,
+          opacity: grain * 6,
         }}
-      />
+      />}
     </>
   );
 };
