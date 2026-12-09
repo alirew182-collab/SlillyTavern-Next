@@ -246,11 +246,16 @@ export const TalkScene: React.FC<{s: SceneData}> = ({s}) => {
   );
 };
 
+/** Set by the vertical trailer: System windows sit outside its 9:16 crop, and their text is already the trailer's subtitle. */
+export const HideSystemWindows = React.createContext(false);
+
 /** System windows + Life Lamp tags of a scene (screen space). */
-export const Overlays: React.FC<{s: SceneData; f: number; st: Record<string, ActorState>; cam: Cam}> = ({s, f, st, cam}) => (
+export const Overlays: React.FC<{s: SceneData; f: number; st: Record<string, ActorState>; cam: Cam}> = ({s, f, st, cam}) => {
+  const hideSys = React.useContext(HideSystemWindows);
+  return (
   <>
     {s.events
-      .filter((e) => e.k === 'sys' && f >= e.f && f < e.f + (e.d as number))
+      .filter((e) => e.k === 'sys' && !hideSys && f >= e.f && f < e.f + (e.d as number))
       .map((e, i) => (
         <SystemWindow key={`s${i}`} title={e.title as string} lines={e.lines as string[]} age={f - e.f} dur={e.d as number} glitch={e.glitch as boolean} x={1380} y={230} w={820} scale={0.9} />
       ))}
@@ -264,4 +269,5 @@ export const Overlays: React.FC<{s: SceneData; f: number; st: Record<string, Act
         return <LampTag key={`l${i}`} name={e.name as string} oil={e.oil as string} age={f - e.f} dur={e.d as number} x={clamp(p.x, 260, 1660)} y={clamp(p.y, 150, 700)} red={e.red as boolean} />;
       })}
   </>
-);
+  );
+};

@@ -3,7 +3,7 @@ import {AbsoluteFill, Audio, Sequence, staticFile, useCurrentFrame} from 'remoti
 import data from '../gen/ep6.json';
 import {LINES} from '../gen/ep6_lines';
 import {Episode6Scene} from './Episode';
-import {SceneData} from './TalkScene';
+import {HideSystemWindows, SceneData} from './TalkScene';
 import {FilmLook, Particles} from '../fx/Fx';
 import {clamp, ramp} from '../lib/anim';
 import {P} from '../lib/palette';
@@ -55,9 +55,11 @@ const At: React.FC<{src: number}> = ({src}) => {
   const s = SCENES.find((x) => src >= x.from && src < x.to);
   if (!s) return null;
   return (
-    <Sequence from={s.from - src} layout="none">
-      <Episode6Scene s={s} />
-    </Sequence>
+    <HideSystemWindows.Provider value>
+      <Sequence from={s.from - src} layout="none">
+        <Episode6Scene s={s} />
+      </Sequence>
+    </HideSystemWindows.Provider>
   );
 };
 
