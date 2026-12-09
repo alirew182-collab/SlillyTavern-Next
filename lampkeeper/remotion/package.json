@@ -1,0 +1,20 @@
+{
+  "name": "lampkeeper-remotion",
+  "private": true,
+  "version": "1.0.0",
+  "description": "The Lamp Keeper Returns — vector 2D anime episodes in Remotion",
+  "scripts": {
+    "studio": "remotion studio",
+    "tsc": "tsc --noEmit",
+    "render:ep6": "remotion render Episode-06 out/The_Lamp_Keeper_Returns_Ep6.mp4",
+    "render:short6": "remotion render Trailer-06-Shorts out/Ep6_trailer_shorts.mp4"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.545",
+    "@types/react": "18.3.12",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.545",
+    "typescript": "5.6.3"
+  }
+}

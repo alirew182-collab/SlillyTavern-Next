@@ -1,0 +1,73 @@
+{
+ "name": "test",
+ "dur": 9.0,
+ "music": [
+  {
+   "mood": "hook",
+   "at": 0.0,
+   "dur": 9.0,
+   "gain": 0.55
+  }
+ ],
+ "amb": [
+  {
+   "kind": "mountain_wind",
+   "at": 0.0,
+   "dur": 9.0,
+   "gain": 0.8
+  }
+ ],
+ "sfx": [
+  {
+   "name": "whoosh_thin",
+   "at": 1.85,
+   "gain": 0.6
+  },
+  {
+   "name": "fire_whoomp",
+   "at": 2.5,
+   "gain": 0.7
+  },
+  {
+   "name": "impact_big",
+   "at": 3.33,
+   "gain": 0.9
+  },
+  {
+   "name": "nova",
+   "at": 3.33,
+   "gain": 0.6
+  },
+  {
+   "name": "wind_burst",
+   "at": 3.36,
+   "gain": 0.7
+  },
+  {
+   "name": "fire_crackle",
+   "at": 3.5,
+   "gain": 0.5
+  },
+  {
+   "name": "lamp_chime",
+   "at": 6.9,
+   "gain": 0.5
+  }
+ ],
+ "lines": [
+  {
+   "id": "t01",
+   "speaker": "Narrator",
+   "emotion": "cold",
+   "text": "Heaven keeps its appointments.",
+   "at": 3.9
+  },
+  {
+   "id": "t02",
+   "speaker": "Ren",
+   "emotion": "cold",
+   "text": "So do I.",
+   "at": 7.05
+  }
+ ]
+}
