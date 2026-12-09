@@ -308,3 +308,193 @@ export const Rain: React.FC<{t: number; power?: number; near?: boolean}> = ({t, 
       })}
     </>,
   );
+
+/** Ep9 — the Sect Leader's chamber: a sleeping old man's room. Salt on everything, a cup that is always full. */
+export const LeaderChamber: React.FC<{t: number; salt?: number}> = ({t, salt = 1}) =>
+  svg(
+    <>
+      <rect x={-700} y={0} width={3320} height={1080} fill="#1a1418" />
+      {Array.from({length: 22}, (_, i) => (
+        <rect key={i} x={-700 + i * 160} y={0} width={8} height={1080} fill="#0e0a0c" opacity={0.8} />
+      ))}
+      {/* paper window with moonlight */}
+      <g transform="translate(1380,300)">
+        <rect x={-220} y={-160} width={440} height={300} fill="#2a3050" stroke={P.line} strokeWidth={5} />
+        {Array.from({length: 12}, (_, i) => (
+          <rect key={i} x={-206 + (i % 4) * 106} y={-146 + Math.floor(i / 4) * 96} width={94} height={84} fill="#9fb0e0" opacity={0.28 + 0.04 * Math.sin(t + i)} />
+        ))}
+        <ellipse cx={0} cy={0} rx={420} ry={260} fill="#9fb0e0" opacity={0.05} />
+      </g>
+      {/* scroll: 守燈 (Keep the Lamp) */}
+      <g transform="translate(560,330)">
+        <rect x={-70} y={-210} width={140} height={400} fill="#e8dfc8" stroke={P.line} strokeWidth={4} />
+        <rect x={-84} y={-222} width={168} height={16} fill="#3a2418" />
+        <rect x={-84} y={186} width={168} height={16} fill="#3a2418" />
+        <text x={0} y={-70} textAnchor="middle" fontFamily="LKCinzel" fontWeight={700} fontSize={84} fill="#2a1a12">守</text>
+        <text x={0} y={60} textAnchor="middle" fontFamily="LKCinzel" fontWeight={700} fontSize={84} fill="#2a1a12">燈</text>
+        <path d="M-70,170 q70,-30 140,0" stroke="#cfe8ff" strokeWidth={6} fill="none" opacity={0.5 * salt} />
+      </g>
+      {/* the bed platform */}
+      <rect x={-200} y={700} width={2300} height={70} fill="#3a2418" stroke={P.line} strokeWidth={4} />
+      <rect x={-200} y={690} width={2300} height={14} fill="#5a3a24" />
+      {/* the seal box on a low table, cord dark and wet */}
+      <g transform="translate(1660,700)">
+        <rect x={-120} y={-60} width={240} height={60} fill="#2a1a12" stroke={P.line} strokeWidth={4} />
+        <rect x={-50} y={-120} width={100} height={60} fill="#6e1a1e" stroke={P.line} strokeWidth={3} />
+        <path d="M-50,-90 L50,-90" stroke="#1e3a44" strokeWidth={6} />
+        <path d="M0,-90 q6,30 0,60" stroke="#1e3a44" strokeWidth={5} fill="none" />
+        <circle cx={0} cy={-26} r={6 + 2 * Math.sin(t * 3)} fill="#9ab0e8" opacity={0.6 * salt} />
+        {/* the cup that is always full */}
+        <path d="M80,-96 l40,0 l-6,36 l-28,0 Z" fill="#d8d0c0" stroke={P.line} strokeWidth={3} />
+        <ellipse cx={100} cy={-96} rx={20} ry={5} fill="#3fb8a8" opacity={0.8} />
+      </g>
+      {/* salt crust drifts on the floor */}
+      {Array.from({length: 10}, (_, i) => (
+        <ellipse key={i} cx={-100 + rand(i * 11) * 2200} cy={800 + rand(i * 5) * 40} rx={30 + rand(i) * 60} ry={5} fill="#eef4ff" opacity={0.25 * salt} />
+      ))}
+      <ellipse cx={1380} cy={600} rx={900} ry={400} fill="#9fb0e0" opacity={0.04} />
+    </>,
+  );
+
+export const ChamberFloor: React.FC<{t: number; y?: number}> = ({y = 900}) =>
+  svg(
+    <>
+      <rect x={-700} y={y - 130} width={3320} height={800} fill="#20161a" />
+      {Array.from({length: 26}, (_, i) => (
+        <line key={i} x1={960 + (i - 13) * 140} y1={y - 126} x2={960 + (i - 13) * 380} y2={1500} stroke="#0e080a" strokeWidth={3} />
+      ))}
+    </>,
+  );
+
+/** Ep9 — Low Tide: the sea has walked a mile out. Wet sand, tide pools, drowned lamps on the sea floor, the cliffs of Moonwell above,
+ *  and the mouth of the sea cave the ferrymen call the Long Road. */
+export const LowTideFlats: React.FC<{t: number; tod: Tod; tide?: number}> = ({t, tod, tide = 0}) => {
+  const c = TOD[tod];
+  const night = tod === 'night' || tod === 'dusk';
+  const seaY = 520 - tide * 60;
+  return svg(
+    <>
+      {/* the far sea line, pulled back */}
+      <rect x={-700} y={seaY} width={3320} height={40} fill={night ? '#0e2a3a' : '#5a86a8'} />
+      {Array.from({length: 18}, (_, i) => (
+        <path key={i} d={`M${-700 + i * 190 + ((t * 20) % 190)},${seaY + 6} q40,-8 80,0`} stroke={night ? '#5fd6e8' : '#e8f4ff'} strokeWidth={2} fill="none" opacity={0.35} />
+      ))}
+      {/* the cliff with Moonwell high up on the left */}
+      <path d="M-700,760 L-700,40 L-260,30 Q-120,180 -60,420 Q0,600 120,700 L200,760 Z" fill={c.mid} stroke={P.line} strokeWidth={4} />
+      <path d="M-700,40 L-260,30" stroke={c.rim} strokeWidth={3} opacity={0.6} />
+      <g transform="translate(-460,34) scale(0.4)">
+        <rect x={-150} y={-110} width={300} height={110} fill={c.near} stroke={P.line} strokeWidth={4} />
+        {Array.from({length: 6}, (_, i) => (
+          <rect key={i} x={-130 + i * 46} y={-88} width={26} height={60} fill={P.amber} opacity={night ? 0.5 + 0.35 * Math.sin(t * 3 + i * 1.7) : 0.3} />
+        ))}
+      </g>
+      {/* the sea cave: the Long Road */}
+      <g transform="translate(1560,760)">
+        <path d="M-520,0 Q-500,-420 -200,-520 Q0,-560 220,-500 Q520,-380 560,0 Z" fill={c.near} stroke={P.line} strokeWidth={5} />
+        <path d="M-260,0 Q-250,-300 0,-330 Q240,-300 260,0 Z" fill="#03080c" />
+        <path d="M-260,0 Q-250,-300 0,-330 Q240,-300 260,0" stroke="#3fb8a8" strokeWidth={4} fill="none" opacity={0.35 + 0.2 * Math.sin(t * 2)} />
+        {Array.from({length: 5}, (_, i) => (
+          <circle key={i} cx={-120 + i * 60} cy={-80 - (i % 2) * 40} r={6} fill="#5fd6e8" opacity={0.5 + 0.4 * Math.sin(t * 2 + i)} />
+        ))}
+      </g>
+      {/* wet sand */}
+      <rect x={-700} y={seaY + 40} width={3320} height={760 - seaY - 40} fill={night ? '#1a2234' : '#a89a80'} />
+      <rect x={-700} y={seaY + 40} width={3320} height={760 - seaY - 40} fill="#3a5a7a" opacity={night ? 0.3 : 0.18} />
+      {/* drowned lamps half-buried in the sand: the lamps the sea has collected */}
+      {Array.from({length: 16}, (_, i) => {
+        const x = -400 + rand(i * 13) * 1800;
+        const y = seaY + 70 + rand(i * 3) * 160;
+        const s = 0.5 + (y - seaY) / 500;
+        const on = rand(i * 17) < 0.45;
+        return (
+          <g key={i} transform={`translate(${x},${y}) scale(${s})`}>
+            <path d="M-16,0 L16,0 L20,18 L-20,18 Z" fill="#1e2a2a" stroke={P.line} strokeWidth={2} />
+            {on && <circle cx={0} cy={-10} r={22} fill="#3fd0c0" opacity={0.25 + 0.15 * Math.sin(t * 4 + i)} />}
+            {on && <path d="M0,-28 C6,-18 6,-8 0,-2 C-6,-8 -6,-18 0,-28 Z" fill="#7ff0e0" opacity={0.8} />}
+          </g>
+        );
+      })}
+      {/* rocks */}
+      {[[-200, 700, 130], [520, 690, 90], [980, 720, 160], [2240, 700, 140]].map(([x, y, r], i) => (
+        <path key={i} d={`M${x - r},${y} Q${x - r * 0.8},${y - r * 0.8} ${x},${y - r * 0.9} Q${x + r * 0.9},${y - r * 0.7} ${x + r},${y} Z`} fill={c.near} stroke={P.line} strokeWidth={4} />
+      ))}
+    </>,
+  );
+};
+
+export const SandFloor: React.FC<{t: number; tod: Tod; y?: number; tide?: number}> = ({t, tod, y = 900, tide = 0}) => {
+  const night = tod === 'night' || tod === 'dusk';
+  return svg(
+    <>
+      <rect x={-700} y={y - 140} width={3320} height={800} fill={night ? '#1e2638' : '#b8a888'} />
+      <rect x={-700} y={y - 140} width={3320} height={800} fill="#2a4a6a" opacity={night ? 0.35 : 0.2} />
+      {Array.from({length: 14}, (_, i) => (
+        <path key={i} d={`M${-700 + i * 260},${y - 60 + (i % 3) * 40} q60,-10 120,0 q60,10 120,0`} stroke="#0a0e18" strokeWidth={2} fill="none" opacity={0.3} />
+      ))}
+      {/* tide pools catching the light */}
+      {Array.from({length: 7}, (_, i) => {
+        const ph = (t * 0.6 + rand(i * 5)) % 1;
+        return (
+          <g key={i}>
+            <ellipse cx={-300 + rand(i * 7) * 2500} cy={y + 10 + rand(i * 3) * 120} rx={90 + rand(i) * 110} ry={14 + rand(i * 2) * 8} fill={night ? '#0e2a3a' : '#6a9ab8'} opacity={0.7} />
+            <ellipse cx={-300 + rand(i * 7) * 2500} cy={y + 10 + rand(i * 3) * 120} rx={(90 + rand(i) * 110) * (0.3 + ph * 0.7)} ry={(14 + rand(i * 2) * 8) * (0.3 + ph * 0.7)} fill="none" stroke="#9fdcff" strokeWidth={2} opacity={0.4 * (1 - ph)} />
+          </g>
+        );
+      })}
+      {/* the returning tide: a sheet of water sliding in from the right */}
+      {tide > 0 && <rect x={2620 - tide * 3600} y={y - 150} width={3600} height={800} fill="#0e3a4a" opacity={0.55} />}
+      {tide > 0 && <path d={`M${2620 - tide * 3600},${y - 150} l0,800`} stroke="#eef8ff" strokeWidth={10} opacity={0.6} />}
+    </>,
+  );
+};
+
+/** Inside the Long Road: a corridor of wet rock arches, drowned lamps on ledges, a teal glow from far inside. */
+export const SeaCave: React.FC<{t: number; glow?: number}> = ({t, glow = 1}) =>
+  svg(
+    <>
+      <rect x={-700} y={0} width={3320} height={1080} fill="#03080c" />
+      <ellipse cx={960} cy={520} rx={520} ry={380} fill="#3fd0c0" opacity={0.08 * glow + 0.03 * Math.sin(t * 1.5)} />
+      {/* receding arches */}
+      {[0, 1, 2, 3, 4].map((k) => {
+        const s = 1 - k * 0.17;
+        const op = 1 - k * 0.15;
+        return (
+          <g key={k} transform={`translate(960,${880 - k * 70}) scale(${s})`} opacity={op}>
+            <path d="M-1400,40 L-1400,-1100 L1400,-1100 L1400,40 L900,40 Q880,-700 0,-760 Q-880,-700 -900,40 Z" fill={k === 0 ? '#0e1a22' : '#0a141a'} stroke="#000" strokeWidth={6} />
+            <path d="M-900,40 Q-880,-700 0,-760 Q880,-700 900,40" stroke="#3fb8a8" strokeWidth={4} fill="none" opacity={0.25} />
+            {/* ledges with drowned lamps */}
+            {[-760, 760].map((lx) =>
+              [0, 1].map((j) => (
+                <g key={`${lx}${j}`} transform={`translate(${lx + (lx < 0 ? 40 : -40) * j},${-200 - j * 220})`}>
+                  <rect x={-90} y={0} width={180} height={18} fill="#16242c" stroke="#000" strokeWidth={3} />
+                  {[-50, 0, 50].map((px, q) => (
+                    <g key={px} transform={`translate(${px},0)`}>
+                      <circle cx={0} cy={-14} r={20} fill="#3fd0c0" opacity={0.22 + 0.12 * Math.sin(t * 3 + k + q + j)} />
+                      <path d="M0,-30 C6,-20 6,-8 0,-2 C-6,-8 -6,-20 0,-30 Z" fill="#7ff0e0" opacity={0.85} />
+                    </g>
+                  ))}
+                </g>
+              )),
+            )}
+          </g>
+        );
+      })}
+      {/* drips */}
+      {Array.from({length: 14}, (_, i) => {
+        const ph = (t * 0.9 + rand(i * 3)) % 1;
+        return <circle key={i} cx={-200 + rand(i * 7) * 2300} cy={80 + ph * 760} r={3} fill="#9fdcff" opacity={0.6 * (1 - ph)} />;
+      })}
+    </>,
+  );
+
+export const CaveFloor: React.FC<{t: number; y?: number; flood?: number}> = ({t, y = 900, flood = 0}) =>
+  svg(
+    <>
+      <rect x={-700} y={y - 30} width={3320} height={700} fill="#0c161c" />
+      {Array.from({length: 9}, (_, i) => (
+        <ellipse key={i} cx={-200 + rand(i * 5) * 2300} cy={y + 20 + rand(i * 7) * 140} rx={80 + rand(i) * 140} ry={10 + rand(i * 3) * 8} fill="#3fd0c0" opacity={0.08 + 0.04 * Math.sin(t * 2 + i)} />
+      ))}
+      {flood > 0 && <rect x={-700} y={y - 30 - flood * 140} width={3320} height={700} fill="#0e3a4a" opacity={0.6} />}
+      {flood > 0 && <rect x={-700} y={y - 34 - flood * 140} width={3320} height={8} fill="#9fdcff" opacity={0.5} />}
+    </>,
+  );

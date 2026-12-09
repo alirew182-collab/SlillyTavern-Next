@@ -34,7 +34,7 @@ CH = [
     (S["ahmei_father"], "A father who can see"),
     (S["lan_ren"], "The empty sword rack"),
     (S["fight_thief"], "FIGHT: the thief with Azure Tide footwork"),
-    (S["yinyu"], "Feng Wuji's letter — \"watch who doesn't drink\""),
+    (S["yinyu"], "Feng Tai's letter — \"watch who doesn't drink\""),
     (S["tea"], "Tea — the little fish"),
     (S["gao_well"], "The Elder's three choices"),
     (S["plan"], "The plan"),

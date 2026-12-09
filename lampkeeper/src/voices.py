@@ -63,6 +63,7 @@ CAST = {
     "Cultist": ("am_echo", 0.88, "en-us"),
     "GaoTide": ("bm_daniel", 0.8, "en-gb"),
     "GuSheng": ("bm_george", 1.04, "en-gb"),
+    "MoShou": ("am_santa", 0.8, "en-us"),
 }
 
 EMO_SPEED = {"panic": 1.1, "urgent": 1.08, "fast": 1.12, "shout": 1.03, "scream": 1.0, "roar": 0.95,
@@ -114,7 +115,7 @@ def trim(x, thr_db=-48, pre=0.02, post=0.06):
 PRON = {"Bai Ren": "Bye Ren", "Hu Lan": "Hoo Lahn", "Yan Shu": "Yahn Shoo", "Wu Shen": "Woo Shen",
         "Feng Tai": "Fung Tie", "Ah-Mei": "Ah May", "Lu Jun": "Loo Joon", "Jun": "Joon", "Ren": "Ren",
         "taels": "tails", "dantian": "dan tee en", "qi": "chee", "Pei": "Pay", "Gao": "Gow", "Su": "Soo", "Qinghe": "Ching huh", "Qiao Bai": "Chyow Bye", "Qiao": "Chyow", "Gao Wen": "Gow Wen",
-        "Jin Hao": "Jin How", "Mo Ling": "Mo Ling", "Xiao Bo": "Shyao Bo", "Moon-Dew": "Moon Dew", "Feng Wuji": "Fung Woo Jee", "Wuji": "Woo Jee", "Gu Shan": "Goo Shahn", "Tao Ming": "Tao Ming", "Mei-Lin": "May Lin", "Pei Lang": "Pay Lahng", "Willow Ferry": "Willow Ferry", "Mei-Lin": "May Lin"}
+        "Jin Hao": "Jin How", "Mo Ling": "Mo Ling", "Xiao Bo": "Shyao Bo", "Moon-Dew": "Moon Dew", "Feng Wuji": "Fung Woo Jee", "Wuji": "Woo Jee", "Gu Shan": "Goo Shahn", "Tao Ming": "Tao Ming", "Mei-Lin": "May Lin", "Pei Lang": "Pay Lahng", "Willow Ferry": "Willow Ferry", "Mei-Lin": "May Lin", "Mo Shou": "Mo Show"}
 
 
 def tts_text(text):

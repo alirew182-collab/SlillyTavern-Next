@@ -311,6 +311,7 @@ export const Subtitle: React.FC<{text: string; speaker: string; opacity: number;
     Patriarch: '#eef2fa',
     Guard: '#d8d0e8',
     GuSheng: '#e8c8ff',
+    MoShou: '#cfe4ee',
     SystemLan: '#ffc0b4',
   };
   if (!text || opacity <= 0.01) return null;

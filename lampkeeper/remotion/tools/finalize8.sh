@@ -18,4 +18,4 @@ echo "pass 1 done"
 ffmpeg -y -loglevel error "${src[@]}" -i public/ep8/mix.wav -map 0:v -map 1:a -c:v libx264 -preset medium -b:v ${vk}k -maxrate $((vk * 3))k -bufsize $((vk * 6))k -pass 2 -passlogfile out/.x264p8 \
   -pix_fmt yuv420p -c:a aac -b:a 128k -shortest -movflags +faststart out/The_Lamp_Keeper_Returns_Ep8_1080p60.mp4
 rm -f out/.x264p8* "$list"
-ls -la out/The_Lamp_Keeper_Returns_Ep7_*.mp4
+ls -la out/The_Lamp_Keeper_Returns_Ep8_*.mp4

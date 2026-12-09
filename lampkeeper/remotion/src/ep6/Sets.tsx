@@ -4,10 +4,10 @@ import {Cliff, Foreground, Haze, Mountains, Sky} from '../bg/Night';
 import {ArenaGround, DaySky, NinePeaks, SkyLanterns, Stands, TOD, Tod, TodTint} from '../bg/Arena';
 import {BalconyBack, CourtyardBack, CourtyardFloor, Railing} from '../bg/Courtyard';
 import {GodRays, Particles} from '../fx/Fx';
-import {HallFloor, HallPillars, LampShelves, MoonwellFloor, MoonwellYard, NorthStairs, Rain, SacredWell, StairLanding} from '../bg/Moonwell';
+import {CaveFloor, ChamberFloor, HallFloor, HallPillars, LampShelves, LeaderChamber, LowTideFlats, MoonwellFloor, MoonwellYard, NorthStairs, Rain, SacredWell, SandFloor, SeaCave, StairLanding} from '../bg/Moonwell';
 import {P} from '../lib/palette';
 
-export type SetSpec = {kind: string; tod?: Tod; view?: string; lanterns?: boolean; thread?: boolean; threads?: boolean; after?: boolean; next?: string; rain?: boolean; well?: number; drowned?: number; seal?: boolean; out?: number};
+export type SetSpec = {kind: string; tod?: Tod; view?: string; lanterns?: boolean; thread?: boolean; threads?: boolean; after?: boolean; next?: string; rain?: boolean; well?: number; drowned?: number; seal?: boolean; out?: number; tide?: number; flood?: number; salt?: number};
 
 const svg = (c: React.ReactNode) => (
   <svg width="100%" height="100%" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice" style={{overflow: 'visible'}}>
@@ -126,8 +126,51 @@ export const SetBack: React.FC<{set: SetSpec; t: number; tc: number; rise?: numb
     );
   }
   if (set.kind === 'endcard') return null;
+  if (set.kind === 'lowtide') {
+    const night = tod === 'night' || tod === 'dusk';
+    if (set.view === 'cave')
+      return (
+        <>
+          <Layer depth={0.5}>
+            <SeaCave t={t} glow={1 + (set.flood ?? 0)} />
+          </Layer>
+          <Layer depth={1}>
+            <CaveFloor t={tc} flood={set.flood ?? 0} />
+          </Layer>
+        </>
+      );
+    return (
+      <>
+        <Layer depth={0.03}>{night ? <Sky t={t} moonX={1240} moonY={190} moonR={110} /> : <DaySky t={t} tod={tod} />}</Layer>
+        <Layer depth={0.12}>{night ? <Mountains tone="far" t={t} /> : <NinePeaks t={t} tod={tod} tone="far" />}</Layer>
+        <Haze amount={0.06} color={TOD[tod].mist} />
+        <Layer depth={0.5}>
+          <LowTideFlats t={t} tod={tod} tide={set.tide ?? 0} />
+        </Layer>
+        {set.rain && (
+          <Layer depth={0.7}>
+            <Rain t={t} power={0.7} />
+          </Layer>
+        )}
+        <Layer depth={1}>
+          <SandFloor t={tc} tod={tod} tide={set.tide ?? 0} />
+        </Layer>
+      </>
+    );
+  }
   if (set.kind === 'moonwell') {
     const night = tod === 'night';
+    if (set.view === 'chamber')
+      return (
+        <>
+          <Layer depth={0.55}>
+            <LeaderChamber t={t} salt={set.salt ?? 1} />
+          </Layer>
+          <Layer depth={1}>
+            <ChamberFloor t={tc} />
+          </Layer>
+        </>
+      );
     if (set.view === 'hall')
       return (
         <>

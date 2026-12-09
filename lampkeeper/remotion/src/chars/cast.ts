@@ -153,4 +153,13 @@ export const LOOKS: Record<string, Look> = {
     inner: '#d9b45a', innerShade: '#a8842a', rope: '#d9b45a', ropeShade: '#8a6a2a', pants: '#2a1a34', shoe: '#140c1a',
     hairStyle: 'highTail', build: 'man', hairpin: '#f0cf6a',
   },
+  // Mo Shou — Moonwell's Sect Leader (ep9): ninety, asleep for twenty years; faded slate robe embroidered with a silver moon, salt in his hair
+  moshou: {
+    id: 'moshou', ...SKIN, skin: '#eed8c8', skinShade: '#c8a898', skinDeep: '#9a7a6c',
+    hair: '#e8ecee', hairShade: '#aab4ba', hairHi: '#ffffff',
+    iris: '#5a7a8a', irisDeep: '#1e3a44',
+    robe: '#3e4c5e', robeShade: '#2a3442', robeDeep: '#141a24', robeHi: '#7a8aa0',
+    inner: '#e8e0cc', innerShade: '#b8b09c', rope: '#c8ccd4', ropeShade: '#7a8090', pants: '#232a36', shoe: '#12161e',
+    hairStyle: 'tiedBack', build: 'elder', stubble: true, hairpin: '#cfe0ff',
+  },
 };
