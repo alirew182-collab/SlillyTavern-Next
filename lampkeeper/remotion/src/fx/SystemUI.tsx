@@ -139,7 +139,7 @@ export const LampTag: React.FC<{name: string; oil: string; age: number; dur: num
           letterSpacing: 2,
         }}
       >
-        {name} · OIL: {oil}
+        {name} · {oil.includes(':') ? oil : `OIL: ${oil}`}
       </div>
     </div>
   );

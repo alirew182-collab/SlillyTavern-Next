@@ -54,6 +54,12 @@ CAST = {
     "AhMei": ("af_heart", 1.04, "en-us"),
     "PeiLang": ("bm_daniel", 1.02, "en-gb"),
     "Boatman": ("am_santa", 0.9, "en-us"),
+    "SuQing": ("bf_alice", 0.9, "en-gb"),
+    "QiaoBai": ("am_liam", 1.02, "en-us"),
+    "Gao": ("bm_daniel", 0.84, "en-gb"),
+    "Announcer": ("am_eric", 1.0, "en-us"),
+    "Ox": ("am_santa", 0.95, "en-us"),
+    "Guard": ("am_adam", 0.98, "en-us"),
 }
 
 EMO_SPEED = {"panic": 1.1, "urgent": 1.08, "fast": 1.12, "shout": 1.03, "scream": 1.0, "roar": 0.95,
@@ -104,7 +110,7 @@ def trim(x, thr_db=-48, pre=0.02, post=0.06):
 
 PRON = {"Bai Ren": "Bye Ren", "Hu Lan": "Hoo Lahn", "Yan Shu": "Yahn Shoo", "Wu Shen": "Woo Shen",
         "Feng Tai": "Fung Tie", "Ah-Mei": "Ah May", "Lu Jun": "Loo Joon", "Jun": "Joon", "Ren": "Ren",
-        "taels": "tails", "dantian": "dan tee en", "qi": "chee", "Pei": "Pay", "Gao": "Gow", "Su": "Soo",
+        "taels": "tails", "dantian": "dan tee en", "qi": "chee", "Pei": "Pay", "Gao": "Gow", "Su": "Soo", "Qinghe": "Ching huh", "Qiao Bai": "Chyow Bye", "Qiao": "Chyow", "Gao Wen": "Gow Wen",
         "Jin Hao": "Jin How", "Mo Ling": "Mo Ling", "Xiao Bo": "Shyao Bo", "Moon-Dew": "Moon Dew", "Feng Wuji": "Fung Woo Jee", "Wuji": "Woo Jee", "Gu Shan": "Goo Shahn", "Tao Ming": "Tao Ming", "Mei-Lin": "May Lin", "Pei Lang": "Pay Lahng", "Willow Ferry": "Willow Ferry", "Mei-Lin": "May Lin"}
 
 
@@ -190,6 +196,21 @@ def chain_for(speaker, emotion=""):
     if speaker == "Boatman":
         return Pedalboard([PitchShift(-1), HighpassFilter(70), COMP, Distortion(3), LowpassFilter(7000),
                            Reverb(room_size=0.4, damping=0.6, wet_level=0.12, dry_level=0.95)])
+    if speaker == "SuQing":
+        return Pedalboard([HighpassFilter(120), COMP, PeakFilter(4200, 2, 1.0),
+                           Reverb(room_size=0.3, damping=0.6, wet_level=0.08, dry_level=1.0)])
+    if speaker == "QiaoBai":
+        return Pedalboard([PitchShift(0.6), HighpassFilter(110), COMP, PeakFilter(2200, 3, 1.2),
+                           Reverb(room_size=0.3, damping=0.6, wet_level=0.1, dry_level=0.95)])
+    if speaker == "Gao":
+        return Pedalboard([PitchShift(-2), HighpassFilter(60), COMP, LowShelfFilter(150, 2.5),
+                           Reverb(room_size=0.55, damping=0.5, wet_level=0.14, dry_level=0.95)])
+    if speaker == "Announcer":
+        return Pedalboard([HighpassFilter(160), COMP, PeakFilter(2500, 4, 1.0), Distortion(2),
+                           Delay(0.18, 0.25, 0.18), Reverb(room_size=0.9, damping=0.3, wet_level=0.3, dry_level=0.85)])
+    if speaker == "Ox":
+        return Pedalboard([PitchShift(-3), HighpassFilter(55), COMP, Distortion(3), LowShelfFilter(130, 3),
+                           Reverb(room_size=0.4, damping=0.6, wet_level=0.1, dry_level=0.95)])
     if speaker == "Eel":
         return Pedalboard([PitchShift(1.5), HighpassFilter(250), PeakFilter(5000, 5, 1.0), COMP,
                            Chorus(rate_hz=4, depth=0.2, mix=0.25),

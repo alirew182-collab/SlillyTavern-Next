@@ -1,13 +1,30 @@
 import React from 'react';
-import {Composition} from 'remotion';
+import {Composition, Series} from 'remotion';
 import {TestShot, TEST_FRAMES} from './test/TestShot';
 import {TestFight, TEST_FIGHT_FRAMES} from './test/TestFight';
 import {Recap, RECAP_FRAMES} from './ep6/Recap';
+import {Episode6Body, EP6_FRAMES} from './ep6/Episode';
+import {Trailer6, TRAILER_FRAMES} from './ep6/Trailer';
+
+/** Episode 6 as one video: the ~10-minute "previously" recap, then the ~25-minute episode. */
+const Episode06: React.FC = () => (
+  <Series>
+    <Series.Sequence durationInFrames={RECAP_FRAMES}>
+      <Recap />
+    </Series.Sequence>
+    <Series.Sequence durationInFrames={EP6_FRAMES}>
+      <Episode6Body />
+    </Series.Sequence>
+  </Series>
+);
 
 export const RemotionRoot: React.FC = () => (
   <>
+    <Composition id="Episode-06" component={Episode06} durationInFrames={RECAP_FRAMES + EP6_FRAMES} fps={60} width={1920} height={1080} />
+    <Composition id="Episode-06-Body" component={Episode6Body} durationInFrames={EP6_FRAMES} fps={60} width={1920} height={1080} />
+    <Composition id="Trailer-06-Shorts" component={Trailer6} durationInFrames={TRAILER_FRAMES} fps={60} width={1080} height={1920} />
+    <Composition id="Recap-06" component={Recap} durationInFrames={RECAP_FRAMES} fps={60} width={1920} height={1080} />
     <Composition id="Test-RenKindle" component={TestShot} durationInFrames={TEST_FRAMES} fps={60} width={1920} height={1080} />
     <Composition id="Test-Fight" component={TestFight} durationInFrames={TEST_FIGHT_FRAMES} fps={60} width={1920} height={1080} />
-    <Composition id="Recap-06" component={Recap} durationInFrames={RECAP_FRAMES} fps={60} width={1920} height={1080} />
   </>
 );

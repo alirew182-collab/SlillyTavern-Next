@@ -296,6 +296,16 @@ export const Subtitle: React.FC<{text: string; speaker: string; opacity: number;
     Eel: '#cfe0ff',
     AhMei: '#ffd0dc',
     WuShen: '#d8dde8',
+    Lan: '#ffc0b4',
+    Jun: '#c8f0b0',
+    Tao: '#b8f0e0',
+    SuQing: '#f6e2b0',
+    QiaoBai: '#a8d8ff',
+    Gao: '#dccaf4',
+    Feng: '#e8f0ff',
+    YinYu: '#e0c8ff',
+    Announcer: '#ffffff',
+    Ox: '#f0c8a0',
   };
   if (!text || opacity <= 0.01) return null;
   return (

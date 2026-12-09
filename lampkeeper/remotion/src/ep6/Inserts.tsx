@@ -1,0 +1,308 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {DaySky, NinePeaks, SkyLanterns} from '../bg/Arena';
+import {Mountains, Sky} from '../bg/Night';
+import {GodRays, Particles, QiFlame} from '../fx/Fx';
+import {Actor} from './Actor';
+import {ACT, GUARD_POSE} from './Actor';
+import {P} from '../lib/palette';
+import {clamp, EASE, lerp, rand} from '../lib/anim';
+import {MoonThread} from './Sets';
+import {FONT} from '../lib/fonts';
+
+const svg = (c: React.ReactNode, vb = '0 0 1920 1080') => (
+  <svg width="100%" height="100%" viewBox={vb} preserveAspectRatio="xMidYMid slice" style={{position: 'absolute', inset: 0, overflow: 'visible'}}>
+    {c}
+  </svg>
+);
+
+/** Slow push-in wrapper every insert gets (camera never stops on a still). */
+const Push: React.FC<{k: number; from?: number; to?: number; ox?: number; oy?: number; children: React.ReactNode}> = ({k, from = 1.0, to = 1.08, ox = 0, oy = 0, children}) => (
+  <AbsoluteFill style={{transform: `scale(${lerp(from, to, EASE(k))}) translate(${ox * k}px, ${oy * k}px)`}}>{children}</AbsoluteFill>
+);
+
+const Crescent: React.FC<{x: number; y: number; r: number; glow: number}> = ({x, y, r, glow}) => (
+  <g>
+    <circle cx={x} cy={y} r={r * 3.4} fill="#eef4ff" opacity={0.18 * glow} />
+    <circle cx={x} cy={y} r={r * 1.8} fill="#eef4ff" opacity={0.3 * glow} />
+    <path d={`M${x - r},${y - r * 0.6} A${r},${r} 0 1,0 ${x + r * 0.3},${y + r * 0.95} A${r * 0.8},${r * 0.8} 0 1,1 ${x - r},${y - r * 0.6} Z`} fill="#ffffff" opacity={glow} />
+  </g>
+);
+
+export const Insert: React.FC<{what: string; age: number; dur: number}> = ({what, age, dur}) => {
+  const t = age / 60;
+  const k = clamp(age / Math.max(1, dur), 0, 1);
+  const tc = Math.floor(age / 5) * 5 / 60;
+  switch (what) {
+    case 'sleepers':
+      return (
+        <AbsoluteFill style={{background: '#05070f'}}>
+          <Push k={k} from={1.05} to={1.15}>
+            {svg(
+              <>
+                <rect x={-200} y={-200} width={2400} height={1500} fill="#0b1024" />
+                <ellipse cx={960} cy={860} rx={900} ry={160} fill="#1a1e36" />
+                <ellipse cx={960} cy={760} rx={520} ry={260} fill={P.amber} opacity={0.12 + 0.03 * Math.sin(t * 9)} />
+                <Actor id="jun" pose={{...GUARD_POSE, ...ACT.sleep, rot: -88} as never} t={tc} x={640} y={880} s={0.9} face={1} windAmt={0.3} />
+                <Actor id="ahmei" pose={{...GUARD_POSE, ...ACT.sleep, rot: -88} as never} t={tc} x={1180} y={880} s={0.9} face={1} windAmt={0.3} />
+                <QiFlame x={960} y={820} s={0.55} t={t} power={0.9} />
+                <path d="M900,860 L1020,840 M910,840 L1010,868" stroke="#2a1a10" strokeWidth={14} strokeLinecap="round" />
+              </>,
+            )}
+            <Particles t={t} kind="embers" count={26} seed={7} area={[860, 500, 200, 340]} power={0.6} />
+          </Push>
+        </AbsoluteFill>
+      );
+    case 'eel_eyes':
+      return (
+        <AbsoluteFill style={{background: '#020308'}}>
+          <Push k={k} from={1} to={1.25}>
+            {svg(
+              <>
+                {[0, 1, 2, 3].map((i) => (
+                  <ellipse key={i} cx={960} cy={700} rx={200 + ((age * 3 + i * 120) % 500)} ry={40 + ((age * 0.6 + i * 24) % 100)} fill="none" stroke="#3c5a74" strokeWidth={2} opacity={0.5 * (1 - ((age * 3 + i * 120) % 500) / 500)} />
+                ))}
+                <path d="M700,520 Q780,490 860,520 Q780,540 700,520 Z" fill="#dfe8ff" opacity={clamp(age / 20, 0, 1)} />
+                <path d="M1060,520 Q1140,490 1220,520 Q1140,540 1060,520 Z" fill="#dfe8ff" opacity={clamp(age / 20, 0, 1)} />
+                <path d="M776,508 L784,532 M1136,508 L1144,532" stroke="#05070d" strokeWidth={6} />
+                <ellipse cx={960} cy={520} rx={420} ry={90} fill="#cfe0ff" opacity={0.06} />
+              </>,
+            )}
+          </Push>
+        </AbsoluteFill>
+      );
+    case 'crescent_palm':
+    case 'crescent_child': {
+      const child = what === 'crescent_child';
+      const glow = clamp(age / 40, 0, 1) * (0.85 + 0.15 * Math.sin(t * 5));
+      return (
+        <AbsoluteFill style={{background: child ? '#0a0e22' : '#04060c'}}>
+          <Push k={k} from={1.0} to={1.12}>
+            {svg(
+              <g transform="translate(960,600)">
+                <path
+                  d="M-200,300 C-220,140 -230,40 -260,-90 C-270,-140 -210,-150 -195,-100 L-160,0 C-170,-140 -160,-230 -120,-240 C-80,-245 -80,-180 -82,-60 C-70,-200 -40,-260 0,-250 C40,-240 30,-160 20,-40 C40,-170 80,-210 110,-190 C140,-170 120,-90 100,10 C130,-60 170,-70 190,-40 C210,-10 150,120 120,300 Z"
+                  fill={child ? '#f6dccb' : '#183038'}
+                  stroke={P.line}
+                  strokeWidth={6}
+                />
+                <Crescent x={-30} y={60} r={child ? 40 : 56} glow={glow} />
+              </g>,
+            )}
+            <Particles t={t} kind="fireflies" count={18} seed={child ? 12 : 13} area={[600, 300, 700, 600]} power={0.5} />
+          </Push>
+        </AbsoluteFill>
+      );
+    }
+    case 'peaks_dawn':
+      return (
+        <AbsoluteFill>
+          <Push k={k} from={1.02} to={1.1} ox={-60}>
+            <AbsoluteFill>
+              <DaySky t={t} tod="dawn" />
+            </AbsoluteFill>
+            <AbsoluteFill>
+              <NinePeaks t={t} tod="dawn" tone="far" />
+            </AbsoluteFill>
+            <AbsoluteFill style={{transform: `translateX(${-k * 60}px)`}}>
+              <NinePeaks t={t} tod="dawn" tone="mid" />
+            </AbsoluteFill>
+            {svg(
+              <>
+                {Array.from({length: 7}, (_, i) => {
+                  const x = ((t * 80 + i * 140) % 2400) - 200;
+                  const y = 300 + Math.sin(i * 2 + t) * 30 + i * 12;
+                  const w = Math.sin(t * 10 + i) * 8;
+                  return <path key={i} d={`M${x - 14},${y + w} Q${x - 6},${y - 6} ${x},${y} Q${x + 6},${y - 6} ${x + 14},${y + w}`} stroke="#2a2440" strokeWidth={3} fill="none" />;
+                })}
+              </>,
+            )}
+          </Push>
+        </AbsoluteFill>
+      );
+    case 'day_moon':
+      return (
+        <AbsoluteFill>
+          <Push k={k} from={1.0} to={1.35} ox={-20} oy={30}>
+            <DaySky t={t} tod="morning" moon={false} />
+            {svg(
+              <g transform="translate(960,420)">
+                <circle r={420} fill="#ffffff" opacity={0.12} />
+                <circle r={170} fill="#f4f6ff" opacity={0.85} />
+                <ellipse rx={74} ry={170} fill="none" stroke="#9aa4c8" strokeWidth={3} opacity={0.55} />
+                <ellipse rx={136} ry={170} fill="none" stroke="#9aa4c8" strokeWidth={3} opacity={0.45} />
+                <circle cx={-40} cy={-30} r={36} fill="#c8cce0" opacity={0.4} />
+              </g>,
+            )}
+          </Push>
+        </AbsoluteFill>
+      );
+    case 'broom_desk':
+      return (
+        <AbsoluteFill style={{background: '#3a2410'}}>
+          <Push k={k} from={1.0} to={1.08}>
+            {svg(
+              <>
+                {Array.from({length: 10}, (_, i) => (
+                  <path key={i} d={`M-100,${80 + i * 110} Q960,${60 + i * 110 + Math.sin(i) * 20} 2020,${90 + i * 110}`} stroke="#2a1a0a" strokeWidth={5} fill="none" opacity={0.6} />
+                ))}
+                <g transform="translate(1200,620) rotate(-8)">
+                  <rect x={-260} y={-160} width={520} height={330} fill="#f3ead2" stroke={P.line} strokeWidth={5} />
+                  <path d="M0,-160 L0,170" stroke={P.line} strokeWidth={4} />
+                  {Array.from({length: 8}, (_, i) => (
+                    <path key={i} d={`M${-220 + i * 26},-120 l0,${180 - (i % 3) * 40}`} stroke="#3a1f0f" strokeWidth={5} />
+                  ))}
+                  <rect x={60} y={-40} width={120} height={120} fill="none" stroke="#c2311f" strokeWidth={8} opacity={clamp((age - 30) / 6, 0, 1)} />
+                </g>
+                <g transform="translate(240,560) rotate(12) scale(1.9)">
+                  <rect x={-60} y={-7} width={420} height={14} rx={6} fill="#8a6234" stroke={P.line} strokeWidth={3} />
+                  <path d="M370,-14 L520,-46 L534,0 L520,46 L370,14 Z" fill="#d8b860" stroke={P.line} strokeWidth={3} />
+                </g>
+              </>,
+            )}
+          </Push>
+        </AbsoluteFill>
+      );
+    case 'beads':
+    case 'gao_sleeve': {
+      const sleeve = what === 'gao_sleeve';
+      const drip = (age % 70) / 70;
+      return (
+        <AbsoluteFill style={{background: '#0c0a16'}}>
+          <Push k={k} from={1.0} to={1.12}>
+            {svg(
+              <>
+                <rect x={-200} y={760} width={2400} height={500} fill="#2a2638" />
+                <path d="M300,-100 C500,200 700,420 900,520 L1500,520 C1400,300 1300,100 1200,-100 Z" fill="#4a3a6a" stroke={P.line} strokeWidth={6} />
+                <path d="M900,520 L1500,520 L1480,560 L920,560 Z" fill="#33284a" />
+                {!sleeve &&
+                  Array.from({length: 12}, (_, i) => {
+                    const a = (i / 12) * Math.PI * 1.7 - 0.3;
+                    return <circle key={i} cx={1180 + Math.cos(a) * 120} cy={640 + Math.sin(a) * 90} r={26} fill="#0b0d16" stroke="#8fa0c0" strokeWidth={3} />;
+                  })}
+                <ellipse cx={sleeve ? 1220 : 1190} cy={sleeve ? 560 + drip * 260 : 700 + drip * 120} rx={10} ry={16} fill="#05070d" stroke="#cfd8ea" strokeWidth={2} />
+                <ellipse cx={sleeve ? 1220 : 1190} cy={880} rx={60 + drip * 120} ry={12 + drip * 20} fill="none" stroke="#cfd8ea" strokeWidth={3} opacity={1 - drip} />
+                <ellipse cx={sleeve ? 1220 : 1190} cy={880} rx={140} ry={24} fill="#05070d" opacity={0.85} />
+                {Array.from({length: 8}, (_, i) => (
+                  <circle key={i} cx={(sleeve ? 1220 : 1190) - 100 + rand(i) * 200} cy={876 + rand(i * 3) * 10} r={3 + rand(i * 5) * 4} fill="#e6eefc" opacity={0.8} />
+                ))}
+              </>,
+            )}
+          </Push>
+        </AbsoluteFill>
+      );
+    }
+    case 'paper_boat':
+      return (
+        <AbsoluteFill style={{background: 'linear-gradient(#3a1f3a, #a0504a)'}}>
+          <Push k={k} from={1.0} to={1.1}>
+            {svg(
+              <g transform="translate(960,600)">
+                <ellipse cx={0} cy={0} rx={600} ry={300} fill="#ffb070" opacity={0.18} />
+                <g transform={`rotate(${Math.sin(t * 1.4) * 3}) scale(3.6)`}>
+                  <path d="M-60,0 L60,0 L40,28 L-40,28 Z" fill="#f4efe2" stroke={P.line} strokeWidth={2} />
+                  <path d="M-18,0 L6,-62 L30,0 Z" fill="#fbf8ee" stroke={P.line} strokeWidth={2} />
+                  <path d="M-40,14 L40,14" stroke="#d8cfba" strokeWidth={1.5} />
+                </g>
+                <path d="M-420,260 C-360,140 -260,90 -180,120 L-150,180 C-220,170 -300,200 -340,280 Z" fill="#f6dccb" stroke={P.line} strokeWidth={5} />
+                <path d="M420,260 C360,140 260,90 180,120 L150,180 C220,170 300,200 340,280 Z" fill="#e8c4ae" stroke={P.line} strokeWidth={5} />
+              </g>,
+            )}
+            <Particles t={t} kind="petals" count={14} seed={21} />
+          </Push>
+        </AbsoluteFill>
+      );
+    case 'north_stairs': {
+      const fl = age < dur * 0.6 ? 0.9 + 0.1 * Math.sin(t * 20) : clamp(1 - (age - dur * 0.6) / 10, 0, 1);
+      return (
+        <AbsoluteFill style={{background: '#0a0f1e', filter: 'grayscale(0.6)'}}>
+          <Push k={k} from={1.0} to={1.15}>
+            {svg(
+              <>
+                {Array.from({length: 14}, (_, i) => (
+                  <rect key={i} x={560 - i * 10} y={980 - i * 52} width={800 + i * 20} height={20} fill="#2a3048" opacity={0.9 - i * 0.04} />
+                ))}
+                <g transform="translate(960,330)">
+                  <path d="M-30,0 L30,0 L26,-160 L-26,-160 Z M-20,-160 L-36,-60 M20,-160 L36,-60" fill="#06080f" stroke="#06080f" strokeWidth={10} />
+                  <circle cx={0} cy={-190} r={30} fill="#06080f" />
+                </g>
+                <g transform="translate(1500,760)">
+                  <path d="M-24,0 L24,0 L30,40 L-30,40 Z" fill="#3a2414" />
+                  <circle cx={0} cy={-20} r={50 * fl} fill={P.amber} opacity={0.3 * fl} />
+                  <path d={`M0,${-48 * fl} C10,-30 10,-14 0,-4 C-10,-14 -10,-30 0,${-48 * fl} Z`} fill={P.amber} opacity={fl} />
+                </g>
+                {Array.from({length: 60}, (_, i) => (
+                  <circle key={i} cx={(rand(i) * 2100 + t * 30) % 1920} cy={(rand(i * 3) * 1080 + t * (60 + rand(i * 7) * 50)) % 1080} r={2 + rand(i * 2) * 3} fill="#ffffff" opacity={0.6} />
+                ))}
+              </>,
+            )}
+          </Push>
+        </AbsoluteFill>
+      );
+    }
+    case 'scroll': {
+      const u = clamp((age - dur * 0.55) / 30, 0, 1);
+      return (
+        <AbsoluteFill style={{background: '#120e10'}}>
+          <Push k={k} from={1.0} to={1.08}>
+            {svg(
+              <>
+                <rect x={360} y={120} width={1200} height={840} fill="#f3e2b8" stroke={P.line} strokeWidth={6} />
+                <rect x={330} y={100} width={1260} height={30} rx={14} fill="#8a2a24" />
+                <rect x={330} y={950} width={1260} height={30} rx={14} fill="#8a2a24" />
+                <text x={960} y={240} textAnchor="middle" fontFamily={FONT.title} fontWeight={700} fontSize={64} fill="#3a1f0f">
+                  THE LANTERN RITE
+                </text>
+                {['Tonight, at the third watch,', 'all contestants, guests', 'and their HOUSEHOLDS', 'are invited to offer a lantern', "to Heaven's Lantern."].map((l, i) => (
+                  <text key={i} x={960} y={360 + i * 100} textAnchor="middle" fontFamily={FONT.brush} fontSize={56} fill="#3a1f0f">
+                    {l}
+                  </text>
+                ))}
+                <path d={`M700,${580} L${700 + 520 * u},${574}`} stroke="#c2311f" strokeWidth={9} strokeLinecap="round" />
+                <circle cx={1380} cy={860} r={60} fill="#c2311f" opacity={0.9} />
+                <text x={1380} y={876} textAnchor="middle" fontFamily={FONT.title} fontSize={40} fill="#f3e2b8">
+                  ☾
+                </text>
+              </>,
+            )}
+          </Push>
+        </AbsoluteFill>
+      );
+    }
+    case 'lanterns_rise':
+      return (
+        <AbsoluteFill>
+          <Push k={k} from={1.0} to={1.1} oy={30}>
+            <Sky t={t} moonX={1300} moonY={180} moonR={130} />
+            <AbsoluteFill>
+              <Mountains tone="far" t={t} />
+            </AbsoluteFill>
+            <AbsoluteFill>
+              <SkyLanterns t={t} rise={clamp(0.2 + k, 0, 1)} count={160} />
+            </AbsoluteFill>
+            <AbsoluteFill>
+              <SkyLanterns t={t + 5} rise={clamp(0.2 + k, 0, 1)} count={14} near />
+            </AbsoluteFill>
+            <GodRays x={1300} y={180} t={t} power={0.5} />
+          </Push>
+        </AbsoluteFill>
+      );
+    case 'moon_thread':
+      return (
+        <AbsoluteFill>
+          <Push k={k} from={1.15} to={1.0} oy={-30}>
+            <Sky t={t} moonX={960} moonY={170} moonR={200} moonHot={0.6} />
+            <AbsoluteFill>
+              <SkyLanterns t={t} rise={1} count={100} />
+            </AbsoluteFill>
+            <AbsoluteFill style={{transform: 'translateY(300px)'}}>
+              <MoonThread t={t} x={960} y={800} k={clamp(age / (dur * 0.7), 0, 1)} />
+            </AbsoluteFill>
+            <GodRays x={960} y={170} t={t} power={0.9} />
+          </Push>
+        </AbsoluteFill>
+      );
+    default:
+      return <AbsoluteFill style={{background: '#000'}} />;
+  }
+};

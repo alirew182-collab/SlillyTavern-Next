@@ -84,4 +84,29 @@ export const LOOKS: Record<string, Look> = {
     inner: '#d8d4cc', innerShade: '#a8a49c', rope: '#c8a35a', ropeShade: '#7d6038', pants: '#2a2236', shoe: '#18141e',
     hairStyle: 'tiedBack', build: 'elder', stubble: true,
   },
+  // Qiao Bai — Azure Tide heir (ep6): sea-blue robe with white waves, silver crown pin, sneer
+  qiao: {
+    id: 'qiao', ...SKIN, ...BLACK_HAIR,
+    iris: '#4a8ad0', irisDeep: '#1e4a88',
+    robe: '#2f68b4', robeShade: '#1f4a86', robeDeep: '#132e58', robeHi: '#7ab0ea',
+    inner: '#f2f6fa', innerShade: '#b8c4d4', rope: '#d8e4f2', ropeShade: '#8a9ab0', pants: '#1a2a44', shoe: '#10182a',
+    hairStyle: 'tiedBack', build: 'man', hairpin: '#dfe8f4',
+  },
+  // Niu Da — Iron Ox Hall brute (ep6): huge, shaven sides, brown leather vest
+  ox: {
+    id: 'ox', ...SKIN, skin: '#e2b896', skinShade: '#b8876a', skinDeep: '#8e6450',
+    hair: '#2a1e16', hairShade: '#140e0a', hairHi: '#5a4430',
+    iris: '#3a2a1a', irisDeep: '#1a120a',
+    robe: '#7a4a2a', robeShade: '#5a3418', robeDeep: '#3a200e', robeHi: '#a87048',
+    inner: '#c8b48a', innerShade: '#9a865e', rope: '#3a2a1a', ropeShade: '#1a120a', pants: '#3a2e24', shoe: '#1a1410',
+    hairStyle: 'messy', build: 'man', stubble: true, headband: '#8a6a3a',
+  },
+  // Alliance guard (ep6): grey-violet uniform, black headband
+  guard: {
+    id: 'guard', ...SKIN, ...BLACK_HAIR,
+    iris: '#3a3a44', irisDeep: '#1a1a22',
+    robe: '#5a5070', robeShade: '#3e3654', robeDeep: '#26203a', robeHi: '#8a80a8',
+    inner: '#2a2436', innerShade: '#1a1624', rope: '#c8a35a', ropeShade: '#7d6038', pants: '#22202c', shoe: '#14121a',
+    hairStyle: 'tiedBack', build: 'man', headband: '#1a1624',
+  },
 };
