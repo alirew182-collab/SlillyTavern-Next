@@ -310,6 +310,8 @@ export const Subtitle: React.FC<{text: string; speaker: string; opacity: number;
     GaoTide: '#9ff0ff',
     Patriarch: '#eef2fa',
     Guard: '#d8d0e8',
+    GuSheng: '#e8c8ff',
+    SystemLan: '#ffc0b4',
   };
   if (!text || opacity <= 0.01) return null;
   return (

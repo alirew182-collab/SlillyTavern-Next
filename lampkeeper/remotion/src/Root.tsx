@@ -9,6 +9,9 @@ import {Thumb6, THUMBS} from './ep6/Thumb';
 import {Episode7, EP7_FRAMES} from './ep7/Episode';
 import {Trailer7, TRAILER_FRAMES as TRAILER7_FRAMES} from './ep7/Trailer';
 import {Thumb7, THUMBS7} from './ep7/Thumb';
+import {Episode8, EP8_FRAMES} from './ep8/Episode';
+import {Trailer8, TRAILER_FRAMES as TRAILER8_FRAMES} from './ep8/Trailer';
+import {Thumb8, THUMBS8} from './ep8/Thumb';
 
 /** Episode 6 as one video: the ~10-minute "previously" recap, then the ~25-minute episode. */
 const Episode06: React.FC = () => (
@@ -26,6 +29,11 @@ export const RemotionRoot: React.FC = () => (
   <>
     <Composition id="Episode-06" component={Episode06} durationInFrames={RECAP_FRAMES + EP6_FRAMES} fps={60} width={1920} height={1080} />
     <Composition id="Episode-06-Body" component={Episode6Body} durationInFrames={EP6_FRAMES} fps={60} width={1920} height={1080} />
+    <Composition id="Episode-08" component={Episode8} durationInFrames={EP8_FRAMES} fps={60} width={1920} height={1080} />
+    <Composition id="Trailer-08-Shorts" component={Trailer8} durationInFrames={TRAILER8_FRAMES} fps={60} width={1080} height={1920} />
+    <Composition id="Thumb-08-A" component={Thumb8} durationInFrames={1} fps={60} width={1280} height={720} defaultProps={THUMBS8.A} />
+    <Composition id="Thumb-08-B" component={Thumb8} durationInFrames={1} fps={60} width={1280} height={720} defaultProps={THUMBS8.B} />
+    <Composition id="Thumb-08-C" component={Thumb8} durationInFrames={1} fps={60} width={1280} height={720} defaultProps={THUMBS8.C} />
     <Composition id="Episode-07" component={Episode7} durationInFrames={EP7_FRAMES} fps={60} width={1920} height={1080} />
     <Composition id="Trailer-07-Shorts" component={Trailer7} durationInFrames={TRAILER7_FRAMES} fps={60} width={1080} height={1920} />
     <Composition id="Thumb-07-A" component={Thumb7} durationInFrames={1} fps={60} width={1280} height={720} defaultProps={THUMBS7.A} />

@@ -154,6 +154,17 @@ export const Weapon: React.FC<{kind: string; glow?: string}> = ({kind, glow}) =>
         {glow && <path d="M430,-18 L560,0 L430,18 Z" fill={glow} opacity={0.5} />}
       </g>
     );
+  if (kind === 'oar')
+    // Wu Shen's ferry oar: a long shaft and a broad, iron-shod blade that sheds black water
+    return (
+      <g>
+        <rect x={-200} y={-8} width={560} height={16} rx={7} fill="#5a3a1e" stroke={P.line} strokeWidth={3} />
+        <path d="M350,-10 C400,-46 520,-52 600,-30 L606,30 C520,52 400,46 350,10 Z" fill="#6a4a2a" stroke={P.line} strokeWidth={3} />
+        <path d="M600,-30 L606,30" stroke="#9aa6b8" strokeWidth={8} />
+        <path d="M380,0 L590,0" stroke="#3a2410" strokeWidth={3} />
+        {glow && <path d="M350,-16 C400,-58 530,-64 616,-36 L622,36 C530,64 400,58 350,16 Z" fill={glow} opacity={0.4} />}
+      </g>
+    );
   return null;
 };
 
@@ -273,10 +284,10 @@ export const Actor: React.FC<ActorProps> = ({id, look, pose, t, x, y, s, face, w
   const w = weapon && weapon !== 'none' ? weapon : undefined;
   return (
     <g opacity={opacity} transform={`translate(${x},${y + pose.dy * s}) rotate(${pose.rot}) scale(${face > 0 ? sc : -sc},${sc})`}>
-      {w === 'spear' && <g transform={`scale(${bs}) translate(${hand.x},${hand.y + 14}) rotate(${ang + sway})`}><Weapon kind={w} glow={glow} /></g>}
+      {(w === 'spear' || w === 'oar') && <g transform={`scale(${bs}) translate(${hand.x},${hand.y + 14}) rotate(${ang + sway})`}><Weapon kind={w} glow={glow} /></g>}
       <Person look={L} pose={pose} t={t} x={0} y={0} scale={1} windAmt={windAmt} />
       <g transform={`scale(${bs})`}>
-        {w && w !== 'spear' && (
+        {w && w !== 'spear' && w !== 'oar' && (
           <g transform={`translate(${hand.x},${hand.y + 14}) rotate(${ang + sway})`}>
             <Weapon kind={w} glow={glow} />
           </g>

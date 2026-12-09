@@ -190,7 +190,7 @@ class Talk(Scene):
 class Fight(Scene):
     """Choreography: every exchange is written as moves with real times; hits make FX + SFX events."""
 
-    REACH = {"broom": 250, "spear": 300, "sword": 230, "whip": 520, "none": 160}
+    REACH = {"broom": 250, "spear": 300, "sword": 230, "whip": 520, "none": 160, "oar": 330}
 
     def __init__(self, sid, set_, cast, music=("fight", 0.62), amb=None, lead=0.0):
         super().__init__(sid, "fight", set_, cast, music, amb, lead)
@@ -414,7 +414,7 @@ class Fight(Scene):
                 self.guard(0.4)
             elif k == "wave":
                 self.wave(x, y, r.choice(["dodge", "block"]), charge=0.45, travel=0.35, power=1.5,
-                          kind="ledger" if x == "suqing" else "whipwave" if x in ("eel", "gao", "cultist", "cultist2") else "wave")
+                          kind="ledger" if x == "suqing" else "whipwave" if x in ("eel", "gao", "cultist", "cultist2", "wushen") else "wave")
             elif k == "swap":
                 self.swap(x, y, h=r.choice([260, 340, 420]), d=r.choice([0.7, 0.85]))
             elif k == "lock":

@@ -145,4 +145,12 @@ export const LOOKS: Record<string, Look> = {
     inner: '#1e3a3a', innerShade: '#122424', rope: '#3fb8a8', ropeShade: '#1e6a60', pants: '#0e1828', shoe: '#060a12',
     hairStyle: 'loose', build: 'man', hairpin: '#3fb8a8',
   },
+  // Gu Sheng — young inspector of the Alliance's Enforcement Hall (ep8): violet-and-gold official robe, gold hairpin, high tail
+  gu: {
+    id: 'gu', ...SKIN, ...BLACK_HAIR,
+    iris: '#8a6a3a', irisDeep: '#4a3414',
+    robe: '#5a2a7a', robeShade: '#3e1c56', robeDeep: '#1e0e2c', robeHi: '#8a5ab0',
+    inner: '#d9b45a', innerShade: '#a8842a', rope: '#d9b45a', ropeShade: '#8a6a2a', pants: '#2a1a34', shoe: '#140c1a',
+    hairStyle: 'highTail', build: 'man', hairpin: '#f0cf6a',
+  },
 };

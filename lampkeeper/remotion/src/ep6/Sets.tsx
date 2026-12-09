@@ -4,9 +4,10 @@ import {Cliff, Foreground, Haze, Mountains, Sky} from '../bg/Night';
 import {ArenaGround, DaySky, NinePeaks, SkyLanterns, Stands, TOD, Tod, TodTint} from '../bg/Arena';
 import {BalconyBack, CourtyardBack, CourtyardFloor, Railing} from '../bg/Courtyard';
 import {GodRays, Particles} from '../fx/Fx';
+import {HallFloor, HallPillars, LampShelves, MoonwellFloor, MoonwellYard, NorthStairs, Rain, SacredWell, StairLanding} from '../bg/Moonwell';
 import {P} from '../lib/palette';
 
-export type SetSpec = {kind: string; tod?: Tod; view?: string; lanterns?: boolean; thread?: boolean; threads?: boolean; after?: boolean; next?: string};
+export type SetSpec = {kind: string; tod?: Tod; view?: string; lanterns?: boolean; thread?: boolean; threads?: boolean; after?: boolean; next?: string; rain?: boolean; well?: number; drowned?: number; seal?: boolean; out?: number};
 
 const svg = (c: React.ReactNode) => (
   <svg width="100%" height="100%" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice" style={{overflow: 'visible'}}>
@@ -125,6 +126,71 @@ export const SetBack: React.FC<{set: SetSpec; t: number; tc: number; rise?: numb
     );
   }
   if (set.kind === 'endcard') return null;
+  if (set.kind === 'moonwell') {
+    const night = tod === 'night';
+    if (set.view === 'hall')
+      return (
+        <>
+          <Layer depth={0.55}>
+            <LampShelves t={t} out={set.out ?? 0} />
+          </Layer>
+          <Layer depth={1}>
+            <HallFloor t={t} />
+          </Layer>
+        </>
+      );
+    const wet = set.rain ? 1 : 0;
+    return (
+      <>
+        <Layer depth={0.03}>{night ? <Sky t={t} moonX={1300} moonY={200} moonR={120} /> : <DaySky t={t} tod={tod} />}</Layer>
+        <Layer depth={0.12}>{night ? <Mountains tone="far" t={t} /> : <NinePeaks t={t} tod={tod} tone="far" />}</Layer>
+        <Layer depth={0.22}>{night ? <Mountains tone="mid" t={t} /> : <NinePeaks t={t} tod={tod} tone="mid" />}</Layer>
+        <Haze amount={night ? 0.05 : 0.06} color={TOD[tod].mist} />
+        {set.view === 'stairs' ? (
+          <>
+            <Layer depth={0.4}>
+              <NorthStairs t={t} tod={tod} />
+            </Layer>
+            {set.rain && (
+              <Layer depth={0.7}>
+                <Rain t={t} power={0.8} />
+              </Layer>
+            )}
+            <Layer depth={1}>
+              <StairLanding t={tc} tod={tod} wet={wet} />
+            </Layer>
+          </>
+        ) : (
+          <>
+            <Layer depth={0.55}>
+              <MoonwellYard t={t} tod={tod} seal={set.seal} />
+            </Layer>
+            {set.rain && (
+              <Layer depth={0.7}>
+                <Rain t={t} power={0.8} />
+              </Layer>
+            )}
+            <Layer depth={1}>
+              <MoonwellFloor t={tc} tod={tod} wet={wet} />
+            </Layer>
+            <Layer depth={1}>
+              {svg(<SacredWell t={t} tod={tod} rise={set.well ?? 0} drowned={set.drowned ?? 0} />)}
+            </Layer>
+          </>
+        )}
+        {(tod === 'day' || tod === 'noon' || tod === 'morning') && (
+          <Layer depth={0.04}>
+            <GodRays x={1450} y={150} t={t} power={0.3} color="#fff6d8" />
+          </Layer>
+        )}
+        {night && !set.rain && (
+          <Layer depth={0.7}>
+            <Particles t={t} kind="fireflies" count={14} seed={5} area={[-100, 380, 2100, 420]} />
+          </Layer>
+        )}
+      </>
+    );
+  }
   // arena
   const night = tod === 'night';
   return (
@@ -208,6 +274,16 @@ export const SetFront: React.FC<{set: SetSpec; t: number; rise?: number; drain?:
       {set.lanterns && (
         <Layer depth={1.5}>
           <SkyLanterns t={t + 13} rise={rise} count={8} near drain={drain} />
+        </Layer>
+      )}
+      {set.kind === 'moonwell' && set.view === 'hall' && (
+        <Layer depth={1.3}>
+          <HallPillars />
+        </Layer>
+      )}
+      {set.rain && (
+        <Layer depth={1.6}>
+          <Rain t={t + 3} near />
         </Layer>
       )}
       {set.kind === 'cliff' && (

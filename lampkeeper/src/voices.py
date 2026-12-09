@@ -62,6 +62,7 @@ CAST = {
     "Guard": ("am_adam", 0.98, "en-us"),
     "Cultist": ("am_echo", 0.88, "en-us"),
     "GaoTide": ("bm_daniel", 0.8, "en-gb"),
+    "GuSheng": ("bm_george", 1.04, "en-gb"),
 }
 
 EMO_SPEED = {"panic": 1.1, "urgent": 1.08, "fast": 1.12, "shout": 1.03, "scream": 1.0, "roar": 0.95,

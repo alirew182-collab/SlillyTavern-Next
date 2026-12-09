@@ -417,6 +417,179 @@ export const Insert: React.FC<{what: string; age: number; dur: number}> = ({what
         </AbsoluteFill>
       );
     }
+    case 'well_rope': {
+      // Tao's measuring rope: one knot for every night, the wet line climbing higher each time
+      const wetTo = lerp(0.2, 0.75, EASE(clamp(k * 1.3, 0, 1)));
+      return (
+        <AbsoluteFill style={{background: '#0a0e1c'}}>
+          <Push k={k} from={1.0} to={1.12} oy={-30}>
+            {svg(
+              <>
+                <rect x={0} y={0} width={1920} height={1080} fill="#0c1226" />
+                <path d="M960,-20 L960,1100" stroke="#8a6a3a" strokeWidth={22} />
+                <path d={`M960,${1100 - wetTo * 1100} L960,1100`} stroke="#3a2c1e" strokeWidth={24} />
+                {Array.from({length: 12}, (_, i) => (
+                  <g key={i} transform={`translate(960,${1000 - i * 80})`}>
+                    <ellipse cx={0} cy={0} rx={26} ry={16} fill="#6a4a2a" stroke="#140c08" strokeWidth={3} />
+                    <text x={60} y={12} fontFamily={FONT.brush} fontSize={40} fill="#e8dcc0" opacity={0.85}>{`night ${30 - i}`}</text>
+                  </g>
+                ))}
+                {Array.from({length: 18}, (_, i) => (
+                  <circle key={i} cx={960 + Math.sin(i) * 8} cy={(1100 - wetTo * 1100 + ((t * 120 + i * 60) % 400))} r={5} fill="#9ab0e8" opacity={0.7} />
+                ))}
+              </>,
+            )}
+          </Push>
+        </AbsoluteFill>
+      );
+    }
+    case 'alliance_seal': {
+      const stamp = clamp((age - 20) / 8, 0, 1);
+      return (
+        <AbsoluteFill style={{background: '#1a1410'}}>
+          <Push k={k} from={1.04} to={1.12}>
+            {svg(
+              <>
+                <rect x={260} y={60} width={1400} height={960} fill="#4a2a20" />
+                {Array.from({length: 6}, (_, i) => (
+                  <rect key={i} x={320 + (i % 3) * 440} y={120 + Math.floor(i / 3) * 460} width={400} height={420} fill="#2e1a14" stroke="#140c08" strokeWidth={6} />
+                ))}
+                <path d="M300,200 L1620,880" stroke="#f3ead2" strokeWidth={120} />
+                <path d="M300,880 L1620,200" stroke="#f3ead2" strokeWidth={120} />
+                <text x={960} y={330} textAnchor="middle" fontFamily={FONT.title} fontWeight={700} fontSize={62} fill="#3a1f0f" transform="rotate(27 960 330)">SEALED BY ORDER</text>
+                <text x={960} y={800} textAnchor="middle" fontFamily={FONT.title} fontWeight={700} fontSize={56} fill="#3a1f0f" transform="rotate(-27 960 800)">OF THE ALLIANCE</text>
+                <g transform={`translate(960,540) scale(${lerp(1.6, 1, stamp)})`} opacity={stamp}>
+                  <circle cx={0} cy={0} r={150} fill="#b01e1e" />
+                  <circle cx={0} cy={0} r={128} fill="none" stroke="#f3ead2" strokeWidth={6} />
+                  <text x={0} y={-10} textAnchor="middle" fontFamily={FONT.title} fontWeight={700} fontSize={44} fill="#f3ead2">IRON CRANE</text>
+                  <text x={0} y={46} textAnchor="middle" fontFamily={FONT.brush} fontSize={40} fill="#f3ead2">Feng Wuji</text>
+                </g>
+              </>,
+            )}
+          </Push>
+        </AbsoluteFill>
+      );
+    }
+    case 'empty_rack': {
+      return (
+        <AbsoluteFill style={{background: '#120c10'}}>
+          <Push k={k} from={1.0} to={1.14}>
+            {svg(
+              <>
+                <rect x={0} y={0} width={1920} height={1080} fill="#1c1418" />
+                <rect x={360} y={300} width={1200} height={40} fill="#5a3418" stroke="#140c08" strokeWidth={5} />
+                <rect x={360} y={700} width={1200} height={40} fill="#5a3418" stroke="#140c08" strokeWidth={5} />
+                {[520, 1400].map((x) => (
+                  <g key={x}>
+                    <rect x={x - 30} y={250} width={60} height={100} fill="#3a2010" stroke="#140c08" strokeWidth={4} />
+                    <rect x={x - 30} y={650} width={60} height={100} fill="#3a2010" stroke="#140c08" strokeWidth={4} />
+                  </g>
+                ))}
+                {/* dust outline where the Red Kite sword lay — and a wet print on the wood */}
+                <rect x={480} y={470} width={960} height={30} rx={14} fill="none" stroke="#e8dcc0" strokeWidth={4} strokeDasharray="18 12" opacity={0.6} />
+                <rect x={480} y={510} width={960} height={14} fill="#3a2010" />
+                <ellipse cx={1180} cy={560} rx={70} ry={26} fill="#6a86c0" opacity={0.35 + 0.1 * Math.sin(t * 2)} />
+                <path d="M1180,580 q4,30 0,60" stroke="#6a86c0" strokeWidth={6} opacity={0.5} />
+              </>,
+            )}
+          </Push>
+        </AbsoluteFill>
+      );
+    }
+    case 'drowned_moon': {
+      const dk = clamp((age - 10) / Math.max(30, dur * 0.6), 0, 1);
+      return (
+        <AbsoluteFill style={{background: '#02060a'}}>
+          <Push k={k} from={1.0} to={1.2}>
+            {svg(
+              <>
+                <ellipse cx={960} cy={560} rx={900} ry={420} fill="#061214" />
+                <ellipse cx={960} cy={560} rx={900} ry={420} fill="none" stroke="#2a3a44" strokeWidth={40} />
+                {Array.from({length: 6}, (_, i) => {
+                  const r = (t * 90 + i * 80) % 480;
+                  return <ellipse key={i} cx={960} cy={560} rx={r} ry={r * 0.45} fill="none" stroke="#3fd0c0" strokeWidth={3} opacity={0.4 * (1 - r / 480)} />;
+                })}
+                <circle cx={960} cy={540} r={190} fill="#eef4ff" opacity={1 - dk} />
+                <circle cx={960} cy={540} r={190} fill="#000" opacity={dk} />
+                <circle cx={960} cy={540} r={196} fill="none" stroke="#cfe0ff" strokeWidth={6} opacity={dk} />
+                <circle cx={960} cy={540} r={260} fill="#3fd0c0" opacity={0.12 * dk} />
+              </>,
+            )}
+          </Push>
+        </AbsoluteFill>
+      );
+    }
+    case 'scripture_well': {
+      const sink = EASE(clamp(age / Math.max(1, dur), 0, 1));
+      return (
+        <AbsoluteFill style={{background: '#02060a'}}>
+          <Push k={k} from={1.0} to={1.1}>
+            {svg(
+              <>
+                <ellipse cx={960} cy={600} rx={900} ry={420} fill="#061214" />
+                <ellipse cx={960} cy={600} rx={720} ry={300} fill="#3fd0c0" opacity={0.25 * (1 - sink)} />
+                <g transform={`translate(960,${400 + sink * 260}) scale(${1 - sink * 0.5}) rotate(${sink * 12})`} opacity={1 - sink * 0.6}>
+                  <rect x={-200} y={-140} width={400} height={280} fill="#e8d8a8" stroke="#3a1f0f" strokeWidth={8} />
+                  <rect x={-200} y={-140} width={30} height={280} fill="#8a2a1e" />
+                  <text x={20} y={-30} textAnchor="middle" fontFamily={FONT.title} fontWeight={700} fontSize={44} fill="#3a1f0f">LAMPFIRE</text>
+                  <text x={20} y={30} textAnchor="middle" fontFamily={FONT.title} fontWeight={700} fontSize={44} fill="#3a1f0f">SCRIPTURE</text>
+                  <circle cx={20} cy={-110} r={60} fill={P.amber} opacity={0.4 * (1 - sink)} />
+                </g>
+                <circle cx={960} cy={640} r={220 + sink * 200} fill={P.amber} opacity={0.25 * sink} />
+              </>,
+            )}
+            <Particles t={t} kind="embers" count={40} seed={8} power={1} />
+          </Push>
+        </AbsoluteFill>
+      );
+    }
+    case 'lamp_relight': {
+      // Jun's lamp: out, smoke, dark… then a new flame, the label rewritten in a hand Ren knows
+      const out = clamp((age - 12) / 18, 0, 1);
+      const re = clamp((age - dur * 0.55) / 20, 0, 1);
+      const fl = re > 0 ? re * (0.9 + 0.1 * Math.sin(t * 14)) : (1 - out) * (0.9 + 0.1 * Math.sin(t * 17));
+      return (
+        <AbsoluteFill style={{background: '#06070c'}}>
+          <Push k={k} from={1.0} to={1.2}>
+            {svg(
+              <>
+                <g transform="translate(960,700)">
+                  <path d="M-70,0 L70,0 L90,70 L-90,70 Z" fill="#3a2414" stroke="#140c08" strokeWidth={5} />
+                  {fl > 0 && <circle cx={0} cy={-60} r={140 * fl} fill={re > 0 ? '#ff9a6a' : P.amber} opacity={0.25 * fl} />}
+                  {fl > 0 && <path d={`M0,${-170 * fl} C30,-110 30,-50 0,-10 C-30,-50 -30,-110 0,${-170 * fl} Z`} fill={re > 0 ? '#ffb07a' : P.amber} opacity={fl} />}
+                  {out > 0.3 && re === 0 && <path d={`M0,-20 q 30,-80 -10,-160 q -30,-80 20,-180`} stroke="#c8ccd6" strokeWidth={8} fill="none" opacity={0.5 * out} />}
+                  <rect x={-150} y={100} width={300} height={70} fill="#e8dcc0" stroke="#3a1f0f" strokeWidth={4} />
+                  <text x={0} y={150} textAnchor="middle" fontFamily={re > 0 ? FONT.brush : FONT.title} fontWeight={700} fontSize={44} fill={re > 0 ? '#9a1e1a' : '#3a1f0f'}>LU JUN</text>
+                </g>
+              </>,
+            )}
+          </Push>
+        </AbsoluteFill>
+      );
+    }
+    case 'feng_letter': {
+      // Feng Tai's letter, in a tidy, arrogant hand, sealed in white wax with a crane
+      const lines = ['Bai Ren —', 'My father signed the seal.', 'Tomorrow night he brings', 'the Alliance up your road.', 'I am coming too.', 'Which side: undecided.', '— Feng Tai'];
+      return (
+        <AbsoluteFill style={{background: '#0c0e16'}}>
+          <Push k={k} from={1.02} to={1.1}>
+            {svg(
+              <>
+                <rect x={560} y={150} width={800} height={640} fill="#f1ecdf" stroke="#3a3a4a" strokeWidth={6} />
+                <rect x={560} y={150} width={800} height={640} fill="#c8d4f0" opacity={0.12} />
+                {lines.map((l, i) => (
+                  <text key={i} x={i === lines.length - 1 ? 1300 : 620} y={232 + i * 76} textAnchor={i === lines.length - 1 ? 'end' : 'start'} fontFamily={FONT.brush} fontSize={46} fill="#1e2440" opacity={clamp((age - i * 6) / 10, 0, 1)}>
+                    {l}
+                  </text>
+                ))}
+                <circle cx={680} cy={720} r={42} fill="#e8ecf4" stroke="#8a94ac" strokeWidth={5} />
+                <path d="M656,732 q24,-40 48,-16 M680,716 l0,-24" stroke="#5a6278" strokeWidth={5} fill="none" />
+              </>,
+            )}
+          </Push>
+        </AbsoluteFill>
+      );
+    }
     case 'year23': {
       // a Ledger page burning from the edges: YEAR 23 · SU QINGHE, with a sketch of a broom and a sword crossed
       const burn = clamp((age - 30) / Math.max(60, dur * 1.6), 0, 0.85);
