@@ -90,6 +90,7 @@ export type Look = {
   headband?: string; // Lu Jun
   hairpin?: string; // jade / gold pin
   foxMask?: boolean; // Yin Yu, mask pushed up on the head
+  officialHat?: string; // the Registrar: black winged court cap (band colour)
   scar?: boolean; // small cheek scar (Hu Lan)
   stubble?: boolean; // Wu Shen
   freckles?: boolean; // Lu Jun
@@ -419,6 +420,16 @@ const Head: React.FC<{pose: RenPose; t: number; windAmt: number}> = ({pose, t, w
           <path d="M-18,4 Q-10,0 -4,6 M4,6 Q10,0 18,4" stroke="#c2311f" strokeWidth={3} fill="none" />
           <path d="M-24,-20 L-14,-8 M24,-20 L14,-8" stroke="#c2311f" strokeWidth={2.4} />
           <path d="M-6,24 Q0,28 6,24" stroke={P.line} strokeWidth={2} fill="none" />
+        </g>
+      )}
+      {L.officialHat && (
+        <g>
+          <path d="M-54,-84 C-56,-112 -40,-128 0,-130 C40,-128 56,-112 54,-84 Z" fill="#14141c" {...ink} strokeWidth={2.6} />
+          <path d="M-30,-128 C-28,-150 28,-150 30,-128 Z" fill="#1c1c26" {...ink} strokeWidth={2.4} />
+          <path d="M-54,-90 L54,-90" stroke={L.officialHat} strokeWidth={6} />
+          <path d={`M-50,-106 L-150,${-110 + sway(2.2) * 3} L-150,${-100 + sway(2.2) * 3} L-50,-98 Z`} fill="#14141c" {...ink} strokeWidth={2} />
+          <path d={`M50,-106 L150,${-110 - sway(2.2) * 3} L150,${-100 - sway(2.2) * 3} L50,-98 Z`} fill="#14141c" {...ink} strokeWidth={2} />
+          <circle cx={0} cy={-112} r={6} fill={L.officialHat} {...ink} strokeWidth={1.6} />
         </g>
       )}
       {L.scar && <path d="M30,14 L38,22" stroke="#b05a5a" strokeWidth={2.4} strokeLinecap="round" />}

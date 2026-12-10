@@ -64,6 +64,7 @@ CAST = {
     "GaoTide": ("bm_daniel", 0.8, "en-gb"),
     "GuSheng": ("bm_george", 1.04, "en-gb"),
     "MoShou": ("am_santa", 0.8, "en-us"),
+    "Registrar": ("bm_lewis", 0.8, "en-gb"),
 }
 
 EMO_SPEED = {"panic": 1.1, "urgent": 1.08, "fast": 1.12, "shout": 1.03, "scream": 1.0, "roar": 0.95,
@@ -115,7 +116,7 @@ def trim(x, thr_db=-48, pre=0.02, post=0.06):
 PRON = {"Bai Ren": "Bye Ren", "Hu Lan": "Hoo Lahn", "Yan Shu": "Yahn Shoo", "Wu Shen": "Woo Shen",
         "Feng Tai": "Fung Tie", "Ah-Mei": "Ah May", "Lu Jun": "Loo Joon", "Jun": "Joon", "Ren": "Ren",
         "taels": "tails", "dantian": "dan tee en", "qi": "chee", "Pei": "Pay", "Gao": "Gow", "Su": "Soo", "Qinghe": "Ching huh", "Qiao Bai": "Chyow Bye", "Qiao": "Chyow", "Gao Wen": "Gow Wen",
-        "Jin Hao": "Jin How", "Mo Ling": "Mo Ling", "Xiao Bo": "Shyao Bo", "Moon-Dew": "Moon Dew", "Feng Wuji": "Fung Woo Jee", "Wuji": "Woo Jee", "Gu Shan": "Goo Shahn", "Tao Ming": "Tao Ming", "Mei-Lin": "May Lin", "Pei Lang": "Pay Lahng", "Willow Ferry": "Willow Ferry", "Mei-Lin": "May Lin", "Mo Shou": "Mo Show"}
+        "Jin Hao": "Jin How", "Mo Ling": "Mo Ling", "Xiao Bo": "Shyao Bo", "Moon-Dew": "Moon Dew", "Feng Wuji": "Fung Woo Jee", "Wuji": "Woo Jee", "Gu Shan": "Goo Shahn", "Tao Ming": "Tao Ming", "Mei-Lin": "May Lin", "Pei Lang": "Pay Lahng", "Willow Ferry": "Willow Ferry", "Mei-Lin": "May Lin", "Mo Shou": "Mo Show", "Shen Ji": "Shen Jee"}
 
 
 def tts_text(text):
@@ -221,6 +222,9 @@ def chain_for(speaker, emotion=""):
     if speaker == "GaoTide":
         return Pedalboard([PitchShift(-4), HighpassFilter(50), COMP, LowShelfFilter(140, 3.5), Chorus(rate_hz=1.2, depth=0.35, mix=0.35),
                            Delay(0.09, 0.2, 0.15), Reverb(room_size=0.85, damping=0.25, wet_level=0.3, dry_level=0.9)])
+    if speaker == "Registrar":
+        return Pedalboard([PitchShift(-2.5), HighpassFilter(70), COMP, LowShelfFilter(160, 2), HighShelfFilter(6500, 2),
+                           Delay(0.14, 0.18, 0.12), Reverb(room_size=0.95, damping=0.2, wet_level=0.3, dry_level=0.9)])
     if speaker == "Eel":
         return Pedalboard([PitchShift(1.5), HighpassFilter(250), PeakFilter(5000, 5, 1.0), COMP,
                            Chorus(rate_hz=4, depth=0.2, mix=0.25),

@@ -17,7 +17,7 @@ export const setActiveLines = (l: Line[]) => {
   LINES = l;
 };
 
-export type CastSpec = {x: number; face?: number; s?: number; look?: string; weapon?: string; pose?: string; fighter?: boolean};
+export type CastSpec = {x: number; face?: number; s?: number; look?: string; weapon?: string; pose?: string; fighter?: boolean; ghost?: number};
 export type Ev = {k: string; f: number; [key: string]: unknown};
 export type SceneData = {id: string; kind: string; from: number; to: number; set: SetSpec; cast: Record<string, CastSpec>; events: Ev[]; shots: Shot[]; moves?: Move[]; cam?: CamHint[]};
 export type Shot = {type: string; from: number; to: number; who?: string; other?: string; what?: string};
@@ -241,6 +241,7 @@ export const TalkScene: React.FC<{s: SceneData}> = ({s}) => {
                   weapon={c.weapon && !(c.weapon === 'broom' && act === 'place_broom' && cf > 0) ? c.weapon : undefined}
                   eel={eel}
                   windAmt={s.set.kind === 'cliff' ? 1.4 : 0.8}
+                  opacity={c.ghost ? c.ghost * (0.86 + 0.14 * Math.sin(t * 2.3)) : 1}
                 />
               );
             })}

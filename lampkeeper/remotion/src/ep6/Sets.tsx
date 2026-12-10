@@ -208,6 +208,11 @@ export const SetBack: React.FC<{set: SetSpec; t: number; tc: number; rise?: numb
             <Layer depth={0.55}>
               <MoonwellYard t={t} tod={tod} seal={set.seal} />
             </Layer>
+            {set.threads && (
+              <Layer depth={0.6}>
+                <MassThreads t={t} cut={0} />
+              </Layer>
+            )}
             {set.rain && (
               <Layer depth={0.7}>
                 <Rain t={t} power={0.8} />
