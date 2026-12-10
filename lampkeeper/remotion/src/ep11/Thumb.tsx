@@ -42,7 +42,7 @@ export const Thumb11: React.FC<ThumbProps> = ({src, zoom, cx, cy, top, big, badg
 };
 
 export const THUMBS11: Record<string, ThumbProps> = {
-  A: {src: 42764, zoom: 1.7, cx: 840, cy: 430, top: 'His System is his dead master.', big: 'SHE MOVED HIS DEATH', badge: 'SET BY: OPERATOR', side: 'left', tint: '#ff6a5a'},
-  B: {src: 57355, zoom: 1.35, cx: 1000, cy: 460, top: 'Heaven sent a clerk.', big: 'HE NEVER LOSES', badge: 'REGISTRAR SHEN JI', side: 'left', tint: '#f0d890'},
-  C: {src: 89112, zoom: 1.25, cx: 960, cy: 470, top: 'One wick. Two flames.', big: 'WHICH ONE IS HER?', badge: 'HU LAN · 20 YEARS', side: 'right', tint: '#9fdcff'},
+  A: {src: 37235, zoom: 1.55, cx: 860, cy: 430, top: 'Heaven erased his name.', big: 'THE HEAVENLY DEMON', badge: 'HEIR: THE LAMP KEEPER', side: 'left', tint: '#ff2a4a'},
+  B: {src: 57568, zoom: 1.5, cx: 1260, cy: 420, top: 'His System changed overnight.', big: 'UNITE EVERY SECT', badge: 'MAIN QUEST: ONE MURIM', side: 'right', tint: '#ff4a5e'},
+  C: {src: 81419, zoom: 1.25, cx: 1320, cy: 470, top: 'Orthodox. Demonic. One night.', big: 'BACK TO BACK', badge: '300 YEARS OF WAR — PAUSED', side: 'right', tint: '#ff2a4a'},
 };

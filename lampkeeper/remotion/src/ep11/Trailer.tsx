@@ -15,22 +15,21 @@ const SCENES = (data as unknown as {scenes: SceneData[]}).scenes;
 type Beat = {line?: string; scene?: string; off?: number; dur: number; cx?: number; caption?: string; capTop?: number};
 
 const BEATS: Beat[] = [
-  {line: "Master. I know it's you.", dur: 2.6, cx: 960, caption: 'HIS SYSTEM IS HIS DEAD MASTER', capTop: 40},
-  {line: "Don't read the bottom line, brat.", dur: 2.8, cx: 960, caption: 'RUNNING ON: ████'},
-  {line: 'Moonwell. Your payment is late.', dur: 2.4, cx: 1000},
-  {line: 'Brat. Hold my soup.', dur: 2.0, cx: 960},
-  {line: 'Gu Sheng spent the afternoon', dur: 3.6, cx: 1100},
-  {line: 'Not tonight. Not from my Hall.', dur: 3.0, cx: 960, caption: 'PAYMENT DECLINED'},
-  {line: 'I received them.', dur: 2.2, cx: 1180, caption: 'SHE TOOK HER OWN TWENTY YEARS'},
-  {line: 'Your ascension. Thirty-four days. Do you know', dur: 3.6, cx: 1180},
-  {line: 'You moved my death.', dur: 2.2, cx: 960},
-  {line: 'Is she very rude?', dur: 1.9, cx: 960},
-  {line: "Good. Then it's me.", dur: 2.0, cx: 960},
-  {line: 'Moonwell Sect. Good morning. I am Shen Ji', dur: 3.8, cx: 1100, caption: 'HEAVEN SENT A REGISTRAR'},
-  {line: 'Me, Keeper.', dur: 1.8, cx: 1160, caption: 'SHE SOLD HIM OUT'},
-  {line: "That's mine. That's my form.", dur: 2.8, cx: 960},
-  {line: 'Brat. Stop. Let me do the sum.', dur: 3.0, cx: 960},
-  {line: 'Ascension, Bai Ren! Your schedule has been purchased', dur: 4.4, cx: 960, caption: 'NEW DATE: TONIGHT'},
+  {line: 'Heaven keeps a ledger of everyone', dur: 3.2, cx: 1340, caption: 'HEAVEN ERASED ONE NAME', capTop: 40},
+  {line: 'Ascension, Bai Ren! Departure at midnight', dur: 2.8, cx: 960, caption: 'HIS DEATH WAS BOUGHT'},
+  {line: 'Keeper. Your ascension has been paid for', dur: 2.6, cx: 1100},
+  {line: 'Unregistered lamp!', dur: 2.6, cx: 900, caption: 'A LAMP WITH NO NAME'},
+  {line: 'Demonic qi! Heaven', dur: 3.0, cx: 760, caption: 'FATAL TO 97%'},
+  {line: 'Scanning! Twelve percent', dur: 3.4, cx: 760, caption: 'COMPATIBILITY: 131%'},
+  {line: 'Keeper. Your meridians match a record', dur: 3.4, cx: 960, caption: "EVEN HIS SYSTEM DOESN'T KNOW"},
+  {line: 'The flame came up black', dur: 2.8, cx: 760},
+  {line: "Sweeper. You're late.", dur: 2.8, cx: 1240, caption: 'THE FORGOTTEN HEAVENLY DEMON'},
+  {line: 'Neither was I. Heavenly Demon is what', dur: 3.6, cx: 1240},
+  {line: 'Rewrite complete.', dur: 3.2, cx: 760, caption: 'HIS SYSTEM CHANGED'},
+  {line: 'Main quest. One Murim.', dur: 3.6, cx: 760, caption: 'UNITE EVERY SECT'},
+  {line: 'Ye Hua, Elder of the Hidden Flame', dur: 2.8, cx: 1240, caption: 'THE HIDDEN SECTS RISE'},
+  {line: 'Alliance! Hidden Flame! Back to back', dur: 2.6, cx: 900},
+  {line: 'Then the lock just became the key.', dur: 2.6, cx: 760},
 ];
 
 const resolve = (b: Beat) => {
