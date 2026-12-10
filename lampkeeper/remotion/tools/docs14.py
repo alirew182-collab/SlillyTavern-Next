@@ -101,8 +101,8 @@ out.write_text(
     "# The Lamp Keeper Returns — Episode 14 · YouTube package\n\n"
     f"Runtime: {ts(total)}\n\n"
     "## Titles\n" + "\n".join(f"{i + 1}. {t}{'  ← PICK' if i + 1 == PICK else ''}" for i, t in enumerate(TITLES)) +
-    f"\n\nPick: #{PICK} — the twist and the stakes in one line (his power was her life); pairs with thumbnail A.\n\n"
-    "## Thumbnail\nTHUMB_NOTE\n\n"
+    f"\n\nPick: #{PICK} — the twist and the stakes in one line (his power was her life); pairs with thumbnail C, which shows the payoff instead of repeating the title.\n\n"
+    "## Thumbnail\nThree 1280×720 options (episode frames re-cropped, with big text and a System badge):\n- **A** — Hu Lan and the Demon's ghost on the moonlit stairs; red text: *Every spark cost her a month / HIS POWER IS HER LIFE*, badge THE DEBT.\n- **B** — Hu Lan crossing two blades in the yard while Nangong Che can't see her; *The world is forgetting her / WHO CUT HIS BELT?*, badge SHE’S BEING ERASED.\n- **C ← PICK** — Ren's broom meets Collector Wen's spear inside a golden seal ring in the Debt Vault; *Heaven sent a debt collector / RECEIVED, WITH THANKS*, badge PAID IN HIS OWN OIL.\n\nWhy C: the title already says the twist (his power was her life), so the thumbnail should show the other half — the fight and the strange payoff phrase. Upload A and B as YouTube *Test & Compare* variants; A is the emotional backup if C underperforms after 48 hours.\n\n"
     "## Description\n```\n" + desc + "```\n\n## Tags\n" + ", ".join(TAGS) + "\n\n## " + AI + "\n"
 )
 print(out)

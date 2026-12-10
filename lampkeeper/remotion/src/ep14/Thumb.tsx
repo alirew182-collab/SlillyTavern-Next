@@ -42,7 +42,7 @@ export const Thumb14: React.FC<ThumbProps> = ({src, zoom, cx, cy, top, big, badg
 };
 
 export const THUMBS14: Record<string, ThumbProps> = {
-  A: {src: 98200, zoom: 1.3, cx: 1050, cy: 470, top: 'Heaven put him on trial', big: 'EVERY WITNESS DROWNS', badge: 'HEAVEN’S AUDIT', side: 'right', tint: '#5fd6e8'},
-  B: {src: 110620, zoom: 1.5, cx: 905, cy: 420, top: 'The whole world is forgetting her', big: 'WHO IS SHE?', badge: 'THE DEBT BEGINS', side: 'right', tint: '#ff4a5e'},
-  C: {src: 84900, zoom: 1.4, cx: 1119, cy: 420, top: 'Trial by lamp', big: 'PUT OUT HIS FLAME', badge: 'THE COURT OF THE LEDGER', side: 'right', tint: '#ffe8a0'},
+  A: {src: 49417, zoom: 1.3, cx: 1180, cy: 430, top: 'Every spark cost her a month', big: 'HIS POWER IS HER LIFE', badge: 'THE DEBT', side: 'right', tint: '#ff4a5e'},
+  B: {src: 33174, zoom: 1.3, cx: 1000, cy: 450, top: 'The world is forgetting her', big: 'WHO CUT HIS BELT?', badge: 'SHE’S BEING ERASED', side: 'right', tint: '#ffe8a0'},
+  C: {src: 97605, zoom: 1.3, cx: 790, cy: 420, top: 'Heaven sent a debt collector', big: 'RECEIVED, WITH THANKS', badge: 'PAID IN HIS OWN OIL', side: 'left', tint: '#5fd6e8'},
 };
