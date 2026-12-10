@@ -24,7 +24,7 @@ const BEATS: Beat[] = [
   {line: 'I received them.', dur: 2.2, cx: 1180, caption: 'SHE TOOK HER OWN TWENTY YEARS'},
   {line: 'Your ascension. Thirty-four days. Do you know', dur: 3.6, cx: 1180},
   {line: 'You moved my death.', dur: 2.2, cx: 960},
-  {line: 'Is she rude?', dur: 1.8, cx: 960},
+  {line: 'Is she very rude?', dur: 1.9, cx: 960},
   {line: "Good. Then it's me.", dur: 2.0, cx: 960},
   {line: 'Moonwell Sect. Good morning. I am Shen Ji', dur: 3.8, cx: 1100, caption: 'HEAVEN SENT A REGISTRAR'},
   {line: 'Me, Keeper.', dur: 1.8, cx: 1160, caption: 'SHE SOLD HIM OUT'},

@@ -1,6 +1,6 @@
 {
  "name": "ep10",
- "dur": 1555.11,
+ "dur": 1558.41,
  "music": [
   {
    "mood": "mystery",
@@ -131,125 +131,125 @@
   {
    "mood": "lament",
    "at": 705.4,
-   "dur": 80.23,
+   "dur": 81.15,
    "gain": 0.46,
    "seed": 140
   },
   {
    "mood": "family",
-   "at": 784.43,
-   "dur": 38.2,
+   "at": 785.35,
+   "dur": 38.51,
    "gain": 0.42,
    "seed": 147
   },
   {
    "mood": "tension",
-   "at": 821.43,
-   "dur": 33.85,
+   "at": 822.66,
+   "dur": 34.01,
    "gain": 0.4,
    "seed": 154
   },
   {
    "mood": "villain",
-   "at": 854.08,
+   "at": 855.47,
    "dur": 50.54,
    "gain": 0.46,
    "seed": 161
   },
   {
    "mood": "tension",
-   "at": 903.43,
+   "at": 904.81,
    "dur": 43.69,
    "gain": 0.44,
    "seed": 168
   },
   {
    "mood": "villain_light",
-   "at": 945.91,
-   "dur": 98.59,
+   "at": 947.3,
+   "dur": 98.58,
    "gain": 0.46,
    "seed": 175
   },
   {
    "mood": "battle_final",
-   "at": 1043.3,
+   "at": 1044.68,
    "dur": 104.72,
    "gain": 0.62,
    "seed": 182
   },
   {
    "mood": "lament",
-   "at": 1146.82,
+   "at": 1148.2,
    "dur": 51.93,
    "gain": 0.6,
    "seed": 189
   },
   {
    "mood": "battle_final",
-   "at": 1197.55,
+   "at": 1198.93,
    "dur": 123.82,
    "gain": 0.62,
    "seed": 196
   },
   {
    "mood": "lament",
-   "at": 1320.17,
-   "dur": 40.69,
+   "at": 1321.55,
+   "dur": 41.8,
    "gain": 0.46,
    "seed": 203
   },
   {
    "mood": "mystery",
-   "at": 1359.66,
+   "at": 1362.16,
    "dur": 30.54,
    "gain": 0.42,
    "seed": 210
   },
   {
    "mood": "family",
-   "at": 1389.01,
+   "at": 1391.5,
    "dur": 25.26,
    "gain": 0.44,
    "seed": 217
   },
   {
    "mood": "lament",
-   "at": 1413.06,
+   "at": 1415.56,
    "dur": 24.94,
    "gain": 0.42,
    "seed": 224
   },
   {
    "mood": "family",
-   "at": 1436.8,
+   "at": 1439.3,
    "dur": 26.27,
    "gain": 0.44,
    "seed": 231
   },
   {
    "mood": "cliff",
-   "at": 1461.87,
+   "at": 1464.36,
    "dur": 50.04,
    "gain": 0.48,
    "seed": 238
   },
   {
    "mood": "villain",
-   "at": 1510.7,
-   "dur": 21.18,
+   "at": 1513.2,
+   "dur": 21.99,
    "gain": 0.45,
    "seed": 245
   },
   {
    "mood": "cliff",
-   "at": 1530.68,
+   "at": 1533.98,
    "dur": 5.2,
    "gain": 0.5,
    "seed": 252
   },
   {
    "mood": "endcard",
-   "at": 1534.68,
+   "at": 1537.98,
    "dur": 21.13,
    "gain": 0.55,
    "seed": 259
@@ -367,97 +367,97 @@
   {
    "kind": "interior_dusk",
    "at": 705.4,
-   "dur": 79.63,
+   "dur": 80.55,
    "gain": 0.55
   },
   {
    "kind": "interior_dusk",
-   "at": 784.43,
-   "dur": 37.6,
+   "at": 785.35,
+   "dur": 37.91,
    "gain": 0.55
   },
   {
    "kind": "night_calm",
-   "at": 821.43,
-   "dur": 33.25,
+   "at": 822.66,
+   "dur": 33.41,
    "gain": 0.55
   },
   {
    "kind": "night_calm",
-   "at": 854.08,
+   "at": 855.47,
    "dur": 49.94,
    "gain": 0.55
   },
   {
    "kind": "night_calm",
-   "at": 903.43,
+   "at": 904.81,
    "dur": 43.09,
    "gain": 0.55
   },
   {
    "kind": "dawn_calm",
-   "at": 945.91,
-   "dur": 97.99,
+   "at": 947.3,
+   "dur": 97.98,
    "gain": 0.55
   },
   {
    "kind": "dawn_calm",
-   "at": 1043.3,
+   "at": 1044.68,
    "dur": 104.12,
    "gain": 0.55
   },
   {
    "kind": "dawn_calm",
-   "at": 1146.82,
+   "at": 1148.2,
    "dur": 51.33,
    "gain": 0.55
   },
   {
    "kind": "dawn_calm",
-   "at": 1197.55,
+   "at": 1198.93,
    "dur": 123.22,
    "gain": 0.55
   },
   {
    "kind": "dawn_calm",
-   "at": 1320.17,
-   "dur": 40.09,
+   "at": 1321.55,
+   "dur": 41.2,
    "gain": 0.55
   },
   {
    "kind": "dawn_calm",
-   "at": 1359.66,
+   "at": 1362.16,
    "dur": 29.94,
    "gain": 0.55
   },
   {
    "kind": "dawn_calm",
-   "at": 1389.01,
+   "at": 1391.5,
    "dur": 24.66,
    "gain": 0.55
   },
   {
    "kind": "mountain_wind",
-   "at": 1413.06,
+   "at": 1415.56,
    "dur": 24.34,
    "gain": 0.55
   },
   {
    "kind": "mountain_wind",
-   "at": 1436.8,
+   "at": 1439.3,
    "dur": 25.67,
    "gain": 0.55
   },
   {
    "kind": "interior_dusk",
-   "at": 1461.87,
+   "at": 1464.36,
    "dur": 49.44,
    "gain": 0.55
   },
   {
    "kind": "night_calm",
-   "at": 1510.7,
-   "dur": 20.58,
+   "at": 1513.2,
+   "dur": 21.39,
    "gain": 0.55
   }
  ],
@@ -4219,4372 +4219,4372 @@
   },
   {
    "name": "bead_click",
-   "at": 822.433,
+   "at": 823.656,
    "gain": 0.6
   },
   {
    "name": "bubble",
-   "at": 854.484,
+   "at": 855.87,
    "gain": 0.8
   },
   {
    "name": "bell_far",
-   "at": 946.214,
+   "at": 947.599,
    "gain": 0.8
   },
   {
    "name": "whoosh",
-   "at": 1043.5,
+   "at": 1044.882,
    "gain": 0.6
   },
   {
    "name": "whoosh_heavy",
-   "at": 1043.845,
+   "at": 1045.227,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1043.971,
+   "at": 1045.353,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1044.2,
+   "at": 1045.582,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1044.502,
+   "at": 1045.885,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1044.577,
+   "at": 1045.96,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1044.792,
+   "at": 1046.175,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1044.867,
+   "at": 1046.25,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1045.082,
+   "at": 1046.465,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1045.157,
+   "at": 1046.54,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1045.372,
+   "at": 1046.755,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1045.447,
+   "at": 1046.83,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1045.662,
+   "at": 1047.045,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1045.737,
+   "at": 1047.12,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1045.952,
+   "at": 1047.335,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1046.027,
+   "at": 1047.41,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1046.242,
+   "at": 1047.625,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1046.317,
+   "at": 1047.7,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1046.532,
+   "at": 1047.915,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1046.607,
+   "at": 1047.99,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1046.827,
+   "at": 1048.21,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1046.908,
+   "at": 1048.291,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1047.137,
+   "at": 1048.52,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1047.218,
+   "at": 1048.601,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1047.447,
+   "at": 1048.83,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1047.528,
+   "at": 1048.911,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1047.757,
+   "at": 1049.14,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1047.838,
+   "at": 1049.221,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1048.067,
+   "at": 1049.45,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1048.148,
+   "at": 1049.531,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1048.377,
+   "at": 1049.76,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1048.458,
+   "at": 1049.841,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1049.61,
+   "at": 1050.992,
    "gain": 0.55
   },
   {
    "name": "foot_slide",
-   "at": 1049.718,
+   "at": 1051.1,
    "gain": 0.5
   },
   {
    "name": "whoosh",
-   "at": 1050.01,
+   "at": 1051.392,
    "gain": 0.55
   },
   {
    "name": "foot_slide",
-   "at": 1050.118,
+   "at": 1051.5,
    "gain": 0.5
   },
   {
    "name": "whoosh",
-   "at": 1050.385,
+   "at": 1051.767,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1050.463,
+   "at": 1051.845,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1050.685,
+   "at": 1052.067,
    "gain": 0.55
   },
   {
    "name": "impact_med",
-   "at": 1050.763,
+   "at": 1052.145,
    "gain": 0.7
   },
   {
    "name": "whoosh",
-   "at": 1050.985,
+   "at": 1052.367,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1051.063,
+   "at": 1052.445,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1051.285,
+   "at": 1052.667,
    "gain": 0.55
   },
   {
    "name": "impact_med",
-   "at": 1051.363,
+   "at": 1052.745,
    "gain": 0.7
   },
   {
    "name": "whoosh",
-   "at": 1051.585,
+   "at": 1052.967,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1051.663,
+   "at": 1053.045,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1052.31,
+   "at": 1053.692,
    "gain": 0.55
   },
   {
    "name": "foot_slide",
-   "at": 1052.418,
+   "at": 1053.8,
    "gain": 0.5
   },
   {
    "name": "whoosh",
-   "at": 1052.71,
+   "at": 1054.092,
    "gain": 0.55
   },
   {
    "name": "foot_slide",
-   "at": 1052.818,
+   "at": 1054.2,
    "gain": 0.5
   },
   {
    "name": "cloth_snap",
-   "at": 1053.02,
+   "at": 1054.402,
    "gain": 0.6
   },
   {
    "name": "wood_knock",
-   "at": 1053.445,
+   "at": 1054.827,
    "gain": 0.7
   },
   {
    "name": "land_heavy",
-   "at": 1053.87,
+   "at": 1055.252,
    "gain": 0.5
   },
   {
    "name": "whoosh",
-   "at": 1054.035,
+   "at": 1055.417,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1054.113,
+   "at": 1055.495,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1054.335,
+   "at": 1055.717,
    "gain": 0.55
   },
   {
    "name": "impact_med",
-   "at": 1054.413,
+   "at": 1055.795,
    "gain": 0.7
   },
   {
    "name": "whoosh",
-   "at": 1054.635,
+   "at": 1056.017,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1054.713,
+   "at": 1056.095,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1054.935,
+   "at": 1056.317,
    "gain": 0.55
   },
   {
    "name": "impact_med",
-   "at": 1055.013,
+   "at": 1056.395,
    "gain": 0.7
   },
   {
    "name": "whoosh",
-   "at": 1055.937,
+   "at": 1057.32,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1056.018,
+   "at": 1057.401,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1056.247,
+   "at": 1057.63,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1056.328,
+   "at": 1057.711,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1056.557,
+   "at": 1057.94,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1056.638,
+   "at": 1058.021,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1056.867,
+   "at": 1058.25,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1056.948,
+   "at": 1058.331,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1057.177,
+   "at": 1058.56,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1057.258,
+   "at": 1058.641,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1057.51,
+   "at": 1058.892,
    "gain": 0.55
   },
   {
    "name": "foot_slide",
-   "at": 1057.618,
+   "at": 1059.0,
    "gain": 0.5
   },
   {
    "name": "whoosh",
-   "at": 1057.91,
+   "at": 1059.292,
    "gain": 0.55
   },
   {
    "name": "foot_slide",
-   "at": 1058.018,
+   "at": 1059.4,
    "gain": 0.5
   },
   {
    "name": "whoosh",
-   "at": 1058.31,
+   "at": 1059.692,
    "gain": 0.55
   },
   {
    "name": "foot_slide",
-   "at": 1058.418,
+   "at": 1059.8,
    "gain": 0.5
   },
   {
    "name": "riser",
-   "at": 1058.62,
+   "at": 1060.002,
    "gain": 0.4
   },
   {
    "name": "whoosh_heavy",
-   "at": 1059.07,
+   "at": 1060.452,
    "gain": 0.8
   },
   {
    "name": "impact",
-   "at": 1059.42,
+   "at": 1060.802,
    "gain": 0.8
   },
   {
    "name": "cloth_snap",
-   "at": 1060.67,
+   "at": 1062.052,
    "gain": 0.6
   },
   {
    "name": "wood_knock",
-   "at": 1061.095,
+   "at": 1062.477,
    "gain": 0.7
   },
   {
    "name": "land_heavy",
-   "at": 1061.52,
+   "at": 1062.902,
    "gain": 0.5
   },
   {
    "name": "whoosh",
-   "at": 1062.085,
+   "at": 1063.467,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1062.163,
+   "at": 1063.545,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1062.385,
+   "at": 1063.767,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1062.463,
+   "at": 1063.845,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1062.685,
+   "at": 1064.067,
    "gain": 0.55
   },
   {
    "name": "foot_slide",
-   "at": 1062.763,
+   "at": 1064.145,
    "gain": 0.5
   },
   {
    "name": "whoosh_heavy",
-   "at": 1063.032,
+   "at": 1064.415,
    "gain": 0.55
   },
   {
    "name": "impact_med",
-   "at": 1063.167,
+   "at": 1064.55,
    "gain": 0.7
   },
   {
    "name": "cloth_snap",
-   "at": 1063.81,
+   "at": 1065.192,
    "gain": 0.6
   },
   {
    "name": "wood_knock",
-   "at": 1064.235,
+   "at": 1065.617,
    "gain": 0.7
   },
   {
    "name": "land_heavy",
-   "at": 1064.66,
+   "at": 1066.042,
    "gain": 0.5
   },
   {
    "name": "whoosh",
-   "at": 1064.85,
+   "at": 1066.232,
    "gain": 0.55
   },
   {
    "name": "foot_slide",
-   "at": 1064.958,
+   "at": 1066.34,
    "gain": 0.5
   },
   {
    "name": "whoosh",
-   "at": 1065.25,
+   "at": 1066.632,
    "gain": 0.55
   },
   {
    "name": "foot_slide",
-   "at": 1065.358,
+   "at": 1066.74,
    "gain": 0.5
   },
   {
    "name": "whoosh",
-   "at": 1065.56,
+   "at": 1066.942,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1065.865,
+   "at": 1067.247,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1065.943,
+   "at": 1067.325,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1066.165,
+   "at": 1067.547,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1066.243,
+   "at": 1067.625,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1066.465,
+   "at": 1067.847,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1066.543,
+   "at": 1067.925,
    "gain": 0.75
   },
   {
    "name": "riser",
-   "at": 1066.7,
+   "at": 1068.082,
    "gain": 0.4
   },
   {
    "name": "whoosh_heavy",
-   "at": 1067.15,
+   "at": 1068.532,
    "gain": 0.8
   },
   {
    "name": "impact",
-   "at": 1067.5,
+   "at": 1068.882,
    "gain": 0.8
   },
   {
    "name": "cloth_snap",
-   "at": 1067.85,
+   "at": 1069.232,
    "gain": 0.6
   },
   {
    "name": "wood_knock",
-   "at": 1068.2,
+   "at": 1069.582,
    "gain": 0.7
   },
   {
    "name": "land_heavy",
-   "at": 1068.55,
+   "at": 1069.932,
    "gain": 0.5
   },
   {
    "name": "whoosh",
-   "at": 1068.74,
+   "at": 1070.122,
    "gain": 0.55
   },
   {
    "name": "foot_slide",
-   "at": 1068.848,
+   "at": 1070.23,
    "gain": 0.5
   },
   {
    "name": "whoosh",
-   "at": 1069.14,
+   "at": 1070.522,
    "gain": 0.55
   },
   {
    "name": "foot_slide",
-   "at": 1069.248,
+   "at": 1070.63,
    "gain": 0.5
   },
   {
    "name": "whoosh",
-   "at": 1069.54,
+   "at": 1070.922,
    "gain": 0.55
   },
   {
    "name": "foot_slide",
-   "at": 1069.648,
+   "at": 1071.03,
    "gain": 0.5
   },
   {
    "name": "riser",
-   "at": 1069.85,
+   "at": 1071.232,
    "gain": 0.4
   },
   {
    "name": "whoosh_heavy",
-   "at": 1070.3,
+   "at": 1071.682,
    "gain": 0.8
   },
   {
    "name": "impact",
-   "at": 1070.65,
+   "at": 1072.032,
    "gain": 0.8
   },
   {
    "name": "cloth_snap",
-   "at": 1071.0,
+   "at": 1072.382,
    "gain": 0.6
   },
   {
    "name": "wood_knock",
-   "at": 1071.35,
+   "at": 1072.732,
    "gain": 0.7
   },
   {
    "name": "land_heavy",
-   "at": 1071.7,
+   "at": 1073.082,
    "gain": 0.5
   },
   {
    "name": "whoosh_heavy",
-   "at": 1074.474,
+   "at": 1075.856,
    "gain": 0.55
   },
   {
    "name": "impact",
-   "at": 1074.609,
+   "at": 1075.991,
    "gain": 0.85
   },
   {
    "name": "cloth_snap",
-   "at": 1075.361,
+   "at": 1076.743,
    "gain": 0.6
   },
   {
    "name": "wood_knock",
-   "at": 1075.711,
+   "at": 1077.093,
    "gain": 0.7
   },
   {
    "name": "land_heavy",
-   "at": 1076.061,
+   "at": 1077.443,
    "gain": 0.5
   },
   {
    "name": "whoosh",
-   "at": 1076.226,
+   "at": 1077.608,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1076.304,
+   "at": 1077.686,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1076.526,
+   "at": 1077.908,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1076.604,
+   "at": 1077.986,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1076.826,
+   "at": 1078.208,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1076.904,
+   "at": 1078.286,
    "gain": 0.75
   },
   {
    "name": "whoosh_heavy",
-   "at": 1077.174,
+   "at": 1078.556,
    "gain": 0.55
   },
   {
    "name": "impact",
-   "at": 1077.309,
+   "at": 1078.691,
    "gain": 0.85
   },
   {
    "name": "cloth_snap",
-   "at": 1078.061,
+   "at": 1079.443,
    "gain": 0.6
   },
   {
    "name": "wood_knock",
-   "at": 1078.486,
+   "at": 1079.868,
    "gain": 0.7
   },
   {
    "name": "land_heavy",
-   "at": 1078.911,
+   "at": 1080.293,
    "gain": 0.5
   },
   {
    "name": "whoosh",
-   "at": 1079.086,
+   "at": 1080.468,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1079.176,
+   "at": 1080.558,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1079.426,
+   "at": 1080.808,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1079.516,
+   "at": 1080.898,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1079.766,
+   "at": 1081.148,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1079.856,
+   "at": 1081.238,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1080.106,
+   "at": 1081.488,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1080.196,
+   "at": 1081.578,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1080.446,
+   "at": 1081.828,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1080.536,
+   "at": 1081.918,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1080.786,
+   "at": 1082.168,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1080.876,
+   "at": 1082.258,
    "gain": 0.75
   },
   {
    "name": "whoosh_heavy",
-   "at": 1081.164,
+   "at": 1082.546,
    "gain": 0.55
   },
   {
    "name": "impact",
-   "at": 1081.299,
+   "at": 1082.681,
    "gain": 0.85
   },
   {
    "name": "whoosh",
-   "at": 1082.051,
+   "at": 1083.433,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1082.366,
+   "at": 1083.748,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1082.456,
+   "at": 1083.838,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1082.706,
+   "at": 1084.088,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1082.796,
+   "at": 1084.178,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1083.046,
+   "at": 1084.428,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1083.136,
+   "at": 1084.518,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1083.386,
+   "at": 1084.768,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1083.476,
+   "at": 1084.858,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1084.626,
+   "at": 1086.008,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1084.716,
+   "at": 1086.098,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1084.966,
+   "at": 1086.348,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1085.056,
+   "at": 1086.438,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1085.306,
+   "at": 1086.688,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1085.396,
+   "at": 1086.778,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1085.646,
+   "at": 1087.028,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1085.736,
+   "at": 1087.118,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1085.986,
+   "at": 1087.368,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1086.076,
+   "at": 1087.458,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1086.326,
+   "at": 1087.708,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1086.416,
+   "at": 1087.798,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1086.666,
+   "at": 1088.048,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1086.756,
+   "at": 1088.138,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1087.006,
+   "at": 1088.388,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1087.096,
+   "at": 1088.478,
    "gain": 0.75
   },
   {
    "name": "glitch",
-   "at": 1087.271,
+   "at": 1088.653,
    "gain": 0.55
   },
   {
    "name": "riser",
-   "at": 1087.271,
+   "at": 1088.653,
    "gain": 0.4
   },
   {
    "name": "whoosh_heavy",
-   "at": 1087.871,
+   "at": 1089.253,
    "gain": 0.8
   },
   {
    "name": "impact",
-   "at": 1088.271,
+   "at": 1089.653,
    "gain": 0.8
   },
   {
    "name": "whoosh_heavy",
-   "at": 1088.746,
+   "at": 1090.128,
    "gain": 0.55
   },
   {
    "name": "impact",
-   "at": 1088.896,
+   "at": 1090.278,
    "gain": 0.85
   },
   {
    "name": "land_heavy",
-   "at": 1089.446,
+   "at": 1090.828,
    "gain": 0.7
   },
   {
    "name": "whoosh",
-   "at": 1096.084,
+   "at": 1097.466,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1096.392,
+   "at": 1097.774,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1096.473,
+   "at": 1097.855,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1096.702,
+   "at": 1098.084,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1096.783,
+   "at": 1098.165,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1097.012,
+   "at": 1098.394,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1097.093,
+   "at": 1098.475,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1097.322,
+   "at": 1098.704,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1097.403,
+   "at": 1098.785,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1098.054,
+   "at": 1099.436,
    "gain": 0.55
   },
   {
    "name": "foot_slide",
-   "at": 1098.162,
+   "at": 1099.544,
    "gain": 0.5
   },
   {
    "name": "whoosh",
-   "at": 1098.454,
+   "at": 1099.836,
    "gain": 0.55
   },
   {
    "name": "foot_slide",
-   "at": 1098.562,
+   "at": 1099.944,
    "gain": 0.5
   },
   {
    "name": "riser",
-   "at": 1098.764,
+   "at": 1100.146,
    "gain": 0.4
   },
   {
    "name": "whoosh_heavy",
-   "at": 1099.214,
+   "at": 1100.596,
    "gain": 0.8
   },
   {
    "name": "impact",
-   "at": 1099.564,
+   "at": 1100.946,
    "gain": 0.8
   },
   {
    "name": "whoosh",
-   "at": 1099.914,
+   "at": 1101.296,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1100.219,
+   "at": 1101.601,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1100.297,
+   "at": 1101.679,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1100.519,
+   "at": 1101.901,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1100.597,
+   "at": 1101.979,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1100.819,
+   "at": 1102.201,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1100.897,
+   "at": 1102.279,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1101.119,
+   "at": 1102.501,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1101.197,
+   "at": 1102.579,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1101.419,
+   "at": 1102.801,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1101.497,
+   "at": 1102.879,
    "gain": 0.75
   },
   {
    "name": "riser",
-   "at": 1101.654,
+   "at": 1103.036,
    "gain": 0.4
   },
   {
    "name": "whoosh_heavy",
-   "at": 1102.104,
+   "at": 1103.486,
    "gain": 0.8
   },
   {
    "name": "impact",
-   "at": 1102.454,
+   "at": 1103.836,
    "gain": 0.8
   },
   {
    "name": "whoosh",
-   "at": 1102.804,
+   "at": 1104.186,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1103.119,
+   "at": 1104.501,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1103.209,
+   "at": 1104.591,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1103.459,
+   "at": 1104.841,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1103.549,
+   "at": 1104.931,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1103.799,
+   "at": 1105.181,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1103.889,
+   "at": 1105.271,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1104.139,
+   "at": 1105.521,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1104.229,
+   "at": 1105.611,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1104.494,
+   "at": 1105.876,
    "gain": 0.55
   },
   {
    "name": "foot_slide",
-   "at": 1104.602,
+   "at": 1105.984,
    "gain": 0.5
   },
   {
    "name": "whoosh",
-   "at": 1104.894,
+   "at": 1106.276,
    "gain": 0.55
   },
   {
    "name": "foot_slide",
-   "at": 1105.002,
+   "at": 1106.384,
    "gain": 0.5
   },
   {
    "name": "whoosh",
-   "at": 1105.294,
+   "at": 1106.676,
    "gain": 0.55
   },
   {
    "name": "foot_slide",
-   "at": 1105.402,
+   "at": 1106.784,
    "gain": 0.5
   },
   {
    "name": "whoosh",
-   "at": 1105.604,
+   "at": 1106.986,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1105.909,
+   "at": 1107.291,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1105.987,
+   "at": 1107.369,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1106.209,
+   "at": 1107.591,
    "gain": 0.55
   },
   {
    "name": "impact_med",
-   "at": 1106.287,
+   "at": 1107.669,
    "gain": 0.7
   },
   {
    "name": "whoosh",
-   "at": 1106.509,
+   "at": 1107.891,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1106.587,
+   "at": 1107.969,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1106.809,
+   "at": 1108.191,
    "gain": 0.55
   },
   {
    "name": "impact_med",
-   "at": 1106.887,
+   "at": 1108.269,
    "gain": 0.7
   },
   {
    "name": "whoosh",
-   "at": 1107.109,
+   "at": 1108.491,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1107.187,
+   "at": 1108.569,
    "gain": 0.6
   },
   {
    "name": "riser",
-   "at": 1107.744,
+   "at": 1109.126,
    "gain": 0.4
   },
   {
    "name": "whoosh_heavy",
-   "at": 1108.194,
+   "at": 1109.576,
    "gain": 0.8
   },
   {
    "name": "impact",
-   "at": 1108.544,
+   "at": 1109.926,
    "gain": 0.8
   },
   {
    "name": "cloth_snap",
-   "at": 1108.894,
+   "at": 1110.276,
    "gain": 0.6
   },
   {
    "name": "wood_knock",
-   "at": 1109.319,
+   "at": 1110.701,
    "gain": 0.7
   },
   {
    "name": "land_heavy",
-   "at": 1109.744,
+   "at": 1111.126,
    "gain": 0.5
   },
   {
    "name": "whoosh",
-   "at": 1110.819,
+   "at": 1112.201,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1110.909,
+   "at": 1112.291,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1111.159,
+   "at": 1112.541,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1111.249,
+   "at": 1112.631,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1111.499,
+   "at": 1112.881,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1111.589,
+   "at": 1112.971,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1111.839,
+   "at": 1113.221,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1111.929,
+   "at": 1113.311,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1112.179,
+   "at": 1113.561,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1112.269,
+   "at": 1113.651,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1112.519,
+   "at": 1113.901,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1112.609,
+   "at": 1113.991,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1112.859,
+   "at": 1114.241,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1112.949,
+   "at": 1114.331,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1113.199,
+   "at": 1114.581,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1113.289,
+   "at": 1114.671,
    "gain": 0.75
   },
   {
    "name": "cloth_snap",
-   "at": 1114.164,
+   "at": 1115.546,
    "gain": 0.6
   },
   {
    "name": "wood_knock",
-   "at": 1114.589,
+   "at": 1115.971,
    "gain": 0.7
   },
   {
    "name": "land_heavy",
-   "at": 1115.014,
+   "at": 1116.396,
    "gain": 0.5
   },
   {
    "name": "whoosh",
-   "at": 1115.189,
+   "at": 1116.571,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1115.279,
+   "at": 1116.661,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1115.529,
+   "at": 1116.911,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1115.619,
+   "at": 1117.001,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1115.869,
+   "at": 1117.251,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1115.959,
+   "at": 1117.341,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1116.209,
+   "at": 1117.591,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1116.299,
+   "at": 1117.681,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1116.549,
+   "at": 1117.931,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1116.639,
+   "at": 1118.021,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1116.904,
+   "at": 1118.286,
    "gain": 0.55
   },
   {
    "name": "foot_slide",
-   "at": 1117.012,
+   "at": 1118.394,
    "gain": 0.5
   },
   {
    "name": "whoosh",
-   "at": 1117.304,
+   "at": 1118.686,
    "gain": 0.55
   },
   {
    "name": "foot_slide",
-   "at": 1117.412,
+   "at": 1118.794,
    "gain": 0.5
   },
   {
    "name": "cloth_snap",
-   "at": 1117.614,
+   "at": 1118.996,
    "gain": 0.6
   },
   {
    "name": "wood_knock",
-   "at": 1118.039,
+   "at": 1119.421,
    "gain": 0.7
   },
   {
    "name": "land_heavy",
-   "at": 1118.464,
+   "at": 1119.846,
    "gain": 0.5
   },
   {
    "name": "whoosh_heavy",
-   "at": 1118.677,
+   "at": 1120.059,
    "gain": 0.55
   },
   {
    "name": "impact_med",
-   "at": 1118.812,
+   "at": 1120.194,
    "gain": 0.7
   },
   {
    "name": "whoosh",
-   "at": 1119.454,
+   "at": 1120.836,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1119.769,
+   "at": 1121.151,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1119.859,
+   "at": 1121.241,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1120.109,
+   "at": 1121.491,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1120.199,
+   "at": 1121.581,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1120.449,
+   "at": 1121.831,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1120.539,
+   "at": 1121.921,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1120.789,
+   "at": 1122.171,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1120.879,
+   "at": 1122.261,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1121.054,
+   "at": 1122.436,
    "gain": 0.6
   },
   {
    "name": "sword_ring",
-   "at": 1121.274,
+   "at": 1122.656,
    "gain": 0.6
   },
   {
    "name": "impact_med",
-   "at": 1122.874,
+   "at": 1124.256,
    "gain": 0.8
   },
   {
    "name": "glitch",
-   "at": 1128.472,
+   "at": 1129.854,
    "gain": 0.55
   },
   {
    "name": "cloth_snap",
-   "at": 1130.172,
+   "at": 1131.554,
    "gain": 0.6
   },
   {
    "name": "wood_knock",
-   "at": 1130.522,
+   "at": 1131.904,
    "gain": 0.7
   },
   {
    "name": "land_heavy",
-   "at": 1130.872,
+   "at": 1132.254,
    "gain": 0.5
   },
   {
    "name": "whoosh",
-   "at": 1131.037,
+   "at": 1132.419,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1131.115,
+   "at": 1132.497,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1131.337,
+   "at": 1132.719,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1131.415,
+   "at": 1132.797,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1131.637,
+   "at": 1133.019,
    "gain": 0.55
   },
   {
    "name": "foot_slide",
-   "at": 1131.715,
+   "at": 1133.097,
    "gain": 0.5
   },
   {
    "name": "riser",
-   "at": 1131.872,
+   "at": 1133.254,
    "gain": 0.4
   },
   {
    "name": "whoosh_heavy",
-   "at": 1132.322,
+   "at": 1133.704,
    "gain": 0.8
   },
   {
    "name": "impact",
-   "at": 1132.672,
+   "at": 1134.054,
    "gain": 0.8
   },
   {
    "name": "whoosh",
-   "at": 1133.022,
+   "at": 1134.404,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1133.327,
+   "at": 1134.709,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1133.405,
+   "at": 1134.787,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1133.627,
+   "at": 1135.009,
    "gain": 0.55
   },
   {
    "name": "impact_med",
-   "at": 1133.705,
+   "at": 1135.087,
    "gain": 0.7
   },
   {
    "name": "whoosh",
-   "at": 1133.927,
+   "at": 1135.309,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1134.005,
+   "at": 1135.387,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1134.227,
+   "at": 1135.609,
    "gain": 0.55
   },
   {
    "name": "impact_med",
-   "at": 1134.305,
+   "at": 1135.687,
    "gain": 0.7
   },
   {
    "name": "whoosh",
-   "at": 1134.527,
+   "at": 1135.909,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1134.605,
+   "at": 1135.987,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1134.852,
+   "at": 1136.234,
    "gain": 0.55
   },
   {
    "name": "foot_slide",
-   "at": 1134.96,
+   "at": 1136.342,
    "gain": 0.5
   },
   {
    "name": "whoosh",
-   "at": 1135.252,
+   "at": 1136.634,
    "gain": 0.55
   },
   {
    "name": "foot_slide",
-   "at": 1135.36,
+   "at": 1136.742,
    "gain": 0.5
   },
   {
    "name": "whoosh",
-   "at": 1135.652,
+   "at": 1137.034,
    "gain": 0.55
   },
   {
    "name": "foot_slide",
-   "at": 1135.76,
+   "at": 1137.142,
    "gain": 0.5
   },
   {
    "name": "whoosh",
-   "at": 1135.962,
+   "at": 1137.344,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1136.269,
+   "at": 1137.651,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1136.35,
+   "at": 1137.732,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1136.579,
+   "at": 1137.961,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1136.66,
+   "at": 1138.042,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1136.889,
+   "at": 1138.271,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1136.97,
+   "at": 1138.352,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1137.199,
+   "at": 1138.581,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1137.28,
+   "at": 1138.662,
    "gain": 0.6
   },
   {
    "name": "whoosh_heavy",
-   "at": 1138.454,
+   "at": 1139.836,
    "gain": 0.55
   },
   {
    "name": "impact",
-   "at": 1138.589,
+   "at": 1139.971,
    "gain": 0.85
   },
   {
    "name": "riser",
-   "at": 1139.342,
+   "at": 1140.724,
    "gain": 0.4
   },
   {
    "name": "whoosh_heavy",
-   "at": 1139.792,
+   "at": 1141.174,
    "gain": 0.8
   },
   {
    "name": "low_boom",
-   "at": 1140.142,
+   "at": 1141.524,
    "gain": 0.7
   },
   {
    "name": "whoosh",
-   "at": 1140.492,
+   "at": 1141.874,
    "gain": 0.6
   },
   {
    "name": "whoosh_heavy",
-   "at": 1140.844,
+   "at": 1142.226,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1140.979,
+   "at": 1142.361,
    "gain": 0.75
   },
   {
    "name": "whoosh_heavy",
-   "at": 1141.334,
+   "at": 1142.716,
    "gain": 0.55
   },
   {
    "name": "impact",
-   "at": 1141.469,
+   "at": 1142.851,
    "gain": 0.85
   },
   {
    "name": "whoosh",
-   "at": 1147.015,
+   "at": 1148.398,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1147.355,
+   "at": 1148.738,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1147.475,
+   "at": 1148.858,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1147.758,
+   "at": 1149.14,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1147.833,
+   "at": 1149.215,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1148.048,
+   "at": 1149.43,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1148.123,
+   "at": 1149.505,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1148.338,
+   "at": 1149.72,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1148.413,
+   "at": 1149.795,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1148.628,
+   "at": 1150.01,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1148.703,
+   "at": 1150.085,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1148.918,
+   "at": 1150.3,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1148.993,
+   "at": 1150.375,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1149.208,
+   "at": 1150.59,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1149.283,
+   "at": 1150.665,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1149.498,
+   "at": 1150.88,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1149.573,
+   "at": 1150.955,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1149.788,
+   "at": 1151.17,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1149.863,
+   "at": 1151.245,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1150.075,
+   "at": 1151.458,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1150.147,
+   "at": 1151.53,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1150.355,
+   "at": 1151.738,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1150.427,
+   "at": 1151.81,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1150.635,
+   "at": 1152.018,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1150.707,
+   "at": 1152.09,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1150.915,
+   "at": 1152.298,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1150.987,
+   "at": 1152.37,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1151.195,
+   "at": 1152.578,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1151.267,
+   "at": 1152.65,
    "gain": 0.75
   },
   {
    "name": "whoosh_heavy",
-   "at": 1151.528,
+   "at": 1152.91,
    "gain": 0.55
   },
   {
    "name": "impact",
-   "at": 1151.663,
+   "at": 1153.045,
    "gain": 0.85
   },
   {
    "name": "cloth_snap",
-   "at": 1153.315,
+   "at": 1154.698,
    "gain": 0.6
   },
   {
    "name": "sword_clash",
-   "at": 1153.665,
+   "at": 1155.048,
    "gain": 0.7
   },
   {
    "name": "land_heavy",
-   "at": 1154.015,
+   "at": 1155.398,
    "gain": 0.5
   },
   {
    "name": "whoosh",
-   "at": 1154.18,
+   "at": 1155.563,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1154.258,
+   "at": 1155.641,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1154.48,
+   "at": 1155.863,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1154.558,
+   "at": 1155.941,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1154.78,
+   "at": 1156.163,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1154.858,
+   "at": 1156.241,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1155.08,
+   "at": 1156.463,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1155.158,
+   "at": 1156.541,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1155.38,
+   "at": 1156.763,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1155.458,
+   "at": 1156.841,
    "gain": 0.75
   },
   {
    "name": "cloth_snap",
-   "at": 1155.615,
+   "at": 1156.998,
    "gain": 0.6
   },
   {
    "name": "sword_clash",
-   "at": 1156.04,
+   "at": 1157.423,
    "gain": 0.7
   },
   {
    "name": "land_heavy",
-   "at": 1156.465,
+   "at": 1157.848,
    "gain": 0.5
   },
   {
    "name": "whoosh",
-   "at": 1156.63,
+   "at": 1158.013,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1156.708,
+   "at": 1158.091,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1156.93,
-   "gain": 0.55
-  },
-  {
-   "name": "sword_ring",
-   "at": 1157.008,
-   "gain": 0.6
-  },
-  {
-   "name": "whoosh",
-   "at": 1157.23,
-   "gain": 0.55
-  },
-  {
-   "name": "sword_clash",
-   "at": 1157.308,
-   "gain": 0.75
-  },
-  {
-   "name": "whoosh",
-   "at": 1157.53,
-   "gain": 0.55
-  },
-  {
-   "name": "sword_ring",
-   "at": 1157.608,
-   "gain": 0.6
-  },
-  {
-   "name": "whoosh",
-   "at": 1157.83,
-   "gain": 0.55
-  },
-  {
-   "name": "sword_clash",
-   "at": 1157.908,
-   "gain": 0.75
-  },
-  {
-   "name": "whoosh_heavy",
-   "at": 1158.178,
-   "gain": 0.55
-  },
-  {
-   "name": "impact_med",
    "at": 1158.313,
-   "gain": 0.7
-  },
-  {
-   "name": "whoosh",
-   "at": 1159.045,
-   "gain": 0.55
-  },
-  {
-   "name": "foot_slide",
-   "at": 1159.153,
-   "gain": 0.5
-  },
-  {
-   "name": "whoosh",
-   "at": 1159.445,
-   "gain": 0.55
-  },
-  {
-   "name": "foot_slide",
-   "at": 1159.553,
-   "gain": 0.5
-  },
-  {
-   "name": "whoosh",
-   "at": 1159.755,
-   "gain": 0.6
-  },
-  {
-   "name": "whoosh",
-   "at": 1160.085,
-   "gain": 0.55
-  },
-  {
-   "name": "foot_slide",
-   "at": 1160.193,
-   "gain": 0.5
-  },
-  {
-   "name": "whoosh",
-   "at": 1160.485,
-   "gain": 0.55
-  },
-  {
-   "name": "foot_slide",
-   "at": 1160.593,
-   "gain": 0.5
-  },
-  {
-   "name": "whoosh",
-   "at": 1160.885,
-   "gain": 0.55
-  },
-  {
-   "name": "foot_slide",
-   "at": 1160.993,
-   "gain": 0.5
-  },
-  {
-   "name": "whoosh",
-   "at": 1161.195,
-   "gain": 0.6
-  },
-  {
-   "name": "whoosh",
-   "at": 1161.5,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1161.578,
+   "at": 1158.391,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1161.8,
+   "at": 1158.613,
    "gain": 0.55
   },
   {
-   "name": "impact_med",
-   "at": 1161.878,
-   "gain": 0.7
+   "name": "sword_clash",
+   "at": 1158.691,
+   "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1162.1,
+   "at": 1158.913,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1162.178,
+   "at": 1158.991,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1162.4,
+   "at": 1159.213,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 1159.291,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 1159.56,
    "gain": 0.55
   },
   {
    "name": "impact_med",
-   "at": 1162.478,
+   "at": 1159.695,
+   "gain": 0.7
+  },
+  {
+   "name": "whoosh",
+   "at": 1160.428,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 1160.536,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 1160.828,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 1160.936,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 1161.138,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1161.468,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 1161.576,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 1161.868,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 1161.976,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 1162.268,
+   "gain": 0.55
+  },
+  {
+   "name": "foot_slide",
+   "at": 1162.376,
+   "gain": 0.5
+  },
+  {
+   "name": "whoosh",
+   "at": 1162.578,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1162.883,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 1162.961,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1163.183,
+   "gain": 0.55
+  },
+  {
+   "name": "impact_med",
+   "at": 1163.261,
+   "gain": 0.7
+  },
+  {
+   "name": "whoosh",
+   "at": 1163.483,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 1163.561,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1163.783,
+   "gain": 0.55
+  },
+  {
+   "name": "impact_med",
+   "at": 1163.861,
    "gain": 0.7
   },
   {
    "name": "whoosh_heavy",
-   "at": 1162.748,
+   "at": 1164.13,
    "gain": 0.55
   },
   {
    "name": "impact",
-   "at": 1162.883,
+   "at": 1164.265,
    "gain": 0.85
   },
   {
    "name": "whoosh",
-   "at": 1164.535,
+   "at": 1165.918,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1164.84,
+   "at": 1166.223,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1164.918,
+   "at": 1166.301,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1165.14,
+   "at": 1166.523,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1165.218,
+   "at": 1166.601,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1165.44,
+   "at": 1166.823,
    "gain": 0.55
   },
   {
    "name": "foot_slide",
-   "at": 1165.518,
+   "at": 1166.901,
    "gain": 0.5
   },
   {
    "name": "cloth_snap",
-   "at": 1165.675,
+   "at": 1167.058,
    "gain": 0.6
   },
   {
    "name": "sword_clash",
-   "at": 1166.1,
+   "at": 1167.483,
    "gain": 0.7
   },
   {
    "name": "land_heavy",
-   "at": 1166.525,
+   "at": 1167.908,
    "gain": 0.5
   },
   {
    "name": "whoosh",
-   "at": 1166.715,
+   "at": 1168.098,
    "gain": 0.55
   },
   {
    "name": "foot_slide",
-   "at": 1166.823,
+   "at": 1168.206,
    "gain": 0.5
   },
   {
    "name": "whoosh",
-   "at": 1167.115,
+   "at": 1168.498,
    "gain": 0.55
   },
   {
    "name": "foot_slide",
-   "at": 1167.223,
+   "at": 1168.606,
    "gain": 0.5
   },
   {
    "name": "whoosh",
-   "at": 1167.515,
+   "at": 1168.898,
    "gain": 0.55
   },
   {
    "name": "foot_slide",
-   "at": 1167.623,
+   "at": 1169.006,
    "gain": 0.5
   },
   {
    "name": "whoosh",
-   "at": 1167.825,
+   "at": 1169.208,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1168.13,
+   "at": 1169.513,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1168.208,
+   "at": 1169.591,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1168.43,
+   "at": 1169.813,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1168.508,
+   "at": 1169.891,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1168.73,
+   "at": 1170.113,
    "gain": 0.55
   },
   {
    "name": "foot_slide",
-   "at": 1168.808,
+   "at": 1170.191,
    "gain": 0.5
   },
   {
    "name": "whoosh",
-   "at": 1169.055,
+   "at": 1170.438,
    "gain": 0.55
   },
   {
    "name": "foot_slide",
-   "at": 1169.163,
+   "at": 1170.546,
    "gain": 0.5
   },
   {
    "name": "whoosh",
-   "at": 1169.455,
+   "at": 1170.838,
    "gain": 0.55
   },
   {
    "name": "foot_slide",
-   "at": 1169.563,
+   "at": 1170.946,
    "gain": 0.5
   },
   {
    "name": "whoosh",
-   "at": 1169.855,
+   "at": 1171.238,
    "gain": 0.55
   },
   {
    "name": "foot_slide",
-   "at": 1169.963,
+   "at": 1171.346,
    "gain": 0.5
   },
   {
    "name": "whoosh",
-   "at": 1170.665,
+   "at": 1172.048,
    "gain": 0.6
   },
   {
    "name": "sword_ring",
-   "at": 1170.885,
+   "at": 1172.268,
    "gain": 0.6
   },
   {
    "name": "impact_med",
-   "at": 1172.485,
+   "at": 1173.868,
    "gain": 0.8
   },
   {
    "name": "whoosh",
-   "at": 1173.085,
+   "at": 1174.468,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1173.39,
-   "gain": 0.55
-  },
-  {
-   "name": "sword_ring",
-   "at": 1173.468,
-   "gain": 0.6
-  },
-  {
-   "name": "whoosh",
-   "at": 1173.69,
-   "gain": 0.55
-  },
-  {
-   "name": "impact_med",
-   "at": 1173.768,
-   "gain": 0.7
-  },
-  {
-   "name": "whoosh",
-   "at": 1173.99,
-   "gain": 0.55
-  },
-  {
-   "name": "sword_ring",
-   "at": 1174.068,
-   "gain": 0.6
-  },
-  {
-   "name": "whoosh",
-   "at": 1174.29,
-   "gain": 0.55
-  },
-  {
-   "name": "impact_med",
-   "at": 1174.368,
-   "gain": 0.7
-  },
-  {
-   "name": "whoosh_heavy",
-   "at": 1174.638,
-   "gain": 0.55
-  },
-  {
-   "name": "impact_med",
    "at": 1174.773,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 1174.851,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1175.073,
+   "gain": 0.55
+  },
+  {
+   "name": "impact_med",
+   "at": 1175.151,
    "gain": 0.7
   },
   {
    "name": "whoosh",
-   "at": 1175.415,
+   "at": 1175.373,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 1175.451,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1175.745,
+   "at": 1175.673,
+   "gain": 0.55
+  },
+  {
+   "name": "impact_med",
+   "at": 1175.751,
+   "gain": 0.7
+  },
+  {
+   "name": "whoosh_heavy",
+   "at": 1176.02,
+   "gain": 0.55
+  },
+  {
+   "name": "impact_med",
+   "at": 1176.155,
+   "gain": 0.7
+  },
+  {
+   "name": "whoosh",
+   "at": 1176.798,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1177.128,
    "gain": 0.55
   },
   {
    "name": "foot_slide",
-   "at": 1175.853,
+   "at": 1177.236,
    "gain": 0.5
   },
   {
    "name": "whoosh",
-   "at": 1176.145,
+   "at": 1177.528,
    "gain": 0.55
   },
   {
    "name": "foot_slide",
-   "at": 1176.253,
+   "at": 1177.636,
    "gain": 0.5
   },
   {
    "name": "whoosh",
-   "at": 1176.545,
+   "at": 1177.928,
    "gain": 0.55
   },
   {
    "name": "foot_slide",
-   "at": 1176.653,
+   "at": 1178.036,
    "gain": 0.5
   },
   {
    "name": "whoosh",
-   "at": 1176.855,
+   "at": 1178.238,
    "gain": 0.6
   },
   {
    "name": "sword_ring",
-   "at": 1177.075,
+   "at": 1178.458,
    "gain": 0.6
   },
   {
    "name": "impact_med",
-   "at": 1178.675,
+   "at": 1180.058,
    "gain": 0.8
   },
   {
    "name": "riser",
-   "at": 1179.275,
+   "at": 1180.658,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1180.675,
+   "at": 1182.058,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1180.975,
+   "at": 1182.358,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1181.047,
+   "at": 1182.43,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1181.255,
+   "at": 1182.638,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1181.327,
+   "at": 1182.71,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1181.535,
+   "at": 1182.918,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1181.607,
+   "at": 1182.99,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1181.815,
+   "at": 1183.198,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1181.887,
+   "at": 1183.27,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1182.095,
+   "at": 1183.478,
    "gain": 0.55
   },
   {
    "name": "impact_med",
-   "at": 1182.167,
+   "at": 1183.55,
    "gain": 0.7
   },
   {
    "name": "whoosh",
-   "at": 1182.315,
+   "at": 1183.698,
    "gain": 0.6
   },
   {
    "name": "sword_ring",
-   "at": 1182.535,
+   "at": 1183.918,
    "gain": 0.6
   },
   {
    "name": "impact_med",
-   "at": 1184.335,
+   "at": 1185.718,
    "gain": 0.8
   },
   {
    "name": "sword_ring",
-   "at": 1192.549,
+   "at": 1193.931,
    "gain": 0.7
   },
   {
    "name": "whoosh",
-   "at": 1202.801,
+   "at": 1204.183,
    "gain": 0.6
   },
   {
    "name": "whoosh_heavy",
-   "at": 1203.141,
+   "at": 1204.523,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1203.261,
+   "at": 1204.643,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1203.481,
+   "at": 1204.863,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1203.783,
+   "at": 1205.165,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1203.858,
+   "at": 1205.24,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1204.073,
+   "at": 1205.455,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1204.148,
+   "at": 1205.53,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1204.363,
+   "at": 1205.745,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1204.438,
+   "at": 1205.82,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1204.653,
+   "at": 1206.035,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1204.728,
+   "at": 1206.11,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1204.943,
+   "at": 1206.325,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1205.018,
+   "at": 1206.4,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1205.233,
+   "at": 1206.615,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1205.308,
+   "at": 1206.69,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1205.523,
+   "at": 1206.905,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1205.598,
+   "at": 1206.98,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1205.813,
+   "at": 1207.195,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1205.888,
+   "at": 1207.27,
    "gain": 0.75
   },
   {
    "name": "sword_ring",
-   "at": 1206.041,
+   "at": 1207.423,
    "gain": 0.6
   },
   {
    "name": "impact_med",
-   "at": 1207.241,
+   "at": 1208.623,
    "gain": 0.8
   },
   {
    "name": "whoosh",
-   "at": 1207.841,
+   "at": 1209.223,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1208.141,
+   "at": 1209.523,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1208.213,
+   "at": 1209.595,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1208.421,
+   "at": 1209.803,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1208.493,
+   "at": 1209.875,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1208.701,
+   "at": 1210.083,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1208.773,
+   "at": 1210.155,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1208.981,
+   "at": 1210.363,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1209.053,
+   "at": 1210.435,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1209.261,
+   "at": 1210.643,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1209.333,
+   "at": 1210.715,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1209.541,
+   "at": 1210.923,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1209.613,
+   "at": 1210.995,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1209.821,
+   "at": 1211.203,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1209.893,
+   "at": 1211.275,
    "gain": 0.6
   },
   {
    "name": "whoosh_heavy",
-   "at": 1210.153,
+   "at": 1211.535,
    "gain": 0.55
   },
   {
    "name": "impact_med",
-   "at": 1210.288,
+   "at": 1211.67,
    "gain": 0.7
   },
   {
    "name": "riser",
-   "at": 1210.931,
+   "at": 1212.313,
    "gain": 0.4
   },
   {
    "name": "whoosh_heavy",
-   "at": 1211.381,
+   "at": 1212.763,
    "gain": 0.8
   },
   {
    "name": "impact",
-   "at": 1211.731,
+   "at": 1213.113,
    "gain": 0.8
   },
   {
    "name": "whoosh",
-   "at": 1212.081,
+   "at": 1213.463,
    "gain": 0.6
   },
   {
    "name": "whoosh_heavy",
-   "at": 1212.433,
+   "at": 1213.815,
    "gain": 0.55
   },
   {
    "name": "impact_med",
-   "at": 1212.568,
+   "at": 1213.95,
    "gain": 0.7
   },
   {
    "name": "whoosh",
-   "at": 1213.776,
+   "at": 1215.158,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1213.854,
+   "at": 1215.236,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1214.076,
+   "at": 1215.458,
    "gain": 0.55
   },
   {
    "name": "impact_med",
-   "at": 1214.154,
+   "at": 1215.536,
    "gain": 0.7
   },
   {
    "name": "whoosh",
-   "at": 1214.376,
+   "at": 1215.758,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1214.454,
+   "at": 1215.836,
    "gain": 0.6
   },
   {
    "name": "cloth_snap",
-   "at": 1214.611,
+   "at": 1215.993,
    "gain": 0.6
   },
   {
    "name": "sword_clash",
-   "at": 1214.961,
+   "at": 1216.343,
    "gain": 0.7
   },
   {
    "name": "land_heavy",
-   "at": 1215.311,
+   "at": 1216.693,
    "gain": 0.5
   },
   {
    "name": "whoosh",
-   "at": 1215.476,
+   "at": 1216.858,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1215.554,
+   "at": 1216.936,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1215.776,
+   "at": 1217.158,
    "gain": 0.55
   },
   {
    "name": "impact_med",
-   "at": 1215.854,
+   "at": 1217.236,
    "gain": 0.7
   },
   {
    "name": "whoosh",
-   "at": 1216.076,
+   "at": 1217.458,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1216.154,
+   "at": 1217.536,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1216.401,
+   "at": 1217.783,
    "gain": 0.55
   },
   {
    "name": "foot_slide",
-   "at": 1216.509,
+   "at": 1217.891,
    "gain": 0.5
   },
   {
    "name": "whoosh",
-   "at": 1216.801,
+   "at": 1218.183,
    "gain": 0.55
   },
   {
    "name": "foot_slide",
-   "at": 1216.909,
+   "at": 1218.291,
    "gain": 0.5
   },
   {
    "name": "whoosh",
-   "at": 1217.111,
+   "at": 1218.493,
    "gain": 0.6
   },
   {
    "name": "whoosh_heavy",
-   "at": 1217.463,
+   "at": 1218.845,
    "gain": 0.55
   },
   {
    "name": "impact_med",
-   "at": 1217.598,
+   "at": 1218.98,
    "gain": 0.7
   },
   {
    "name": "whoosh",
-   "at": 1218.301,
+   "at": 1219.683,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1218.373,
+   "at": 1219.755,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1218.581,
+   "at": 1219.963,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1218.653,
+   "at": 1220.035,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1218.861,
+   "at": 1220.243,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1218.933,
+   "at": 1220.315,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1219.141,
+   "at": 1220.523,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1219.213,
+   "at": 1220.595,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1219.421,
+   "at": 1220.803,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1219.493,
+   "at": 1220.875,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1219.701,
+   "at": 1221.083,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1219.773,
+   "at": 1221.155,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1219.986,
+   "at": 1221.368,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1220.064,
+   "at": 1221.446,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1220.286,
+   "at": 1221.668,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1220.364,
+   "at": 1221.746,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1220.586,
+   "at": 1221.968,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1220.664,
+   "at": 1222.046,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1220.886,
+   "at": 1222.268,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1220.964,
+   "at": 1222.346,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1222.086,
+   "at": 1223.468,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1222.164,
+   "at": 1223.546,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1222.386,
+   "at": 1223.768,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1222.464,
+   "at": 1223.846,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1222.686,
+   "at": 1224.068,
    "gain": 0.55
   },
   {
    "name": "foot_slide",
-   "at": 1222.764,
+   "at": 1224.146,
    "gain": 0.5
   },
   {
    "name": "whoosh",
-   "at": 1222.986,
+   "at": 1224.368,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1223.064,
+   "at": 1224.446,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1223.296,
+   "at": 1224.678,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1223.386,
+   "at": 1224.768,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1223.636,
+   "at": 1225.018,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1223.726,
+   "at": 1225.108,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1223.976,
+   "at": 1225.358,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1224.066,
+   "at": 1225.448,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1224.316,
+   "at": 1225.698,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1224.406,
+   "at": 1225.788,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1224.656,
+   "at": 1226.038,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1224.746,
+   "at": 1226.128,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1224.996,
+   "at": 1226.378,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1225.086,
+   "at": 1226.468,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1225.336,
+   "at": 1226.718,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1225.426,
+   "at": 1226.808,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1225.666,
+   "at": 1227.048,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1225.744,
+   "at": 1227.126,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1225.966,
+   "at": 1227.348,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1226.044,
+   "at": 1227.426,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1226.266,
+   "at": 1227.648,
    "gain": 0.55
-  },
-  {
-   "name": "sword_clash",
-   "at": 1226.344,
-   "gain": 0.75
-  },
-  {
-   "name": "whoosh",
-   "at": 1226.566,
-   "gain": 0.55
-  },
-  {
-   "name": "sword_ring",
-   "at": 1226.644,
-   "gain": 0.6
-  },
-  {
-   "name": "cloth_snap",
-   "at": 1227.301,
-   "gain": 0.6
   },
   {
    "name": "sword_clash",
    "at": 1227.726,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1227.948,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 1228.026,
+   "gain": 0.6
+  },
+  {
+   "name": "cloth_snap",
+   "at": 1228.683,
+   "gain": 0.6
+  },
+  {
+   "name": "sword_clash",
+   "at": 1229.108,
    "gain": 0.7
   },
   {
    "name": "land_heavy",
-   "at": 1228.151,
+   "at": 1229.533,
    "gain": 0.5
   },
   {
    "name": "whoosh",
-   "at": 1228.341,
+   "at": 1229.723,
    "gain": 0.55
   },
   {
    "name": "foot_slide",
-   "at": 1228.449,
+   "at": 1229.831,
    "gain": 0.5
   },
   {
    "name": "whoosh",
-   "at": 1228.741,
+   "at": 1230.123,
    "gain": 0.55
   },
   {
    "name": "foot_slide",
-   "at": 1228.849,
+   "at": 1230.231,
    "gain": 0.5
   },
   {
    "name": "whoosh",
-   "at": 1229.141,
+   "at": 1230.523,
    "gain": 0.55
   },
   {
    "name": "foot_slide",
-   "at": 1229.249,
+   "at": 1230.631,
    "gain": 0.5
   },
   {
    "name": "cloth_snap",
-   "at": 1229.451,
+   "at": 1230.833,
    "gain": 0.6
   },
   {
    "name": "sword_clash",
-   "at": 1229.801,
+   "at": 1231.183,
    "gain": 0.7
   },
   {
    "name": "land_heavy",
-   "at": 1230.151,
+   "at": 1231.533,
    "gain": 0.5
   },
   {
    "name": "riser",
-   "at": 1233.792,
+   "at": 1235.174,
    "gain": 0.4
   },
   {
    "name": "whoosh_heavy",
-   "at": 1234.242,
+   "at": 1235.624,
    "gain": 0.8
   },
   {
    "name": "impact",
-   "at": 1234.592,
+   "at": 1235.974,
    "gain": 0.8
   },
   {
    "name": "whoosh",
-   "at": 1234.942,
+   "at": 1236.324,
    "gain": 0.6
   },
   {
    "name": "sword_ring",
-   "at": 1235.162,
+   "at": 1236.544,
    "gain": 0.6
   },
   {
    "name": "impact_med",
-   "at": 1236.762,
+   "at": 1238.144,
    "gain": 0.8
   },
   {
    "name": "whoosh",
-   "at": 1237.362,
+   "at": 1238.744,
    "gain": 0.6
   },
   {
    "name": "whoosh_heavy",
-   "at": 1237.714,
+   "at": 1239.096,
    "gain": 0.55
   },
   {
    "name": "impact_med",
-   "at": 1237.849,
+   "at": 1239.231,
    "gain": 0.7
   },
   {
    "name": "whoosh",
-   "at": 1238.492,
+   "at": 1239.874,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1238.799,
+   "at": 1240.181,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1238.88,
+   "at": 1240.262,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1239.109,
+   "at": 1240.491,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1239.19,
+   "at": 1240.572,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1239.419,
+   "at": 1240.801,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1239.5,
+   "at": 1240.882,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1239.729,
+   "at": 1241.111,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1239.81,
+   "at": 1241.192,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1240.039,
+   "at": 1241.421,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1240.12,
+   "at": 1241.502,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1240.349,
+   "at": 1241.731,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1240.43,
+   "at": 1241.812,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1240.659,
+   "at": 1242.041,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1240.74,
+   "at": 1242.122,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1240.992,
+   "at": 1242.374,
    "gain": 0.55
   },
   {
    "name": "foot_slide",
-   "at": 1241.1,
+   "at": 1242.482,
    "gain": 0.5
   },
   {
    "name": "whoosh",
-   "at": 1241.392,
+   "at": 1242.774,
    "gain": 0.55
   },
   {
    "name": "foot_slide",
-   "at": 1241.5,
+   "at": 1242.882,
    "gain": 0.5
   },
   {
    "name": "whoosh",
-   "at": 1241.792,
+   "at": 1243.174,
    "gain": 0.55
   },
   {
    "name": "foot_slide",
-   "at": 1241.9,
+   "at": 1243.282,
    "gain": 0.5
   },
   {
    "name": "riser",
-   "at": 1242.502,
+   "at": 1243.884,
    "gain": 0.4
   },
   {
    "name": "whoosh_heavy",
-   "at": 1242.952,
+   "at": 1244.334,
    "gain": 0.8
   },
   {
    "name": "low_boom",
-   "at": 1243.302,
+   "at": 1244.684,
    "gain": 0.7
   },
   {
    "name": "whoosh",
-   "at": 1243.652,
+   "at": 1245.034,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1243.957,
+   "at": 1245.339,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1244.035,
+   "at": 1245.417,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1244.257,
+   "at": 1245.639,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1244.335,
+   "at": 1245.717,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1244.557,
+   "at": 1245.939,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1244.635,
+   "at": 1246.017,
    "gain": 0.75
   },
   {
    "name": "riser",
-   "at": 1244.792,
+   "at": 1246.174,
    "gain": 0.4
   },
   {
    "name": "whoosh_heavy",
-   "at": 1245.242,
+   "at": 1246.624,
    "gain": 0.8
   },
   {
    "name": "low_boom",
-   "at": 1245.592,
+   "at": 1246.974,
    "gain": 0.7
   },
   {
    "name": "glitch",
-   "at": 1245.942,
+   "at": 1247.324,
    "gain": 0.55
   },
   {
    "name": "whoosh",
-   "at": 1252.066,
+   "at": 1253.449,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1252.156,
+   "at": 1253.539,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1252.406,
+   "at": 1253.789,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1252.496,
+   "at": 1253.879,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1252.746,
+   "at": 1254.129,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1252.836,
+   "at": 1254.219,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1253.086,
+   "at": 1254.469,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1253.176,
+   "at": 1254.559,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1253.426,
+   "at": 1254.809,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1253.516,
+   "at": 1254.899,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1253.766,
+   "at": 1255.149,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1253.856,
+   "at": 1255.239,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1254.106,
+   "at": 1255.489,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1254.196,
+   "at": 1255.579,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1254.446,
+   "at": 1255.829,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1254.536,
+   "at": 1255.919,
    "gain": 0.75
   },
   {
    "name": "sword_ring",
-   "at": 1254.711,
+   "at": 1256.094,
    "gain": 0.6
   },
   {
    "name": "impact_med",
-   "at": 1256.311,
+   "at": 1257.694,
    "gain": 0.8
   },
   {
    "name": "whoosh",
-   "at": 1256.911,
+   "at": 1258.294,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1257.241,
+   "at": 1258.624,
    "gain": 0.55
   },
   {
    "name": "foot_slide",
-   "at": 1257.349,
+   "at": 1258.732,
    "gain": 0.5
   },
   {
    "name": "whoosh",
-   "at": 1257.641,
+   "at": 1259.024,
    "gain": 0.55
   },
   {
    "name": "foot_slide",
-   "at": 1257.749,
+   "at": 1259.132,
    "gain": 0.5
   },
   {
    "name": "whoosh",
-   "at": 1258.651,
+   "at": 1260.034,
    "gain": 0.6
   },
   {
    "name": "whoosh_heavy",
-   "at": 1259.004,
+   "at": 1260.386,
    "gain": 0.55
   },
   {
    "name": "impact_med",
-   "at": 1259.139,
+   "at": 1260.521,
    "gain": 0.7
   },
   {
    "name": "whoosh",
-   "at": 1260.681,
+   "at": 1262.064,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1261.011,
+   "at": 1262.394,
    "gain": 0.55
   },
   {
    "name": "foot_slide",
-   "at": 1261.119,
+   "at": 1262.502,
    "gain": 0.5
   },
   {
    "name": "whoosh",
-   "at": 1261.411,
+   "at": 1262.794,
    "gain": 0.55
   },
   {
    "name": "foot_slide",
-   "at": 1261.519,
+   "at": 1262.902,
    "gain": 0.5
   },
   {
    "name": "whoosh",
-   "at": 1261.811,
+   "at": 1263.194,
    "gain": 0.55
   },
   {
    "name": "foot_slide",
-   "at": 1261.919,
+   "at": 1263.302,
    "gain": 0.5
   },
   {
    "name": "whoosh",
-   "at": 1262.121,
+   "at": 1263.504,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1262.429,
+   "at": 1263.811,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1262.51,
+   "at": 1263.892,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1262.739,
+   "at": 1264.121,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1262.82,
+   "at": 1264.202,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1263.049,
+   "at": 1264.431,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1263.13,
+   "at": 1264.512,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1263.359,
+   "at": 1264.741,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1263.44,
+   "at": 1264.822,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1263.669,
+   "at": 1265.051,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1263.75,
+   "at": 1265.132,
    "gain": 0.75
   },
   {
    "name": "low_drone",
-   "at": 1267.567,
+   "at": 1268.949,
    "gain": 0.8
   },
   {
    "name": "whoosh",
-   "at": 1269.767,
+   "at": 1271.149,
    "gain": 0.6
   },
   {
    "name": "whoosh_heavy",
-   "at": 1270.132,
+   "at": 1271.514,
    "gain": 0.55
   },
   {
    "name": "impact",
-   "at": 1270.282,
+   "at": 1271.664,
    "gain": 0.85
   },
   {
    "name": "land_heavy",
-   "at": 1270.832,
+   "at": 1272.214,
    "gain": 0.7
   },
   {
    "name": "whoosh_heavy",
-   "at": 1270.782,
+   "at": 1272.164,
    "gain": 0.55
   },
   {
    "name": "impact",
-   "at": 1270.932,
+   "at": 1272.314,
    "gain": 0.85
   },
   {
    "name": "whoosh",
-   "at": 1274.83,
+   "at": 1276.212,
    "gain": 0.6
   },
   {
    "name": "sword_ring",
-   "at": 1275.05,
+   "at": 1276.432,
    "gain": 0.6
   },
   {
    "name": "impact_med",
-   "at": 1276.25,
+   "at": 1277.632,
    "gain": 0.8
   },
   {
    "name": "whoosh",
-   "at": 1276.85,
+   "at": 1278.232,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1277.155,
+   "at": 1278.537,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1277.233,
+   "at": 1278.615,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1277.455,
+   "at": 1278.837,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1277.533,
+   "at": 1278.915,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1277.755,
+   "at": 1279.137,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1277.833,
+   "at": 1279.215,
    "gain": 0.75
   },
   {
    "name": "whoosh_heavy",
-   "at": 1278.102,
+   "at": 1279.484,
    "gain": 0.55
   },
   {
    "name": "impact",
-   "at": 1278.237,
+   "at": 1279.619,
    "gain": 0.85
   },
   {
    "name": "whoosh",
-   "at": 1279.49,
+   "at": 1280.872,
    "gain": 0.6
   },
   {
    "name": "sword_ring",
-   "at": 1279.71,
+   "at": 1281.092,
    "gain": 0.6
   },
   {
    "name": "impact_med",
-   "at": 1281.31,
+   "at": 1282.692,
    "gain": 0.8
   },
   {
    "name": "whoosh",
-   "at": 1281.91,
+   "at": 1283.292,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1282.225,
+   "at": 1283.607,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1282.315,
+   "at": 1283.697,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1282.565,
+   "at": 1283.947,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1282.655,
+   "at": 1284.037,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1282.905,
+   "at": 1284.287,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1282.995,
+   "at": 1284.377,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1283.245,
+   "at": 1284.627,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1283.335,
+   "at": 1284.717,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1283.585,
+   "at": 1284.967,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1283.675,
+   "at": 1285.057,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1283.925,
+   "at": 1285.307,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1284.015,
+   "at": 1285.397,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1284.265,
+   "at": 1285.647,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1284.355,
+   "at": 1285.737,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1284.605,
+   "at": 1285.987,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1284.695,
+   "at": 1286.077,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1284.87,
+   "at": 1286.252,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1285.175,
+   "at": 1286.557,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1285.253,
+   "at": 1286.635,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1285.475,
+   "at": 1286.857,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1285.553,
+   "at": 1286.935,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1285.775,
+   "at": 1287.157,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1285.853,
+   "at": 1287.235,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1286.075,
+   "at": 1287.457,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1286.153,
+   "at": 1287.535,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1286.375,
+   "at": 1287.757,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1286.453,
+   "at": 1287.835,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1287.185,
+   "at": 1288.567,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1287.275,
+   "at": 1288.657,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1287.525,
+   "at": 1288.907,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1287.615,
+   "at": 1288.997,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1287.865,
+   "at": 1289.247,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1287.955,
+   "at": 1289.337,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1288.205,
+   "at": 1289.587,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1288.295,
+   "at": 1289.677,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1288.545,
+   "at": 1289.927,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1288.635,
+   "at": 1290.017,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1288.885,
+   "at": 1290.267,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1288.975,
+   "at": 1290.357,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1289.225,
+   "at": 1290.607,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1289.315,
+   "at": 1290.697,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1289.565,
+   "at": 1290.947,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1289.655,
+   "at": 1291.037,
    "gain": 0.75
   },
   {
    "name": "whoosh_heavy",
-   "at": 1289.942,
+   "at": 1291.324,
    "gain": 0.55
   },
   {
    "name": "impact",
-   "at": 1290.077,
+   "at": 1291.459,
    "gain": 0.85
   },
   {
    "name": "riser",
-   "at": 1290.83,
+   "at": 1292.212,
    "gain": 0.4
   },
   {
    "name": "whoosh_heavy",
-   "at": 1291.28,
+   "at": 1292.662,
    "gain": 0.8
   },
   {
    "name": "impact",
-   "at": 1291.63,
-   "gain": 0.8
-  },
-  {
-   "name": "whoosh",
-   "at": 1292.94,
-   "gain": 0.55
-  },
-  {
-   "name": "sword_ring",
    "at": 1293.012,
-   "gain": 0.6
+   "gain": 0.8
   },
   {
    "name": "whoosh",
-   "at": 1293.22,
-   "gain": 0.55
-  },
-  {
-   "name": "sword_clash",
-   "at": 1293.292,
-   "gain": 0.75
-  },
-  {
-   "name": "whoosh",
-   "at": 1293.5,
-   "gain": 0.55
-  },
-  {
-   "name": "sword_clash",
-   "at": 1293.572,
-   "gain": 0.75
-  },
-  {
-   "name": "whoosh",
-   "at": 1293.78,
+   "at": 1294.322,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1293.852,
+   "at": 1294.394,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1294.06,
+   "at": 1294.602,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1294.132,
+   "at": 1294.674,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1294.34,
+   "at": 1294.882,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1294.412,
+   "at": 1294.954,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1294.62,
+   "at": 1295.162,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1294.692,
+   "at": 1295.234,
+   "gain": 0.6
+  },
+  {
+   "name": "whoosh",
+   "at": 1295.442,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 1295.514,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1295.722,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_clash",
+   "at": 1295.794,
+   "gain": 0.75
+  },
+  {
+   "name": "whoosh",
+   "at": 1296.002,
+   "gain": 0.55
+  },
+  {
+   "name": "sword_ring",
+   "at": 1296.074,
    "gain": 0.6
   },
   {
    "name": "sword_ring",
-   "at": 1294.84,
+   "at": 1296.222,
    "gain": 0.6
   },
   {
    "name": "impact_med",
-   "at": 1296.64,
+   "at": 1298.022,
    "gain": 0.8
   },
   {
    "name": "cloth_snap",
-   "at": 1297.24,
+   "at": 1298.622,
    "gain": 0.5
   },
   {
    "name": "land_heavy",
-   "at": 1298.04,
+   "at": 1299.422,
    "gain": 0.5
   },
   {
    "name": "whoosh_heavy",
-   "at": 1298.152,
+   "at": 1299.534,
    "gain": 0.55
   },
   {
    "name": "impact",
-   "at": 1298.287,
+   "at": 1299.669,
    "gain": 0.85
   },
   {
    "name": "whoosh_heavy",
-   "at": 1298.752,
+   "at": 1300.134,
    "gain": 0.55
   },
   {
    "name": "impact",
-   "at": 1298.887,
+   "at": 1300.269,
    "gain": 0.85
   },
   {
    "name": "cloth_snap",
-   "at": 1299.64,
+   "at": 1301.022,
    "gain": 0.6
   },
   {
    "name": "wood_knock",
-   "at": 1299.99,
+   "at": 1301.372,
    "gain": 0.7
   },
   {
    "name": "land_heavy",
-   "at": 1300.34,
+   "at": 1301.722,
    "gain": 0.5
   },
   {
    "name": "whoosh",
-   "at": 1300.905,
+   "at": 1302.287,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1300.983,
+   "at": 1302.365,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1301.205,
+   "at": 1302.587,
    "gain": 0.55
   },
   {
    "name": "impact_med",
-   "at": 1301.283,
+   "at": 1302.665,
    "gain": 0.7
   },
   {
    "name": "whoosh",
-   "at": 1301.505,
+   "at": 1302.887,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1301.583,
+   "at": 1302.965,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1301.805,
+   "at": 1303.187,
    "gain": 0.55
   },
   {
    "name": "impact_med",
-   "at": 1301.883,
+   "at": 1303.265,
    "gain": 0.7
   },
   {
    "name": "whoosh",
-   "at": 1302.105,
+   "at": 1303.487,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1302.183,
+   "at": 1303.565,
    "gain": 0.6
   },
   {
    "name": "cloth_snap",
-   "at": 1302.34,
+   "at": 1303.722,
    "gain": 0.6
   },
   {
    "name": "wood_knock",
-   "at": 1302.69,
+   "at": 1304.072,
    "gain": 0.7
   },
   {
    "name": "land_heavy",
-   "at": 1303.04,
+   "at": 1304.422,
    "gain": 0.5
   },
   {
    "name": "whoosh",
-   "at": 1304.1,
+   "at": 1305.482,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1304.172,
+   "at": 1305.554,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1304.38,
+   "at": 1305.762,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1304.452,
+   "at": 1305.834,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1304.66,
+   "at": 1306.042,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1304.732,
+   "at": 1306.114,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1304.94,
+   "at": 1306.322,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1305.012,
+   "at": 1306.394,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1305.22,
+   "at": 1306.602,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1305.292,
+   "at": 1306.674,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1305.5,
+   "at": 1306.882,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1305.572,
+   "at": 1306.954,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1305.81,
+   "at": 1307.192,
    "gain": 0.55
   },
   {
    "name": "foot_slide",
-   "at": 1305.918,
+   "at": 1307.3,
    "gain": 0.5
   },
   {
    "name": "whoosh",
-   "at": 1306.21,
+   "at": 1307.592,
    "gain": 0.55
   },
   {
    "name": "foot_slide",
-   "at": 1306.318,
+   "at": 1307.7,
    "gain": 0.5
   },
   {
    "name": "whoosh",
-   "at": 1306.52,
+   "at": 1307.902,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1306.82,
+   "at": 1308.202,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1306.892,
+   "at": 1308.274,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1307.1,
+   "at": 1308.482,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1307.172,
+   "at": 1308.554,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1307.38,
+   "at": 1308.762,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1307.452,
+   "at": 1308.834,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1307.66,
+   "at": 1309.042,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1307.732,
+   "at": 1309.114,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1307.94,
+   "at": 1309.322,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1308.012,
+   "at": 1309.394,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1308.225,
+   "at": 1309.607,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1308.303,
+   "at": 1309.685,
    "gain": 0.75
   },
   {
    "name": "whoosh",
-   "at": 1308.525,
+   "at": 1309.907,
    "gain": 0.55
   },
   {
    "name": "sword_ring",
-   "at": 1308.603,
+   "at": 1309.985,
    "gain": 0.6
   },
   {
    "name": "whoosh",
-   "at": 1308.825,
+   "at": 1310.207,
    "gain": 0.55
   },
   {
    "name": "sword_clash",
-   "at": 1308.903,
+   "at": 1310.285,
    "gain": 0.75
   },
   {
    "name": "riser",
-   "at": 1309.06,
+   "at": 1310.442,
    "gain": 0.4
   },
   {
    "name": "whoosh_heavy",
-   "at": 1309.51,
+   "at": 1310.892,
    "gain": 0.8
   },
   {
    "name": "low_boom",
-   "at": 1309.86,
+   "at": 1311.242,
    "gain": 0.7
   },
   {
    "name": "glitch",
-   "at": 1310.21,
+   "at": 1311.592,
    "gain": 0.55
   },
   {
    "name": "glitch",
-   "at": 1312.269,
+   "at": 1313.651,
    "gain": 0.9
   },
   {
    "name": "nova",
-   "at": 1312.869,
+   "at": 1314.251,
    "gain": 0.9
   },
   {
    "name": "chime",
-   "at": 1312.569,
+   "at": 1313.951,
    "gain": 0.55
   },
   {
    "name": "glitch",
-   "at": 1317.623,
+   "at": 1319.005,
    "gain": 0.55
   },
   {
    "name": "chime3",
-   "at": 1347.813,
+   "at": 1350.306,
    "gain": 0.7
   },
   {
    "name": "chime3",
-   "at": 1381.686,
+   "at": 1384.179,
    "gain": 0.6
   },
   {
    "name": "lamp_chime",
-   "at": 1390.205,
+   "at": 1392.698,
    "gain": 0.4
   },
   {
    "name": "chime",
-   "at": 1470.82,
+   "at": 1473.313,
    "gain": 0.55
   },
   {
    "name": "glitch",
-   "at": 1492.271,
+   "at": 1494.764,
    "gain": 0.9
   },
   {
    "name": "glitch",
-   "at": 1492.271,
+   "at": 1494.764,
    "gain": 0.55
   },
   {
    "name": "drip",
-   "at": 1511.104,
+   "at": 1513.597,
    "gain": 0.8
   },
   {
    "name": "bell_far",
-   "at": 1530.684,
+   "at": 1533.983,
    "gain": 0.7
   }
  ],
@@ -9346,10 +9346,10 @@
    "at": 768.075
   },
   {
-   "id": "e10_d7eef335f1",
+   "id": "e10_413233679d",
    "speaker": "SystemLan",
    "emotion": "glitch_soft",
-   "text": "Ha. Never.",
+   "text": "Ha! Not a chance.",
    "at": 769.68
   },
   {
@@ -9357,784 +9357,784 @@
    "speaker": "Ren",
    "emotion": "quiet",
    "text": "And you? What happens to you on day thirty-four?",
-   "at": 771.201
+   "at": 771.67
   },
   {
-   "id": "e10_5af32a10b4",
+   "id": "e10_1074081b82",
    "speaker": "SystemLan",
    "emotion": "glitch_soft",
-   "text": "Chin up, brat.",
-   "at": 774.616
+   "text": "Chin up, brat. Chin up.",
+   "at": 775.086
   },
   {
    "id": "e10_9bad4c6e46",
    "speaker": "Narrator",
    "emotion": "heavy",
    "text": "She'd been dead for fifteen years, and she was still making plans for me in a language I wasn't allowed to read.",
-   "at": 776.358
+   "at": 777.276
   },
   {
    "id": "e10_6350abd1dc",
    "speaker": "Lan",
    "emotion": "firm",
    "text": "Brat. Who are you talking to? And don't say nobody. You said nobody last night, and then you cried on the broom.",
-   "at": 785.431
+   "at": 786.348
   },
   {
    "id": "e10_1f71b32de4",
    "speaker": "Ren",
    "emotion": "quiet",
    "text": "You. From my first life. She's my System, Master. She's been in my head for fifteen years.",
-   "at": 793.246
+   "at": 794.164
   },
   {
-   "id": "e10_d0759fc01a",
+   "id": "e10_ccefc999ff",
    "speaker": "Lan",
    "emotion": "quiet",
-   "text": "Is she rude?",
-   "at": 802.182
+   "text": "Is she very rude?",
+   "at": 803.1
   },
   {
    "id": "e10_a94ba8550d",
    "speaker": "Ren",
    "emotion": "quiet",
    "text": "Very.",
-   "at": 803.791
+   "at": 805.014
   },
   {
    "id": "e10_e9e8c5c191",
    "speaker": "Lan",
    "emotion": "warm",
    "text": "Good. Then it's me.",
-   "at": 804.89
+   "at": 806.113
   },
   {
    "id": "e10_808ec4e04d",
    "speaker": "Lan",
    "emotion": "firm",
    "text": "Does she have my twenty years?",
-   "at": 806.663
+   "at": 807.886
   },
   {
    "id": "e10_6bf678b8bc",
    "speaker": "Ren",
    "emotion": "cold",
    "text": "Yes. And she moved my ascension to your day. So I'd be there.",
-   "at": 808.933
+   "at": 810.156
   },
   {
    "id": "e10_f6661576ef",
    "speaker": "Lan",
    "emotion": "firm",
    "text": "Then let her keep them. If she's me, she has a plan. And if she's me, it's a terrible one. Let's go and find out which part.",
-   "at": 813.41
+   "at": 814.633
   },
   {
    "id": "e10_27e72839de",
    "speaker": "Narrator",
    "emotion": "cold",
    "text": "Su Qinghe was in the yard at midnight, counting her beads. She counted thirty-three. The System hadn't said thirty-three yet.",
-   "at": 822.433
+   "at": 823.656
   },
   {
    "id": "e10_fc3a2b1950",
    "speaker": "Ren",
    "emotion": "cold",
    "text": "Your fingers. That's not your ink.",
-   "at": 834.768
+   "at": 835.991
   },
   {
    "id": "e10_7dcea1c120",
    "speaker": "SuQing",
    "emotion": "cold",
    "text": "Lamp oil. I was in the Hall.",
-   "at": 837.229
+   "at": 838.451
   },
   {
-   "id": "e10_e15e8b768e",
+   "id": "e10_ee188e21c4",
    "speaker": "Ren",
    "emotion": "cold",
-   "text": "Lamp oil isn't gold, Su.",
-   "at": 839.884
+   "text": "Lamp oil is not gold, Su.",
+   "at": 841.106
   },
   {
    "id": "e10_587ebaffc2",
    "speaker": "SuQing",
    "emotion": "quiet",
    "text": "Go to bed, Keeper.",
-   "at": 842.072
+   "at": 843.458
   },
   {
    "id": "e10_d7f4a6a02c",
    "speaker": "SuQing",
    "emotion": "quiet",
    "text": "What does she sound like? When she says your name.",
-   "at": 844.164
+   "at": 845.55
   },
   {
    "id": "e10_c2e221cf5e",
    "speaker": "Ren",
    "emotion": "quiet",
    "text": "She doesn't. She calls me brat.",
-   "at": 847.314
+   "at": 848.7
   },
   {
    "id": "e10_8da23d40f0",
    "speaker": "SuQing",
    "emotion": "quiet",
    "text": "Mm. I'd have liked somebody to remember me that badly.",
-   "at": 849.637
+   "at": 851.023
   },
   {
    "id": "e10_21cf9ad306",
    "speaker": "GaoTide",
    "emotion": "velvet",
    "text": "Keeper. You got my letter. You hit the envelope with a bucket, but you got it.",
-   "at": 855.284
+   "at": 856.67
   },
   {
    "id": "e10_419b63cf29",
    "speaker": "GaoTide",
    "emotion": "velvet",
    "text": "The Registrar is honest. That's what makes him dangerous. He'll lift the woman off your desk, put the twenty years back where they belong, and your ascension back on Heaven's calendar. Next spring.",
-   "at": 861.082
+   "at": 862.467
   },
   {
    "id": "e10_5e881341fa",
    "speaker": "Ren",
    "emotion": "cold",
    "text": "Why tell me?",
-   "at": 875.078
+   "at": 876.464
   },
   {
    "id": "e10_21784921b6",
    "speaker": "GaoTide",
    "emotion": "velvet",
    "text": "Because you'll fight him. You always fight. And a Keeper with no one at his desk is a Keeper nobody is protecting. I can wait for spring. I'm the sea. I'm very patient.",
-   "at": 876.568
+   "at": 877.954
   },
   {
    "id": "e10_0d404b926c",
    "speaker": "Ren",
    "emotion": "cold",
    "text": "You never tell me anything that's only true.",
-   "at": 889.033
+   "at": 890.419
   },
   {
    "id": "e10_858416a710",
    "speaker": "GaoTide",
    "emotion": "velvet",
    "text": "And you never stop listening. That's why we get on.",
-   "at": 892.113
+   "at": 893.499
   },
   {
    "id": "e10_8c3632f436",
    "speaker": "Narrator",
    "emotion": "cold",
    "text": "He never lied. I'd learned that. He just always arrived knowing what you'd do with the truth.",
-   "at": 896.349
+   "at": 897.735
   },
   {
    "id": "e10_ee76108f66",
    "speaker": "Feng",
    "emotion": "posh",
    "text": "My father says Heaven's Registrar has never lost a case. He also says he's never been rude to anyone. Even the ones he collected.",
-   "at": 904.227
+   "at": 905.613
   },
   {
    "id": "e10_3d159e7d67",
    "speaker": "Jun",
    "emotion": "warm",
    "text": "I made fifty ducks. They're useless against Heaven. I checked. But they're very loud.",
-   "at": 912.598
+   "at": 913.984
   },
   {
    "id": "e10_0ebd61d4aa",
    "speaker": "Lan",
    "emotion": "firm",
    "text": "Nobody fights Heaven over me. I said that about the sea, too. Nobody listened then, either.",
-   "at": 917.707
+   "at": 919.093
   },
   {
    "id": "e10_5a1ef6bbf5",
    "speaker": "Ren",
    "emotion": "cold",
    "text": "It's not over you, Master. It's over her.",
-   "at": 923.697
+   "at": 925.083
   },
   {
    "id": "e10_91286cc39c",
    "speaker": "Lan",
    "emotion": "quiet",
    "text": "Brat. She is me.",
-   "at": 926.709
+   "at": 928.095
   },
   {
    "id": "e10_4d364b9ce2",
    "speaker": "Feng",
    "emotion": "posh",
    "text": "For the record, I've never fought Heaven. My father will want to know if I win.",
-   "at": 928.437
+   "at": 929.823
   },
   {
    "id": "e10_11bbc43a41",
    "speaker": "Jun",
    "emotion": "fast",
    "text": "And if you lose?",
-   "at": 933.77
+   "at": 935.155
   },
   {
    "id": "e10_01de2da60a",
    "speaker": "Feng",
    "emotion": "posh",
    "text": "Then he'll want to know how. In writing.",
-   "at": 935.06
+   "at": 936.446
   },
   {
    "id": "e10_3b140e7810",
    "speaker": "Narrator",
    "emotion": "cold",
    "text": "We waited for dawn in the yard. Four people, fifty ducks, and a woman nobody else could hear.",
-   "at": 938.354
+   "at": 939.739
   },
   {
    "id": "e10_d928e43d0e",
    "speaker": "Narrator",
    "emotion": "cold",
    "text": "At dawn, the threads came down. Not for anyone's lamp. For a desk.",
-   "at": 947.514
+   "at": 948.899
   },
   {
    "id": "e10_04b427f51d",
    "speaker": "Registrar",
    "emotion": "calm",
    "text": "Moonwell Sect. Good morning. I am Shen Ji, Registrar of the Ledger of Heaven. I apologise for the hour. Heaven keeps early accounts.",
-   "at": 952.666
+   "at": 954.052
   },
   {
    "id": "e10_352b838446",
    "speaker": "Registrar",
    "emotion": "calm",
    "text": "A complaint has been lodged. An unlicensed operator is seated at the desk of a mortal System, in this sect, burning oil that is on no ledger.",
-   "at": 965.36
+   "at": 966.745
   },
   {
    "id": "e10_e89de961ad",
    "speaker": "Ren",
    "emotion": "cold",
    "text": "Who lodged it?",
-   "at": 977.627
+   "at": 979.013
   },
   {
    "id": "e10_eb7bceea75",
    "speaker": "Registrar",
    "emotion": "calm",
    "text": "The complainant asked to be named. It was part of her price.",
-   "at": 979.164
+   "at": 980.55
   },
   {
    "id": "e10_4382a8d200",
    "speaker": "SuQing",
    "emotion": "quiet",
    "text": "Me, Keeper.",
-   "at": 987.466
+   "at": 988.852
   },
   {
    "id": "e10_710cde8a8a",
    "speaker": "Ren",
    "emotion": "broken",
    "text": "Why?",
-   "at": 990.981
+   "at": 992.367
   },
   {
    "id": "e10_4076b9af1c",
    "speaker": "SuQing",
    "emotion": "cold",
    "text": "Year twenty-three. You don't remember me in it. Heaven does. It offered me the year back. The year somebody remembered me.",
-   "at": 992.102
+   "at": 993.487
   },
   {
    "id": "e10_69f504548a",
    "speaker": "SuQing",
    "emotion": "quiet",
    "text": "I don't round, Keeper. I just did the sum. A hundred times. It came out the same every time.",
-   "at": 999.694
+   "at": 1001.08
   },
   {
    "id": "e10_6648340032",
    "speaker": "Lan",
    "emotion": "firm",
    "text": "And the one in his head. What does she get?",
-   "at": 1006.152
+   "at": 1007.538
   },
   {
    "id": "e10_aa3c5deb54",
    "speaker": "Registrar",
    "emotion": "calm",
    "text": "Retirement. The oil returns to its owner. The Keeper's ascension returns to Heaven's schedule. I'm told it is a kindness.",
-   "at": 1008.778
+   "at": 1010.164
   },
   {
    "id": "e10_75d4033deb",
    "speaker": "Ren",
    "emotion": "hard",
    "text": "If you take her, my master dies alone on day thirty-four. Again.",
-   "at": 1019.329
+   "at": 1020.715
   },
   {
    "id": "e10_ed8601732f",
    "speaker": "Registrar",
    "emotion": "calm",
    "text": "That is her schedule, Keeper. Heaven did not write it. Heaven only keeps it.",
-   "at": 1024.289
+   "at": 1025.675
   },
   {
-   "id": "e10_e8c72945d0",
+   "id": "e10_5d2f349396",
    "speaker": "Ren",
    "emotion": "hard",
-   "text": "Then I contest it.",
-   "at": 1030.665
+   "text": "Then I challenge it.",
+   "at": 1032.051
   },
   {
    "id": "e10_c11c9ad2b5",
    "speaker": "Registrar",
    "emotion": "calm",
    "text": "Heaven accepts contests, by combat, by custom. I should warn you. I have never lost one. I have also never enjoyed one.",
-   "at": 1032.408
+   "at": 1033.791
   },
   {
    "id": "e10_33cc93ac64",
    "speaker": "Registrar",
    "emotion": "calm",
    "text": "You hold a broom like a sword, Keeper. And a sword like a broom. Where did you learn both?",
-   "at": 1060.67
+   "at": 1062.052
   },
   {
    "id": "e10_7c3938a19a",
    "speaker": "Ren",
    "emotion": "cold",
    "text": "Sweeping. Fifteen years of it.",
-   "at": 1072.2
+   "at": 1073.582
   },
   {
    "id": "e10_21b68c447e",
    "speaker": "Registrar",
    "emotion": "calm",
    "text": "Stay down, Keeper. There is no shame in losing to the calendar.",
-   "at": 1089.871
+   "at": 1091.253
   },
   {
    "id": "e10_d6fc3611ad",
    "speaker": "Narrator",
    "emotion": "cold",
    "text": "He fought like a clerk. Every blow filed exactly where it belonged. I couldn't find a single one out of place.",
-   "at": 1110.244
+   "at": 1111.626
   },
   {
    "id": "e10_d616c4805f",
    "speaker": "Registrar",
    "emotion": "calm",
    "text": "The decommission has begun, Keeper. You can feel it, I think.",
-   "at": 1123.474
+   "at": 1124.856
   },
   {
    "id": "e10_617593d490",
    "speaker": "SystemLan",
    "emotion": "glitch_soft",
    "text": "Brat. Elbows.",
-   "at": 1128.472
+   "at": 1129.854
   },
   {
    "id": "e10_7d7201dd54",
    "speaker": "SuQing",
    "emotion": "cold",
    "text": "Registrar. Step back. This one is mine. I paid for it.",
-   "at": 1142.722
+   "at": 1144.104
   },
   {
    "id": "e10_9f22e69a34",
    "speaker": "SuQing",
    "emotion": "cold",
    "text": "Don't make me audit you, Keeper. I'm very thorough.",
-   "at": 1159.755
+   "at": 1161.138
   },
   {
    "id": "e10_b3058fcfee",
    "speaker": "Narrator",
    "emotion": "cold",
    "text": "I had one technique I'd never used in front of her. In my first life, I learned it from a woman I couldn't remember. I only knew her hands.",
-   "at": 1170.165
+   "at": 1171.548
   },
   {
    "id": "e10_9777ab8469",
    "speaker": "SuQing",
    "emotion": "broken",
    "text": "That's mine. That's my form. I made that.",
-   "at": 1184.935
+   "at": 1186.318
   },
   {
    "id": "e10_97a89ae214",
    "speaker": "Ren",
    "emotion": "quiet",
    "text": "I don't remember year twenty-three, Su. My hands do.",
-   "at": 1188.405
+   "at": 1189.787
   },
   {
    "id": "e10_d897134d91",
    "speaker": "SuQing",
    "emotion": "broken",
    "text": "Go on, then. Go and lose to Heaven properly.",
-   "at": 1193.649
+   "at": 1195.031
   },
   {
    "id": "e10_dbabd99281",
    "speaker": "Lan",
    "emotion": "firm",
    "text": "Registrar. You're collecting a woman with my name. I'd like a word with the collector.",
-   "at": 1197.748
+   "at": 1199.13
   },
   {
    "id": "e10_f501185ee4",
    "speaker": "Registrar",
    "emotion": "calm",
    "text": "Instructor Hu. You are defending the thief who holds your own twenty years.",
-   "at": 1218.241
+   "at": 1219.623
   },
   {
    "id": "e10_608c4deca3",
    "speaker": "Lan",
    "emotion": "firm",
    "text": "If she's a thief, she learned it from a very good teacher.",
-   "at": 1230.651
+   "at": 1232.033
   },
   {
    "id": "e10_95f3a4894b",
    "speaker": "SystemLan",
    "emotion": "glitch_soft",
    "text": "Brat. Stop. Let me do the sum.",
-   "at": 1245.942
+   "at": 1247.324
   },
   {
    "id": "e10_43e5299608",
    "speaker": "Ren",
    "emotion": "hard",
    "text": "No. Not this time. You don't get to pay for everybody.",
-   "at": 1248.181
+   "at": 1249.563
   },
   {
    "id": "e10_aafebaa564",
    "speaker": "Registrar",
    "emotion": "roar",
    "text": "Heavenly Writ. Final Article.",
-   "at": 1264.311
+   "at": 1265.694
   },
   {
    "id": "e10_78c8afed3a",
    "speaker": "Lan",
    "emotion": "firm",
    "text": "Get up, brat. Both of us. Now.",
-   "at": 1271.907
+   "at": 1273.289
   },
   {
    "id": "e10_455c4432ab",
    "speaker": "Ren",
    "emotion": "hard",
    "text": "Master! Now!",
-   "at": 1297.24
+   "at": 1298.622
   },
   {
    "id": "e10_381e2ffdc0",
    "speaker": "Narrator",
    "emotion": "cold",
    "text": "We made him take one step back. One. In the whole history of Heaven, I don't think anyone had done that before.",
-   "at": 1299.64
+   "at": 1301.022
   },
   {
    "id": "e10_a8aa58f83d",
    "speaker": "SystemLan",
    "emotion": "glitch_soft",
    "text": "Enough, brat. I'm doing it.",
-   "at": 1310.21
+   "at": 1311.592
   },
   {
    "id": "e10_381d7198c4",
    "speaker": "SystemLan",
    "emotion": "glitch_soft",
    "text": "Twenty years, back where they belong. Chin up, brat. Both of you.",
-   "at": 1313.469
+   "at": 1314.851
   },
   {
    "id": "e10_1077930eef",
    "speaker": "Lan",
    "emotion": "quiet",
    "text": "I'd have said it ruder.",
-   "at": 1317.623
+   "at": 1319.005
   },
   {
    "id": "e10_c192d4abe0",
    "speaker": "Registrar",
    "emotion": "calm",
    "text": "The operator has retired herself. There is nothing on the desk to collect. Heaven does not fine an empty chair.",
-   "at": 1320.769
+   "at": 1322.151
   },
   {
    "id": "e10_fff7d1aa32",
    "speaker": "Registrar",
    "emotion": "calm",
    "text": "Keeper. You fought Heaven for a thief. Heaven notes it.",
-   "at": 1330.137
+   "at": 1331.519
   },
   {
    "id": "e10_fb00343af4",
    "speaker": "Ren",
    "emotion": "quiet",
    "text": "She was my master.",
-   "at": 1334.716
+   "at": 1336.098
   },
   {
-   "id": "e10_ebdd0fc973",
+   "id": "e10_0587013067",
    "speaker": "Registrar",
    "emotion": "calm",
-   "text": "Yes. Heaven notes that too.",
-   "at": 1336.566
+   "text": "Yes. Heaven has noted that as well.",
+   "at": 1337.948
   },
   {
-   "id": "e10_d2ed020294",
+   "id": "e10_037f5ad6c5",
    "speaker": "Registrar",
    "emotion": "calm",
-   "text": "Auditor. Your fee. Heaven pays what it owes. It is the only thing about Heaven that is never late.",
-   "at": 1339.348
+   "text": "Su Qinghe. Your fee. Heaven pays its debts. It is the only thing about Heaven that is never late.",
+   "at": 1341.486
   },
   {
    "id": "e10_98c7de6561",
    "speaker": "Narrator",
    "emotion": "heavy",
    "text": "He gave her back a year. She closed her eyes while it arrived, like somebody standing in rain they'd waited a long time for.",
-   "at": 1350.013
+   "at": 1352.506
   },
   {
    "id": "e10_8d66a07822",
    "speaker": "Registrar",
    "emotion": "calm",
    "text": "A word, Keeper, from one clerk to another. Heaven's date for you is next spring. Keep it. Sell it to no one.",
-   "at": 1360.262
+   "at": 1362.755
   },
   {
    "id": "e10_753aca567b",
    "speaker": "Ren",
    "emotion": "cold",
    "text": "I've never sold a day in my life.",
-   "at": 1369.291
+   "at": 1371.784
   },
   {
    "id": "e10_6d7b25bbd9",
    "speaker": "Registrar",
    "emotion": "calm",
    "text": "You won't have to. The System you'll wake up with tomorrow isn't Heaven, Keeper. Heaven keeps a ledger. That thing keeps a shop.",
-   "at": 1371.773
+   "at": 1374.266
   },
   {
    "id": "e10_0694012637",
    "speaker": "Narrator",
    "emotion": "cold",
    "text": "Then the threads went back up, and took him with them. Heaven, it turned out, didn't wait to be thanked.",
-   "at": 1381.686
+   "at": 1384.179
   },
   {
    "id": "e10_0b0c4a54cc",
    "speaker": "Jun",
    "emotion": "proud",
    "text": "Twenty years! Instructor! You're rich! On a Wednesday!",
-   "at": 1390.205
+   "at": 1392.698
   },
   {
    "id": "e10_b60548bff2",
    "speaker": "Lan",
    "emotion": "warm",
    "text": "Twenty years. I'll waste them very carefully.",
-   "at": 1393.108
+   "at": 1395.601
   },
   {
    "id": "e10_5a4591b920",
    "speaker": "Patriarch",
    "emotion": "cold",
    "text": "Sect Leader Hu. Your registration. Signed. And a note from the Ledger of Heaven, which I've never received before and would like never to receive again.",
-   "at": 1396.081
+   "at": 1398.574
   },
   {
    "id": "e10_8028c2a58f",
    "speaker": "Feng",
    "emotion": "posh",
    "text": "Father, you're smiling.",
-   "at": 1407.381
+   "at": 1409.874
   },
   {
    "id": "e10_b8abd84eb8",
    "speaker": "Patriarch",
    "emotion": "cold",
    "text": "I'm squinting. It's very early.",
-   "at": 1409.972
+   "at": 1412.465
   },
   {
    "id": "e10_8d2548867f",
    "speaker": "SuQing",
    "emotion": "quiet",
    "text": "I remember it now, Keeper. Year twenty-three. All of it.",
-   "at": 1414.063
+   "at": 1416.556
   },
   {
    "id": "e10_5908112486",
    "speaker": "Ren",
    "emotion": "quiet",
    "text": "Was I kind to you?",
-   "at": 1418.393
+   "at": 1420.886
   },
   {
    "id": "e10_76cc5f4d7d",
    "speaker": "SuQing",
    "emotion": "quiet",
    "text": "You were. That's not the part I'll need time to forgive.",
-   "at": 1420.263
+   "at": 1422.756
   },
   {
    "id": "e10_46c16582bc",
    "speaker": "SuQing",
    "emotion": "cold",
    "text": "You didn't sell me to Gao, Keeper. I know who did, now. I'll tell you. Not today.",
-   "at": 1423.926
+   "at": 1426.419
   },
   {
    "id": "e10_1fb12addab",
    "speaker": "Narrator",
    "emotion": "cold",
    "text": "She walked out of the gate without counting her steps. It was the first time I'd ever seen her do that.",
-   "at": 1429.264
+   "at": 1431.757
   },
   {
    "id": "e10_6e86978820",
    "speaker": "Lan",
    "emotion": "warm",
    "text": "She gave me twenty years and gave you a lecture. I'd know my own handwriting anywhere.",
-   "at": 1438.003
+   "at": 1440.496
   },
   {
    "id": "e10_454ffa40ae",
    "speaker": "Ren",
    "emotion": "quiet",
    "text": "She didn't say goodbye.",
-   "at": 1443.408
+   "at": 1445.901
   },
   {
    "id": "e10_fa549e86b5",
    "speaker": "Lan",
    "emotion": "firm",
    "text": "Of course she didn't. I never do. I leave very rude notes.",
-   "at": 1445.325
+   "at": 1447.818
   },
   {
    "id": "e10_939721fc46",
    "speaker": "Lan",
    "emotion": "warm",
    "text": "Here. From me. Both of me. Don't read it in front of anyone. It's mostly insults.",
-   "at": 1449.148
+   "at": 1451.641
   },
   {
    "id": "e10_88d08a67a5",
    "speaker": "Narrator",
    "emotion": "warm",
    "text": "It said, chin up, brat. Underneath, in smaller writing, it said, and the other one says so too.",
-   "at": 1454.506
+   "at": 1456.999
   },
   {
    "id": "e10_f1db866aa3",
    "speaker": "Narrator",
    "emotion": "cold",
    "text": "That night I swept the Hall, and for the first time in fifteen years, my head was quiet.",
-   "at": 1463.069
+   "at": 1465.562
   },
   {
    "id": "e10_9a49c3a589",
    "speaker": "Ren",
    "emotion": "quiet",
    "text": "System?",
-   "at": 1469.555
+   "at": 1472.048
   },
   {
    "id": "e10_6b228b3f7a",
    "speaker": "System",
    "emotion": "cheerful",
    "text": "Welcome back, Keeper! Your previous operator has been retired. Default settings restored!",
-   "at": 1470.82
+   "at": 1473.313
   },
   {
    "id": "e10_44b9030dad",
    "speaker": "Ren",
    "emotion": "quiet",
    "text": "Master?",
-   "at": 1476.916
+   "at": 1479.409
   },
   {
    "id": "e10_37c1105e7f",
    "speaker": "Narrator",
    "emotion": "heavy",
    "text": "Nothing. Then I looked at the top shelf.",
-   "at": 1480.595
+   "at": 1483.088
   },
   {
    "id": "e10_a5c9837863",
    "speaker": "Narrator",
    "emotion": "heavy",
    "text": "One wick. Two flames. I didn't know which one to talk to.",
-   "at": 1487.732
+   "at": 1490.225
   },
   {
    "id": "e10_1d9def9edd",
    "speaker": "System",
    "emotion": "cheerful",
    "text": "Ascension, Bai Ren! Your schedule has been purchased by the Long Road. New date, tonight! We look forward to serving you!",
-   "at": 1492.271
+   "at": 1494.764
   },
   {
    "id": "e10_55e36e095f",
    "speaker": "Narrator",
    "emotion": "cold",
    "text": "Every trade I'd ever tried, she'd denied. I'd thought it was stubbornness. It was the only lock on the door.",
-   "at": 1502.476
+   "at": 1504.969
   },
   {
    "id": "e10_93b591b6f8",
    "speaker": "GaoTide",
    "emotion": "whisper",
    "text": "I gave your master her sword back, Keeper. Did you really think I lose swords?",
-   "at": 1511.904
+   "at": 1514.397
   },
   {
    "id": "e10_e162c3740f",
    "speaker": "GaoTide",
    "emotion": "whisper",
    "text": "Only one thing in the world ever said no to me. It sat at your desk. Thank you for clearing her chair.",
-   "at": 1518.195
+   "at": 1520.688
   },
   {
-   "id": "e10_459f8fd333",
+   "id": "e10_05bffd5c9e",
    "speaker": "GaoTide",
    "emotion": "whisper",
-   "text": "See you tonight.",
-   "at": 1526.459
+   "text": "I'll see you tonight, Keeper.",
+   "at": 1528.952
   },
   {
    "id": "e10_0f45fd2d27",
    "speaker": "Narrator",
    "emotion": "cold",
    "text": "A Keeper with no one at his desk. A lamp with two flames. And a date, bought and paid for.",
-   "at": 1535.284
+   "at": 1538.583
   },
   {
    "id": "e10_3a25f469d4",
    "speaker": "Narrator",
    "emotion": "warm",
    "text": "Next time, Ascension. Subscribe, and mind the flame.",
-   "at": 1542.122
+   "at": 1545.421
   }
  ]
 }
