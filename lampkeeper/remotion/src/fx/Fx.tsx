@@ -313,6 +313,11 @@ export const Subtitle: React.FC<{text: string; speaker: string; opacity: number;
     GuSheng: '#e8c8ff',
     MoShou: '#cfe4ee',
     Registrar: '#f0d890',
+    Demon: '#ff6a7a',
+    SystemDemon: '#ff9aa6',
+    YeHua: '#d8a8e0',
+    HeiLang: '#e8b878',
+    Nangong: '#a8c8ff',
     SystemLan: '#ffc0b4',
   };
   if (!text || opacity <= 0.01) return null;

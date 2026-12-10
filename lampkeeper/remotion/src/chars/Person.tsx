@@ -92,6 +92,9 @@ export type Look = {
   foxMask?: boolean; // Yin Yu, mask pushed up on the head
   officialHat?: string; // the Registrar: black winged court cap (band colour)
   scar?: boolean; // small cheek scar (Hu Lan)
+  scraped?: boolean; // the Heavenly Demon (ep11): pale erasure scratches across the face, where Heaven scraped his name
+  demonCrown?: string; // the Heavenly Demon / his successor: small black topknot crown with a crimson flame bead
+  markRed?: string; // the Seat's mark on the forehead (a thin flame) — Ren after the inheritance
   stubble?: boolean; // Wu Shen
   freckles?: boolean; // Lu Jun
   talismans?: boolean; // Lu Jun's paper talismans in the sash
@@ -433,6 +436,22 @@ const Head: React.FC<{pose: RenPose; t: number; windAmt: number}> = ({pose, t, w
         </g>
       )}
       {L.scar && <path d="M30,14 L38,22" stroke="#b05a5a" strokeWidth={2.4} strokeLinecap="round" />}
+      {L.demonCrown && (
+        <g>
+          <path d="M-22,-112 L-26,-140 L-10,-128 L0,-148 L10,-128 L26,-140 L22,-112 Z" fill="#14090c" {...ink} strokeWidth={2.4} />
+          <path d="M0,-140 C5,-132 5,-126 0,-122 C-5,-126 -5,-132 0,-140 Z" fill={L.demonCrown} opacity={0.75 + 0.25 * Math.sin(sway(3) * 3)} />
+          <path d="M-30,-110 L30,-110" stroke={L.demonCrown} strokeWidth={4} />
+        </g>
+      )}
+      {L.markRed && <path d="M0,-58 C4,-50 4,-44 0,-38 C-4,-44 -4,-50 0,-58 Z" fill={L.markRed} stroke="#3a0a12" strokeWidth={1.4} />}
+      {L.scraped && (
+        <g stroke="#f4ece2" strokeLinecap="round" opacity={0.55}>
+          <path d="M-52,-30 L44,-40" strokeWidth={5} />
+          <path d="M-46,-14 L50,-22" strokeWidth={3} />
+          <path d="M-40,30 L40,22" strokeWidth={4} />
+          <path d="M-30,44 L20,40" strokeWidth={2.5} />
+        </g>
+      )}
       {L.freckles && (
         <g fill="#b9715a" opacity={0.7}>
           {[[-24, 14], [-18, 18], [-28, 20], [26, 14], [32, 18]].map(([fx, fy], i) => (

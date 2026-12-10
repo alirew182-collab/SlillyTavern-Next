@@ -268,7 +268,7 @@ export const Overlays: React.FC<{s: SceneData; f: number; st: Record<string, Act
     {s.events
       .filter((e) => e.k === 'sys' && !hideSys && f >= e.f && f < e.f + (e.d as number))
       .map((e, i) => (
-        <SystemWindow key={`s${i}`} title={e.title as string} lines={e.lines as string[]} age={f - e.f} dur={e.d as number} glitch={e.glitch as boolean} x={1380} y={230} w={820} scale={0.9} />
+        <SystemWindow key={`s${i}`} title={e.title as string} lines={e.lines as string[]} age={f - e.f} dur={e.d as number} glitch={e.glitch as boolean} theme={e.theme as string | undefined} x={1380} y={230} w={820} scale={0.9} />
       ))}
     {s.events
       .filter((e) => e.k === 'lamp' && !hideLamp && f >= e.f && f < e.f + (e.d as number))

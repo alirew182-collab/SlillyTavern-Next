@@ -940,6 +940,241 @@ export const Insert: React.FC<{what: string; age: number; dur: number}> = ({what
         </AbsoluteFill>
       );
     }
+    case 'nameless_lamp': {
+      // the lowest shelf of the Hall: one lamp with a blank tag; a Keeper's hand pours oil; the flame has a dark heart
+      const pour = clamp((age - 20) / 40, 0, 1) * (1 - clamp((age - dur + 30) / 20, 0, 1));
+      const fl = 1 + 0.06 * Math.sin(t * 9);
+      return (
+        <AbsoluteFill style={{background: '#0a0806'}}>
+          <Push k={k} from={1.02} to={1.14}>
+            {svg(
+              <>
+                <rect x={-200} y={640} width={2320} height={40} fill="#3a2414" stroke="#120a06" strokeWidth={5} />
+                {[360, 620, 1300, 1560].map((x, i) => (
+                  <g key={x} transform={`translate(${x},640)`} opacity={0.55}>
+                    <path d="M-30,0 L30,0 L38,40 L-38,40 Z" fill="#5a3418" />
+                    <circle cx={0} cy={-30} r={50} fill={P.amber} opacity={0.18} />
+                    <path d="M0,-70 C12,-46 12,-20 0,-6 C-12,-20 -12,-46 0,-70 Z" fill={P.amber} />
+                    <rect x={-50} y={44} width={100} height={36} fill="#f1e6cc" />
+                    <text x={0} y={70} textAnchor="middle" fontFamily={FONT.brush} fontSize={22} fill="#3a1f0f">{['Jun', 'Feng', 'Qiao', 'Lan'][i]}</text>
+                  </g>
+                ))}
+                <g transform="translate(960,640)">
+                  <path d="M-46,0 L46,0 L58,60 L-58,60 Z" fill="#2a1a10" stroke="#000" strokeWidth={4} />
+                  <circle cx={0} cy={-50} r={90} fill={P.amber} opacity={0.14} />
+                  <g transform={`scale(1,${fl})`}>
+                    <path d="M0,-130 C22,-90 22,-40 0,-10 C-22,-40 -22,-90 0,-130 Z" fill={P.amber} />
+                    <path d="M0,-96 C10,-70 10,-44 0,-26 C-10,-44 -10,-70 0,-96 Z" fill="#1a0a0e" />
+                  </g>
+                  <rect x={-80} y={70} width={160} height={52} fill="#f1e6cc" stroke="#3a1f0f" strokeWidth={4} />
+                </g>
+                {pour > 0 && (
+                  <g transform={`translate(${1180 - pour * 60},${380 - pour * 20}) rotate(${-30 * pour})`}>
+                    <path d="M-70,-30 L60,-30 Q90,0 60,30 L-70,30 Z" fill="#c8a060" stroke="#2a1a12" strokeWidth={4} />
+                    <path d="M60,0 L110,-6" stroke="#c8a060" strokeWidth={10} strokeLinecap="round" />
+                    <path d={`M110,-4 Q${120 - pour * 30},${120} ${-220 + 0},${200}`} stroke="#e8c060" strokeWidth={4} fill="none" opacity={0.8 * pour} />
+                  </g>
+                )}
+              </>,
+            )}
+          </Push>
+        </AbsoluteFill>
+      );
+    }
+    case 'alliance_law': {
+      // the Martial Alliance's founding code: the first article, and above it one line scraped away
+      return (
+        <AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 45%, #2a2418 0%, #070604 75%)'}}>
+          <Push k={k} from={1.02} to={1.1}>
+            {svg(
+              <>
+                <rect x={460} y={150} width={1000} height={770} fill="#ece2c8" stroke="#6a5030" strokeWidth={6} />
+                <text x={960} y={235} textAnchor="middle" fontFamily={FONT.brush} fontSize={58} fill="#3a1f0f">THE MARTIAL ALLIANCE</text>
+                <text x={960} y={285} textAnchor="middle" fontFamily={FONT.brush} fontSize={38} fill="#6a5030">Founding Code · Year One</text>
+                <rect x={540} y={320} width={840} height={56} rx={8} fill="#cfc4a6" />
+                <path d="M550,338 L1370,334 M556,358 L1364,362" stroke="#f6f0e0" strokeWidth={7} opacity={0.8} />
+                <text x={540} y={450} fontFamily={FONT.brush} fontSize={46} fill="#3a1f0f" opacity={clamp((age - 14) / 10, 0, 1)}>ARTICLE ONE.</text>
+                <text x={540} y={530} fontFamily={FONT.brush} fontSize={46} fill="#9a1e1a" opacity={clamp((age - 26) / 10, 0, 1)}>No Keeper of Lamps shall ever</text>
+                <text x={540} y={600} fontFamily={FONT.brush} fontSize={46} fill="#9a1e1a" opacity={clamp((age - 34) / 10, 0, 1)}>cultivate the black flame.</text>
+                <text x={540} y={700} fontFamily={FONT.brush} fontSize={34} fill="#6a5030" opacity={clamp((age - 46) / 10, 0, 1)}>(The reason is not to be recorded.)</text>
+                <circle cx={1330} cy={830} r={50} fill="#b0281c" opacity={0.85} />
+                <text x={1330} y={850} textAnchor="middle" fontFamily="LKCinzel" fontWeight={700} fontSize={52} fill="#f8e8d0">盟</text>
+              </>,
+            )}
+          </Push>
+        </AbsoluteFill>
+      );
+    }
+    case 'gao_note': {
+      // a wet slip of paper, the sea's handwriting
+      return (
+        <AbsoluteFill style={{background: '#04121a'}}>
+          <Push k={k} from={1.03} to={1.12}>
+            {svg(
+              <>
+                <rect x={600} y={260} width={720} height={460} fill="#cfdcdc" stroke="#2a4a52" strokeWidth={6} transform="rotate(-3 960 490)" />
+                {Array.from({length: 7}, (_, i) => (
+                  <circle key={i} cx={640 + rand(i * 7) * 640} cy={290 + rand(i * 3) * 400} r={14 + rand(i) * 22} fill="#9fc0c8" opacity={0.35} />
+                ))}
+                <text x={960} y={420} textAnchor="middle" fontFamily={FONT.brush} fontSize={58} fill="#0e3a4a" opacity={clamp((age - 8) / 10, 0, 1)}>Bright lamps go up.</text>
+                <text x={960} y={510} textAnchor="middle" fontFamily={FONT.brush} fontSize={58} fill="#0e3a4a" opacity={clamp((age - 22) / 10, 0, 1)}>Dark ones fall.</text>
+                <text x={960} y={620} textAnchor="middle" fontFamily={FONT.brush} fontSize={46} fill="#2a6a7a" opacity={clamp((age - 40) / 10, 0, 1)}>Choose. — G.</text>
+              </>,
+            )}
+          </Push>
+        </AbsoluteFill>
+      );
+    }
+    case 'meridian_scan': {
+      // the System's scan: Ren's meridian map beside a deleted record's; the two traces slide together and match
+      const m = clamp((age - 30) / (dur * 0.5), 0, 1);
+      const sil = 'M0,-330 C36,-330 50,-300 50,-270 C50,-236 30,-214 22,-206 L22,-190 C70,-182 104,-166 112,-120 L136,40 C138,58 116,62 110,44 L84,-90 L72,-90 L76,60 L92,290 C94,310 66,312 62,292 L20,90 L-20,90 L-62,292 C-66,312 -94,310 -92,290 L-76,60 L-72,-90 L-84,-90 L-110,44 C-116,62 -138,58 -136,40 L-112,-120 C-104,-166 -70,-182 -22,-190 L-22,-206 C-30,-214 -50,-236 -50,-270 C-50,-300 -36,-330 0,-330 Z';
+      const body = (x: number, col: string, label: string, scraped: boolean) => (
+        <g transform={`translate(${x},560) scale(0.95)`}>
+          <path d={sil} fill={col} opacity={0.12} stroke={col} strokeWidth={4} />
+          {/* the channels: governing vessel, two arm meridians, two leg meridians */}
+          <path d="M0,-300 C14,-220 -14,-140 0,-60 C14,20 -12,60 0,90" stroke={col} strokeWidth={4} fill="none" strokeDasharray="12 7" strokeDashoffset={-t * 40} />
+          <path d="M-8,-170 C-60,-150 -96,-90 -110,20 M8,-170 C60,-150 96,-90 110,20" stroke={col} strokeWidth={3} fill="none" strokeDasharray="10 8" strokeDashoffset={-t * 40} />
+          <path d="M-10,80 C-30,160 -50,220 -72,284 M10,80 C30,160 50,220 72,284" stroke={col} strokeWidth={3} fill="none" strokeDasharray="10 8" strokeDashoffset={-t * 40} />
+          {[[0, -270], [0, -170], [0, -60], [0, 40], [-104, 0], [104, 0], [-60, 230], [60, 230]].map(([px, py], i) => (
+            <circle key={i} cx={px} cy={py} r={(i === 3 ? 20 : 11) + 3 * Math.sin(t * 4 + i)} fill={col} opacity={0.85} />
+          ))}
+          <rect x={-170} y={316} width={340} height={50} fill="#0c0709" stroke={col} strokeWidth={3} />
+          <text x={0} y={352} textAnchor="middle" fontFamily={FONT.sub} fontWeight={700} fontSize={28} fill={col}>{label}</text>
+          {scraped && <path d="M-160,334 L160,330 M-150,350 L150,354" stroke="#e9e2d4" strokeWidth={6} opacity={0.7} />}
+        </g>
+      );
+      return (
+        <AbsoluteFill style={{background: '#0a0507'}}>
+          <Push k={k} from={1.0} to={1.06}>
+            {svg(
+              <>
+                {Array.from({length: 18}, (_, i) => (
+                  <line key={i} x1={0} y1={i * 64} x2={1920} y2={i * 64} stroke="#3a1a22" strokeWidth={1} />
+                ))}
+                {body(lerp(600, 940, m), '#ffb347', 'BAI REN', false)}
+                <g opacity={0.85}>{body(lerp(1320, 980, m), '#ff2a4a', 'DELETED RECORD', true)}</g>
+                <text x={960} y={190} textAnchor="middle" fontFamily={FONT.sub} fontWeight={700} fontSize={44} fill={m > 0.95 ? '#ff4a5e' : '#f2e6dc'}>
+                  {m > 0.95 ? 'MATCH: 100%' : `MATCH: ${Math.floor(m * 97)}%`}
+                </text>
+              </>,
+            )}
+          </Push>
+        </AbsoluteFill>
+      );
+    }
+    case 'black_wave': {
+      // a map of the Murim: across the mountains, hidden lamps light black, one after another
+      return (
+        <AbsoluteFill style={{background: '#0c0a08'}}>
+          <Push k={k} from={1.0} to={1.12}>
+            {svg(
+              <>
+                <rect x={260} y={100} width={1400} height={880} fill="#d8ccb0" stroke="#4a3a24" strokeWidth={8} />
+                {Array.from({length: 9}, (_, i) => (
+                  <path key={i} d={`M${300 + i * 150},${820 - rand(i) * 120} l70,-${160 + rand(i * 3) * 160} l70,${160 + rand(i * 3) * 160} Z`} fill="#b8aa8a" stroke="#4a3a24" strokeWidth={4} />
+                ))}
+                <path d="M300,560 C600,520 800,700 1100,620 C1350,560 1500,640 1640,600" stroke="#6a8aa0" strokeWidth={10} fill="none" />
+                <text x={960} y={215} textAnchor="middle" fontFamily={FONT.brush} fontSize={52} fill="#3a2a14">THE MURIM</text>
+                {Array.from({length: 24}, (_, i) => {
+                  const on = clamp((age - 10 - i * 4) / 6, 0, 1);
+                  const x = 340 + rand(i * 13) * 1240;
+                  const y = 260 + rand(i * 17) * 640;
+                  return (
+                    <g key={i} transform={`translate(${x},${y}) scale(${on})`}>
+                      <circle r={26} fill="#ff2a4a" opacity={0.3} />
+                      <circle r={10} fill="#0a0406" stroke="#ff2a4a" strokeWidth={3} />
+                    </g>
+                  );
+                })}
+                <g transform="translate(960,560)">
+                  <circle r={34 + 6 * Math.sin(t * 4)} fill="none" stroke="#ffb347" strokeWidth={5} />
+                  <text y={-50} textAnchor="middle" fontFamily={FONT.brush} fontSize={36} fill="#3a1f0f">Moonwell</text>
+                </g>
+              </>,
+            )}
+          </Push>
+        </AbsoluteFill>
+      );
+    }
+    case 'hunt_edict': {
+      return (
+        <AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 45%, #2a1a10 0%, #070402 75%)'}}>
+          <Push k={k} from={1.02} to={1.1}>
+            {svg(
+              <>
+                <rect x={500} y={110} width={920} height={740} fill="#f4ecd8" stroke="#8a1a14" strokeWidth={8} />
+                <text x={960} y={220} textAnchor="middle" fontFamily={FONT.brush} fontSize={70} fill="#8a1a14">DEMON-HUNT EDICT</text>
+                {['All who carry the black flame', 'are to be put down on sight.', 'Their halls burned. Their lamps', 'broken. Their names not recorded.'].map((l, i) => (
+                  <text key={i} x={960} y={350 + i * 84} textAnchor="middle" fontFamily={FONT.brush} fontSize={46} fill="#2a1a10" opacity={clamp((age - 10 - i * 8) / 10, 0, 1)}>{l}</text>
+                ))}
+                <text x={960} y={750} textAnchor="middle" fontFamily={FONT.brush} fontSize={40} fill="#6a4a30">— The Martial Alliance</text>
+                <circle cx={1310} cy={770} r={54} fill="#b0281c" />
+                <text x={1310} y={792} textAnchor="middle" fontFamily="LKCinzel" fontWeight={700} fontSize={56} fill="#f8e8d0">盟</text>
+              </>,
+            )}
+          </Push>
+        </AbsoluteFill>
+      );
+    }
+    case 'chalk_feather': {
+      // on the sanctuary's hidden path, a small chalk feather at every turn: the Night Courier's delivery mark
+      return (
+        <AbsoluteFill style={{background: '#100a0c'}}>
+          <Push k={k} from={1.04} to={1.16} ox={-30}>
+            {svg(
+              <>
+                <rect x={-200} y={0} width={2320} height={1200} fill="#2a1e22" />
+                {Array.from({length: 14}, (_, i) => (
+                  <path key={i} d={`M${-100 + i * 160},${rand(i) * 300} l${80 + rand(i * 3) * 60},${600 + rand(i * 5) * 300}`} stroke="#1a1014" strokeWidth={8} />
+                ))}
+                {[[520, 520, 1], [1020, 420, 1.3], [1520, 600, 0.9]].map(([x, y, s], i) => (
+                  <g key={i} transform={`translate(${x},${y}) scale(${s}) rotate(-20)`} opacity={clamp((age - 8 - i * 14) / 8, 0, 1)}>
+                    <path d="M0,-90 C40,-60 50,10 0,90 C-50,10 -40,-60 0,-90 Z" fill="none" stroke="#f4f1ea" strokeWidth={6} />
+                    <path d="M0,-80 L0,100" stroke="#f4f1ea" strokeWidth={5} />
+                    {[-50, -20, 10, 40].map((yy) => (
+                      <path key={yy} d={`M0,${yy} l26,-18 M0,${yy} l-26,-18`} stroke="#f4f1ea" strokeWidth={3} />
+                    ))}
+                  </g>
+                ))}
+              </>,
+            )}
+          </Push>
+        </AbsoluteFill>
+      );
+    }
+    case 'erasure_petition': {
+      // the petition that had the Heavenly Demon scraped from Heaven's Ledger — nine founders' seals; the first is Moonwell's
+      const seals = ['MOONWELL', 'IRON CRANE', 'NANGONG', 'AZURE TIDE', 'MOUNT HUA', 'WUDANG', 'SHAOLIN', 'EMEI', 'KUNLUN'];
+      return (
+        <AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 40%, #2a2210 0%, #060504 75%)'}}>
+          <Push k={k} from={1.0} to={1.07}>
+            {svg(
+              <>
+                <rect x={380} y={140} width={1160} height={800} fill="#efe4c6" stroke="#8a6a3a" strokeWidth={8} />
+                <text x={960} y={215} textAnchor="middle" fontFamily={FONT.brush} fontSize={50} fill="#3a1f0f">PETITION TO THE LEDGER OF HEAVEN</text>
+                <text x={960} y={275} textAnchor="middle" fontFamily={FONT.brush} fontSize={40} fill="#3a1f0f">that the name of</text>
+                <rect x={760} y={292} width={400} height={52} fill="#cfc4a6" />
+                <path d="M770,308 L1150,304 M774,328 L1146,332" stroke="#f6f0e0" strokeWidth={8} />
+                <text x={960} y={395} textAnchor="middle" fontFamily={FONT.brush} fontSize={40} fill="#3a1f0f">be scraped from every record, forever.</text>
+                {seals.map((n, i) => {
+                  const x = 470 + (i % 3) * 360;
+                  const y = 490 + Math.floor(i / 3) * 145;
+                  const first = i === 0;
+                  return (
+                    <g key={n} transform={`translate(${x},${y})`} opacity={clamp((age - 20 - i * 5) / 8, 0, 1)}>
+                      <circle cx={0} cy={0} r={first ? 46 : 38} fill="#b0281c" opacity={first ? 1 : 0.75} />
+                      <text x={60} y={14} fontFamily={FONT.brush} fontSize={first ? 40 : 32} fill={first ? '#9a1e1a' : '#5a4020'} fontWeight={first ? 700 : 400}>{n}</text>
+                      {first && <text x={60} y={54} fontFamily={FONT.brush} fontSize={28} fill="#9a1e1a">— the First Keeper</text>}
+                    </g>
+                  );
+                })}
+              </>,
+            )}
+          </Push>
+        </AbsoluteFill>
+      );
+    }
     default:
       return <AbsoluteFill style={{background: '#000'}} />;
   }

@@ -92,10 +92,11 @@ class Scene:
     def shot(self, typ, a, b, **kw):
         self.shots.append({"type": typ, "from": F(a - self.t0), "to": F(b - self.t0), **kw})
 
-    def sys(self, title, lines, d=4.5, glitch=False, at=None):
+    def sys(self, title, lines, d=4.5, glitch=False, at=None, theme=None):
         at = self.cur if at is None else at
-        self.ev("sys", at=at, d=F(d), title=title, lines=lines, glitch=glitch)
-        EP.S(at, "glitch" if glitch else "chime", 0.55)
+        kw = {"theme": theme} if theme else {}
+        self.ev("sys", at=at, d=F(d), title=title, lines=lines, glitch=glitch, **kw)
+        EP.S(at, "low_boom" if theme == "demon" else "glitch" if glitch else "chime", 0.55)
 
     def lamp(self, who, name, oil, d=4.0, red=False, at=None):
         at = self.cur if at is None else at

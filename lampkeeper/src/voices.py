@@ -65,6 +65,11 @@ CAST = {
     "GuSheng": ("bm_george", 1.04, "en-gb"),
     "MoShou": ("am_santa", 0.8, "en-us"),
     "Registrar": ("bm_lewis", 0.8, "en-gb"),
+    "Demon": ("bm_george", 0.8, "en-gb"),          # ep11: the Heavenly Demon, the name Heaven scraped out
+    "SystemDemon": ("af_nova", 0.9, "en-us"),      # ep11: the rewritten System of the Forgotten Seat
+    "YeHua": ("af_sarah", 0.88, "en-us"),          # ep11: Elder Ye Hua, Hidden Flame Sect (demonic)
+    "HeiLang": ("am_eric", 1.02, "en-us"),         # ep11: Hei Lang, the Free Roads (unorthodox)
+    "Nangong": ("bm_lewis", 1.06, "en-gb"),        # ep11: Young Master Nangong Che (orthodox)
 }
 
 EMO_SPEED = {"panic": 1.1, "urgent": 1.08, "fast": 1.12, "shout": 1.03, "scream": 1.0, "roar": 0.95,
@@ -116,7 +121,7 @@ def trim(x, thr_db=-48, pre=0.02, post=0.06):
 PRON = {"Bai Ren": "Bye Ren", "Hu Lan": "Hoo Lahn", "Yan Shu": "Yahn Shoo", "Wu Shen": "Woo Shen",
         "Feng Tai": "Fung Tie", "Ah-Mei": "Ah May", "Lu Jun": "Loo Joon", "Jun": "Joon", "Ren": "Ren",
         "taels": "tails", "dantian": "dan tee en", "qi": "chee", "Pei": "Pay", "Gao": "Gow", "Su": "Soo", "Qinghe": "Ching huh", "Qiao Bai": "Chyow Bye", "Qiao": "Chyow", "Gao Wen": "Gow Wen",
-        "Jin Hao": "Jin How", "Mo Ling": "Mo Ling", "Xiao Bo": "Shyao Bo", "Moon-Dew": "Moon Dew", "Feng Wuji": "Fung Woo Jee", "Wuji": "Woo Jee", "Gu Shan": "Goo Shahn", "Tao Ming": "Tao Ming", "Mei-Lin": "May Lin", "Pei Lang": "Pay Lahng", "Willow Ferry": "Willow Ferry", "Mei-Lin": "May Lin", "Mo Shou": "Mo Show", "Shen Ji": "Shen Jee"}
+        "Jin Hao": "Jin How", "Mo Ling": "Mo Ling", "Xiao Bo": "Shyao Bo", "Moon-Dew": "Moon Dew", "Feng Wuji": "Fung Woo Jee", "Wuji": "Woo Jee", "Gu Shan": "Goo Shahn", "Tao Ming": "Tao Ming", "Mei-Lin": "May Lin", "Pei Lang": "Pay Lahng", "Willow Ferry": "Willow Ferry", "Mei-Lin": "May Lin", "Mo Shou": "Mo Show", "Shen Ji": "Shen Jee", "Ye Hua": "Yeh Hwah", "Hei Lang": "Hay Lahng", "Nangong Che": "Nahn gong Chuh", "Nangong": "Nahn gong", "Murim": "Moo rim"}
 
 
 def tts_text(text):
@@ -225,6 +230,22 @@ def chain_for(speaker, emotion=""):
     if speaker == "Registrar":
         return Pedalboard([PitchShift(-2.5), HighpassFilter(70), COMP, LowShelfFilter(160, 2), HighShelfFilter(6500, 2),
                            Delay(0.14, 0.18, 0.12), Reverb(room_size=0.95, damping=0.2, wet_level=0.3, dry_level=0.9)])
+    if speaker == "Demon":
+        return Pedalboard([PitchShift(-3.5), HighpassFilter(45), COMP, LowShelfFilter(130, 4), Distortion(2.5), PeakFilter(2400, 2, 1.0),
+                           Delay(0.2, 0.22, 0.14), Reverb(room_size=0.98, damping=0.15, wet_level=0.34, dry_level=0.88)])
+    if speaker == "SystemDemon":
+        return Pedalboard([PitchShift(-2), HighpassFilter(160), PeakFilter(1800, 2.5, 1.0), COMP, Distortion(2),
+                           Chorus(rate_hz=0.35, depth=0.25, mix=0.3), Delay(0.03, 0.0, 0.25),
+                           Reverb(room_size=0.7, damping=0.3, wet_level=0.2, dry_level=0.95)])
+    if speaker == "YeHua":
+        return Pedalboard([PitchShift(-1), HighpassFilter(120), COMP, PeakFilter(3600, 2, 1.0),
+                           Reverb(room_size=0.7, damping=0.35, wet_level=0.2, dry_level=0.92)])
+    if speaker == "HeiLang":
+        return Pedalboard([PitchShift(-0.8), HighpassFilter(80), COMP, Distortion(3), PeakFilter(1500, 3, 1.1),
+                           Reverb(room_size=0.3, damping=0.6, wet_level=0.1, dry_level=0.95)])
+    if speaker == "Nangong":
+        return Pedalboard([PitchShift(1.2), HighpassFilter(140), COMP, PeakFilter(2600, 3, 1.2), HighShelfFilter(7000, 1.5),
+                           Reverb(room_size=0.3, damping=0.6, wet_level=0.1, dry_level=0.95)])
     if speaker == "Eel":
         return Pedalboard([PitchShift(1.5), HighpassFilter(250), PeakFilter(5000, 5, 1.0), COMP,
                            Chorus(rate_hz=4, depth=0.2, mix=0.25),

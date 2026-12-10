@@ -17,7 +17,12 @@ export const SystemWindow: React.FC<{
   w?: number;
   glitch?: boolean;
   scale?: number;
-}> = ({title, lines, age, dur, x = 960, y = 300, w = 760, glitch = false, scale = 1}) => {
+  theme?: string;
+}> = ({title, lines, age, dur, x = 960, y = 300, w = 760, glitch = false, scale = 1, theme}) => {
+  // 'demon': the rewritten System of the Forgotten Seat — black lacquer, crimson frame, pale bone ink
+  const dm = theme === 'demon';
+  const gold = dm ? '#c8283c' : P.sysGold;
+  const ink = dm ? '#f2e6dc' : P.sysInk;
   if (age < 0 || age > dur) return null;
   const open = ramp(age, 0, 14, BACK);
   const close = ramp(age, dur - 12, dur);
@@ -43,24 +48,24 @@ export const SystemWindow: React.FC<{
       <svg width={w} height={h} style={{position: 'absolute', inset: 0, overflow: 'visible'}}>
         <defs>
           <linearGradient id="sysPaper" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0%" stopColor="#fbefcf" />
-            <stop offset="100%" stopColor={P.sysPaper} />
+            <stop offset="0%" stopColor={dm ? '#24161c' : '#fbefcf'} />
+            <stop offset="100%" stopColor={dm ? '#0c0709' : P.sysPaper} />
           </linearGradient>
         </defs>
-        <rect x={-30} y={-30} width={w + 60} height={h + 60} rx={30} fill={P.amber} opacity={0.18} />
-        <rect x={0} y={0} width={w} height={h} rx={14} fill="url(#sysPaper)" stroke={P.sysGold} strokeWidth={5} />
-        <rect x={10} y={10} width={w - 20} height={h - 20} rx={8} fill="none" stroke={P.sysGold} strokeWidth={1.5} opacity={0.7} />
+        <rect x={-30} y={-30} width={w + 60} height={h + 60} rx={30} fill={dm ? '#ff2a4a' : P.amber} opacity={dm ? 0.22 : 0.18} />
+        <rect x={0} y={0} width={w} height={h} rx={14} fill="url(#sysPaper)" stroke={gold} strokeWidth={5} />
+        <rect x={10} y={10} width={w - 20} height={h - 20} rx={8} fill="none" stroke={gold} strokeWidth={1.5} opacity={0.7} />
         {/* lantern ribs */}
         {[0.25, 0.5, 0.75].map((k) => (
-          <line key={k} x1={w * k} y1={14} x2={w * k} y2={h - 14} stroke={P.sysGold} strokeWidth={1} opacity={0.15} />
+          <line key={k} x1={w * k} y1={14} x2={w * k} y2={h - 14} stroke={gold} strokeWidth={1} opacity={0.15} />
         ))}
         {/* tiny lamp icon */}
         <g transform={`translate(44,48)`}>
-          <ellipse cx={0} cy={6} rx={16} ry={8} fill={P.sysInk} />
-          <path d={`M0,-22 C6,-12 8,-4 0,4 C-8,-4 -6,-12 0,-22 Z`} fill={P.amber} />
-          <path d={`M0,-12 C3,-6 3,-2 0,2 C-3,-2 -3,-6 0,-12 Z`} fill={P.flameBlue} />
+          <ellipse cx={0} cy={6} rx={16} ry={8} fill={dm ? '#3a1a22' : P.sysInk} />
+          <path d={`M0,-22 C6,-12 8,-4 0,4 C-8,-4 -6,-12 0,-22 Z`} fill={dm ? '#ff2a4a' : P.amber} />
+          <path d={`M0,-12 C3,-6 3,-2 0,2 C-3,-2 -3,-6 0,-12 Z`} fill={dm ? '#0a0406' : P.flameBlue} />
         </g>
-        <line x1={24} y1={84} x2={w - 24} y2={84} stroke={P.sysGold} strokeWidth={2} />
+        <line x1={24} y1={84} x2={w - 24} y2={84} stroke={gold} strokeWidth={2} />
         {glitch && (
           <path d={`M${w * 0.62},0 L${w * 0.58},${h * 0.4} L${w * 0.66},${h * 0.55} L${w * 0.6},${h}`} stroke={P.sysRed} strokeWidth={4} fill="none" opacity={0.85} />
         )}
@@ -72,7 +77,7 @@ export const SystemWindow: React.FC<{
           top: 22,
           fontFamily: FONT.brush,
           fontSize: 44,
-          color: glitch ? P.sysRed : P.sysInk,
+          color: dm ? '#ff4a5e' : glitch ? P.sysRed : P.sysInk,
           letterSpacing: 2,
         }}
       >
@@ -92,7 +97,7 @@ export const SystemWindow: React.FC<{
               fontFamily: FONT.sub,
               fontWeight: 600,
               fontSize: 36,
-              color: P.sysInk,
+              color: ink,
               whiteSpace: 'nowrap',
             }}
           >

@@ -171,4 +171,44 @@ export const LOOKS: Record<string, Look> = {
     inner: '#e8c060', innerShade: '#a8822a', rope: '#e8c060', ropeShade: '#8a6a1a', pants: '#14161e', shoe: '#0c0c10',
     hairStyle: 'tiedBack', build: 'man', officialHat: '#e8c060', lips: '#a06a60',
   },
+  // ═══ ep11 — the Forgotten Seat ═══
+  // The Heavenly Demon (no name — Heaven scraped it out): long white hair, black-and-crimson robe, red eyes, erasure scratches on the face
+  tianmo: {
+    id: 'tianmo', ...SKIN, skin: '#eee4dc', skinShade: '#c2b0a6', skinDeep: '#8e7a72',
+    hair: '#eeeae6', hairShade: '#b0aaa6', hairHi: '#ffffff',
+    iris: '#ff3a4e', irisDeep: '#7a0a1a',
+    robe: '#16101a', robeShade: '#0c080e', robeDeep: '#050305', robeHi: '#4a2a3a',
+    inner: '#9a1a2c', innerShade: '#5e0e1a', rope: '#c8283c', ropeShade: '#6e1420', pants: '#0c080e', shoe: '#050305',
+    hairStyle: 'loose', build: 'man', demonCrown: '#ff2a4a', scraped: true, rim: '#ff2a4a', lips: '#7a4a52',
+  },
+  // Ren after he cultivates the black flame / takes the Seat: same Keeper robes, crimson eyes, a red streak, the Seat's mark
+  ren_demon: {
+    ...REN_LOOK, id: 'ren_demon', iris: '#ff3a4e', irisDeep: '#7a0a1a', streak: '#c8283c', markRed: '#ff2a4a', rim: '#ff2a4a',
+  },
+  // Elder Ye Hua — Hidden Flame Sect (demonic), three hundred years in hiding: grey-violet robe, black veil-shawl, crimson lips, silver hair bun
+  yehua: {
+    id: 'yehua', ...SKIN, skin: '#ecdcd4', skinShade: '#bca69c', skinDeep: '#8a7068',
+    hair: '#b8b4c4', hairShade: '#7c788a', hairHi: '#e6e2f0',
+    iris: '#d03a5a', irisDeep: '#6a0e24',
+    robe: '#3a2a44', robeShade: '#251a2e', robeDeep: '#120c18', robeHi: '#6a5478',
+    inner: '#14090c', innerShade: '#060304', rope: '#c8283c', ropeShade: '#6e1420', pants: '#120c18', shoe: '#08060a',
+    hairStyle: 'buns', build: 'woman', lips: '#a0203a', hairpin: '#c8283c',
+  },
+  // Hei Lang — the Free Roads (unorthodox): bandit-merchant, wild black hair, eyepatch-less grin, brown leather coat over red, gold earring
+  heilang: {
+    id: 'heilang', ...SKIN, skin: '#e2c2a8', skinShade: '#b48e74', skinDeep: '#86624e',
+    hair: '#1a1210', hairShade: '#0c0806', hairHi: '#5a3a2a',
+    iris: '#e0a040', irisDeep: '#7a4a10',
+    robe: '#6a4228', robeShade: '#4a2c18', robeDeep: '#24140a', robeHi: '#a07050',
+    inner: '#a8302a', innerShade: '#6e1c18', rope: '#e0b050', ropeShade: '#8a6a1a', pants: '#2a1c14', shoe: '#140c08',
+    hairStyle: 'messy', build: 'man', stubble: true, headband: '#a8302a',
+  },
+  // Young Master Nangong Che — Nangong clan (orthodox): white-and-gold brocade, jade crown-pin, very clean shoes
+  nangong: {
+    id: 'nangong', ...SKIN, ...BLACK_HAIR,
+    iris: '#4a5aa0', irisDeep: '#1e2a5a',
+    robe: '#f4f0e6', robeShade: '#d4c8b0', robeDeep: '#a8946a', robeHi: '#ffffff',
+    inner: '#2a4aa0', innerShade: '#1a3070', rope: '#e0b050', ropeShade: '#8a6a1a', pants: '#2a3458', shoe: '#ffffff',
+    hairStyle: 'tiedBack', build: 'boy', hairpin: '#7ae0b0',
+  },
 };

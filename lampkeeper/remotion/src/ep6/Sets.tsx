@@ -6,8 +6,9 @@ import {BalconyBack, CourtyardBack, CourtyardFloor, Railing} from '../bg/Courtya
 import {GodRays, Particles} from '../fx/Fx';
 import {CaveFloor, ChamberFloor, HallFloor, HallPillars, LampShelves, LeaderChamber, LowTideFlats, MoonwellFloor, MoonwellYard, NorthStairs, Rain, SacredWell, SandFloor, SeaCave, StairLanding} from '../bg/Moonwell';
 import {P} from '../lib/palette';
+import {GapFloor, GapVoid, Sanctuary, SanctuaryFloor} from '../bg/Seat';
 
-export type SetSpec = {kind: string; tod?: Tod; view?: string; lanterns?: boolean; thread?: boolean; threads?: boolean; after?: boolean; next?: string; rain?: boolean; well?: number; drowned?: number; seal?: boolean; out?: number; tide?: number; flood?: number; salt?: number};
+export type SetSpec = {kind: string; tod?: Tod; view?: string; lanterns?: boolean; thread?: boolean; threads?: boolean; after?: boolean; next?: string; rain?: boolean; well?: number; drowned?: number; seal?: boolean; out?: number; tide?: number; flood?: number; salt?: number; lit?: number};
 
 const svg = (c: React.ReactNode) => (
   <svg width="100%" height="100%" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice" style={{overflow: 'visible'}}>
@@ -126,6 +127,29 @@ export const SetBack: React.FC<{set: SetSpec; t: number; tc: number; rise?: numb
     );
   }
   if (set.kind === 'endcard') return null;
+  if (set.kind === 'seat') {
+    if (set.view === 'sanctuary')
+      return (
+        <>
+          <Layer depth={0.5}>
+            <Sanctuary t={t} lit={set.lit ?? 1} />
+          </Layer>
+          <Layer depth={1}>
+            <SanctuaryFloor t={tc} />
+          </Layer>
+        </>
+      );
+    return (
+      <>
+        <Layer depth={0.45}>
+          <GapVoid t={t} lit={set.lit ?? 0} />
+        </Layer>
+        <Layer depth={1}>
+          <GapFloor t={tc} />
+        </Layer>
+      </>
+    );
+  }
   if (set.kind === 'lowtide') {
     const night = tod === 'night' || tod === 'dusk';
     if (set.view === 'cave')
