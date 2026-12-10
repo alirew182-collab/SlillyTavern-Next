@@ -162,13 +162,13 @@ export const LOOKS: Record<string, Look> = {
     inner: '#e8e0cc', innerShade: '#b8b09c', rope: '#c8ccd4', ropeShade: '#7a8090', pants: '#232a36', shoe: '#12161e',
     hairStyle: 'tiedBack', build: 'elder', stubble: true,
   },
-  // Registrar Shen Ji — Heaven's collector of ascensions (ep10): white-and-gold court robes, black winged cap, gold eyes, calm
+  // Registrar Shen Ji — Heaven's collector of ascensions (ep10): black-and-gold court robes, black winged cap, gold eyes, calm
   registrar: {
     id: 'registrar', ...SKIN, skin: '#f4e6dc', skinShade: '#d2b8a8', skinDeep: '#a88a7c',
     hair: '#1a1a22', hairShade: '#0c0c12', hairHi: '#4a4a5e',
     iris: '#e8c060', irisDeep: '#8a6a1a',
-    robe: '#f4f0e6', robeShade: '#d8ccb0', robeDeep: '#9a8458', robeHi: '#ffffff',
-    inner: '#c8a040', innerShade: '#8a6a1a', rope: '#d4aa3a', ropeShade: '#8a6a1a', pants: '#3a3428', shoe: '#1a1610',
+    robe: '#262a3c', robeShade: '#181a28', robeDeep: '#0a0b12', robeHi: '#5a6284',
+    inner: '#e8c060', innerShade: '#a8822a', rope: '#e8c060', ropeShade: '#8a6a1a', pants: '#14161e', shoe: '#0c0c10',
     hairStyle: 'tiedBack', build: 'man', officialHat: '#e8c060', lips: '#a06a60',
   },
 };

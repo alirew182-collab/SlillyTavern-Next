@@ -821,30 +821,38 @@ export const Insert: React.FC<{what: string; age: number; dur: number}> = ({what
       );
     }
     case 'gold_ink': {
-      // Su Qinghe's fingertips, stained with gold ink: Heaven's ink. Her own is red.
+      // Su Qinghe's hand resting on her ledger: fingertips stained with gold ink — Heaven's ink. Her own is red.
       const glint = 0.5 + 0.5 * Math.sin(t * 3);
+      const fingers = [{y: 560, l: 300}, {y: 620, l: 340}, {y: 680, l: 320}, {y: 738, l: 270}];
       return (
         <AbsoluteFill style={{background: '#100c08'}}>
-          <Push k={k} from={1.0} to={1.14} ox={-20}>
+          <Push k={k} from={1.0} to={1.12} ox={-30}>
             {svg(
               <>
-                <rect x={-200} y={560} width={2320} height={600} fill="#e8dcc0" />
-                {Array.from({length: 7}, (_, i) => (
-                  <line key={i} x1={200} y1={620 + i * 60} x2={1720} y2={620 + i * 60} stroke="#b8a888" strokeWidth={3} />
+                <rect x={-200} y={380} width={2320} height={800} fill="#e8dcc0" />
+                {Array.from({length: 8}, (_, i) => (
+                  <line key={i} x1={120} y1={440 + i * 66} x2={1800} y2={440 + i * 66} stroke="#c8b898" strokeWidth={3} />
                 ))}
-                <text x={300} y={690} fontFamily={FONT.brush} fontSize={44} fill="#9a1e1a">Lu Jun — 731 d.</text>
-                <text x={300} y={810} fontFamily={FONT.brush} fontSize={44} fill="#9a1e1a">Hu Lan — 35 d.</text>
-                <g transform="translate(1080,560)">
-                  <path d="M-200,40 C-210,-60 -150,-120 -60,-130 L120,-140 C200,-140 230,-90 220,-40 L200,120 C120,170 -120,170 -200,40 Z" fill="#f6dccb" stroke="#2a1a12" strokeWidth={5} />
-                  {[-150, -80, -10, 60].map((fx, i) => (
+                <text x={180} y={500} fontFamily={FONT.brush} fontSize={46} fill="#9a1e1a">Lu Jun — 731 d.</text>
+                <text x={180} y={632} fontFamily={FONT.brush} fontSize={46} fill="#9a1e1a">Hu Lan — 33 d.</text>
+                <text x={180} y={764} fontFamily={FONT.brush} fontSize={46} fill="#c8963a" opacity={0.9}>OPERATOR —</text>
+                <g transform="rotate(-6 1500 650)">
+                  {fingers.map((g, i) => (
                     <g key={i}>
-                      <path d={`M${fx},-120 C${fx - 6},-210 ${fx + 54},-220 ${fx + 54},-130`} fill="#f6dccb" stroke="#2a1a12" strokeWidth={5} />
-                      {i < 3 && <ellipse cx={fx + 24} cy={-196} rx={22} ry={16} fill="#e8c060" opacity={0.95} />}
-                      {i < 3 && <ellipse cx={fx + 20} cy={-200} rx={8} ry={5} fill="#fff6c8" opacity={glint} />}
+                      <rect x={1400 - g.l} y={g.y - 26} width={g.l + 120} height={52} rx={26} fill="#f6dccb" stroke="#2a1a12" strokeWidth={5} />
+                      <ellipse cx={1400 - g.l + 30} cy={g.y} rx={30} ry={22} fill="#e8c060" opacity={i < 3 ? 0.95 : 0.6} />
+                      <ellipse cx={1400 - g.l + 24} cy={g.y - 8} rx={10} ry={5} fill="#fff6c8" opacity={glint} />
                     </g>
                   ))}
+                  <path d="M1400,520 C1480,500 1640,500 1760,540 L1820,700 C1760,800 1560,820 1420,790 Z" fill="#f6dccb" stroke="#2a1a12" strokeWidth={5} />
+                  <path d="M1500,520 C1440,460 1360,440 1300,470" stroke="#2a1a12" strokeWidth={5} fill="#f6dccb" />
+                  <rect x={1720} y={520} width={300} height={300} fill="#f3ead2" stroke="#2a1a12" strokeWidth={5} />
                 </g>
-                <text x={1560} y={760} textAnchor="middle" fontFamily="LKCinzel" fontWeight={700} fontSize={90} fill="#e8c060" opacity={0.9}>天</text>
+                <g transform="rotate(18 900 870)">
+                  <rect x={600} y={856} width={560} height={26} rx={12} fill="#6a4a2a" stroke="#2a1a12" strokeWidth={4} />
+                  <path d="M600,856 L520,869 L600,882 Z" fill="#e8c060" stroke="#2a1a12" strokeWidth={3} />
+                </g>
+                <text x={1640} y={420} textAnchor="middle" fontFamily="LKCinzel" fontWeight={700} fontSize={90} fill="#e8c060" opacity={0.85}>天</text>
               </>,
             )}
             <Particles t={t} kind="embers" count={14} seed={41} power={0.4} />

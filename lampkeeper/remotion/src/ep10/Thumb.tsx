@@ -3,7 +3,7 @@ import {AbsoluteFill, Sequence} from 'remotion';
 import data from '../gen/ep10.json';
 import {LINES} from '../gen/ep10_lines';
 import {Episode6Scene} from '../ep6/Episode';
-import {HideLampTags, SceneData, setActiveLines} from '../ep6/TalkScene';
+import {HideLampTags, HideSystemWindows, SceneData, setActiveLines} from '../ep6/TalkScene';
 import {P} from '../lib/palette';
 import {ThumbProps} from '../ep6/Thumb';
 import {FONT} from '../lib/fonts';
@@ -21,7 +21,9 @@ export const Thumb10: React.FC<ThumbProps> = ({src, zoom, cx, cy, top, big, badg
       <AbsoluteFill style={{width: 1920, height: 1080, transformOrigin: '0 0', transform: `translate(${640 - cx * k}px, ${360 - cy * k}px) scale(${k})`}}>
         <Sequence from={s.from - src} layout="none">
           <HideLampTags.Provider value>
-            <Episode6Scene s={s} />
+            <HideSystemWindows.Provider value>
+              <Episode6Scene s={s} />
+            </HideSystemWindows.Provider>
           </HideLampTags.Provider>
         </Sequence>
       </AbsoluteFill>
@@ -40,7 +42,7 @@ export const Thumb10: React.FC<ThumbProps> = ({src, zoom, cx, cy, top, big, badg
 };
 
 export const THUMBS10: Record<string, ThumbProps> = {
-  A: {src: 35710, zoom: 1.35, cx: 980, cy: 470, top: 'She paid for his friend.', big: 'THE SYSTEM WAS HER', badge: 'OPERATOR: HU LAN', side: 'right', tint: '#ff6a5a'},
-  B: {src: 82274, zoom: 1.35, cx: 1080, cy: 470, top: 'He slept for twenty years', big: 'HE SOLD THEM SLOWLY', badge: 'MO SHOU · OIL: 61 YEARS', side: 'right', tint: '#3fd0c0'},
-  C: {src: 49815, zoom: 1.9, cx: 760, cy: 600, top: 'Low tide. One hour.', big: 'HIS LIFE FOR HERS?', badge: 'BAI REN · 35 DAYS', side: 'left', tint: '#ffd08a'},
+  A: {src: 42764, zoom: 1.7, cx: 840, cy: 430, top: 'His System is his dead master.', big: 'SHE MOVED HIS DEATH', badge: 'SET BY: OPERATOR', side: 'left', tint: '#ff6a5a'},
+  B: {src: 57355, zoom: 1.35, cx: 1000, cy: 460, top: 'Heaven sent a clerk.', big: 'HE NEVER LOSES', badge: 'REGISTRAR SHEN JI', side: 'left', tint: '#f0d890'},
+  C: {src: 89112, zoom: 1.25, cx: 960, cy: 470, top: 'One wick. Two flames.', big: 'WHICH ONE IS HER?', badge: 'HU LAN · 20 YEARS', side: 'right', tint: '#9fdcff'},
 };

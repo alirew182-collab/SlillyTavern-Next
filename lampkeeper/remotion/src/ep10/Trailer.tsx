@@ -15,18 +15,22 @@ const SCENES = (data as unknown as {scenes: SceneData[]}).scenes;
 type Beat = {line?: string; scene?: string; off?: number; dur: number; cx?: number; caption?: string; capTop?: number};
 
 const BEATS: Beat[] = [
-  {line: 'Keep your chin up, brat.', dur: 3.0, cx: 960, caption: 'SHE SAID THIS AN HOUR AFTER SHE DIED', capTop: 40},
-  {line: 'A petition, received at the Alliance', dur: 4.4, cx: 1000, caption: 'HIS SECT ASKED TO DIE'},
-  {line: 'Lu Jun. L, U. J, U, N.', dur: 3.2, cx: 640},
-  {line: "Because I've seen this Hall dark.", dur: 3.4, cx: 760},
-  {line: "Because you'd have done it.", dur: 4.4, cx: 760, caption: 'SHE PAID WITH HER OWN OIL'},
-  {line: "It's the hand that taught mine.", dur: 2.6, cx: 800},
-  {line: 'I only lent them, Gao.', dur: 3.8, cx: 1500, caption: 'THE SECT LEADER HAS SLEPT FOR 20 YEARS'},
-  {line: 'Or. Give me your thirty-five days', dur: 4.2, cx: 1000},
-  {line: "Don't you dare, brat.", dur: 2.6, cx: 1140, caption: 'TRADE DENIED'},
-  {line: 'There you are, you stupid thing.', dur: 2.6, cx: 1080},
-  {line: 'Keep the lamp, little Lan.', dur: 3.2, cx: 820},
-  {line: "Chin up, brat. You weren't supposed", dur: 4.4, cx: 980, caption: 'WHO IS THE SYSTEM?'},
+  {line: "Master. I know it's you.", dur: 2.6, cx: 960, caption: 'HIS SYSTEM IS HIS DEAD MASTER', capTop: 40},
+  {line: "Don't read the bottom line, brat.", dur: 2.8, cx: 960, caption: 'RUNNING ON: ████'},
+  {line: 'Moonwell. Your payment is late.', dur: 2.4, cx: 1000},
+  {line: 'Brat. Hold my soup.', dur: 2.0, cx: 960},
+  {line: 'Gu Sheng spent the afternoon', dur: 3.6, cx: 1100},
+  {line: 'Not tonight. Not from my Hall.', dur: 3.0, cx: 960, caption: 'PAYMENT DECLINED'},
+  {line: 'I received them.', dur: 2.2, cx: 1180, caption: 'SHE TOOK HER OWN TWENTY YEARS'},
+  {line: 'Your ascension. Thirty-four days. Do you know', dur: 3.6, cx: 1180},
+  {line: 'You moved my death.', dur: 2.2, cx: 960},
+  {line: 'Is she rude?', dur: 1.8, cx: 960},
+  {line: "Good. Then it's me.", dur: 2.0, cx: 960},
+  {line: 'Moonwell Sect. Good morning. I am Shen Ji', dur: 3.8, cx: 1100, caption: 'HEAVEN SENT A REGISTRAR'},
+  {line: 'Me, Keeper.', dur: 1.8, cx: 1160, caption: 'SHE SOLD HIM OUT'},
+  {line: "That's mine. That's my form.", dur: 2.8, cx: 960},
+  {line: 'Brat. Stop. Let me do the sum.', dur: 3.0, cx: 960},
+  {line: 'Ascension, Bai Ren! Your schedule has been purchased', dur: 4.4, cx: 960, caption: 'NEW DATE: TONIGHT'},
 ];
 
 const resolve = (b: Beat) => {
