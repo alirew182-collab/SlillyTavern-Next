@@ -1286,10 +1286,10 @@ export const Insert: React.FC<{what: string; age: number; dur: number}> = ({what
           <Push k={k} from={1.02} to={1.08}>
             {svg(
               <>
-                <rect x={480} y={140} width={960} height={790} fill="#ece2c8" stroke="#6a5030" strokeWidth={7} />
-                <text x={960} y={215} textAnchor="middle" fontFamily={FONT.brush} fontSize={52} fill="#3a1f0f">THE CONCLAVE OF NINE · {fin ? 'THE VOTE, AMENDED' : 'THE VOTE'}</text>
+                <rect x={400} y={200} width={1120} height={690} fill="#ece2c8" stroke="#6a5030" strokeWidth={7} />
+                <text x={960} y={262} textAnchor="middle" fontFamily={FONT.brush} fontSize={42} fill="#3a1f0f">THE CONCLAVE OF NINE · {fin ? 'THE VOTE AMENDED' : 'THE VOTE'}</text>
                 {rows.map(([n, v], i) => {
-                  const y = 290 + i * 62;
+                  const y = 330 + i * 56;
                   const show = clamp((age - 10 - i * 7) / 6, 0, 1);
                   const last = i === 8;
                   return (
@@ -1300,9 +1300,34 @@ export const Insert: React.FC<{what: string; age: number; dur: number}> = ({what
                     </g>
                   );
                 })}
-                <text x={960} y={895} textAnchor="middle" fontFamily={FONT.brush} fontSize={50} fill={fin ? '#2a6a3a' : '#9a1e1a'} opacity={clamp((age - 80) / 10, 0, 1)}>
-                  {fin ? 'PEACE 5 · WAR 4 — THE EDICT IS SUSPENDED' : 'WAR 5 · PEACE 4'}
+                <text x={960} y={856} textAnchor="middle" fontFamily={FONT.brush} fontSize={38} fill={fin ? '#2a6a3a' : '#9a1e1a'} opacity={clamp((age - 80) / 10, 0, 1)}>
+                  {fin ? 'PEACE 5 · WAR 4 · EDICT SUSPENDED' : 'WAR 5 · PEACE 4'}
                 </text>
+              </>,
+            )}
+          </Push>
+        </AbsoluteFill>
+      );
+    }
+    case 'gold_witness': {
+      // Heaven's Ledger, black paper: under BAI REN, one new line in gold ink — "Witnessed (9)"
+      const w = clamp((age - 30) / 50, 0, 1);
+      return (
+        <AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 40%, #1a1a26 0%, #030306 75%)'}}>
+          <Push k={k} from={1.02} to={1.12}>
+            {svg(
+              <>
+                <rect x={420} y={170} width={1080} height={740} fill="#14141c" stroke="#e8c060" strokeWidth={5} />
+                {Array.from({length: 9}, (_, i) => (
+                  <line key={i} x1={470} y1={260 + i * 72} x2={1450} y2={260 + i * 72} stroke="#2a2a38" strokeWidth={2} />
+                ))}
+                <text x={480} y={330} fontFamily={FONT.brush} fontSize={48} fill="#8a8aa0">…</text>
+                <text x={480} y={470} fontFamily={FONT.brush} fontSize={62} fill="#e8dcc0">BAI REN</text>
+                <text x={900} y={470} fontFamily={FONT.brush} fontSize={44} fill="#ff4a5e">lamp: cannot be seen</text>
+                <text x={560} y={590} fontFamily={FONT.brush} fontSize={56} fill="#e8c060" opacity={w}>Witnessed. Nine sects. Mount Hua.</text>
+                <path d={`M560,610 L${560 + w * 760},610`} stroke="#e8c060" strokeWidth={3} />
+                <circle cx={560 + w * 760} cy={600} r={10} fill="#ffe8a0" opacity={w > 0 && w < 1 ? 1 : 0} />
+                <text x={480} y={760} fontFamily={FONT.brush} fontSize={40} fill="#6a6a80">…</text>
               </>,
             )}
           </Push>
@@ -1316,13 +1341,13 @@ export const Insert: React.FC<{what: string; age: number; dur: number}> = ({what
           <Push k={k} from={1.02} to={1.1}>
             {svg(
               <>
-                <rect x={500} y={140} width={920} height={780} fill="#14141c" stroke="#e8c060" strokeWidth={6} />
-                <text x={960} y={235} textAnchor="middle" fontFamily={FONT.brush} fontSize={64} fill="#e8c060">HEAVEN'S AUDIT</text>
+                <rect x={500} y={190} width={920} height={710} fill="#14141c" stroke="#e8c060" strokeWidth={6} />
+                <text x={960} y={275} textAnchor="middle" fontFamily={FONT.brush} fontSize={60} fill="#e8c060">HEAVEN'S AUDIT</text>
                 {['A lamp Heaven cannot see', 'has been witnessed by nine sects.', 'Entry under review: BAI REN.', 'Recommended correction:'].map((l, i) => (
-                  <text key={i} x={960} y={360 + i * 80} textAnchor="middle" fontFamily={FONT.brush} fontSize={44} fill="#e8dcc0" opacity={clamp((age - 10 - i * 8) / 10, 0, 1)}>{l}</text>
+                  <text key={i} x={960} y={375 + i * 70} textAnchor="middle" fontFamily={FONT.brush} fontSize={44} fill="#e8dcc0" opacity={clamp((age - 10 - i * 8) / 10, 0, 1)}>{l}</text>
                 ))}
-                <text x={960} y={720} textAnchor="middle" fontFamily={FONT.brush} fontSize={76} fill="#ff4a5e" opacity={clamp((age - 50) / 10, 0, 1)}>SCRAPE</text>
-                <text x={960} y={830} textAnchor="middle" fontFamily={FONT.brush} fontSize={40} fill="#e8c060" opacity={clamp((age - 62) / 10, 0, 1)}>In thirty days. — The Registrar</text>
+                <text x={960} y={720} textAnchor="middle" fontFamily={FONT.brush} fontSize={72} fill="#ff4a5e" opacity={clamp((age - 50) / 10, 0, 1)}>SCRAPE</text>
+                <text x={960} y={820} textAnchor="middle" fontFamily={FONT.brush} fontSize={38} fill="#e8c060" opacity={clamp((age - 62) / 10, 0, 1)}>In thirty days. — The Registrar</text>
               </>,
             )}
           </Push>

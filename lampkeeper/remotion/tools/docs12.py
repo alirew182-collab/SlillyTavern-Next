@@ -41,7 +41,14 @@ CH = [
     (S["cliff"], "Heaven's Audit"),
     (S["tide_return"], "The audience"),
     (S["endcard"], "Next time: Heaven's Audit"),
+    (S["yehua_arms"], "The Hidden Flame wants to come armed"),
+    (S["gao_offer"], "Whatever they vote"),
+    (S["patriarch_rules"], "Article sixty"),
+    (S["qiao_awake"], "Qiao Bai, awake"),
+    (S["demon_lamp"], "The lamp burns lower"),
+    (S["doors"], "Lord Nangong at the doors"),
 ]
+CH.sort(key=lambda c: c[0])
 
 TITLES = [
     "Nine Sects Voted on the Heavenly Demon's Heir — One Vote Was Bought | The Lamp Keeper Returns Ep 12",
@@ -85,7 +92,7 @@ out.write_text(
     f"Runtime: {ts(total)}\n\n"
     "## Titles\n" + "\n".join(f"{i + 1}. {t}{'  ← PICK' if i + 1 == PICK else ''}" for i, t in enumerate(TITLES)) +
     f"\n\nPick: #{PICK} — the vote is the episode's spine and the bought chair is the mystery; pairs with thumbnail A.\n\n"
-    "## Thumbnail\nPICK: A (out/The_Lamp_Keeper_Returns_Ep12_thumbnail_PICK.png) — see the QA for the frame and the A/B backups.\n\n"
+    "## Thumbnail\nPICK: A (out/The_Lamp_Keeper_Returns_Ep12_thumbnail_PICK.png) — the Abbot casting the bought vote in the Hall of Nine Chairs, \"ONE VOTE WAS BOUGHT\" with THE CONCLAVE OF NINE badge: the mystery is the click. B (Hu Lan, SHE MADE HIM A DEMON) is the A/B-test backup — the emotional hook. C (Sword Saint vs the black flame, 24 PETALS) is the action option.\n\n"
     "## Description\n```\n" + desc + "```\n\n## Tags\n" + ", ".join(TAGS) + "\n\n## " + AI + "\n"
 )
 print(out)

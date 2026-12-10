@@ -441,8 +441,8 @@ def episode():
 
     # ═══ Somewhere above ═══
     sc = Talk("gold_ink", HALL(), {}, music=("mystery", 0.42), amb="interior_dusk", lead=0.6, narr=("wide",))
-    sc.beat(4.0, "insert", what="gold_ink")
-    sc.L("Narrator", "cold", "I didn't see it. Nobody in that hall did. But somewhere above Mount Hua, someone wrote one line in gold ink, under my name. Witnessed.", shot="insert:gold_ink")
+    sc.beat(4.0, "insert", what="gold_witness")
+    sc.L("Narrator", "cold", "I didn't see it. Nobody in that hall did. But somewhere above Mount Hua, someone wrote one line in gold ink, under my name. Witnessed.", shot="insert:gold_witness")
     sc.end(0.2)
 
     # ═══ The vote ═══

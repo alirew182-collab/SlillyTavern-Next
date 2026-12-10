@@ -100,13 +100,13 @@ export const ConclaveHall: React.FC<{t: number; night?: boolean; votes?: string;
       {/* the nine chairs on the arc */}
       {CHAIRS.map((ch, i) => {
         const u = (i - 4) / 4;
-        const x = 960 + u * 1220;
+        const x = 960 + u * 770;
         const y = 690 - (1 - u * u) * 70;
-        const s = 0.78 - (1 - u * u) * 0.1;
+        const s = 0.74 - (1 - u * u) * 0.08;
         return <Chair key={ch.name} x={x} y={y} s={s} c={ch.c} name={ch.name} vote={votes[i]} draped={draped === i} t={t} i={i} />;
       })}
       {crate && (
-        <g transform="translate(2330,700) scale(0.8)">
+        <g transform="translate(1850,860) scale(0.8)">
           <rect x={-80} y={-120} width={160} height={120} fill="#8a5a2a" stroke={P.line} strokeWidth={5} />
           <path d="M-80,-120 L80,0 M80,-120 L-80,0" stroke="#5a3a1a" strokeWidth={5} />
           <text x={0} y={-140} textAnchor="middle" fontFamily="LKCinzel" fontWeight={700} fontSize={22} fill="#e0a040">FREE ROADS</text>

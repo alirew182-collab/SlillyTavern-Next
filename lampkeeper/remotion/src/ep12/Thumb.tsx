@@ -42,7 +42,7 @@ export const Thumb12: React.FC<ThumbProps> = ({src, zoom, cx, cy, top, big, badg
 };
 
 export const THUMBS12: Record<string, ThumbProps> = {
-  A: {src: 37235, zoom: 1.55, cx: 860, cy: 430, top: 'Heaven erased his name.', big: 'THE HEAVENLY DEMON', badge: 'HEIR: THE LAMP KEEPER', side: 'left', tint: '#ff2a4a'},
-  B: {src: 57568, zoom: 1.5, cx: 1260, cy: 420, top: 'His System changed overnight.', big: 'UNITE EVERY SECT', badge: 'MAIN QUEST: ONE MURIM', side: 'right', tint: '#ff4a5e'},
-  C: {src: 81419, zoom: 1.25, cx: 1320, cy: 470, top: 'Orthodox. Demonic. One night.', big: 'BACK TO BACK', badge: '300 YEARS OF WAR — PAUSED', side: 'right', tint: '#ff2a4a'},
+  A: {src: 67200, zoom: 1.6, cx: 1031, cy: 450, top: 'Nine sects. Nine chairs.', big: 'ONE VOTE WAS BOUGHT', badge: 'THE CONCLAVE OF NINE', side: 'left', tint: '#5fd6e8'},
+  B: {src: 39400, zoom: 1.45, cx: 1150, cy: 560, top: 'To save his life…', big: 'SHE MADE HIM A DEMON', badge: 'HIS MASTER’S SECRET', side: 'right', tint: '#ff4a5e'},
+  C: {src: 62400, zoom: 1.4, cx: 696, cy: 430, top: 'The Sword Saint vs the black flame', big: '24 PETALS', badge: 'NOBODY DIES IN MY HALL', side: 'left', tint: '#f08aa8'},
 };
