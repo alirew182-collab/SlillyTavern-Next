@@ -1660,16 +1660,16 @@ export const Insert: React.FC<{what: string; age: number; dur: number}> = ({what
           <Push k={k} from={1.03} to={1.13}>
             {svg(
               <>
-                <rect x={380} y={90} width={1160} height={700} fill="#efe4cc" stroke="#3a1f0f" strokeWidth={6} />
-                <text x={960} y={170} textAnchor="middle" fontFamily={FONT.title} fontWeight={700} fontSize={40} fill="#3a1f0f" letterSpacing={3}>ACCOUNT OF HU LAN · BLACK FLAME</text>
+                <rect x={380} y={130} width={1160} height={680} fill="#efe4cc" stroke="#3a1f0f" strokeWidth={6} />
+                <text x={960} y={210} textAnchor="middle" fontFamily={FONT.title} fontWeight={700} fontSize={40} fill="#3a1f0f" letterSpacing={3}>ACCOUNT OF HU LAN · BLACK FLAME</text>
                 {rows.map(([a, b], i) => (
                   <g key={a} opacity={clamp((age - 20 - i * 28) / 16, 0, 1)}>
-                    <text x={460} y={270 + i * 100} fontFamily={FONT.brush} fontSize={46} fill="#2a160a">{a}</text>
-                    <text x={1460} y={270 + i * 100} textAnchor="end" fontFamily={FONT.brush} fontSize={50} fill="#c8102e">− {b}</text>
-                    <path d={`M460,${290 + i * 100} L1460,${290 + i * 100}`} stroke="#b8a888" strokeWidth={2} strokeDasharray="8 8" />
+                    <text x={460} y={300 + i * 96} fontFamily={FONT.brush} fontSize={46} fill="#2a160a">{a}</text>
+                    <text x={1460} y={300 + i * 96} textAnchor="end" fontFamily={FONT.brush} fontSize={50} fill="#c8102e">− {b}</text>
+                    <path d={`M460,${320 + i * 96} L1460,${320 + i * 96}`} stroke="#b8a888" strokeWidth={2} strokeDasharray="8 8" />
                   </g>
                 ))}
-                <text x={1460} y={720} textAnchor="end" fontFamily={FONT.brush} fontSize={64} fill="#c8102e" opacity={clamp((age - 150) / 15, 0, 1)}>total: nineteen years</text>
+                <text x={1460} y={750} textAnchor="end" fontFamily={FONT.brush} fontSize={64} fill="#c8102e" opacity={clamp((age - 150) / 15, 0, 1)}>total: nineteen years</text>
               </>,
             )}
           </Push>
