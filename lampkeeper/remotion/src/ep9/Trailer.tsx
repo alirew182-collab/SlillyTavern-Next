@@ -15,18 +15,18 @@ const SCENES = (data as unknown as {scenes: SceneData[]}).scenes;
 type Beat = {line?: string; scene?: string; off?: number; dur: number; cx?: number; caption?: string; capTop?: number};
 
 const BEATS: Beat[] = [
-  {line: 'Then the rain started running uphill.', dur: 3.0, cx: 960, caption: 'IN HIS FIRST LIFE, HIS FRIEND DIED ON THESE STAIRS', capTop: 40},
-  {line: 'Schedule update! Lu Jun', dur: 4.6, cx: 960, caption: 'NOW IT HAPPENS IN 3 NIGHTS'},
-  {line: 'Three days? But I was rich', dur: 2.4, cx: 820},
-  {line: 'Straight into the duck pond', dur: 2.6, cx: 960},
-  {line: "You've grown, boy. Then let us finish", dur: 4.4, cx: 960},
-  {line: 'Ah-Mei needs a father who can see.', dur: 2.6, cx: 960},
-  {line: 'I had only opened the door two years early.', dur: 3.4, cx: 960, caption: 'HE CAUSED IT'},
-  {line: "It's already in, isn't it.", dur: 2.2, cx: 1040},
-  {line: "Boy. That's my sword.", dur: 2.8, cx: 880},
-  {line: 'Okay. Okay. Last one. The big door.', dur: 3.6, cx: 1100},
-  {line: 'Did they remember my name?', dur: 4.2, cx: 790},
-  {line: 'Three days.', dur: 3.0, cx: 1100, caption: 'HU LAN · OIL: 3 DAYS'},
+  {line: 'Chin up, brat.', dur: 3.0, cx: 960, caption: 'SHE SAID THIS AN HOUR AFTER SHE DIED', capTop: 40},
+  {line: 'A petition, received at the Alliance', dur: 4.4, cx: 1000, caption: 'HIS SECT ASKED TO DIE'},
+  {line: 'Lu Jun. L, U. J, U, N.', dur: 3.2, cx: 640},
+  {line: "Because I've seen this Hall dark.", dur: 3.4, cx: 760},
+  {line: "Because you'd have done it.", dur: 4.4, cx: 760, caption: 'SHE PAID WITH HER OWN OIL'},
+  {line: "It's the hand that taught mine.", dur: 2.6, cx: 800},
+  {line: 'I only lent them, Gao.', dur: 3.8, cx: 1500, caption: 'THE SECT LEADER HAS SLEPT FOR 20 YEARS'},
+  {line: 'Or. Give me your thirty-five days', dur: 4.2, cx: 1000},
+  {line: "Don't you dare, brat.", dur: 2.6, cx: 1140, caption: 'TRADE DENIED'},
+  {line: 'There you are, you stupid thing.', dur: 2.6, cx: 1080},
+  {line: 'Keep the lamp, little Lan.', dur: 3.2, cx: 820},
+  {line: "Chin up, brat. You weren't supposed", dur: 4.4, cx: 980, caption: 'WHO IS THE SYSTEM?'},
 ];
 
 const resolve = (b: Beat) => {
