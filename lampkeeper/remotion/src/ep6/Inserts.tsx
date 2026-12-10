@@ -1593,6 +1593,273 @@ export const Insert: React.FC<{what: string; age: number; dur: number}> = ({what
         </AbsoluteFill>
       );
     }
+    // ═══ ep14 — The Debt ═══
+    case 'lan_tag': {
+      // her lamp on the shelf, lower than anyone's; the name tag HU LAN losing its strokes one letter at a time
+      const fade = clamp((age - 50) / 160, 0, 1);
+      const fl = 1 + 0.07 * Math.sin(t * 8);
+      const letters = 'HU LAN'.split('');
+      return (
+        <AbsoluteFill style={{background: '#0a0806'}}>
+          <Push k={k} from={1.03} to={1.15}>
+            {svg(
+              <>
+                <rect x={-200} y={620} width={2320} height={40} fill="#3a2414" stroke="#120a06" strokeWidth={5} />
+                <g transform="translate(960,620)">
+                  <path d="M-60,0 L60,0 L74,80 L-74,80 Z" fill="#5a3418" stroke="#000" strokeWidth={4} />
+                  <circle cx={0} cy={-40} r={80} fill="#ff6a5a" opacity={0.12} />
+                  <g transform={`scale(0.7,${0.55 * fl})`}>
+                    <path d="M0,-120 C20,-84 20,-36 0,-8 C-20,-36 -20,-84 0,-120 Z" fill="#ff8a5a" />
+                  </g>
+                  <rect x={-190} y={100} width={380} height={96} fill="#f1e6cc" stroke="#3a1f0f" strokeWidth={4} />
+                  {letters.map((ch, i) => (
+                    <text key={i} x={-140 + i * 58} y={172} textAnchor="middle" fontFamily={FONT.brush} fontSize={70} fill="#2a160a"
+                      opacity={1 - clamp(fade * 6 - (letters.length - 1 - i), 0, 1) * 0.92}>{ch}</text>
+                  ))}
+                </g>
+              </>,
+            )}
+          </Push>
+        </AbsoluteFill>
+      );
+    }
+    case 'collection_notice': {
+      // Heaven's notice, nailed to Moonwell's gate with an iron nail
+      return (
+        <AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 45%, #3a2a1a 0%, #0a0604 80%)'}}>
+          <Push k={k} from={1.02} to={1.12}>
+            {svg(
+              <>
+                {Array.from({length: 9}, (_, i) => (
+                  <rect key={i} x={260 + i * 160} y={60} width={150} height={960} fill={i % 2 ? '#5a3418' : '#4a2a12'} stroke="#1a0c04" strokeWidth={4} />
+                ))}
+                <rect x={560} y={170} width={800} height={740} fill="#efe6d0" stroke="#5a5e66" strokeWidth={8} />
+                <circle cx={960} cy={200} r={16} fill="#4a4c54" stroke="#000" strokeWidth={3} />
+                <text x={960} y={290} textAnchor="middle" fontFamily={FONT.title} fontWeight={700} fontSize={46} fill="#3a3c44" letterSpacing={4}>NOTICE OF COLLECTION</text>
+                {[['Debtor:', 'HU LAN'], ['Owed:', 'nineteen years'], ['Collection:', 'the tenth day, at midnight']].map(([a, b], i) => (
+                  <g key={a} opacity={clamp((age - 30 - i * 30) / 20, 0, 1)}>
+                    <text x={640} y={420 + i * 110} fontFamily={FONT.brush} fontSize={44} fill="#6a6a74">{a}</text>
+                    <text x={900} y={420 + i * 110} fontFamily={FONT.brush} fontSize={i === 0 ? 64 : 46} fill={i === 0 ? '#8a1e1e' : '#2a2a32'}>{b}</text>
+                  </g>
+                ))}
+                <g transform="translate(1210,800)" opacity={clamp((age - 130) / 15, 0, 1)}>
+                  <rect x={-90} y={-60} width={180} height={120} fill="none" stroke="#5a5e66" strokeWidth={8} transform="rotate(-8)" />
+                  <text x={0} y={14} textAnchor="middle" fontFamily={FONT.title} fontWeight={700} fontSize={30} fill="#5a5e66" transform="rotate(-8)">COLLECTOR</text>
+                </g>
+              </>,
+            )}
+          </Push>
+        </AbsoluteFill>
+      );
+    }
+    case 'black_interest': {
+      // the account nobody showed him: every black flame he ever burned, charged to her lamp
+      const rows: [string, string][] = [['Night of the Ascension', '2 years'], ['The Conclave', '3 years'], ['The Court of the Ledger', '4 years'], ['The fever, age nine', '10 years']];
+      return (
+        <AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 45%, #1e1418 0%, #040203 78%)'}}>
+          <Push k={k} from={1.03} to={1.13}>
+            {svg(
+              <>
+                <rect x={380} y={160} width={1160} height={760} fill="#efe4cc" stroke="#3a1f0f" strokeWidth={6} />
+                <text x={960} y={250} textAnchor="middle" fontFamily={FONT.title} fontWeight={700} fontSize={40} fill="#3a1f0f" letterSpacing={3}>ACCOUNT OF HU LAN · BLACK FLAME</text>
+                {rows.map(([a, b], i) => (
+                  <g key={a} opacity={clamp((age - 20 - i * 28) / 16, 0, 1)}>
+                    <text x={460} y={360 + i * 100} fontFamily={FONT.brush} fontSize={46} fill="#2a160a">{a}</text>
+                    <text x={1460} y={360 + i * 100} textAnchor="end" fontFamily={FONT.brush} fontSize={50} fill="#c8102e">− {b}</text>
+                    <path d={`M460,${380 + i * 100} L1460,${380 + i * 100}`} stroke="#b8a888" strokeWidth={2} strokeDasharray="8 8" />
+                  </g>
+                ))}
+                <text x={1460} y={840} textAnchor="end" fontFamily={FONT.brush} fontSize={64} fill="#c8102e" opacity={clamp((age - 150) / 15, 0, 1)}>total: nineteen years</text>
+              </>,
+            )}
+          </Push>
+        </AbsoluteFill>
+      );
+    }
+    case 'crane_ring': {
+      // the Patriarch's hand on his sword-hilt: a new gold ring set with an abacus bead, gold dust in the creases of his sleeve
+      return (
+        <AbsoluteFill style={{background: 'radial-gradient(ellipse at 45% 50%, #2a2a3a 0%, #06060a 80%)'}}>
+          <Push k={k} from={1.05} to={1.18} ox={-20}>
+            {svg(
+              <>
+                <path d="M-100,380 C300,340 600,380 820,460 L820,760 C600,800 300,820 -100,780 Z" fill="#f4f0e6" stroke="#000" strokeWidth={6} />
+                <path d="M-100,560 C300,540 600,560 820,600" stroke="#d4c8b0" strokeWidth={5} fill="none" />
+                {Array.from({length: 60}, (_, i) => (
+                  <circle key={i} cx={100 + rand(i * 3) * 700} cy={420 + rand(i * 7) * 320} r={2 + rand(i) * 3} fill="#ffd860" opacity={0.5 + 0.4 * Math.sin(t * 3 + i)} />
+                ))}
+                <path d="M820,470 C900,440 1060,450 1160,500 C1240,540 1250,640 1180,690 C1080,760 900,760 820,740 Z" fill="#e8c8a8" stroke="#000" strokeWidth={6} />
+                {[0, 1, 2].map((f) => (
+                  <path key={f} d={`M${1000 + f * 50},${500 + f * 8} C${1060 + f * 40},${560} ${1060 + f * 40},${640} ${1010 + f * 40},${700}`} stroke="#b8987a" strokeWidth={4} fill="none" />
+                ))}
+                <g transform="translate(1060,640)">
+                  <circle r={60} fill="#ffd860" opacity={0.18 + 0.08 * Math.sin(t * 4)} />
+                  <ellipse rx={44} ry={18} fill="none" stroke="#e8c060" strokeWidth={12} />
+                  <ellipse cx={0} cy={-14} rx={22} ry={13} fill="#c8932c" stroke="#000" strokeWidth={3} />
+                </g>
+                <rect x={1180} y={560} width={700} height={44} fill="#5a5e66" stroke="#000" strokeWidth={5} />
+              </>,
+            )}
+          </Push>
+        </AbsoluteFill>
+      );
+    }
+    case 'auction_catalogue': {
+      return (
+        <AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 45%, #3a2410 0%, #0a0604 80%)'}}>
+          <Push k={k} from={1.03} to={1.12}>
+            {svg(
+              <>
+                <rect x={460} y={140} width={1000} height={800} fill="#f4e6c4" stroke="#8a5a24" strokeWidth={8} />
+                <text x={960} y={230} textAnchor="middle" fontFamily={FONT.title} fontWeight={700} fontSize={38} fill="#8a5a24" letterSpacing={6}>THE GOLDEN LEDGER</text>
+                <text x={960} y={280} textAnchor="middle" fontFamily={FONT.brush} fontSize={34} fill="#8a7a5a">Debts Heaven could not collect · the ninth day</text>
+                <text x={960} y={410} textAnchor="middle" fontFamily={FONT.title} fontWeight={700} fontSize={92} fill="#8a1e1e">LOT IX</text>
+                {['One debt: nineteen years', 'Debtor: Hu Lan (slightly forgotten)', 'Reserve: nine years of oil'].map((l, i) => (
+                  <text key={l} x={960} y={540 + i * 90} textAnchor="middle" fontFamily={FONT.brush} fontSize={50} fill="#2a160a" opacity={clamp((age - 25 - i * 25) / 15, 0, 1)}>{l}</text>
+                ))}
+                <text x={960} y={880} textAnchor="middle" fontFamily={FONT.brush} fontSize={34} fill="#3fb8a8" opacity={clamp((age - 120) / 20, 0, 1)}>payment in salt accepted</text>
+              </>,
+            )}
+          </Push>
+        </AbsoluteFill>
+      );
+    }
+    case 'sale_record': {
+      // the bank's own book: lot nine already sold, three days before it was listed; buyer's seal green; seller's seal torn off
+      const glow = 0.6 + 0.4 * Math.sin(t * 3);
+      return (
+        <AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 45%, #10221e 0%, #020504 80%)'}}>
+          <Push k={k} from={1.03} to={1.15}>
+            {svg(
+              <>
+                <rect x={400} y={160} width={1120} height={760} fill="#efe4cc" stroke="#3a2a10" strokeWidth={6} />
+                <text x={960} y={250} textAnchor="middle" fontFamily={FONT.title} fontWeight={700} fontSize={36} fill="#3a2a10" letterSpacing={4}>PRIVATE SALES · NOT FOR THE FLOOR</text>
+                <text x={470} y={370} fontFamily={FONT.brush} fontSize={56} fill="#8a1e1e">Lot IX — SOLD</text>
+                <text x={470} y={460} fontFamily={FONT.brush} fontSize={44} fill="#2a160a" opacity={clamp((age - 30) / 15, 0, 1)}>three days before the collection began</text>
+                <text x={470} y={580} fontFamily={FONT.brush} fontSize={44} fill="#2a160a" opacity={clamp((age - 60) / 15, 0, 1)}>Buyer: below the waterline</text>
+                <circle cx={1360} cy={570} r={54} fill="#3fb8a8" opacity={clamp((age - 60) / 15, 0, 1) * glow} stroke="#1e6a60" strokeWidth={5} />
+                <text x={470} y={700} fontFamily={FONT.brush} fontSize={44} fill="#2a160a" opacity={clamp((age - 95) / 15, 0, 1)}>Seller:</text>
+                <path d="M640,640 L760,700 L700,720 L820,760 L760,800 L900,820 L640,820 Z" fill="#050403" opacity={clamp((age - 95) / 15, 0, 1)} />
+                <text x={1460} y={870} textAnchor="end" fontFamily={FONT.brush} fontSize={36} fill="#3fb8a8" opacity={clamp((age - 140) / 20, 0, 1)}>all payments to the holder</text>
+              </>,
+            )}
+          </Push>
+        </AbsoluteFill>
+      );
+    }
+    case 'feng_pledge': {
+      return (
+        <AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 45%, #2a2418 0%, #050403 78%)'}}>
+          <Push k={k} from={1.03} to={1.14}>
+            {svg(
+              <>
+                <rect x={440} y={150} width={1040} height={780} fill="#efe4cc" stroke="#3a2a10" strokeWidth={6} />
+                <text x={960} y={250} textAnchor="middle" fontFamily={FONT.title} fontWeight={700} fontSize={48} fill="#3a2a10" letterSpacing={6}>PLEDGE</text>
+                {['Feng Tai, heir of Iron Crane,', 'aged one year,', 'as collateral for the war debts', 'of the Iron Crane Clan.'].map((l, i) => (
+                  <text key={l} x={960} y={360 + i * 76} textAnchor="middle" fontFamily={FONT.brush} fontSize={50} fill="#2a160a" opacity={clamp((age - 15 - i * 18) / 14, 0, 1)}>{l}</text>
+                ))}
+                <g transform="translate(700,780)">
+                  <rect x={-80} y={-60} width={160} height={120} fill="#c83a2a" opacity={0.85} transform="rotate(-6)" />
+                  <text x={0} y={14} textAnchor="middle" fontFamily={FONT.title} fontWeight={700} fontSize={30} fill="#fff0e0" transform="rotate(-6)">IRON CRANE</text>
+                </g>
+                <g transform="translate(1220,790)" opacity={clamp((age - 110) / 15, 0, 1)}>
+                  <circle r={70} fill="#3fb8a8" opacity={0.85} />
+                  <text x={0} y={-6} textAnchor="middle" fontFamily={FONT.brush} fontSize={28} fill="#062a26">sold to</text>
+                  <text x={0} y={30} textAnchor="middle" fontFamily={FONT.title} fontWeight={700} fontSize={28} fill="#062a26">THE TIDE</text>
+                </g>
+              </>,
+            )}
+          </Push>
+        </AbsoluteFill>
+      );
+    }
+    case 'receipt': {
+      // the soaked note; amber writing crosses it stroke by stroke — RECEIVED, WITH THANKS — and the green seal lets go
+      const w = clamp((age - 30) / 150, 0, 1);
+      const txt = 'Received, with thanks.';
+      const n = Math.floor(w * txt.length);
+      const sealGo = clamp((age - 190) / 40, 0, 1);
+      return (
+        <AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 50%, #1a140e 0%, #020101 80%)'}}>
+          <Push k={k} from={1.03} to={1.16}>
+            {svg(
+              <>
+                <rect x={420} y={180} width={1080} height={720} fill="#d8ccb0" stroke="#3a2a10" strokeWidth={6} />
+                <text x={960} y={280} textAnchor="middle" fontFamily={FONT.brush} fontSize={58} fill="#4a3a2a">HU LAN owes nineteen years</text>
+                <path d="M520,310 L1400,310" stroke="#8a7a5a" strokeWidth={3} />
+                <circle cx={600} cy={800} r={56} fill="#c83a2a" opacity={0.8} />
+                <circle cx={1320} cy={800} r={56} fill="#3fb8a8" opacity={0.85 * (1 - sealGo)} />
+                {sealGo > 0 && <circle cx={1320} cy={800 + sealGo * 160} r={18 * (1 - sealGo) + 4} fill="#3fb8a8" opacity={1 - sealGo} />}
+                <circle cx={960} cy={520} r={300} fill={P.amber} opacity={0.08 * w} />
+                <text x={960} y={520} textAnchor="middle" fontFamily={FONT.brush} fontSize={92} fill="#ff9a2a" style={{filter: 'drop-shadow(0 0 12px #ffb347)'}}>{txt.slice(0, n)}</text>
+                <text x={960} y={660} textAnchor="middle" fontFamily={FONT.brush} fontSize={72} fill="#ff9a2a" opacity={clamp((age - 180) / 20, 0, 1)} style={{filter: 'drop-shadow(0 0 10px #ffb347)'}}>— Bai Ren</text>
+              </>,
+            )}
+          </Push>
+        </AbsoluteFill>
+      );
+    }
+    case 'dark_lamp': {
+      // the nameless lamp: the ember a rice-grain of red, dimmer, gone; one thread of smoke
+      const out = clamp((age - 70) / 90, 0, 1);
+      return (
+        <AbsoluteFill style={{background: '#070505'}}>
+          <Push k={k} from={1.05} to={1.2}>
+            {svg(
+              <>
+                <rect x={-200} y={640} width={2320} height={40} fill="#3a2414" stroke="#120a06" strokeWidth={5} />
+                <g transform="translate(860,640)">
+                  <path d="M-46,0 L46,0 L58,60 L-58,60 Z" fill="#2a1a10" stroke="#000" strokeWidth={4} />
+                  <circle cx={0} cy={-14} r={60 * (1 - out)} fill="#ff2a4a" opacity={0.2 * (1 - out)} />
+                  <circle cx={0} cy={-10} r={7 * (1 - out) + 1} fill={out < 1 ? '#ff4a5e' : '#3a2a2a'} />
+                  {out > 0.6 && <path d={`M0,-14 C${-20 + Math.sin(t * 2) * 10},-90 ${30 + Math.sin(t * 1.4) * 10},-150 ${Math.sin(t) * 16},-260`} stroke="#8a8088" strokeWidth={4} fill="none" opacity={clamp((out - 0.6) * 2.5, 0, 0.7)} />}
+                  <rect x={-70} y={70} width={140} height={44} fill="#f1e6cc" />
+                </g>
+                <g transform="translate(1160,640)" opacity={0.7}>
+                  <path d="M-46,0 L46,0 L58,60 L-58,60 Z" fill="#5a3418" />
+                  <path d="M0,-80 C14,-56 14,-26 0,-8 C-14,-26 -14,-56 0,-80 Z" fill={P.amber} />
+                  <rect x={-80} y={70} width={160} height={52} fill="#f1e6cc" />
+                </g>
+              </>,
+            )}
+          </Push>
+        </AbsoluteFill>
+      );
+    }
+    case 'sea_chair': {
+      // the bottom of the sea: a stone chair among drowned lamps; a red ember sinks and settles into it
+      const sink = clamp(age / 200, 0, 1);
+      return (
+        <AbsoluteFill style={{background: 'linear-gradient(#0e3a44 0%, #041418 70%, #020a0c 100%)'}}>
+          <Push k={k} from={1.02} to={1.12}>
+            {svg(
+              <>
+                {Array.from({length: 14}, (_, i) => (
+                  <path key={i} d={`M${100 + i * 140},0 L${60 + i * 150},1080`} stroke="#6fe0d0" strokeWidth={30} opacity={0.03} />
+                ))}
+                {Array.from({length: 20}, (_, i) => (
+                  <g key={i} transform={`translate(${rand(i * 7) * 1920},${880 + rand(i * 3) * 120})`} opacity={0.5}>
+                    <path d="M-20,0 L20,0 L26,24 L-26,24 Z" fill="#1e3a3e" />
+                  </g>
+                ))}
+                <g transform="translate(960,860)">
+                  <path d="M-180,0 L-160,-300 L-120,-300 L-120,-140 L120,-140 L120,-300 L160,-300 L180,0 Z" fill="#1e2a2e" stroke="#000" strokeWidth={6} />
+                  <path d="M-200,0 L200,0 L200,40 L-200,40 Z" fill="#14201e" stroke="#000" strokeWidth={6} />
+                </g>
+                <g transform={`translate(960,${lerp(120, 650, EASE(sink))})`}>
+                  <circle r={110} fill="#ff2a4a" opacity={0.12} />
+                  <circle r={22} fill="#ff4a5e" opacity={0.9} />
+                </g>
+                {Array.from({length: 16}, (_, i) => {
+                  const ph = (t * 0.3 + rand(i * 5)) % 1;
+                  return <circle key={i} cx={200 + rand(i * 11) * 1520} cy={1000 - ph * 1000} r={3 + rand(i) * 5} fill="#9ff0ff" opacity={0.5 * (1 - ph)} />;
+                })}
+              </>,
+            )}
+          </Push>
+        </AbsoluteFill>
+      );
+    }
     default:
       return <AbsoluteFill style={{background: '#000'}} />;
   }

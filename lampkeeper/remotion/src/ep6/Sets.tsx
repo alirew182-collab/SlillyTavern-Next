@@ -9,8 +9,9 @@ import {P} from '../lib/palette';
 import {GapFloor, GapVoid, Sanctuary, SanctuaryFloor} from '../bg/Seat';
 import {ConclaveFloor, ConclaveHall, FreeRoads, RoadFloor} from '../bg/Conclave';
 import {DuckPond, HeavenCourt, HeavenFloor, LedgerStacks, StacksFloor} from '../bg/Heaven';
+import {BankFloor, DarkOverlay, DebtVault, GoldenLedgerHall, VaultFloor} from '../bg/Bank';
 
-export type SetSpec = {kind: string; tod?: Tod; view?: string; lanterns?: boolean; thread?: boolean; threads?: boolean; after?: boolean; next?: string; rain?: boolean; well?: number; drowned?: number; seal?: boolean; out?: number; tide?: number; flood?: number; salt?: number; lit?: number; votes?: string; draped?: number; crate?: boolean; brush?: boolean; margin?: number; witnesses?: number; ducks?: boolean};
+export type SetSpec = {kind: string; tod?: Tod; view?: string; lanterns?: boolean; thread?: boolean; threads?: boolean; after?: boolean; next?: string; rain?: boolean; well?: number; drowned?: number; seal?: boolean; out?: number; tide?: number; flood?: number; salt?: number; lit?: number; votes?: string; draped?: number; crate?: boolean; brush?: boolean; margin?: number; witnesses?: number; ducks?: boolean; lot?: number; bids?: number; ember?: number; dark?: number; light?: number};
 
 const svg = (c: React.ReactNode) => (
   <svg width="100%" height="100%" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice" style={{overflow: 'visible'}}>
@@ -152,6 +153,29 @@ export const SetBack: React.FC<{set: SetSpec; t: number; tc: number; rise?: numb
         </Layer>
         <Layer depth={1}>
           <ConclaveFloor t={tc} flood={set.flood ?? 0} night={tod === 'night'} />
+        </Layer>
+      </>
+    );
+  }
+  if (set.kind === 'bank') {
+    if (set.view === 'vault')
+      return (
+        <>
+          <Layer depth={0.5}>
+            <DebtVault t={t} flood={set.flood ?? 0} ember={set.ember ?? 0} />
+          </Layer>
+          <Layer depth={1}>
+            <VaultFloor t={tc} flood={set.flood ?? 0} />
+          </Layer>
+        </>
+      );
+    return (
+      <>
+        <Layer depth={0.5}>
+          <GoldenLedgerHall t={t} night={tod === 'night'} lot={set.lot ?? 0} bids={set.bids ?? 0} flood={set.flood ?? 0} />
+        </Layer>
+        <Layer depth={1}>
+          <BankFloor t={tc} flood={set.flood ?? 0} />
         </Layer>
       </>
     );
@@ -425,6 +449,7 @@ export const SetFront: React.FC<{set: SetSpec; t: number; rise?: number; drain?:
           <Particles t={t} kind={tod === 'dusk' ? 'petals' : 'embers'} count={tod === 'dusk' ? 14 : 6} seed={11} power={0.5} />
         </Layer>
       )}
+      {(set.dark ?? 0) > 0 && <DarkOverlay dark={set.dark ?? 0} light={set.light ?? 1} c={(set.ember ?? 0) > 0 ? '#ff6a7a' : '#ffd08a'} t={t} />}
       <TodTint tod={tod} />
     </>
   );

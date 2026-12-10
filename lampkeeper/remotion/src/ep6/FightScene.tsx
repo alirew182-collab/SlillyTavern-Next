@@ -536,7 +536,7 @@ export const FightScene: React.FC<{s: SceneData}> = ({s}) => {
               return (
                 <g key={id}>
                   {c.weapon === 'broom' && kindled && <ellipse cx={st.x} cy={GROUND - 280 + st.y} rx={170} ry={300} fill={P.amber} opacity={0.15 + 0.05 * Math.sin(f / 4)} />}
-                  <Actor id={id} look={c.look} pose={pose} t={tc} x={st.x} y={GROUND + st.y} s={sc} face={st.face} weapon={c.weapon} glow={kindled && id === 'ren' ? P.amber : undefined} eel={eelP} windAmt={1.2} />
+                  <Actor id={id} look={c.look} pose={pose} t={tc} x={st.x} y={GROUND + st.y} s={sc} face={st.face} weapon={c.weapon} glow={kindled && id === 'ren' ? P.amber : undefined} eel={eelP} windAmt={1.2} opacity={c.ghost ? c.ghost * (0.86 + 0.14 * Math.sin(t * 2.3)) : 1} />
                   {whip.length > 1 && <WaterWhip pts={whip} t={t} />}
                 </g>
               );

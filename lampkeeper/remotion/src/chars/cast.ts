@@ -292,4 +292,23 @@ export const LOOKS: Record<string, Look> = {
     inner: '#3fb8a8', innerShade: '#1e6a60', rope: '#3fb8a8', ropeShade: '#1e6a60', pants: '#14161e', shoe: '#0c0c10',
     hairStyle: 'tiedBack', build: 'man', officialHat: '#3fb8a8', wet: true, lips: '#7a8a8a',
   },
+  // ═══ ep14 — The Debt ═══
+  // Collector Wen of the Court of the Ledger: iron-grey bailiff's robes, a black court cap with an iron band, a ring of
+  // iron abacus beads round the neck, a dim grey halo. Four hundred years of collecting. Has never once been rude.
+  collector: {
+    id: 'collector', ...SKIN, skin: '#e8dcd0', skinShade: '#bcae9e', skinDeep: '#8a7a6a',
+    hair: '#9a9aa4', hairShade: '#6a6a74', hairHi: '#d8d8e0',
+    iris: '#b8b8c8', irisDeep: '#4a4a5a',
+    robe: '#5a5e66', robeShade: '#3e4148', robeDeep: '#24262c', robeHi: '#8a8e98',
+    inner: '#c8a35a', innerShade: '#8a6a2a', rope: '#2a2c32', ropeShade: '#141518', pants: '#2a2c32', shoe: '#14151a',
+    hairStyle: 'tiedBack', build: 'man', officialHat: '#7a7e88', halo: '#b8bcc8', beads: '#4a4c54', stubble: true,
+  },
+  // Madam Qian, auctioneer of the Golden Ledger: gold-and-crimson brocade, gold pins, a smile that charges interest
+  auctioneer: {
+    id: 'auctioneer', ...SKIN, ...BLACK_HAIR,
+    iris: '#c8932c', irisDeep: '#5a3a0a',
+    robe: '#e8b84a', robeShade: '#b8882a', robeDeep: '#8a1e1e', robeHi: '#fff0c0',
+    inner: '#a82a2a', innerShade: '#6a1414', rope: '#e8c060', ropeShade: '#8a6a1a', pants: '#6a1414', shoe: '#3a0a0a',
+    hairStyle: 'buns', build: 'woman', hairpin: '#ffd860', lips: '#c83a3a',
+  },
 };

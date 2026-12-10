@@ -324,6 +324,8 @@ export const Subtitle: React.FC<{text: string; speaker: string; opacity: number;
     Auditor: '#fff2c8',
     SongLian: '#b8e8e0',
     Scraper: '#e4e4ec',
+    Collector: '#c8ccd8',
+    Auctioneer: '#ffd890',
     SystemLan: '#ffc0b4',
   };
   if (!text || opacity <= 0.01) return null;
