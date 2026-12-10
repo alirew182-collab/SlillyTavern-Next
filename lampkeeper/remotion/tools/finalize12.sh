@@ -16,6 +16,6 @@ src=(-f concat -safe 0 -i "$list")
 ffmpeg -y -loglevel error "${src[@]}" -c:v libx264 -preset medium -b:v ${vk}k -pass 1 -passlogfile out/.x264p12 -an -f null /dev/null
 echo "pass 1 done"
 ffmpeg -y -loglevel error "${src[@]}" -i public/ep12/mix.wav -map 0:v -map 1:a -c:v libx264 -preset medium -b:v ${vk}k -maxrate $((vk * 3))k -bufsize $((vk * 6))k -pass 2 -passlogfile out/.x264p12 \
-  -pix_fmt yuv420p -c:a aac -b:a 128k -shortest -movflags +faststart out/The_Lamp_Keeper_Returns_Ep12_1080p60.mp4
+  -pix_fmt yuv420p -af "alimiter=limit=0.6:attack=1:release=50:level=false" -c:a aac -b:a 128k -shortest -movflags +faststart out/The_Lamp_Keeper_Returns_Ep12_1080p60.mp4
 rm -f out/.x264p12* "$list"
 ls -la out/The_Lamp_Keeper_Returns_Ep12_*.mp4
