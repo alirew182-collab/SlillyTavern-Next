@@ -40,7 +40,7 @@ export const Thumb9: React.FC<ThumbProps> = ({src, zoom, cx, cy, top, big, badge
 };
 
 export const THUMBS9: Record<string, ThumbProps> = {
-  A: {src: 35668, zoom: 1.35, cx: 980, cy: 470, top: 'She paid for his friend.', big: 'THE SYSTEM WAS HER', badge: 'OPERATOR: HU LAN', side: 'right', tint: '#ff6a5a'},
-  B: {src: 82130, zoom: 1.35, cx: 1080, cy: 470, top: 'He slept for twenty years', big: 'HE SOLD THEM SLOWLY', badge: 'MO SHOU · OIL: 61 YEARS', side: 'right', tint: '#3fd0c0'},
-  C: {src: 49773, zoom: 1.9, cx: 760, cy: 600, top: 'Low tide. One hour.', big: 'HIS LIFE FOR HERS?', badge: 'BAI REN · 35 DAYS', side: 'left', tint: '#ffd08a'},
+  A: {src: 35710, zoom: 1.35, cx: 980, cy: 470, top: 'She paid for his friend.', big: 'THE SYSTEM WAS HER', badge: 'OPERATOR: HU LAN', side: 'right', tint: '#ff6a5a'},
+  B: {src: 82274, zoom: 1.35, cx: 1080, cy: 470, top: 'He slept for twenty years', big: 'HE SOLD THEM SLOWLY', badge: 'MO SHOU · OIL: 61 YEARS', side: 'right', tint: '#3fd0c0'},
+  C: {src: 49815, zoom: 1.9, cx: 760, cy: 600, top: 'Low tide. One hour.', big: 'HIS LIFE FOR HERS?', badge: 'BAI REN · 35 DAYS', side: 'left', tint: '#ffd08a'},
 };

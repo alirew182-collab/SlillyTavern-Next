@@ -43,7 +43,7 @@ def episode():
     sc.L("Narrator", "cold", "In my first life, on day forty-one, I was sweeping the Hall of Lamps when my master's lamp went out.", shot="wide")
     sc.beat(2.6, "insert", what="hall_lamp")
     sc.sfx("snuff", 0.6, at=sc.cur - 1.0)
-    sc.L("SystemLan", "glitch_soft", "Chin up, brat.", shot="cu")
+    sc.L("SystemLan", "glitch_soft", "Keep your chin up, brat.", shot="cu")
     sc.L("Narrator", "heavy", "She had been dead for an hour when she said that. Somewhere far away, alone. I never told anyone.", shot="ren")
     sc.sfx("gong", 0.8)
     sc.L("Tao", "shout", "Ren! The gate!", shot="wide")
@@ -171,7 +171,7 @@ def episode():
     sc = Talk("gu_after", YARD("morning", seal=True), cast, music=("family", 0.4), amb="mountain_wind", lead=0.4, narr=("wide", "ren"))
     sc.act("gu", "read")
     sc.L("GuSheng", "furious", "L, U. J, U, N. There. It's written. In the Enforcement Hall's own book. Are you happy?", shot="mcu")
-    sc.L("Jun", "warm", "Very. Underline it.", shot="mcu")
+    sc.L("Jun", "warm", "Very. Now underline it.", shot="mcu")
     sc.L("Narrator", "warm", "In my first life, nobody wrote his name down at all. In this one, the Alliance did. In an arrest book. It still counted.", shot="ren")
     sc.end(0.3)
 
@@ -398,7 +398,7 @@ def episode():
     sc.act("ahmei", "boat")
     sc.L("AhMei", "tiny", "Then take a boat. So you can come back on the water, if the road's gone.", shot="insert:paper_boat")
     sc.L("WuShen", "gravel", "A ferryman with a paper boat. The others will laugh at me.", shot="mcu")
-    sc.L("AhMei", "tiny", "Let them. They're dead.", shot="cu")
+    sc.L("AhMei", "tiny", "Let them laugh. They're dead.", shot="cu")
     sc.end(0.4)
 
     # ═══ The plan ═══
@@ -439,7 +439,7 @@ def episode():
     fx.phase("feng", "cultist2", 8, seed=943, waves=False)
     fx.wave("cultist", "ren", "dodge", charge=0.45, travel=0.35, kind="whipwave", color="#3fb8a8")
     fx.phase("ren", "cultist", 12, seed=944)
-    fx.say("WuShen", "gravel", "Down, Keeper.", hold=True)
+    fx.say("WuShen", "gravel", "Get down, Keeper!", hold=True)
     t = fx.cur
     fx.mv("wushen", "cast", 1.4, name="Ferryman's Oar: Low Tide")
     fx.fx("aura", t, fx.pos["wushen"], who="wushen", c="#cfe0ff", d=F(1.8), p=1.8)
@@ -554,7 +554,7 @@ def episode():
     sc.L("System", "cheerful", "Hu Lan, thirty-five days! Back on schedule!", shot="wide")
     sc.L("Narrator", "heavy", "Thirty-five days. The day she died the first time. I'd fought the sea for my master and won her back her own funeral.", shot="ren")
     sc.sys("WARNING", ["THE TIDE IS TURNING", "Early!", "Please run!"], d=4.0, glitch=True)
-    sc.L("Lan", "shout", "Run, brat! Talk later!", shot="mcu")
+    sc.L("Lan", "shout", "Run, brat! We can talk later!", shot="mcu")
     sc.end(0.0)
 
     fx = Fight("fight_tide", FLATS(tide=0.5),
@@ -571,7 +571,7 @@ def episode():
     fx.mv("moshou", "walk", 2.0, x1=460)
     fx.cur = t + 2.0
     fx.say("MoShou", "quiet", "No. But all of you will. Good evening, little Lan. I'm awake.", hold=True, circle=0)
-    fx.say("Lan", "broken", "Master?", hold=True, circle=0)
+    fx.say("Lan", "broken", "Master? You're awake?", hold=True, circle=0)
     fx.say("MoShou", "quiet", "I lent the sea our years for twenty years, so it would only take us a little at a time. I called it keeping the lamps. It was only keeping the bill.", hold=True, circle=0)
     fx.say("MoShou", "quiet", "Tonight I'll pay it. All of it. In the right currency.", hold=True, circle=0)
     t = fx.cur
@@ -630,7 +630,7 @@ def episode():
     sc.L("Narrator", "heavy", "I hadn't. She'd spent the last drop of her oil on one sentence. And fifteen years later, when I went back, she'd come with me.", shot="ren")
     sc.L("Lan", "firm", "Brat? Who are you talking to?", shot="wide")
     sc.L("Ren", "quiet", "Nobody, Master.", shot="cu")
-    sc.L("SystemLan", "glitch_soft", "Liar. Good. Keep it that way.", shot="wide")
+    sc.L("SystemLan", "glitch_soft", "You're lying. Good. Keep it that way.", shot="wide")
     sc.end(0.3)
 
     sc = Talk("tide_return", {"kind": "cliff", "tod": "night"}, {"gao": C(1000, look="tidelord", face=-1)},

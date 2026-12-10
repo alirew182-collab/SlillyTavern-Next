@@ -15,7 +15,7 @@ const SCENES = (data as unknown as {scenes: SceneData[]}).scenes;
 type Beat = {line?: string; scene?: string; off?: number; dur: number; cx?: number; caption?: string; capTop?: number};
 
 const BEATS: Beat[] = [
-  {line: 'Chin up, brat.', dur: 3.0, cx: 960, caption: 'SHE SAID THIS AN HOUR AFTER SHE DIED', capTop: 40},
+  {line: 'Keep your chin up, brat.', dur: 3.0, cx: 960, caption: 'SHE SAID THIS AN HOUR AFTER SHE DIED', capTop: 40},
   {line: 'A petition, received at the Alliance', dur: 4.4, cx: 1000, caption: 'HIS SECT ASKED TO DIE'},
   {line: 'Lu Jun. L, U. J, U, N.', dur: 3.2, cx: 640},
   {line: "Because I've seen this Hall dark.", dur: 3.4, cx: 760},
