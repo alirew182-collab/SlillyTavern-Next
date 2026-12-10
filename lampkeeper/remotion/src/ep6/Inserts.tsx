@@ -1175,6 +1175,160 @@ export const Insert: React.FC<{what: string; age: number; dur: number}> = ({what
         </AbsoluteFill>
       );
     }
+    case 'first_seal': {
+      // the nameless lamp lifted off its stand: in a hollow cut under it, a red seal three hundred years old
+      const lift = clamp((age - 10) / 40, 0, 1);
+      const glow = clamp((age - 40) / 30, 0, 1);
+      return (
+        <AbsoluteFill style={{background: '#0a0806'}}>
+          <Push k={k} from={1.02} to={1.14} oy={10}>
+            {svg(
+              <>
+                <rect x={-200} y={620} width={2320} height={60} fill="#3a2414" stroke="#120a06" strokeWidth={5} />
+                <path d="M760,620 L1160,620 L1140,700 L780,700 Z" fill="#1a0e08" stroke="#000" strokeWidth={4} />
+                <ellipse cx={960} cy={640} rx={150} ry={22} fill="#05030a" />
+                <g transform={`translate(960,${630 - glow * 30})`}>
+                  <circle cx={0} cy={-40} r={150} fill="#ff3a3a" opacity={0.18 * glow} />
+                  <rect x={-90} y={-110} width={180} height={100} rx={10} fill="#a8281c" stroke="#2a0a06" strokeWidth={5} />
+                  <rect x={-60} y={-170} width={120} height={64} rx={8} fill="#c8402a" stroke="#2a0a06" strokeWidth={5} />
+                  <text x={0} y={-44} textAnchor="middle" fontFamily="LKCinzel" fontWeight={700} fontSize={58} fill="#f8e0c8">月井</text>
+                </g>
+                <text x={960} y={820} textAnchor="middle" fontFamily={FONT.brush} fontSize={46} fill="#e8c8a8" opacity={glow}>MOONWELL · THE FIRST KEEPER</text>
+                <g transform={`translate(${960 + lift * 380},${520 - lift * 300}) rotate(${lift * 14})`}>
+                  <circle cx={0} cy={-60} r={80} fill={P.amber} opacity={0.12} />
+                  <path d="M-50,0 L50,0 L62,60 L-62,60 Z" fill="#2a1a10" stroke="#000" strokeWidth={4} />
+                  <path d="M0,-130 C22,-90 22,-40 0,-10 C-22,-40 -22,-90 0,-130 Z" fill={P.amber} />
+                  <path d="M0,-96 C10,-70 10,-44 0,-26 C-10,-44 -10,-70 0,-96 Z" fill="#1a0a0e" />
+                </g>
+              </>,
+            )}
+          </Push>
+        </AbsoluteFill>
+      );
+    }
+    case 'fever_memory': {
+      // a night Ren never remembered: a child with a fever; a woman's hands tip one black drop from the lowest shelf's lamp
+      const tip = clamp((age - 30) / 50, 0, 1);
+      const drop = clamp((age - 80) / 40, 0, 1);
+      return (
+        <AbsoluteFill style={{background: '#08060a'}}>
+          <Push k={k} from={1.0} to={1.12} ox={-20}>
+            {svg(
+              <>
+                <ellipse cx={960} cy={560} rx={760} ry={420} fill="#ff8a4a" opacity={0.07} />
+                {/* the bed */}
+                <rect x={420} y={600} width={1080} height={200} rx={20} fill="#4a3426" stroke="#000" strokeWidth={5} />
+                <path d="M480,600 Q960,500 1440,600 L1440,700 L480,700 Z" fill="#c8b48a" stroke="#000" strokeWidth={4} />
+                {/* the child */}
+                <ellipse cx={640} cy={560} rx={90} ry={80} fill="#f0c8b0" stroke="#000" strokeWidth={4} />
+                <path d="M560,520 Q640,440 720,520 L720,500 Q640,460 560,500 Z" fill="#151722" />
+                <ellipse cx={610} cy={590} rx={20} ry={9} fill="#e85a4a" opacity={0.6} />
+                <ellipse cx={680} cy={590} rx={20} ry={9} fill="#e85a4a" opacity={0.6} />
+                <path d="M600,560 Q612,566 624,560 M656,560 Q668,566 680,560" stroke="#000" strokeWidth={4} fill="none" />
+                <path d="M630,612 Q642,606 654,612" stroke="#7a2a2a" strokeWidth={4} fill="none" />
+                {/* the lamp from the lowest shelf: black flame */}
+                <g transform="translate(1260,520)">
+                  <circle cx={0} cy={-40} r={70} fill="#ff2a4a" opacity={0.15} />
+                  <path d="M-40,0 L40,0 L50,40 L-50,40 Z" fill="#2a1a10" stroke="#000" strokeWidth={4} />
+                  <path d="M0,-100 C18,-66 18,-30 0,-8 C-18,-30 -18,-66 0,-100 Z" fill="#ff2a4a" />
+                  <path d="M0,-74 C8,-54 8,-34 0,-20 C-8,-34 -8,-54 0,-74 Z" fill="#0a0406" />
+                </g>
+                {/* her hands: crimson sleeves, a small spoon */}
+                <g transform={`translate(${1100 - tip * 360},${380 + tip * 70}) rotate(${-tip * 24})`}>
+                  <path d="M120,-60 L300,-140 L330,-70 L150,10 Z" fill="#a3262e" stroke="#000" strokeWidth={5} />
+                  <ellipse cx={110} cy={-20} rx={40} ry={30} fill="#f6dccb" stroke="#000" strokeWidth={4} />
+                  <path d="M80,-20 L0,0" stroke="#c8a060" strokeWidth={9} strokeLinecap="round" />
+                  <ellipse cx={-10} cy={2} rx={20} ry={10} fill="#c8a060" stroke="#000" strokeWidth={3} />
+                  <ellipse cx={-10} cy={0} rx={9} ry={5} fill="#0a0406" />
+                </g>
+                {drop > 0 && drop < 1 && <ellipse cx={730} cy={500 + drop * 100} rx={7} ry={11} fill="#0a0406" stroke="#ff2a4a" strokeWidth={2} />}
+                {drop >= 1 && <circle cx={642} cy={612} r={30} fill="#ff2a4a" opacity={0.25 + 0.1 * Math.sin(t * 4)} />}
+              </>,
+            )}
+          </Push>
+        </AbsoluteFill>
+      );
+    }
+    case 'nine_beads': {
+      // the Abbot's prayer beads, always damp: he counts nine, and starts again. He never reaches ten.
+      const n = Math.floor(age / 12) % 9;
+      const drip = (age % 60) / 60;
+      return (
+        <AbsoluteFill style={{background: '#120c08'}}>
+          <Push k={k} from={1.02} to={1.12}>
+            {svg(
+              <>
+                <rect x={-200} y={780} width={2320} height={400} fill="#2a1e16" />
+                <path d="M200,200 C500,320 700,420 860,520 L1300,520 C1200,360 1000,240 900,180 Z" fill="#c8782a" stroke={P.line} strokeWidth={6} />
+                {Array.from({length: 18}, (_, i) => {
+                  const a = Math.PI * (0.05 + (i / 17) * 0.9);
+                  const x = 1080 + Math.cos(a) * 300;
+                  const y = 480 + Math.sin(a) * 240;
+                  const hot = i === n;
+                  return <circle key={i} cx={x} cy={y} r={hot ? 34 : 28} fill={hot ? '#5a3a24' : '#3a2418'} stroke={hot ? '#9ff0ff' : '#000'} strokeWidth={hot ? 5 : 3} />;
+                })}
+                <text x={1080} y={360} textAnchor="middle" fontFamily="LKCinzel" fontWeight={700} fontSize={80} fill="#e8d0b0" opacity={0.85}>{n + 1}</text>
+                <ellipse cx={1080} cy={740 + drip * 60} rx={9} ry={15} fill="#9ff0ff" opacity={1 - drip} />
+                <ellipse cx={1080} cy={810} rx={40 + drip * 90} ry={8 + drip * 10} fill="none" stroke="#9ff0ff" strokeWidth={3} opacity={1 - drip} />
+              </>,
+            )}
+          </Push>
+        </AbsoluteFill>
+      );
+    }
+    case 'vote_tally':
+    case 'vote_final': {
+      // the Conclave's tally board; first vote ties four-four, Shaolin breaks it; then the vote that was bought is struck
+      const fin = what === 'vote_final';
+      const rows: [string, string][] = [['MOONWELL', 'P'], ['IRON CRANE', 'P'], ['AZURE TIDE', 'P'], ['MOUNT HUA', 'P'], ['NANGONG', 'W'], ['WUDANG', 'W'], ['EMEI', 'W'], ['KUNLUN', 'W'], ['SHAOLIN', fin ? 'P' : 'W']];
+      return (
+        <AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 45%, #2a2018 0%, #070504 75%)'}}>
+          <Push k={k} from={1.02} to={1.08}>
+            {svg(
+              <>
+                <rect x={480} y={140} width={960} height={790} fill="#ece2c8" stroke="#6a5030" strokeWidth={7} />
+                <text x={960} y={215} textAnchor="middle" fontFamily={FONT.brush} fontSize={52} fill="#3a1f0f">THE CONCLAVE OF NINE · {fin ? 'THE VOTE, AMENDED' : 'THE VOTE'}</text>
+                {rows.map(([n, v], i) => {
+                  const y = 290 + i * 62;
+                  const show = clamp((age - 10 - i * 7) / 6, 0, 1);
+                  const last = i === 8;
+                  return (
+                    <g key={n} opacity={show}>
+                      <text x={560} y={y} fontFamily={FONT.brush} fontSize={40} fill="#3a1f0f">{n}</text>
+                      <text x={1340} y={y} textAnchor="end" fontFamily={FONT.brush} fontSize={40} fill={v === 'P' ? '#2a6a3a' : '#9a1e1a'}>{v === 'P' ? 'PEACE' : 'WAR'}</text>
+                      {last && fin && <text x={1150} y={y} textAnchor="end" fontFamily={FONT.brush} fontSize={36} fill="#9a1e1a" textDecoration="line-through">WAR</text>}
+                    </g>
+                  );
+                })}
+                <text x={960} y={895} textAnchor="middle" fontFamily={FONT.brush} fontSize={50} fill={fin ? '#2a6a3a' : '#9a1e1a'} opacity={clamp((age - 80) / 10, 0, 1)}>
+                  {fin ? 'PEACE 5 · WAR 4 — THE EDICT IS SUSPENDED' : 'WAR 5 · PEACE 4'}
+                </text>
+              </>,
+            )}
+          </Push>
+        </AbsoluteFill>
+      );
+    }
+    case 'audit_notice': {
+      // Heaven's notice, gold ink on black paper
+      return (
+        <AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 40%, #1a1a26 0%, #030306 75%)'}}>
+          <Push k={k} from={1.02} to={1.1}>
+            {svg(
+              <>
+                <rect x={500} y={140} width={920} height={780} fill="#14141c" stroke="#e8c060" strokeWidth={6} />
+                <text x={960} y={235} textAnchor="middle" fontFamily={FONT.brush} fontSize={64} fill="#e8c060">HEAVEN'S AUDIT</text>
+                {['A lamp Heaven cannot see', 'has been witnessed by nine sects.', 'Entry under review: BAI REN.', 'Recommended correction:'].map((l, i) => (
+                  <text key={i} x={960} y={360 + i * 80} textAnchor="middle" fontFamily={FONT.brush} fontSize={44} fill="#e8dcc0" opacity={clamp((age - 10 - i * 8) / 10, 0, 1)}>{l}</text>
+                ))}
+                <text x={960} y={720} textAnchor="middle" fontFamily={FONT.brush} fontSize={76} fill="#ff4a5e" opacity={clamp((age - 50) / 10, 0, 1)}>SCRAPE</text>
+                <text x={960} y={830} textAnchor="middle" fontFamily={FONT.brush} fontSize={40} fill="#e8c060" opacity={clamp((age - 62) / 10, 0, 1)}>In thirty days. — The Registrar</text>
+              </>,
+            )}
+          </Push>
+        </AbsoluteFill>
+      );
+    }
     default:
       return <AbsoluteFill style={{background: '#000'}} />;
   }

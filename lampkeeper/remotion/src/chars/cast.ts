@@ -211,4 +211,49 @@ export const LOOKS: Record<string, Look> = {
     inner: '#2a4aa0', innerShade: '#1a3070', rope: '#e0b050', ropeShade: '#8a6a1a', pants: '#2a3458', shoe: '#ffffff',
     hairStyle: 'tiedBack', build: 'boy', hairpin: '#7ae0b0',
   },
+  // ═══ ep12 — the Conclave ═══
+  // Abbot Kong Jian of Shaolin: shaved head with ordination dots, saffron-and-brown kasaya, dark prayer beads, white brows. His hem is always damp.
+  kongjian: {
+    id: 'kongjian', ...SKIN, skin: '#eed4c0', skinShade: '#c8a690', skinDeep: '#9a7866',
+    hair: '#eed4c0', hairShade: '#c8a690', hairHi: '#ffffff',
+    iris: '#5a4a3a', irisDeep: '#2a2018',
+    robe: '#c8782a', robeShade: '#9a5418', robeDeep: '#5a2e0c', robeHi: '#f0a04a',
+    inner: '#6a4a2a', innerShade: '#4a321a', rope: '#8a2a1a', ropeShade: '#5a1a10', pants: '#4a321a', shoe: '#2a1c10',
+    hairStyle: 'bald', build: 'elder', monkDots: true, beads: '#3a2418', stubble: true,
+  },
+  // The silent novice: a small shaved-headed boy in a grey novice robe. He leaves wet footprints.
+  novice: {
+    id: 'novice', ...SKIN, skin: '#e6dcd8', skinShade: '#b8aca8', skinDeep: '#8a7e7a',
+    hair: '#e6dcd8', hairShade: '#b8aca8', hairHi: '#ffffff',
+    iris: '#5a7a8a', irisDeep: '#1e3a44',
+    robe: '#8a8e96', robeShade: '#62666e', robeDeep: '#3a3e46', robeHi: '#b8bcc4',
+    inner: '#d8d4cc', innerShade: '#a8a49c', rope: '#c8782a', ropeShade: '#9a5418', pants: '#4a4e56', shoe: '#2a2c30',
+    hairStyle: 'bald', build: 'child', wet: true,
+  },
+  // Drowned monks — the sea's congregation: grey-teal kasaya, sea-green eyes, dripping
+  drowned: {
+    id: 'drowned', ...SKIN, skin: '#d4e0e0', skinShade: '#a0b0b2', skinDeep: '#6e8082',
+    hair: '#d4e0e0', hairShade: '#a0b0b2', hairHi: '#ffffff',
+    iris: '#6fe0d0', irisDeep: '#1e6a64',
+    robe: '#3a5a5a', robeShade: '#243e3e', robeDeep: '#0e1e1e', robeHi: '#6a9090',
+    inner: '#1e3232', innerShade: '#122020', rope: '#3fb8a8', ropeShade: '#1e6a60', pants: '#122020', shoe: '#060c0c',
+    hairStyle: 'bald', build: 'man', beads: '#1e3a3a', wet: true,
+  },
+  // Sword Saint Mei Ruyi of Mount Hua: plum-blossom pink over white, black hair in a high tail with a plum pin, calm dark eyes
+  meiruyi: {
+    id: 'meiruyi', ...SKIN, ...BLACK_HAIR,
+    iris: '#4a2a3a', irisDeep: '#20101a',
+    robe: '#f6eef0', robeShade: '#d8c4cc', robeDeep: '#c25a7a', robeHi: '#ffffff',
+    inner: '#c25a7a', innerShade: '#8a3a54', rope: '#c25a7a', ropeShade: '#8a3a54', pants: '#3a2a34', shoe: '#1e161c',
+    hairStyle: 'highTail', build: 'woman', hairpin: '#f08aa8', lips: '#a04a5a',
+  },
+  // Lord Nangong Ao: Nangong Che's father — the same white-and-gold, heavier, a gold-trimmed fur collar, iron-grey hair
+  nangong_lord: {
+    id: 'nangong_lord', ...SKIN,
+    hair: '#4a4e5a', hairShade: '#2a2e38', hairHi: '#8a90a0',
+    iris: '#3a4a8a', irisDeep: '#1a2450',
+    robe: '#f4f0e6', robeShade: '#d4c8b0', robeDeep: '#a8946a', robeHi: '#ffffff',
+    inner: '#2a4aa0', innerShade: '#1a3070', rope: '#e0b050', ropeShade: '#8a6a1a', pants: '#2a3458', shoe: '#14182a',
+    hairStyle: 'tiedBack', build: 'elder', hairpin: '#e0b050', stubble: true, furCollar: '#e8dcc0',
+  },
 };

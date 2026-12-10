@@ -81,7 +81,7 @@ export type Look = {
   robe: string; robeShade: string; robeDeep: string; robeHi: string;
   inner: string; innerShade: string; rope: string; ropeShade: string;
   pants: string; shoe: string;
-  hairStyle: 'lowTail' | 'highTail' | 'loose' | 'messy' | 'tiedBack' | 'buns' | 'swept';
+  hairStyle: 'lowTail' | 'highTail' | 'loose' | 'messy' | 'tiedBack' | 'buns' | 'swept' | 'bald';
   build?: 'boy' | 'man' | 'woman' | 'child' | 'elder';
   gloves?: string; // glove colour (Tao Ming: black)
   furCollar?: string; // Feng Tai
@@ -96,6 +96,9 @@ export type Look = {
   demonCrown?: string; // the Heavenly Demon / his successor: small black topknot crown with a crimson flame bead
   markRed?: string; // the Seat's mark on the forehead (a thin flame) — Ren after the inheritance
   stubble?: boolean; // Wu Shen
+  beads?: string; // ep12: Shaolin prayer beads round the neck (bead colour)
+  monkDots?: boolean; // ep12: ordination dots on a shaved head
+  wet?: boolean; // ep12: drips from the hem and sleeves (the sea's people)
   freckles?: boolean; // Lu Jun
   talismans?: boolean; // Lu Jun's paper talismans in the sash
   lips?: string;
@@ -280,6 +283,7 @@ const BANGS: Record<Look['hairStyle'], [number, number, number, number, number, 
     [30, 52, 54, -12, 3.6, false],
   ],
   tiedBack: [[8, 26, 30, 6, 2.0, false]],
+  bald: [],
   buns: [
     [-52, -24, -40, -22, 0.2, false],
     [-26, 4, -10, -24, 1.0, false],
@@ -316,6 +320,9 @@ const Head: React.FC<{pose: RenPose; t: number; windAmt: number}> = ({pose, t, w
   return (
     <g>
       {/* back hair mass */}
+      {L.hairStyle === 'bald' ? (
+        <path d="M-54,-30 C-58,-72 -30,-98 4,-98 C40,-98 60,-72 54,-30 C52,-6 48,10 44,22 L-46,26 C-54,6 -56,-10 -54,-30 Z" fill={L.skin} {...ink} />
+      ) : (
       <path
         d={L.hairStyle === 'loose' || L.hairStyle === 'highTail'
           ? `M-60,-30 C-64,-70 -30,-98 4,-98 C42,-98 66,-70 60,-30 C60,10 ${58 + sway(0.5) * -4},60 ${54 + sway(0.5) * -8},96 L-58,100 C-64,60 -64,10 -60,-30 Z`
@@ -323,6 +330,7 @@ const Head: React.FC<{pose: RenPose; t: number; windAmt: number}> = ({pose, t, w
         fill={L.hair}
         {...ink}
       />
+      )}
       {/* face */}
       <path d="M-42,-30 C-45,4 -35,30 -10,48 Q4,58 17,51 C35,39 45,12 46,-28 Z" fill={L.skin} {...ink} />
       {/* cel shadows: under bangs + near cheek */}
@@ -375,6 +383,12 @@ const Head: React.FC<{pose: RenPose; t: number; windAmt: number}> = ({pose, t, w
         <path d="M-62,-30 L-76,-44 L-62,-56 L-74,-76 L-50,-80 L-50,-102 L-26,-94 L-14,-116 L4,-100 L22,-118 L30,-98 L54,-106 L52,-84 L74,-78 L62,-60 L76,-44 L58,-34 C40,-58 -36,-60 -62,-30 Z" fill={L.hair} {...ink} />
       ) : L.hairStyle === 'tiedBack' ? (
         <path d="M-60,-30 C-66,-64 -50,-90 -20,-98 C10,-104 46,-96 60,-70 C64,-56 62,-44 58,-34 C40,-74 -30,-78 -60,-30 Z" fill={L.hair} {...ink} />
+      ) : L.hairStyle === 'bald' ? (
+        <g>
+          <path d="M-56,-30 C-60,-70 -30,-98 4,-98 C40,-98 62,-70 56,-30 C40,-50 -36,-52 -56,-30 Z" fill={L.skin} {...ink} />
+          <path d="M-30,-82 Q-14,-92 6,-92" stroke="#ffffff" strokeWidth={5} strokeLinecap="round" fill="none" opacity={0.55} />
+          {L.monkDots && [[-16, -70], [0, -74], [16, -70], [-8, -58], [8, -58]].map(([dx, dy], i) => <circle key={i} cx={dx} cy={dy} r={3} fill={L.skinDeep} />)}
+        </g>
       ) : L.hairStyle === 'lowTail' ? (
         <path d="M-60,-34 C-66,-64 -50,-92 -20,-100 C-4,-104 14,-104 28,-99 C48,-92 62,-74 62,-56 C62,-46 60,-40 58,-34 C40,-58 -36,-60 -60,-34 Z" fill={L.hair} {...ink} />
       ) : (
@@ -382,14 +396,16 @@ const Head: React.FC<{pose: RenPose; t: number; windAmt: number}> = ({pose, t, w
       )}
       {(L.hairStyle === 'loose' || L.hairStyle === 'highTail') && <path d="M2,-100 C0,-84 -2,-72 -4,-60" stroke={L.hairShade} strokeWidth={2.4} fill="none" />}
       {/* angel-ring highlight + moon rim */}
+      {L.hairStyle !== 'bald' && (<>
       <g stroke={L.hairHi} strokeWidth={5} strokeLinecap="round" fill="none" opacity={0.95}>
         <path d="M-34,-74 Q-26,-82 -16,-84" />
         <path d="M-4,-88 Q6,-90 16,-88" />
         <path d="M28,-84 Q36,-80 42,-72" />
       </g>
       <path d="M40,-92 C58,-80 64,-56 58,-30" stroke="#8fa6e8" strokeWidth={2.4} fill="none" opacity={0.8} />
+      </>)}
       {/* side locks */}
-      {L.hairStyle !== 'tiedBack' && L.hairStyle !== 'buns' && (
+      {L.hairStyle !== 'tiedBack' && L.hairStyle !== 'buns' && L.hairStyle !== 'bald' && (
       <g>
       <path d={`M-58,-36 C-62,0 ${-58 - sway(4.2) * 6},26 ${-52 - sway(4.2) * 9},48 C-48,24 -48,0 -46,-30 Z`} fill={L.hair} {...ink} strokeWidth={2.6} />
       <path d={`M54,-38 C58,-6 ${56 - sway(4.8) * 5},18 ${52 - sway(4.8) * 8},38 C46,16 46,-8 44,-30 Z`} fill={L.hair} {...ink} strokeWidth={2.6} />
@@ -655,6 +671,24 @@ const PersonInner: React.FC<{
               fill={L.furCollar}
               {...ink}
             />
+          )}
+          {/* prayer beads (ep12) */}
+          {L.beads && (
+            <g>
+              {Array.from({length: 15}, (_, i) => {
+                const a = Math.PI * (0.08 + (0.84 * i) / 14);
+                return <circle key={i} cx={Math.cos(a) * -70} cy={-500 + Math.sin(a) * 120} r={10} fill={L.beads} {...ink} strokeWidth={2} />;
+              })}
+              <path d="M0,-380 l-10,30 l20,0 Z" fill="#c8932c" {...ink} strokeWidth={2} />
+            </g>
+          )}
+          {L.wet && (
+            <g fill="#9fdcff" opacity={0.75}>
+              {[[-60, -300, 0.0], [40, -260, 0.7], [-20, -120, 1.4], [70, -60, 2.1]].map(([wx, wy, ph], i) => {
+                const k = ((t * 0.6 + ph) % 1);
+                return <ellipse key={i} cx={wx} cy={wy + k * 60} rx={4} ry={7} opacity={1 - k} />;
+              })}
+            </g>
           )}
           {/* straw rain cape (Wu Shen) */}
           {L.strawCape && (

@@ -318,6 +318,9 @@ export const Subtitle: React.FC<{text: string; speaker: string; opacity: number;
     YeHua: '#d8a8e0',
     HeiLang: '#e8b878',
     Nangong: '#a8c8ff',
+    Abbot: '#f0c890',
+    MeiRuyi: '#ffb8cc',
+    NangongAo: '#c8d4f0',
     SystemLan: '#ffc0b4',
   };
   if (!text || opacity <= 0.01) return null;

@@ -21,6 +21,9 @@ import {Thumb10, THUMBS10} from './ep10/Thumb';
 import {Episode11, EP11_FRAMES} from './ep11/Episode';
 import {Trailer11, TRAILER_FRAMES as TRAILER11_FRAMES} from './ep11/Trailer';
 import {Thumb11, THUMBS11} from './ep11/Thumb';
+import {Episode12, EP12_FRAMES} from './ep12/Episode';
+import {Trailer12, TRAILER_FRAMES as TRAILER12_FRAMES} from './ep12/Trailer';
+import {Thumb12, THUMBS12} from './ep12/Thumb';
 
 /** Episode 6 as one video: the ~10-minute "previously" recap, then the ~25-minute episode. */
 const Episode06: React.FC = () => (
@@ -58,6 +61,11 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="Thumb-11-A" component={Thumb11} durationInFrames={1} fps={60} width={1280} height={720} defaultProps={THUMBS11.A} />
     <Composition id="Thumb-11-B" component={Thumb11} durationInFrames={1} fps={60} width={1280} height={720} defaultProps={THUMBS11.B} />
     <Composition id="Thumb-11-C" component={Thumb11} durationInFrames={1} fps={60} width={1280} height={720} defaultProps={THUMBS11.C} />
+    <Composition id="Episode-12" component={Episode12} durationInFrames={EP12_FRAMES} fps={60} width={1920} height={1080} />
+    <Composition id="Trailer-12-Shorts" component={Trailer12} durationInFrames={TRAILER12_FRAMES} fps={60} width={1080} height={1920} />
+    <Composition id="Thumb-12-A" component={Thumb12} durationInFrames={1} fps={60} width={1280} height={720} defaultProps={THUMBS12.A} />
+    <Composition id="Thumb-12-B" component={Thumb12} durationInFrames={1} fps={60} width={1280} height={720} defaultProps={THUMBS12.B} />
+    <Composition id="Thumb-12-C" component={Thumb12} durationInFrames={1} fps={60} width={1280} height={720} defaultProps={THUMBS12.C} />
     <Composition id="Episode-07" component={Episode7} durationInFrames={EP7_FRAMES} fps={60} width={1920} height={1080} />
     <Composition id="Trailer-07-Shorts" component={Trailer7} durationInFrames={TRAILER7_FRAMES} fps={60} width={1080} height={1920} />
     <Composition id="Thumb-07-A" component={Thumb7} durationInFrames={1} fps={60} width={1280} height={720} defaultProps={THUMBS7.A} />

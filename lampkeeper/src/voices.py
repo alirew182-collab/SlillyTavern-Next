@@ -70,6 +70,9 @@ CAST = {
     "YeHua": ("af_sarah", 0.88, "en-us"),          # ep11: Elder Ye Hua, Hidden Flame Sect (demonic)
     "HeiLang": ("am_eric", 1.02, "en-us"),         # ep11: Hei Lang, the Free Roads (unorthodox)
     "Nangong": ("bm_lewis", 1.06, "en-gb"),        # ep11: Young Master Nangong Che (orthodox)
+    "Abbot": ("am_fenrir", 0.82, "en-us"),         # ep12: Abbot Kong Jian of Shaolin (gentle, slow; the sea bought his vote)
+    "MeiRuyi": ("af_kore", 0.92, "en-us"),         # ep12: Sword Saint Mei Ruyi of Mount Hua (the respected enemy)
+    "NangongAo": ("am_santa", 0.88, "en-us"),      # ep12: Lord Nangong Ao, Nangong Che's father
 }
 
 EMO_SPEED = {"panic": 1.1, "urgent": 1.08, "fast": 1.12, "shout": 1.03, "scream": 1.0, "roar": 0.95,
@@ -121,7 +124,7 @@ def trim(x, thr_db=-48, pre=0.02, post=0.06):
 PRON = {"Bai Ren": "Bye Ren", "Hu Lan": "Hoo Lahn", "Yan Shu": "Yahn Shoo", "Wu Shen": "Woo Shen",
         "Feng Tai": "Fung Tie", "Ah-Mei": "Ah May", "Lu Jun": "Loo Joon", "Jun": "Joon", "Ren": "Ren",
         "taels": "tails", "dantian": "dan tee en", "qi": "chee", "Pei": "Pay", "Gao": "Gow", "Su": "Soo", "Qinghe": "Ching huh", "Qiao Bai": "Chyow Bye", "Qiao": "Chyow", "Gao Wen": "Gow Wen",
-        "Jin Hao": "Jin How", "Mo Ling": "Mo Ling", "Xiao Bo": "Shyao Bo", "Moon-Dew": "Moon Dew", "Feng Wuji": "Fung Woo Jee", "Wuji": "Woo Jee", "Gu Shan": "Goo Shahn", "Tao Ming": "Tao Ming", "Mei-Lin": "May Lin", "Pei Lang": "Pay Lahng", "Willow Ferry": "Willow Ferry", "Mei-Lin": "May Lin", "Mo Shou": "Mo Show", "Shen Ji": "Shen Jee", "Ye Hua": "Yeh Hwah", "Hei Lang": "Hay Lahng", "Nangong Che": "Nahn gong Chuh", "Nangong": "Nahn gong", "Murim": "Moo rim"}
+        "Jin Hao": "Jin How", "Mo Ling": "Mo Ling", "Xiao Bo": "Shyao Bo", "Moon-Dew": "Moon Dew", "Feng Wuji": "Fung Woo Jee", "Wuji": "Woo Jee", "Gu Shan": "Goo Shahn", "Tao Ming": "Tao Ming", "Mei-Lin": "May Lin", "Pei Lang": "Pay Lahng", "Willow Ferry": "Willow Ferry", "Mei-Lin": "May Lin", "Mo Shou": "Mo Show", "Shen Ji": "Shen Jee", "Ye Hua": "Yeh Hwah", "Hei Lang": "Hay Lahng", "Nangong Che": "Nahn gong Chuh", "Nangong Ao": "Nahn gong Ow", "Nangong": "Nahn gong", "Murim": "Moo rim", "Kong Jian": "Kong Jyen", "Mei Ruyi": "May Roo-ee", "Shaolin": "Shao lin", "Kunlun": "Koon loon", "Emei": "Uh may", "Wudang": "Woo dahng"}
 
 
 def tts_text(text):
@@ -246,6 +249,15 @@ def chain_for(speaker, emotion=""):
     if speaker == "Nangong":
         return Pedalboard([PitchShift(1.2), HighpassFilter(140), COMP, PeakFilter(2600, 3, 1.2), HighShelfFilter(7000, 1.5),
                            Reverb(room_size=0.3, damping=0.6, wet_level=0.1, dry_level=0.95)])
+    if speaker == "Abbot":
+        return Pedalboard([PitchShift(-1.5), HighpassFilter(60), COMP, LowShelfFilter(150, 2), LowpassFilter(7500),
+                           Reverb(room_size=0.8, damping=0.4, wet_level=0.24, dry_level=0.9)])
+    if speaker == "MeiRuyi":
+        return Pedalboard([PitchShift(-0.5), HighpassFilter(130), COMP, PeakFilter(3000, 2, 1.0), HighShelfFilter(8000, 1.5),
+                           Reverb(room_size=0.6, damping=0.4, wet_level=0.16, dry_level=0.94)])
+    if speaker == "NangongAo":
+        return Pedalboard([PitchShift(-2.2), HighpassFilter(60), COMP, LowShelfFilter(140, 3), PeakFilter(1800, 2, 1.0),
+                           Reverb(room_size=0.7, damping=0.4, wet_level=0.18, dry_level=0.92)])
     if speaker == "Eel":
         return Pedalboard([PitchShift(1.5), HighpassFilter(250), PeakFilter(5000, 5, 1.0), COMP,
                            Chorus(rate_hz=4, depth=0.2, mix=0.25),

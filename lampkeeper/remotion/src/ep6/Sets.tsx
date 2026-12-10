@@ -7,8 +7,9 @@ import {GodRays, Particles} from '../fx/Fx';
 import {CaveFloor, ChamberFloor, HallFloor, HallPillars, LampShelves, LeaderChamber, LowTideFlats, MoonwellFloor, MoonwellYard, NorthStairs, Rain, SacredWell, SandFloor, SeaCave, StairLanding} from '../bg/Moonwell';
 import {P} from '../lib/palette';
 import {GapFloor, GapVoid, Sanctuary, SanctuaryFloor} from '../bg/Seat';
+import {ConclaveFloor, ConclaveHall, FreeRoads, RoadFloor} from '../bg/Conclave';
 
-export type SetSpec = {kind: string; tod?: Tod; view?: string; lanterns?: boolean; thread?: boolean; threads?: boolean; after?: boolean; next?: string; rain?: boolean; well?: number; drowned?: number; seal?: boolean; out?: number; tide?: number; flood?: number; salt?: number; lit?: number};
+export type SetSpec = {kind: string; tod?: Tod; view?: string; lanterns?: boolean; thread?: boolean; threads?: boolean; after?: boolean; next?: string; rain?: boolean; well?: number; drowned?: number; seal?: boolean; out?: number; tide?: number; flood?: number; salt?: number; lit?: number; votes?: string; draped?: number; crate?: boolean};
 
 const svg = (c: React.ReactNode) => (
   <svg width="100%" height="100%" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice" style={{overflow: 'visible'}}>
@@ -127,6 +128,33 @@ export const SetBack: React.FC<{set: SetSpec; t: number; tc: number; rise?: numb
     );
   }
   if (set.kind === 'endcard') return null;
+  if (set.kind === 'conclave') {
+    const night = tod === 'night' || tod === 'dusk';
+    if (set.view === 'road')
+      return (
+        <>
+          <Layer depth={0.03}>{night ? <Sky t={t} moonX={1300} moonY={180} moonR={100} /> : <DaySky t={t} tod={tod} />}</Layer>
+          <Layer depth={0.12}>{night ? <Mountains tone="far" t={t} /> : <NinePeaks t={t} tod={tod} tone="far" />}</Layer>
+          <Haze amount={0.05} color={TOD[tod].mist} />
+          <Layer depth={0.55}>
+            <FreeRoads t={t} night={night} />
+          </Layer>
+          <Layer depth={1}>
+            <RoadFloor t={tc} />
+          </Layer>
+        </>
+      );
+    return (
+      <>
+        <Layer depth={0.5}>
+          <ConclaveHall t={t} night={tod === 'night'} votes={set.votes} flood={set.flood ?? 0} draped={set.draped ?? -1} crate={set.crate} />
+        </Layer>
+        <Layer depth={1}>
+          <ConclaveFloor t={tc} flood={set.flood ?? 0} night={tod === 'night'} />
+        </Layer>
+      </>
+    );
+  }
   if (set.kind === 'seat') {
     if (set.view === 'sanctuary')
       return (
