@@ -1660,16 +1660,16 @@ export const Insert: React.FC<{what: string; age: number; dur: number}> = ({what
           <Push k={k} from={1.03} to={1.13}>
             {svg(
               <>
-                <rect x={380} y={160} width={1160} height={760} fill="#efe4cc" stroke="#3a1f0f" strokeWidth={6} />
-                <text x={960} y={250} textAnchor="middle" fontFamily={FONT.title} fontWeight={700} fontSize={40} fill="#3a1f0f" letterSpacing={3}>ACCOUNT OF HU LAN · BLACK FLAME</text>
+                <rect x={380} y={90} width={1160} height={700} fill="#efe4cc" stroke="#3a1f0f" strokeWidth={6} />
+                <text x={960} y={170} textAnchor="middle" fontFamily={FONT.title} fontWeight={700} fontSize={40} fill="#3a1f0f" letterSpacing={3}>ACCOUNT OF HU LAN · BLACK FLAME</text>
                 {rows.map(([a, b], i) => (
                   <g key={a} opacity={clamp((age - 20 - i * 28) / 16, 0, 1)}>
-                    <text x={460} y={360 + i * 100} fontFamily={FONT.brush} fontSize={46} fill="#2a160a">{a}</text>
-                    <text x={1460} y={360 + i * 100} textAnchor="end" fontFamily={FONT.brush} fontSize={50} fill="#c8102e">− {b}</text>
-                    <path d={`M460,${380 + i * 100} L1460,${380 + i * 100}`} stroke="#b8a888" strokeWidth={2} strokeDasharray="8 8" />
+                    <text x={460} y={270 + i * 100} fontFamily={FONT.brush} fontSize={46} fill="#2a160a">{a}</text>
+                    <text x={1460} y={270 + i * 100} textAnchor="end" fontFamily={FONT.brush} fontSize={50} fill="#c8102e">− {b}</text>
+                    <path d={`M460,${290 + i * 100} L1460,${290 + i * 100}`} stroke="#b8a888" strokeWidth={2} strokeDasharray="8 8" />
                   </g>
                 ))}
-                <text x={1460} y={840} textAnchor="end" fontFamily={FONT.brush} fontSize={64} fill="#c8102e" opacity={clamp((age - 150) / 15, 0, 1)}>total: nineteen years</text>
+                <text x={1460} y={720} textAnchor="end" fontFamily={FONT.brush} fontSize={64} fill="#c8102e" opacity={clamp((age - 150) / 15, 0, 1)}>total: nineteen years</text>
               </>,
             )}
           </Push>
@@ -1693,9 +1693,10 @@ export const Insert: React.FC<{what: string; age: number; dur: number}> = ({what
                   <path key={f} d={`M${1000 + f * 50},${500 + f * 8} C${1060 + f * 40},${560} ${1060 + f * 40},${640} ${1010 + f * 40},${700}`} stroke="#b8987a" strokeWidth={4} fill="none" />
                 ))}
                 <g transform="translate(1060,640)">
-                  <circle r={60} fill="#ffd860" opacity={0.18 + 0.08 * Math.sin(t * 4)} />
-                  <ellipse rx={44} ry={18} fill="none" stroke="#e8c060" strokeWidth={12} />
-                  <ellipse cx={0} cy={-14} rx={22} ry={13} fill="#c8932c" stroke="#000" strokeWidth={3} />
+                  <circle r={110} fill="#ffd860" opacity={0.18 + 0.08 * Math.sin(t * 4)} />
+                  <ellipse rx={70} ry={28} fill="none" stroke="#e8c060" strokeWidth={18} />
+                  <ellipse cx={0} cy={-24} rx={36} ry={22} fill="#c8932c" stroke="#000" strokeWidth={4} />
+                  <path d="M-30,-24 L30,-24" stroke="#8a5a14" strokeWidth={4} />
                 </g>
                 <rect x={1180} y={560} width={700} height={44} fill="#5a5e66" stroke="#000" strokeWidth={5} />
               </>,

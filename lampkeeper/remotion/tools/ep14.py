@@ -444,9 +444,9 @@ def episode():
     sc.end(0.4)
 
     # ═══ A cup on the wall ═══
-    cast = {"lan": C(720, weapon="sword", pose="sit", ghost=0.55), "collector": C(1120, look="collector", weapon="spear", face=-1, pose="sit")}
+    cast = {"lan": C(720, weapon="sword", pose="sit", ghost=0.55), "collector": C(1120, look="collector", face=-1, pose="sit")}
     sc = Talk("collector_cup", YARD("night"), cast, music=("mystery", 0.4), amb="night_calm", lead=1.0, narr=("wide",))
-    sc.L("Narrator", "warm", "On the eighth night, I found my master on the wall, sharing a jar of wine with the man who'd come to collect her.", shot="wide")
+    sc.L("Narrator", "warm", "On the eighth night, I found my master in the yard, sharing a jar of wine with the man who'd come to collect her.", shot="wide")
     sc.L("Lan", "firm", "You can see me, Collector. Clear as day. How?", shot="mcu")
     sc.L("Collector", "quiet", "I see debtors, Madam. Only debtors. It's a lonely way to see the world. Everyone I've ever looked at clearly owed something.", shot="mcu", react=True)
     sc.L("Lan", "quiet", "And when it's paid?", shot="mcu")
@@ -715,7 +715,7 @@ def episode():
     sc.act("gao", "smile")
     sc.L("Demon", "whisper", "Successor. Is that you? It's very dark down here.", shot="wide")
     sc.sfx("low_boom", 0.8)
-    sc.sys("NEW QUEST · THE DROWNED DEMON", ["Location: the bottom of the sea", "Holder: THE TIDE", "Failure: the black flame answers to Gao."], d=6.0, theme=DM)
+    sc.sys("NEW QUEST", ["The Drowned Demon", "Location: the bottom of the sea", "Failure: the black flame answers to Gao."], d=6.0, theme=DM)
     sc.L("SystemDemon", "calm", "New quest, Successor. The Drowned Demon. Failure condition. The black flame learns a new master.", shot="wide")
     sc.beat(1.8, "wide")
     sc.end(0.3)
