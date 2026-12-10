@@ -97,7 +97,7 @@ out.write_text(
     f"Runtime: {ts(total)}\n\n"
     "## Titles\n" + "\n".join(f"{i + 1}. {t}{'  ← PICK' if i + 1 == PICK else ''}" for i, t in enumerate(TITLES)) +
     f"\n\nPick: #{PICK} — the stakes in one line (a trial where every witness shares the hero's fate); pairs with thumbnail A.\n\n"
-    "## Thumbnail\nTHUMB_NOTE\n\n"
+    "## Thumbnail\nA (PICK) — Ren with the broom raised in the flooded Court of the Ledger, the open Ledger with BAI REN behind him: 'Heaven put him on trial / EVERY WITNESS DROWNS', badge HEAVEN'S AUDIT. Same promise as title #1.\nB — Lan alone at night with her sword: 'The whole world is forgetting her / WHO IS SHE?', badge THE DEBT BEGINS (cliffhanger hook).\nC — the haloed Auditor gripping Ren before the Ledger: 'Trial by lamp / PUT OUT HIS FLAME', badge THE COURT OF THE LEDGER.\nUse YouTube Test & Compare with A vs B; keep A if CTR is within 10%.\n\n"
     "## Description\n```\n" + desc + "```\n\n## Tags\n" + ", ".join(TAGS) + "\n\n## " + AI + "\n"
 )
 print(out)

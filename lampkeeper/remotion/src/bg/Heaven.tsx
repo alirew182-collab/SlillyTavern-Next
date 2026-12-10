@@ -249,10 +249,16 @@ export const StacksFloor: React.FC<{t: number}> = ({t}) =>
   );
 
 /** Moonwell's duck pond (Jun's ducks: Dumpling, Second Dumpling, Sect Leader and Vice Sect Leader). */
-export const DuckPond: React.FC<{t: number; x?: number; y?: number; n?: number}> = ({t, x = 1660, y = 950, n = 4}) => (
+export const DuckPond: React.FC<{t: number; x?: number; y?: number; n?: number}> = ({t, x = 1660, y = 846, n = 4}) => (
   <g transform={`translate(${x},${y})`}>
-    <ellipse cx={0} cy={0} rx={230} ry={50} fill="#3a6a7a" stroke={P.line} strokeWidth={4} />
-    <ellipse cx={-30} cy={-6} rx={170} ry={30} fill="#5a8a9a" opacity={0.6} />
+    <ellipse cx={0} cy={4} rx={262} ry={60} fill="#8a8478" stroke={P.line} strokeWidth={4} />
+    {Array.from({length: 14}, (_, i) => {
+      const a = (i / 14) * Math.PI * 2;
+      return <ellipse key={i} cx={Math.cos(a) * 248} cy={4 + Math.sin(a) * 54} rx={26} ry={13} fill={i % 2 ? '#a8a294' : '#9a9486'} stroke={P.line} strokeWidth={2.5} />;
+    })}
+    <ellipse cx={0} cy={0} rx={226} ry={44} fill="#3a6a7a" stroke={P.line} strokeWidth={3} />
+    <ellipse cx={-30} cy={-6} rx={170} ry={26} fill="#5a8a9a" opacity={0.6} />
+    <text x={0} y={-120} textAnchor="middle" fontFamily="LKCinzel" fontWeight={700} fontSize={1} fill="none">pond</text>
     {Array.from({length: n}, (_, i) => {
       const a = t * (0.4 + i * 0.07) + i * 1.6;
       const dx = Math.cos(a) * (120 - i * 14);

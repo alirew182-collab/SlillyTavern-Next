@@ -42,7 +42,7 @@ export const Thumb13: React.FC<ThumbProps> = ({src, zoom, cx, cy, top, big, badg
 };
 
 export const THUMBS13: Record<string, ThumbProps> = {
-  A: {src: 67200, zoom: 1.6, cx: 1031, cy: 450, top: 'Nine sects. Nine chairs.', big: 'ONE VOTE WAS BOUGHT', badge: 'THE CONCLAVE OF NINE', side: 'left', tint: '#5fd6e8'},
-  B: {src: 39400, zoom: 1.45, cx: 1150, cy: 560, top: 'To save his life…', big: 'SHE MADE HIM A DEMON', badge: 'HIS MASTER’S SECRET', side: 'right', tint: '#ff4a5e'},
-  C: {src: 62400, zoom: 1.4, cx: 696, cy: 430, top: 'The Sword Saint vs the black flame', big: '24 PETALS', badge: 'NOBODY DIES IN MY HALL', side: 'left', tint: '#f08aa8'},
+  A: {src: 98200, zoom: 1.3, cx: 1050, cy: 470, top: 'Heaven put him on trial', big: 'EVERY WITNESS DROWNS', badge: 'HEAVEN’S AUDIT', side: 'right', tint: '#5fd6e8'},
+  B: {src: 110620, zoom: 1.5, cx: 905, cy: 420, top: 'The whole world is forgetting her', big: 'WHO IS SHE?', badge: 'THE DEBT BEGINS', side: 'right', tint: '#ff4a5e'},
+  C: {src: 84900, zoom: 1.4, cx: 1119, cy: 420, top: 'Trial by lamp', big: 'PUT OUT HIS FLAME', badge: 'THE COURT OF THE LEDGER', side: 'right', tint: '#ffe8a0'},
 };

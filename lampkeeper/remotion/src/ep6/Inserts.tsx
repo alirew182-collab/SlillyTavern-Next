@@ -1455,7 +1455,7 @@ export const Insert: React.FC<{what: string; age: number; dur: number}> = ({what
     }
     case 'witness_burn': {
       // the witness list, six signatures — black flame eats it from the corners
-      const burn = clamp((age - 40) / 140, 0, 1);
+      const burn = clamp((age - dur * 0.42) / (dur * 0.5), 0, 1);
       const names = ['Mei Ruyi', 'Hei Lang', 'Ye Qing', 'Qiao Bai', 'Feng Tai', 'Kong Jian'];
       return (
         <AbsoluteFill style={{background: '#050304'}}>
