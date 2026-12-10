@@ -42,6 +42,7 @@ YARD = lambda tod, **kw: {"kind": "moonwell", "view": "yard", "tod": tod, **kw} 
 HALL = lambda **kw: {"kind": "moonwell", "view": "hall", "tod": "night", **kw}  # noqa: E731
 CONC = lambda tod="day", **kw: {"kind": "conclave", "view": "hall", "tod": tod, **kw}  # noqa: E731
 ROAD = lambda tod="dusk": {"kind": "conclave", "view": "road", "tod": tod}  # noqa: E731
+FLATS = lambda **kw: {"kind": "lowtide", "view": "flats", "tod": "night", **kw}  # noqa: E731
 P_AMBER = "#ffd08a"
 P_BLACK = "#ff2a4a"
 P_SEA = "#5fd6e8"
@@ -64,7 +65,7 @@ def episode():
     sc = Talk("hook_yard", YARD("night"), cast, music=("tension", 0.46), amb="night_calm", lead=0.6, narr=("ren", "wide"))
     sc.sys("THE CONCLAVE", ["Day 1 of 7.", "Intruders on the wall: 6", "Gold tags. Expensive ones."], d=4.6, theme=DM)
     sc.L("SystemDemon", "calm", "Successor. Six on the wall. Somebody would prefer Moonwell not to arrive.", shot="wide")
-    sc.L("Lan", "shout", "Brat! Left wall!", shot="mcu")
+    sc.L("Lan", "shout", "Brat! The left wall!", shot="mcu")
     sc.end(0.1)
 
     # ── FIGHT 1 (skirmish): the hired blades ──
@@ -81,6 +82,7 @@ def episode():
     fx.say("Lan", "firm", "Quietly? In my yard? You've been badly briefed.", hold=False)
     fx.phase("guard", "ren", 7, seed=1203, aerial=False)
     fx.say("Ren", "cold", "No black flame. Not for hired men.", hold=False)
+    fx.phase("guard", "ren", 6, seed=1205, aerial=False)
     fx.phase("lan", "guard2", 5, seed=1204, waves=False, aerial=False)
     fx.attack("ren", "guard", "sweep", "fall", d=0.5, push=110, power=1.8, color=P_AMBER, name="Broom Form: Sweeping")
     fx.attack("lan", "guard2", "swing", "fall", d=0.45, push=160, power=2.2, color="#ff6a5a", name="Red Kite: First Light")
@@ -195,6 +197,51 @@ def episode():
     sc.L("HeiLang", "smug", "That's why I remembered it. Customers who buy what they don't need are my favourite. They're always paying for something else.", shot="mcu", react=True)
     sc.end(0.4)
 
+    # ═══ The Hidden Flame wants to come armed ═══
+    cast = {"ren": C(700, look="ren_demon", weapon="broom"), "yehua": C(1180, look="yehua", weapon="sword", face=-1)}
+    sc = Talk("yehua_arms", {"kind": "seat", "view": "sanctuary", "tod": "night", "lit": 1}, cast, music=("tension", 0.42), amb="interior_dusk", lead=1.0, narr=("wide", "ren"))
+    sc.L("YeHua", "cold", "Successor. The Hidden Flame will come to Mount Hua. Two hundred of us, under the windows. Armed.", shot="mcu")
+    sc.L("Ren", "cold", "No.", shot="cu")
+    sc.L("YeHua", "furious", "If they vote for war, they'll start it in that hall. With you in a chair, and your back to them.", shot="mcu")
+    sc.L("Ren", "hard", "If they vote for war, and two hundred black flames are under the windows, the vote was right. Come unarmed, Elder. Or don't come.", shot="cu")
+    sc.beat(1.6, "mcu", who="yehua")
+    sc.L("YeHua", "quiet", "He'd have said that too. Then he'd have hidden a knife in his sleeve, in case he was wrong.", shot="mcu", react=True)
+    sc.L("Ren", "quiet", "I don't have sleeves worth hiding anything in.", shot="cu")
+    sc.end(0.4)
+
+    # ═══ The smart villain — whatever they vote ═══
+    cast = {"ren": C(700, look="ren_demon", weapon="broom"), "gao": C(1300, look="tidelord", face=-1)}
+    sc = Talk("gao_offer", FLATS(tide=0.3), cast, music=("villain", 0.46), amb="night_calm", lead=1.2, narr=("wide", "ren"))
+    sc.sfx("bubble", 0.8, at=sc.t0 + 0.4)
+    sc.L("GaoTide", "velvet", "Successor. Off to a meeting, I hear. Nine chairs. I've bought one of them. Would you like a hint?", shot="mcu")
+    sc.L("Ren", "cold", "No.", shot="cu")
+    sc.L("GaoTide", "velvet", "Here it is anyway. It isn't wet. I never buy anything that looks like me. People check those first.", shot="mcu", react=True)
+    sc.L("Ren", "hard", "One vote won't give you a war.", shot="cu")
+    sc.L("GaoTide", "whisper", "Keeper. Whatever they vote, I'm content. That's the nice thing about not wanting a chair. You get to enjoy the whole table.", shot="cu")
+    sc.L("Narrator", "cold", "He never lied. He just told the truth in an order that made it useless. I spent three days trying to put it back in the right order.", shot="ren")
+    sc.end(0.4)
+
+    # ═══ The Patriarch — the rules of the room ═══
+    cast = {"patriarch": C(1180, look="crane", face=-1), "ren": C(760, look="ren_demon", weapon="broom"), "feng": C(420, look="feng", weapon="sword")}
+    sc = Talk("patriarch_rules", YARD("dusk"), cast, music=("villain_light", 0.42), amb="mountain_wind", lead=1.0, narr=("wide", "ren"))
+    sc.L("Patriarch", "cold", "Keeper. I'm told Nangong sent you a welcome over the wall. They're nervous. Good. Nervous men read the rules.", shot="mcu")
+    sc.L("Patriarch", "cold", "So should you. In that hall, any heir may challenge for a chair. Lose, and the chair goes empty. And article sixty. A vote that was bought is no vote.", shot="mcu", react=True)
+    sc.L("Ren", "cold", "Has anyone ever used it?", shot="cu")
+    sc.L("Patriarch", "heavy", "Never. To use it, you'd have to prove a vote was bought. In three hundred years, nobody has been foolish enough to try. Or honest enough.", shot="cu")
+    sc.L("Feng", "posh", "Father. Which are you?", shot="mcu")
+    sc.L("Patriarch", "cold", "Undecided. I've told you. Stop asking in front of guests.", shot="mcu", react=True)
+    sc.end(0.4)
+
+    # ═══ Qiao Bai — awake ═══
+    cast = {"ren": C(760, look="ren_demon", weapon="broom"), "qiao": C(1180, look="qiao", weapon="spear", face=-1)}
+    sc = Talk("qiao_awake", YARD("night"), cast, music=("mystery", 0.42), amb="night_calm", lead=1.0, narr=("wide", "ren"))
+    sc.L("QiaoBai", "quiet", "Ren. I'll be at the Conclave. In my father's chair. If I fall asleep in it, hit me with the broom. Hard.", shot="mcu")
+    sc.L("Ren", "quiet", "You haven't slept?", shot="cu")
+    sc.L("QiaoBai", "quiet", "Not since the sanctuary. Every time I close my eyes, someone else opens them.", shot="mcu", react=True)
+    sc.L("QiaoBai", "heavy", "And Ren. Years ago, my family sold the Tide Lord something. Father never said what. I don't know if he still owns it.", shot="cu")
+    sc.L("Narrator", "cold", "The wet chair. The drowned father. The sect named for the tide. Everyone in the Murim would have bet on Azure Tide. That's exactly what worried me.", shot="ren")
+    sc.end(0.4)
+
     # ═══ The Abbot ═══
     cast = {"ren": C(700, look="ren_demon", weapon="broom"), "abbot": C(1180, look="kongjian", face=-1),
             "novice": C(1460, look="novice", face=-1), "lan": C(380, weapon="sword"), "jun": C(180, s=0.9)}
@@ -262,6 +309,37 @@ def episode():
     sc.L("Lan", "firm", "I'm coming to the Conclave. If they want to hang the demon, they can start with the woman who made him.", shot="mcu", react=True)
     sc.end(0.4)
 
+    # ═══ The lamp burns lower ═══
+    sc = Talk("demon_lamp", HALL(), {"ren": C(900, look="ren_demon", weapon="broom")}, music=("lament", 0.42), amb="interior_dusk", lead=1.0, narr=("wide", "ren"))
+    sc.L("Narrator", "cold", "After my master slept, I went down to the lowest shelf. The black flame was shorter than it had been a week ago.", shot="wide")
+    sc.beat(3.4, "insert", what="nameless_lamp")
+    sc.L("Demon", "whisper", "You noticed. Every time you burn my flame, my lamp burns lower. It's only fair. It's the same oil.", shot="wide")
+    sc.L("Ren", "quiet", "Then I'll stop using it.", shot="cu")
+    sc.L("Demon", "calm", "Don't you dare. I've had three hundred years of nights, Successor. I can spare a few for a table. Just don't waste them on men who hire their courage.", shot="wide")
+    sc.L("Demon", "whisper", "And thank her for me. For the drop. She paid for my company, and never once got to enjoy it.", shot="wide")
+    sc.end(0.4)
+
+    # ═══ The last night — the stairs ═══
+    cast = {"jun": C(700, pose="sit", s=0.9), "ren": C(1000, look="ren_demon", pose="sit", face=-1), "lan": C(1300, weapon="sword", face=-1)}
+    sc = Talk("stairs", {"kind": "moonwell", "view": "stairs", "tod": "night"}, cast, music=("family", 0.44), amb="night_calm", lead=1.0, narr=("wide", "ren"))
+    sc.L("Jun", "proud", "I've sold forty tickets to the Conclave. Hei Lang says I'm a natural. Feng says I'm a disgrace. Both of them paid.", shot="mcu")
+    sc.L("Lan", "firm", "Tomorrow, brat. Sit straight. Don't touch the black unless someone draws first. And if someone draws first, I'll be standing behind you being rude.", shot="mcu")
+    sc.L("Ren", "quiet", "Master. In the other life. Did I ever say thank you? For the drop?", shot="cu")
+    sc.L("Lan", "warm", "You were nine. You said you wanted a dumpling. I took that as yes.", shot="mcu", react=True)
+    sc.end(0.4)
+
+    # ═══ At the doors ═══
+    cast = {"ren": C(760, look="ren_demon", weapon="broom"), "lan": C(480, weapon="sword"),
+            "ao": C(1220, look="nangong_lord", face=-1), "nangong": C(1480, look="nangong", weapon="sword", face=-1)}
+    sc = Talk("doors", CONC("morning", votes=V_NONE), cast, music=("villain_light", 0.42), amb="mountain_wind", lead=1.0, narr=("wide", "ren"))
+    sc.L("NangongAo", "cold", "So you're the sweeper. My men said you fight with a broom, and my son says you fight with a well. I expected someone taller.", shot="mcu")
+    sc.L("Ren", "cold", "Your men were very quiet, Lord Nangong. Until they weren't.", shot="cu")
+    sc.L("NangongAo", "cold", "I don't know what you mean. I know exactly what you are. Three hundred years ago, my ancestor sealed that petition with his own blood. I intend to honour it.", shot="mcu", react=True)
+    sc.L("Lan", "firm", "Then read it first, my lord. The seal at the top is ours.", shot="mcu")
+    sc.L("Nangong", "smug", "Father. That's the woman who threw me down the well.", shot="mcu")
+    sc.L("Lan", "warm", "Twice. I'm keeping count.", shot="mcu", react=True)
+    sc.end(0.3)
+
     # ═══ The Conclave opens ═══
     cast = {"ren": C(860, look="ren_demon", weapon="broom"), "lan": C(600, weapon="sword"), "patriarch": C(1180, look="crane", face=-1),
             "ao": C(1460, look="nangong_lord", face=-1), "nangong": C(1660, look="nangong", weapon="sword", face=-1),
@@ -292,6 +370,7 @@ def episode():
     ne = fx.say("Nangong", "furious", "I learned a tenth form! Just for you!", hold=False)
     fx.phase("ren", "nangong", 7, seed=1222, waves=False, aerial=False)
     fx.cur = max(fx.cur, ne + 0.3)
+    fx.phase("nangong", "ren", 6, seed=1223, waves=False, aerial=False)
     fx.say("Ren", "cold", "You should have learned to swim.", hold=True)
     fx.attack("ren", "nangong", "swing", "hit", d=0.38, push=120, power=1.6, color=P_AMBER, name="Broom Form: Dustpan")
     fx.attack("ren", "nangong", "sweep", "fall", d=0.45, push=200, power=2.0, color=P_AMBER)
@@ -335,6 +414,10 @@ def episode():
     fx.phase("ren", "mei", 12, seed=1234)
     fx.say("Narrator", "cold", "She fought the way the Code is written when nobody's frightened. Clean. Every cut announced before it arrived.", hold=False)
     fx.phase("mei", "ren", 10, seed=1235)
+    fx.say("MeiRuyi", "cold", "You're holding back. So am I. One of us has to stop being polite first.", hold=False)
+    fx.phase("ren", "mei", 10, seed=1236)
+    fx.lock("mei", "ren", d=1.6)
+    fx.phase("mei", "ren", 8, seed=1237)
     fx.say("MeiRuyi", "roar", "Twenty-Four Petals. Show me what Heaven scraped out!", hold=True)
     t = fx.cur
     fx.mv("mei", "cast", 2.0, name="Plum Blossom Sword: Twenty-Four Petals")
@@ -355,6 +438,12 @@ def episode():
     fx.say("MeiRuyi", "quiet", "You had my throat. You swept my feet instead.", hold=True, circle=0)
     fx.say("Ren", "cold", "Nobody dies in your hall, Sword Saint. You said so.", hold=True, circle=0)
     fx.end(0.2)
+
+    # ═══ Somewhere above ═══
+    sc = Talk("gold_ink", HALL(), {}, music=("mystery", 0.42), amb="interior_dusk", lead=0.6, narr=("wide",))
+    sc.beat(4.0, "insert", what="gold_ink")
+    sc.L("Narrator", "cold", "I didn't see it. Nobody in that hall did. But somewhere above Mount Hua, someone wrote one line in gold ink, under my name. Witnessed.", shot="insert:gold_ink")
+    sc.end(0.2)
 
     # ═══ The vote ═══
     cast = {"ren": C(860, look="ren_demon", weapon="broom"), "mei": C(1160, look="meiruyi", weapon="sword", face=-1),
@@ -394,10 +483,19 @@ def episode():
     fx.attack("mei", "drowned2", "thrust", "hit", d=0.4, push=120, power=1.8, color="#f08aa8", close=True)
     fx.phase("ren", "drowned", 8, seed=1243, aerial=False)
     fx.say("HeiLang", "smug", "The Free Roads, through the front door, for once! Somebody hold my tickets!", hold=False)
+    fx.phase("ren", "drowned", 6, seed=1249, aerial=False)
+    fx.say("YeHua", "cold", "We came unarmed, Successor. As you asked. Hei Lang was selling swords at the door.", hold=True)
+    fx.say("HeiLang", "smug", "Half price! For anyone not drowned!", hold=False)
     fx.phase("drowned", "ren", 8, seed=1244, aerial=False)
     fx.sys("WITNESSES", ["Orthodox: fighting beside", "Demonic: fighting beside", "Unorthodox: fighting beside (for a fee)"], d=4.6, theme=DM)
     fx.say("SystemDemon", "calm", "Successor. Nine sects are watching three sides fight as one. Remember this. So will they.", hold=True)
     fx.phase("ren", "drowned2", 8, seed=1245, aerial=False)
+    fx.say("Lan", "shout", "Brat! Behind you! I said I'd be behind you, and I am, and so is a dead monk!", hold=False)
+    fx.phase("drowned2", "ren", 10, seed=1246, aerial=False)
+    fx.say("YeHua", "shout", "Sword Saint! Get down!", hold=False)
+    fx.phase("mei", "drowned", 8, seed=1247, aerial=False)
+    fx.say("MeiRuyi", "cold", "I saw it, Elder. I was letting you be useful.", hold=False)
+    fx.phase("drowned", "ren", 8, seed=1248, aerial=False)
     fx.lock("ren", "drowned", d=1.6)
     t = fx.cur
     fx.mv("ren", "cast", 1.8, name="Black Broom: One Hall")
@@ -437,8 +535,10 @@ def episode():
     fx.phase("ren", "abbot", 10, seed=1254, aerial=False)
     fx.say("Ren", "quiet", "Abbot. He has no lamp. Not on any shelf in the Murim. I'm a Keeper. I looked.", hold=False)
     fx.phase("abbot", "ren", 8, seed=1255, aerial=False)
+    fx.say("GaoTide", "whisper", "Careful, Keeper. Snuff him too hard, and you'll be the man who killed the Abbot of Shaolin. In front of everyone.", hold=False)
+    fx.phase("ren", "abbot", 10, seed=1256, aerial=False)
     fx.lock("abbot", "ren", d=1.8)
-    fx.say("Narrator", "cold", "The snuffing hand doesn't kill a flame. It takes away the air. I'd never tried it on the sea.", hold=False)
+    fx.say("Narrator", "cold", "The snuffing hand doesn't kill a flame. It takes away the air. I'd never tried it on the sea.", hold=True)
     fx.snuff("ren", "abbot", d=2.6, name="Black Flame: Snuffing Hand")
     fx.sfx("water_splash_big", 0.9)
     fx.sfx("low_boom", 0.7)
@@ -458,10 +558,27 @@ def episode():
     sc.L("Ren", "cold", "Elder Ye. Hei Lang. Come in. There's room.", shot="cu")
     sc.act("heilang", "sit")
     sc.L("HeiLang", "smug", "A crate. For the Free Roads. In the founders' hall. Successor, it's the most beautiful chair I've ever seen.", shot="mcu")
-    sc.L("YeHua", "quiet", "Three hundred years, the Hidden Flame waited outside this door.", shot="mcu")
+    sc.L("YeHua", "quiet", "Three hundred years, the Hidden Flame waited outside this hall.", shot="mcu")
     sc.L("Ren", "cold", "Nobody waits outside this table, Elder.", shot="cu")
     sc.sys("MAIN QUEST · ONE MURIM", ["Demonic: 1 / 1", "Unorthodox: 1 / 1 (tenth chair: a crate)", "Orthodox: 5 / 9 — Edict suspended, 100 days"], d=6.2, theme=DM)
     sc.L("SystemDemon", "calm", "Quest progress. Orthodox, five of nine. The Edict is suspended for one hundred days. Nobody died. That has never happened in this room.", shot="wide")
+    sc.end(0.4)
+
+    # ═══ The respected enemy ═══
+    cast = {"mei": C(1180, look="meiruyi", weapon="sword", face=-1), "ren": C(760, look="ren_demon", weapon="broom")}
+    sc = Talk("mei_after", CONC("night", votes=V_PEACE, crate=True), cast, music=("lament", 0.42), amb="night_calm", lead=0.8, narr=("wide", "ren"))
+    sc.L("MeiRuyi", "cold", "A hundred days, Keeper. Mount Hua will be watching every one of them. Not as your friend.", shot="mcu")
+    sc.L("Ren", "cold", "As what?", shot="cu")
+    sc.L("MeiRuyi", "quiet", "As the sword that comes for you fairly, if you ever stop sweeping feet. Somebody ought to. Better me than the sea.", shot="mcu", react=True)
+    sc.end(0.3)
+
+    cast = {"abbot": C(1100, look="kongjian", face=-1), "ren": C(760, look="ren_demon", weapon="broom")}
+    sc = Talk("abbot_after", CONC("night", votes=V_PEACE, crate=True), cast, music=("lament", 0.44), amb="night_calm", lead=0.8, narr=("wide", "ren"))
+    sc.L("Abbot", "quiet", "I'll walk to the island temple, Keeper. On foot, the long way round, by the shore. I owe a boy the walk he never finished.", shot="mcu")
+    sc.act("abbot", "beads")
+    sc.sfx("bead_click", 0.6)
+    sc.L("Abbot", "quiet", "Eight. Nine. Ten.", shot="cu")
+    sc.L("Narrator", "warm", "For the first time, he counted to ten. Then he put the beads away, and his hem was dry.", shot="ren")
     sc.end(0.4)
 
     # ═══ Home ═══
@@ -480,7 +597,7 @@ def episode():
     sc.L("Registrar", "cold", "Keeper. Congratulations on the vote. It was very moving. Heaven was moved too. In its own way.", shot="mcu")
     sc.L("Registrar", "cold", "A lamp Heaven cannot see is not a crime. But Heaven requires witnesses before it corrects its Ledger. Tonight, nine sects watched you burn the black flame.", shot="mcu", react=True)
     sc.beat(5.0, "insert", what="audit_notice")
-    sc.L("Ren", "quiet", "Scrape.", shot="cu")
+    sc.L("Ren", "quiet", "They'll scrape me.", shot="cu")
     sc.L("Registrar", "quiet", "The same way it was done to him. Thirty days. I'm sorry. I am, a little. You fought fairly in my presence once.", shot="mcu")
     sc.L("Lan", "furious", "Over my dead body.", shot="mcu")
     sc.L("Registrar", "cold", "Heaven has noted the offer.", shot="mcu", react=True)

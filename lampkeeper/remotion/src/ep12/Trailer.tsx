@@ -15,21 +15,21 @@ const SCENES = (data as unknown as {scenes: SceneData[]}).scenes;
 type Beat = {line?: string; scene?: string; off?: number; dur: number; cx?: number; caption?: string; capTop?: number};
 
 const BEATS: Beat[] = [
-  {line: 'Heaven keeps a ledger of everyone', dur: 3.2, cx: 1340, caption: 'HEAVEN ERASED ONE NAME', capTop: 40},
-  {line: 'Ascension, Bai Ren! Departure at midnight', dur: 2.8, cx: 960, caption: 'HIS DEATH WAS BOUGHT'},
-  {line: 'Keeper. Your ascension has been paid for', dur: 2.6, cx: 1100},
-  {line: 'Unregistered lamp!', dur: 2.6, cx: 900, caption: 'A LAMP WITH NO NAME'},
-  {line: 'Demonic qi! Heaven', dur: 3.0, cx: 760, caption: 'FATAL TO 97%'},
-  {line: 'Scanning! Twelve percent', dur: 3.4, cx: 760, caption: 'COMPATIBILITY: 131%'},
-  {line: 'Keeper. Your meridians match a record', dur: 3.4, cx: 960, caption: "EVEN HIS SYSTEM DOESN'T KNOW"},
-  {line: 'The flame came up black', dur: 2.8, cx: 760},
-  {line: "Sweeper. You're late.", dur: 2.8, cx: 1240, caption: 'THE FORGOTTEN HEAVENLY DEMON'},
-  {line: 'Neither was I. Heavenly Demon is what', dur: 3.6, cx: 1240},
-  {line: 'Rewrite complete.', dur: 3.2, cx: 760, caption: 'HIS SYSTEM CHANGED'},
-  {line: 'Main quest. One Murim.', dur: 3.6, cx: 760, caption: 'UNITE EVERY SECT'},
-  {line: 'Ye Hua, Elder of the Hidden Flame', dur: 2.8, cx: 1240, caption: 'THE HIDDEN SECTS RISE'},
-  {line: 'Alliance! Hidden Flame! Back to back', dur: 2.6, cx: 900},
-  {line: 'Then the lock just became the key.', dur: 2.6, cx: 760},
+  {line: 'Nine sects signed the petition', dur: 3.4, cx: 960, caption: 'NINE CHAIRS. ONE WAS BOUGHT.', capTop: 40},
+  {line: 'Not lost, Successor.', dur: 3.0, cx: 900, caption: 'THE SEAL UNDER THE LAMP'},
+  {line: 'My price is a tenth chair.', dur: 2.4, cx: 1220, caption: 'THE OUTLAWS WANT A SEAT'},
+  {line: 'Go on! Light it up!', dur: 2.8, cx: 1000, caption: 'NO BLACK FLAME ALLOWED'},
+  {line: 'Thank you, child. I drink only', dur: 2.8, cx: 1180, caption: 'A KIND OLD ABBOT'},
+  {line: 'Ten is a number for people', dur: 2.6, cx: 1180},
+  {line: 'Heaven was collecting you.', dur: 3.0, cx: 760, caption: 'HIS MASTER REMEMBERS'},
+  {line: 'One drop. Black.', dur: 3.6, cx: 760, caption: 'SHE MADE HIM THIS WAY'},
+  {line: 'Moonwell takes its chair.', dur: 2.4, cx: 860, caption: 'THE CONCLAVE OF NINE'},
+  {line: 'Twenty-Four Petals.', dur: 3.0, cx: 1000, caption: 'THE SWORD SAINT'},
+  {line: 'Shaolin votes for war.', dur: 2.8, cx: 1440, caption: 'THE BOUGHT VOTE'},
+  {line: 'A war, declared.', dur: 2.8, cx: 960},
+  {line: 'We came unarmed, Successor.', dur: 3.0, cx: 700, caption: 'ORTHODOX · DEMONIC · OUTLAWS'},
+  {line: 'Forgive an old man, child.', dur: 2.8, cx: 1260},
+  {line: 'Heaven has noted the offer.', dur: 3.0, cx: 1260, caption: "HEAVEN'S AUDIT"},
 ];
 
 const resolve = (b: Beat) => {
