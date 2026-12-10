@@ -92,7 +92,7 @@ export const actorStates = (cast: Record<string, CastSpec>, events: Ev[], f: num
       actF = e.f;
     }
     // listeners turn toward whoever is talking (unless they are busy with a desk / wall / sleep)
-    if (!explicitFace && spk && spk !== id && cast[spk] && !['sleep', 'desk', 'wall', 'kneel', 'palm', 'dissolve'].includes(act)) {
+    if (!explicitFace && spk && spk !== id && cast[spk] && !['sleep', 'sleep_bed', 'desk', 'wall', 'kneel', 'palm', 'dissolve'].includes(act)) {
       const sx = cast[spk].x;
       if (Math.abs(sx - x) > 40) face = sx > x ? 1 : -1;
     }

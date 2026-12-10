@@ -84,6 +84,7 @@ export const ACT: Record<string, Partial<FullPose>> = {
   bow: {lean: 26, headTilt: 14, armN: [40, 90], armF: [40, 90]},
   sit: {crouch: 0.95, dy: 70, armN: [30, 50], armF: [30, 50]},
   sleep: {rot: -88, dy: 0, blink: 1, armN: [100, 30], armF: [120, 30]},
+  sleep_bed: {rot: -88, dy: -150, blink: 1, armN: [100, 30], armF: [120, 30]},
   kneel: {crouch: 1, dy: 60, lean: 16, headTilt: 10},
   palm: {crouch: 1, dy: 60, lean: 10, armN: [96, 20], handN: 'palm'},
   dissolve: {crouch: 1, dy: 60},

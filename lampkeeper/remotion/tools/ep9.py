@@ -124,7 +124,7 @@ def episode():
     sc.L("Lan", "firm", "Patriarch Feng. You've brought a hundred swords to dissolve forty disciples. Is the Iron Crane short of real work?", shot="mcu")
     sc.L("Patriarch", "cold", "Instructor Hu. I don't dissolve sects for sport. I was asked to.", shot="mcu")
     sc.act("patriarch", "read")
-    sc.L("Patriarch", "cold", "A petition, received at the Alliance a month ago. Moonwell asks to be dissolved. Sealed with your founder's seal. Written in your Keeper's script.", shot="insert:alliance_seal", react=True)
+    sc.L("Patriarch", "cold", "A petition, received at the Alliance a month ago. Moonwell asks to be dissolved. Sealed with your founder's seal. Written in your Keeper's script.", shot="mcu", react=True)
     sc.L("Feng", "cold", "Father. You never told me that.", shot="mcu")
     sc.L("Patriarch", "cold", "You never asked. You were busy choosing a side.", shot="cu")
     sc.beat(1.4, "cu", who="ren")
@@ -153,7 +153,7 @@ def episode():
     fx.cur = t + 1.8
     fx.say("Jun", "proud", "Nine Heavens Duck Talisman! Small version. For inspectors.", hold=True)
     fx.phase("gu", "jun", 6, seed=912, waves=False, aerial=False)
-    fx.say("GuSheng", "furious", "Stand still, you paper-stuffed scarecrow!", hold=False)
+    ge = fx.say("GuSheng", "furious", "Stand still, you paper-stuffed scarecrow!", hold=False)
     fx.attack("gu", "jun", "swing", "dodge", d=0.36, push=140)
     t = fx.cur
     fx.mv("jun", "throw", 0.5)
@@ -162,7 +162,7 @@ def episode():
     fx.fx("blast", t + 1.1, fx.pos["gu"], c="#b8ffb0", p=1.6)
     fx.sfx("nova", 0.6, at=t + 1.15)
     fx.mv("gu", "fall", 1.0, at=t + 1.1, x1=fx.pos["gu"] + 260)
-    fx.cur = t + 2.0
+    fx.cur = max(t + 2.0, ge + 0.3)
     fx.sfx("crowd_laugh", 0.5)
     fx.cur = fx.say("Jun", "proud", "Lu Jun. L, U. J, U, N. Write it down, Inspector. Everybody's going to remember it.", hold=False) + 0.4
     fx.end(0.2)
@@ -244,7 +244,7 @@ def episode():
     sc.end(0.5)
 
     # ═══ The Sect Leader's chamber ═══
-    cast = {"moshou": C(1100, look="moshou", pose="sleep"), "ren": C(620, weapon="broom"), "tao": C(380)}
+    cast = {"moshou": C(1240, look="moshou", pose="sleep_bed"), "ren": C(620, weapon="broom"), "tao": C(380)}
     sc = Talk("chamber", CHAMBER, cast, music=("tension", 0.4), amb="night_calm", lead=1.4, narr=("wide", "ren"))
     sc.L("Tao", "soft", "He's been asleep since I was a boy. Your master brings him soup every morning. He never wakes. The bowl always comes back empty.", shot="mcu")
     sc.L("Narrator", "cold", "Mo Shou. Sect Leader of Moonwell. In my first life, he died in his sleep, the night before the Drowning. I never once saw his eyes open.", shot="wide")
@@ -253,7 +253,7 @@ def episode():
     sc.L("Tao", "soft", "The sea wind comes up the mountain.", shot="mcu")
     sc.L("Ren", "cold", "Not into a shut room. And his cup is full. Of sea water.", shot="cu", react=True)
     sc.sfx("drip", 0.6)
-    sc.L("MoShou", "whisper", "Low tide. Three. I'll pay it. I always pay.", shot="mcu")
+    sc.L("MoShou", "whisper", "Low tide. Three. I'll pay it. I always pay.", shot="wide")
     sc.L("Tao", "quiet", "He talks in his sleep. Numbers, mostly. We used to think it was the accounts.", shot="mcu")
     sc.L("Ren", "cold", "The seal box. The cord is wet.", shot="cu")
     sc.L("Narrator", "cold", "I wanted it to be a sleeping old man. I had wanted a lot of things to be a sleeping old man, in my first life.", shot="ren")
@@ -320,7 +320,7 @@ def episode():
     fx.cur += 0.6
     fx.end(0.2)
 
-    cast = {"moshou": C(1260, look="moshou", pose="sleep"), "lan": C(1000, pose="kneel", face=1), "ren": C(620, weapon="broom")}
+    cast = {"moshou": C(1260, look="moshou", pose="sit", face=-1), "lan": C(1000, pose="kneel", face=1), "ren": C(620, weapon="broom")}
     sc = Talk("sleep_after", YARD("night", well=0.3, seal=True), cast, music=("lament", 0.44), amb="night_calm", lead=0.8, narr=("wide", "ren"))
     sc.L("Ren", "cold", "He's the one, Master. Jun's two years. The petition. Twenty years of lamps, pledged to the sea a few years at a time.", shot="cu", react=True)
     sc.L("Lan", "firm", "He's the reason there was anything left to pledge. The sea wanted all of us, twenty years ago. He talked it down to a payment plan.", shot="mcu")
@@ -607,7 +607,7 @@ def episode():
     sc.L("Jun", "proud", "Two years back! Ren! I'm rich again! On a Tuesday!", shot="mcu")
     sc.L("Patriarch", "cold", "The fourth dawn. Your Hall is lit.", shot="mcu")
     sc.act("patriarch", "read")
-    sc.sfx("paper_tear", 0.7)
+    sc.sfx("whoosh", 0.5)
     sc.L("Patriarch", "cold", "The petition is withdrawn. The writer is no longer with us. And the Alliance has a vacancy for a sworn brother. I'll be looking for Gao Wen.", shot="mcu", react=True)
     sc.L("Feng", "posh", "Father. You tore it up yourself.", shot="mcu")
     sc.L("Patriarch", "cold", "I said I would. Unlike some people, I keep my appointments. Even the ones I made with servants.", shot="cu")

@@ -696,21 +696,21 @@ export const Insert: React.FC<{what: string; age: number; dur: number}> = ({what
           <Push k={k} from={1.0} to={1.06}>
             {svg(
               <>
-                <rect x={260} y={200} width={620} height={560} fill="#f1e6cc" stroke="#3a1f0f" strokeWidth={6} />
-                <text x={570} y={290} textAnchor="middle" fontFamily={FONT.title} fontWeight={700} fontSize={34} fill="#3a1f0f">LAMP · LU JUN</text>
-                <text x={570} y={470} textAnchor="middle" fontFamily={FONT.brush} fontSize={96} fill="#9a1e1a">Lu Jun</text>
-                <text x={570} y={580} textAnchor="middle" fontFamily={FONT.brush} fontSize={54} fill="#9a1e1a">731 days</text>
-                <rect x={1040} y={200} width={620} height={560} fill="#e4d4b0" stroke="#3a1f0f" strokeWidth={6} />
-                <text x={1350} y={290} textAnchor="middle" fontFamily={FONT.title} fontWeight={700} fontSize={34} fill="#3a1f0f">LEDGER · PLEDGE</text>
-                <text x={1350} y={430} textAnchor="middle" fontFamily={FONT.brush} fontSize={70} fill="#5a3a22">Lu Jun —</text>
-                <text x={1350} y={520} textAnchor="middle" fontFamily={FONT.brush} fontSize={54} fill="#5a3a22">two years,</text>
-                <text x={1350} y={600} textAnchor="middle" fontFamily={FONT.brush} fontSize={54} fill="#5a3a22">to the sea</text>
-                <rect x={1530} y={640} width={90} height={90} fill="#b01e1e" opacity={0.85} />
-                <text x={1575} y={700} textAnchor="middle" fontFamily="LKCinzel" fontWeight={700} fontSize={44} fill="#f3ead2">月</text>
+                <rect x={260} y={140} width={620} height={560} fill="#f1e6cc" stroke="#3a1f0f" strokeWidth={6} />
+                <text x={570} y={230} textAnchor="middle" fontFamily={FONT.title} fontWeight={700} fontSize={34} fill="#3a1f0f">LAMP · LU JUN</text>
+                <text x={570} y={410} textAnchor="middle" fontFamily={FONT.brush} fontSize={96} fill="#9a1e1a">Lu Jun</text>
+                <text x={570} y={520} textAnchor="middle" fontFamily={FONT.brush} fontSize={54} fill="#9a1e1a">731 days</text>
+                <rect x={1040} y={140} width={620} height={560} fill="#e4d4b0" stroke="#3a1f0f" strokeWidth={6} />
+                <text x={1350} y={230} textAnchor="middle" fontFamily={FONT.title} fontWeight={700} fontSize={34} fill="#3a1f0f">LEDGER · PLEDGE</text>
+                <text x={1350} y={370} textAnchor="middle" fontFamily={FONT.brush} fontSize={70} fill="#5a3a22">Lu Jun —</text>
+                <text x={1350} y={460} textAnchor="middle" fontFamily={FONT.brush} fontSize={54} fill="#5a3a22">two years,</text>
+                <text x={1350} y={540} textAnchor="middle" fontFamily={FONT.brush} fontSize={54} fill="#5a3a22">to the sea</text>
+                <rect x={1530} y={580} width={90} height={90} fill="#b01e1e" opacity={0.85} />
+                <text x={1575} y={640} textAnchor="middle" fontFamily="LKCinzel" fontWeight={700} fontSize={44} fill="#f3ead2">月</text>
                 <g opacity={note}>
-                  <text x={570} y={850} textAnchor="middle" fontFamily={FONT.title} fontWeight={700} fontSize={40} fill="#ffd08a">INK: 3 DAYS OLD</text>
-                  <text x={1350} y={850} textAnchor="middle" fontFamily={FONT.title} fontWeight={700} fontSize={40} fill="#9fdcff">INK: 20 YEARS OLD</text>
-                  <text x={960} y={940} textAnchor="middle" fontFamily={FONT.brush} fontSize={46} fill="#e8dcc0">same hand… or the hand that taught it</text>
+                  <text x={570} y={790} textAnchor="middle" fontFamily={FONT.title} fontWeight={700} fontSize={40} fill="#ffd08a">INK: 3 DAYS OLD</text>
+                  <text x={1350} y={790} textAnchor="middle" fontFamily={FONT.title} fontWeight={700} fontSize={40} fill="#9fdcff">INK: 20 YEARS OLD</text>
+                  <text x={960} y={880} textAnchor="middle" fontFamily={FONT.brush} fontSize={46} fill="#e8dcc0">same hand… or the hand that taught it</text>
                 </g>
               </>,
             )}
@@ -726,11 +726,11 @@ export const Insert: React.FC<{what: string; age: number; dur: number}> = ({what
           <Push k={k} from={1.02} to={1.1}>
             {svg(
               <>
-                <rect x={540} y={140} width={840} height={680} fill="#d8d6c4" stroke="#1e3a3a" strokeWidth={6} />
-                <path d="M540,640 Q760,560 1000,690 Q1200,780 1380,700 L1380,820 L540,820 Z" fill="#3fb8a8" opacity={0.22} />
-                <circle cx={1220} cy={300} r={70} fill="none" stroke="#f4f8ff" strokeWidth={8} opacity={0.6} />
+                <rect x={540} y={100} width={840} height={680} fill="#d8d6c4" stroke="#1e3a3a" strokeWidth={6} />
+                <path d="M540,600 Q760,520 1000,650 Q1200,740 1380,660 L1380,780 L540,780 Z" fill="#3fb8a8" opacity={0.22} />
+                <circle cx={1220} cy={260} r={70} fill="none" stroke="#f4f8ff" strokeWidth={8} opacity={0.6} />
                 {lines.map((l, i) => (
-                  <text key={i} x={i === lines.length - 1 ? 1320 : 600} y={222 + i * 80} textAnchor={i === lines.length - 1 ? 'end' : 'start'} fontFamily={FONT.brush} fontSize={46} fill="#0e2a30" opacity={clamp((age - i * 6) / 10, 0, 1)}>
+                  <text key={i} x={i === lines.length - 1 ? 1320 : 600} y={182 + i * 80} textAnchor={i === lines.length - 1 ? 'end' : 'start'} fontFamily={FONT.brush} fontSize={46} fill="#0e2a30" opacity={clamp((age - i * 6) / 10, 0, 1)}>
                     {l}
                   </text>
                 ))}

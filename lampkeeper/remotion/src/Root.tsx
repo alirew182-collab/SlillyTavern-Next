@@ -12,6 +12,9 @@ import {Thumb7, THUMBS7} from './ep7/Thumb';
 import {Episode8, EP8_FRAMES} from './ep8/Episode';
 import {Trailer8, TRAILER_FRAMES as TRAILER8_FRAMES} from './ep8/Trailer';
 import {Thumb8, THUMBS8} from './ep8/Thumb';
+import {Episode9, EP9_FRAMES} from './ep9/Episode';
+import {Trailer9, TRAILER_FRAMES as TRAILER9_FRAMES} from './ep9/Trailer';
+import {Thumb9, THUMBS9} from './ep9/Thumb';
 
 /** Episode 6 as one video: the ~10-minute "previously" recap, then the ~25-minute episode. */
 const Episode06: React.FC = () => (
@@ -34,6 +37,11 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="Thumb-08-A" component={Thumb8} durationInFrames={1} fps={60} width={1280} height={720} defaultProps={THUMBS8.A} />
     <Composition id="Thumb-08-B" component={Thumb8} durationInFrames={1} fps={60} width={1280} height={720} defaultProps={THUMBS8.B} />
     <Composition id="Thumb-08-C" component={Thumb8} durationInFrames={1} fps={60} width={1280} height={720} defaultProps={THUMBS8.C} />
+    <Composition id="Episode-09" component={Episode9} durationInFrames={EP9_FRAMES} fps={60} width={1920} height={1080} />
+    <Composition id="Trailer-09-Shorts" component={Trailer9} durationInFrames={TRAILER9_FRAMES} fps={60} width={1080} height={1920} />
+    <Composition id="Thumb-09-A" component={Thumb9} durationInFrames={1} fps={60} width={1280} height={720} defaultProps={THUMBS9.A} />
+    <Composition id="Thumb-09-B" component={Thumb9} durationInFrames={1} fps={60} width={1280} height={720} defaultProps={THUMBS9.B} />
+    <Composition id="Thumb-09-C" component={Thumb9} durationInFrames={1} fps={60} width={1280} height={720} defaultProps={THUMBS9.C} />
     <Composition id="Episode-07" component={Episode7} durationInFrames={EP7_FRAMES} fps={60} width={1920} height={1080} />
     <Composition id="Trailer-07-Shorts" component={Trailer7} durationInFrames={TRAILER7_FRAMES} fps={60} width={1080} height={1920} />
     <Composition id="Thumb-07-A" component={Thumb7} durationInFrames={1} fps={60} width={1280} height={720} defaultProps={THUMBS7.A} />

@@ -398,7 +398,7 @@ export const LowTideFlats: React.FC<{t: number; tod: Tod; tide?: number}> = ({t,
         ))}
       </g>
       {/* wet sand */}
-      <rect x={-700} y={seaY + 40} width={3320} height={760 - seaY - 40} fill={night ? '#1a2234' : '#a89a80'} />
+      <rect x={-700} y={seaY + 40} width={3320} height={760 - seaY - 40} fill={night ? '#26304a' : '#a89a80'} />
       <rect x={-700} y={seaY + 40} width={3320} height={760 - seaY - 40} fill="#3a5a7a" opacity={night ? 0.3 : 0.18} />
       {/* drowned lamps half-buried in the sand: the lamps the sea has collected */}
       {Array.from({length: 16}, (_, i) => {
@@ -426,7 +426,7 @@ export const SandFloor: React.FC<{t: number; tod: Tod; y?: number; tide?: number
   const night = tod === 'night' || tod === 'dusk';
   return svg(
     <>
-      <rect x={-700} y={y - 140} width={3320} height={800} fill={night ? '#1e2638' : '#b8a888'} />
+      <rect x={-700} y={y - 140} width={3320} height={800} fill={night ? '#2c3854' : '#b8a888'} />
       <rect x={-700} y={y - 140} width={3320} height={800} fill="#2a4a6a" opacity={night ? 0.35 : 0.2} />
       {Array.from({length: 14}, (_, i) => (
         <path key={i} d={`M${-700 + i * 260},${y - 60 + (i % 3) * 40} q60,-10 120,0 q60,10 120,0`} stroke="#0a0e18" strokeWidth={2} fill="none" opacity={0.3} />
@@ -452,16 +452,16 @@ export const SandFloor: React.FC<{t: number; tod: Tod; y?: number; tide?: number
 export const SeaCave: React.FC<{t: number; glow?: number}> = ({t, glow = 1}) =>
   svg(
     <>
-      <rect x={-700} y={0} width={3320} height={1080} fill="#03080c" />
-      <ellipse cx={960} cy={520} rx={520} ry={380} fill="#3fd0c0" opacity={0.08 * glow + 0.03 * Math.sin(t * 1.5)} />
+      <rect x={-700} y={0} width={3320} height={1080} fill="#0a1a22" />
+      <ellipse cx={960} cy={520} rx={720} ry={460} fill="#3fd0c0" opacity={0.16 * glow + 0.04 * Math.sin(t * 1.5)} />
       {/* receding arches */}
       {[0, 1, 2, 3, 4].map((k) => {
         const s = 1 - k * 0.17;
         const op = 1 - k * 0.15;
         return (
           <g key={k} transform={`translate(960,${880 - k * 70}) scale(${s})`} opacity={op}>
-            <path d="M-1400,40 L-1400,-1100 L1400,-1100 L1400,40 L900,40 Q880,-700 0,-760 Q-880,-700 -900,40 Z" fill={k === 0 ? '#0e1a22' : '#0a141a'} stroke="#000" strokeWidth={6} />
-            <path d="M-900,40 Q-880,-700 0,-760 Q880,-700 900,40" stroke="#3fb8a8" strokeWidth={4} fill="none" opacity={0.25} />
+            <path d="M-1400,40 L-1400,-1100 L1400,-1100 L1400,40 L900,40 Q880,-700 0,-760 Q-880,-700 -900,40 Z" fill={k === 0 ? '#1e3440' : '#182c36'} stroke="#04080c" strokeWidth={6} />
+            <path d="M-900,40 Q-880,-700 0,-760 Q880,-700 900,40" stroke="#5fd6e8" strokeWidth={5} fill="none" opacity={0.45} />
             {/* ledges with drowned lamps */}
             {[-760, 760].map((lx) =>
               [0, 1].map((j) => (
@@ -490,7 +490,7 @@ export const SeaCave: React.FC<{t: number; glow?: number}> = ({t, glow = 1}) =>
 export const CaveFloor: React.FC<{t: number; y?: number; flood?: number}> = ({t, y = 900, flood = 0}) =>
   svg(
     <>
-      <rect x={-700} y={y - 30} width={3320} height={700} fill="#0c161c" />
+      <rect x={-700} y={y - 30} width={3320} height={700} fill="#16262e" />
       {Array.from({length: 9}, (_, i) => (
         <ellipse key={i} cx={-200 + rand(i * 5) * 2300} cy={y + 20 + rand(i * 7) * 140} rx={80 + rand(i) * 140} ry={10 + rand(i * 3) * 8} fill="#3fd0c0" opacity={0.08 + 0.04 * Math.sin(t * 2 + i)} />
       ))}

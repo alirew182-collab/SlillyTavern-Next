@@ -160,6 +160,6 @@ export const LOOKS: Record<string, Look> = {
     iris: '#5a7a8a', irisDeep: '#1e3a44',
     robe: '#3e4c5e', robeShade: '#2a3442', robeDeep: '#141a24', robeHi: '#7a8aa0',
     inner: '#e8e0cc', innerShade: '#b8b09c', rope: '#c8ccd4', ropeShade: '#7a8090', pants: '#232a36', shoe: '#12161e',
-    hairStyle: 'tiedBack', build: 'elder', stubble: true, hairpin: '#cfe0ff',
+    hairStyle: 'tiedBack', build: 'elder', stubble: true,
   },
 };
