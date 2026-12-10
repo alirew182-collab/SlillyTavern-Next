@@ -275,6 +275,16 @@ def episode():
     sc.L("Collector", "cold", "Until the tenth, Madam. A good collector watches the account. I'm also, between ourselves, curious.", shot="mcu")
     sc.end(0.4)
 
+    # ═══ Nangong, at home ═══
+    cast = {"che": C(780, look="nangong", weapon="sword"), "ao": C(1220, look="nangong_lord", face=-1)}
+    sc = Talk("ao_rebuke", {"kind": "conclave", "view": "hall", "tod": "night"}, cast, music=("villain_light", 0.42), amb="interior_dusk", lead=1.0, narr=("wide",))
+    sc.L("NangongAo", "furious", "You lost your belt. To a yard. In front of our retainers. Do you know what the Conclave is calling you?", shot="mcu")
+    sc.L("Nangong", "sheepish", "The Heir of Nangong?", shot="mcu")
+    sc.L("NangongAo", "cold", "The Heir of Nothing Much. Go to the Golden Ledger on the ninth day. Bid on her note. Gao says the lot is spoken for, but a Nangong must be seen bidding.", shot="mcu", react=True)
+    sc.L("Nangong", "proud", "Spoken for by whom, Father?", shot="mcu")
+    sc.L("NangongAo", "heavy", "By the only buyer who never loses. Wear a better belt.", shot="cu")
+    sc.end(0.4)
+
     # ═══ The Free Roads sell a catalogue ═══
     cast = {"ren": C(700, **REN), "heilang": C(1140, look="heilang", weapon="spear", face=-1), "qiao": C(1560, look="qiao", weapon="spear", face=-1)}
     sc = Talk("catalogue", ROAD("dusk"), cast, music=("journey", 0.42), amb="mountain_wind", lead=1.0, narr=("wide", "ren"))
@@ -286,6 +296,31 @@ def episode():
     sc.L("Ren", "hard", "Stock?", shot="cu")
     sc.L("QiaoBai", "heavy", "Like a fishmonger counting what's already in the barrel.", shot="cu")
     sc.L("YeHua", "cold", "Successor. One more thing, before you hear it from Emei. They've written. They want their dead heir back, for a trial. I'll go after your master's debt is settled. Not before.", shot="wide")
+    sc.end(0.4)
+
+    # ═══ The market — a woman nobody serves ═══
+    cast = {"lan": C(620, weapon="sword", ghost=0.85), "ren": C(900, face=-1, **REN), "heilang": C(1300, look="heilang", weapon="spear", face=-1)}
+    sc = Talk("market", ROAD("day"), cast, music=("family", 0.42), amb="mountain_wind", lead=1.0, narr=("wide", "ren"))
+    sc.L("Narrator", "warm", "On the fifth day she made me take her to the Free Roads market. She said she wanted a hairpin. She wanted to see who'd still sell her one.", shot="wide")
+    sc.L("Lan", "firm", "That one. The red one. How much?", shot="mcu")
+    sc.L("HeiLang", "smug", "Successor! Who are you talking to? Is it the System again? Tell it I said hello.", shot="mcu", react=True)
+    sc.L("Lan", "quiet", "Two coppers, it says. I'll leave four. He always undercharges women with swords. He's frightened of them.", shot="mcu")
+    sc.sfx("coins", 0.6)
+    sc.L("HeiLang", "sheepish", "Four coppers on my counter. Out of nowhere. I'll take it, I'm not proud. Thank you, nobody.", shot="mcu")
+    sc.L("Ren", "hard", "She's not nobody. Her name is Hu Lan. She beat you at dice three years running.", shot="cu")
+    sc.L("HeiLang", "quiet", "Did she? Funny. I've always hated losing at dice. I just can't remember who to hate.", shot="mcu", react=True)
+    sc.end(0.4)
+
+    # ═══ The Sword Saint offers ═══
+    cast = {"ren": C(760, **REN), "mei": C(1180, look="meiruyi", weapon="sword", face=-1), "lan": C(440, weapon="sword", ghost=0.8)}
+    sc = Talk("mei_offer", YARD("dusk", ducks=True), cast, music=("tension", 0.42), amb="mountain_wind", lead=1.0, narr=("wide", "ren"))
+    sc.L("MeiRuyi", "cold", "Keeper. Mount Hua keeps its own ledger. In it, a woman beat me once, twenty years ago. Red Kite sword. I can't remember her face any more. I remember the bruise.", shot="mcu")
+    sc.L("MeiRuyi", "cold", "I've come to lend her five years. I don't like owing a woman I can't remember.", shot="mcu", react=True)
+    sc.L("Ren", "cold", "No. Thank you. I don't spend other people's oil.", shot="cu")
+    sc.L("Lan", "firm", "Tell her she dropped her guard on the ninth exchange. She'll know.", shot="mcu")
+    sc.L("Ren", "quiet", "She says you dropped your guard on the ninth exchange.", shot="cu")
+    sc.L("MeiRuyi", "quiet", "I did. I've never told anyone that. Not even my own ledger.", shot="mcu", react=True)
+    sc.L("MeiRuyi", "cold", "Then she's still here. Good. Tell her the rematch stands, whenever she's visible.", shot="mcu")
     sc.end(0.4)
 
     # ═══ Blind training ═══
@@ -321,6 +356,18 @@ def episode():
     sc.beat(2.6, "cu", who="demon")
     sc.act("demon", "dissolve")
     sc.beat(3.8, "wide")
+    sc.end(0.4)
+
+    # ═══ The sea wall — a box at night ═══
+    cast = {"ren": C(560, **REN), "patriarch": C(1100, look="crane", face=-1), "drowned": C(1460, look="drowned", face=-1)}
+    sc = Talk("sea_wall", SHORE("night", tide=0.45), cast, music=("villain", 0.42), amb="night_calm", lead=1.0, narr=("wide", "ren"))
+    sc.L("Narrator", "cold", "I couldn't sleep, so I walked the sea wall. Behind the Golden Ledger, a door I'd never noticed was open. The Patriarch was standing in it.", shot="wide")
+    sc.L("Cultist", "cold", "The house thanks Iron Crane. The other half of the payment, as agreed.", shot="mcu")
+    sc.sfx("coins", 0.5)
+    sc.L("Patriarch", "cold", "Keep your voice down. And tell him the debtor's name is not to be read aloud again. Not in my hearing.", shot="mcu", react=True)
+    sc.L("Ren", "cold", "Patriarch?", shot="cu")
+    sc.L("Patriarch", "cold", "Keeper. The accounts. Iron Crane banks here. Even at night, money needs minding. Go home. Mind your master.", shot="mcu")
+    sc.L("Narrator", "heavy", "The debtor, he'd called her. Not Madam Hu. Not Lan. And the clerk at the door was dripping on a dry night.", shot="ren")
     sc.end(0.4)
 
     # ═══ Day six ═══
@@ -363,6 +410,28 @@ def episode():
     sc.L("Lan", "quiet", "He has, hasn't he. Worried enough to remember me.", shot="mcu")
     sc.end(0.4)
 
+    # ═══ Wudang sends help ═══
+    cast = {"ren": C(760, **REN), "song": C(1200, look="songlian", weapon="sword", face=-1), "jun": C(1500, s=0.9, face=-1)}
+    sc = Talk("song_help", YARD("day", ducks=True), cast, music=("family", 0.42), amb="mountain_wind", lead=1.0, narr=("wide", "ren"))
+    sc.sfx("quack", 0.6)
+    sc.L("SongLian", "proud", "Song Lian, of Wudang. I've come to guard your gate for three days. Wudang has voted that it owes your ducks an apology.", shot="mcu")
+    sc.L("Jun", "fast", "Dumpling accepts. Second Dumpling is still thinking about it.", shot="mcu")
+    sc.L("SongLian", "quiet", "Also. My master said I wasn't to come back until I could say whose debt I was guarding. Who is it?", shot="mcu", react=True)
+    sc.L("Ren", "cold", "My master. Hu Lan.", shot="cu")
+    sc.L("SongLian", "proud", "Hu Lan. Hu Lan. I'll write it on my sword. Wudang does not forget names. Usually.", shot="mcu")
+    sc.end(0.4)
+
+    # ═══ In case ═══
+    cast = {"lan": C(700, weapon="sword", pose="sit", ghost=0.6), "ren": C(1040, face=-1, pose="sit", **REN)}
+    sc = Talk("lan_will", STAIRS, cast, music=("lament", 0.44), amb="night_calm", lead=1.0, narr=("wide", "ren"))
+    sc.L("Lan", "quiet", "Moonwell's deed. Take it. If I'm gone, it goes to whoever's holding it. Hold it.", shot="mcu")
+    sc.L("Ren", "hard", "You won't be gone.", shot="cu")
+    sc.L("Lan", "firm", "Then you'll give it back, and I'll shout at you for creasing it. Either way, take it.", shot="mcu", react=True)
+    sc.L("Lan", "quiet", "And brat. If I go, don't come looking for me in the sea. I mean it. Whatever he offers you for me, it'll cost more than I'm worth.", shot="mcu")
+    sc.L("Ren", "quiet", "I've never once done what you told me.", shot="cu")
+    sc.L("Lan", "warm", "I know. It's the only reason I'm still in the Ledger at all.", shot="mcu", react=True)
+    sc.end(0.4)
+
     # ═══ The Collector's fair warning ═══
     cast = {"ren": C(760, **REN), "collector": C(1200, look="collector", weapon="spear", face=-1)}
     sc = Talk("collector_warning", YARD("night"), cast, music=("tension", 0.42), amb="night_calm", lead=1.0, narr=("wide", "ren"))
@@ -372,6 +441,17 @@ def episode():
     sc.L("Collector", "quiet", "In four hundred years, I've never once collected nothing. I'd like to see what it looks like. Before I retire.", shot="mcu")
     sc.L("Ren", "cold", "And if I'm not done by midnight?", shot="cu")
     sc.L("Collector", "cold", "Then I'll do my job, Keeper. With both hands. You'll find I'm good at it.", shot="mcu", react=True)
+    sc.end(0.4)
+
+    # ═══ A cup on the wall ═══
+    cast = {"lan": C(720, weapon="sword", pose="sit", ghost=0.55), "collector": C(1120, look="collector", weapon="spear", face=-1, pose="sit")}
+    sc = Talk("collector_cup", YARD("night"), cast, music=("mystery", 0.4), amb="night_calm", lead=1.0, narr=("wide",))
+    sc.L("Narrator", "warm", "On the eighth night, I found my master on the wall, sharing a jar of wine with the man who'd come to collect her.", shot="wide")
+    sc.L("Lan", "firm", "You can see me, Collector. Clear as day. How?", shot="mcu")
+    sc.L("Collector", "quiet", "I see debtors, Madam. Only debtors. It's a lonely way to see the world. Everyone I've ever looked at clearly owed something.", shot="mcu", react=True)
+    sc.L("Lan", "quiet", "And when it's paid?", shot="mcu")
+    sc.L("Collector", "cold", "Then they go faint, and I forget them. Four hundred years, and I can't recall a single face that ever got away.", shot="mcu")
+    sc.L("Lan", "warm", "Then I'll be the first one you can't see. Drink up. I'm not paying for this either.", shot="mcu", react=True)
     sc.end(0.4)
 
     # ═══ The auction ═══
@@ -467,6 +547,12 @@ def episode():
     fx.say("SystemDemon", "calm", "Successor. Forty minutes. And I can't see her any more either. Tell me she's still there.", hold=True)
     fx.say("Ren", "hard", "She's there. Left foot first. Every time.", hold=False)
     fx.phase("drowned", "ren", 7, seed=1445, aerial=False)
+    fx.say("Cultist", "cold", "Stock, barrel nine. Hu Lan. Stock does not fight back.", hold=False)
+    fx.phase("drowned2", "lan", 6, seed=1446, aerial=False)
+    fx.say("Lan", "furious", "Barrel? I'll show you a barrel!", hold=False)
+    fx.phase("ren", "drowned2", 7, seed=1447, aerial=False)
+    fx.say("Narrator", "cold", "I couldn't see either of them. I could hear her breathing, and I could hear that it was getting quieter.", hold=False)
+    fx.phase("drowned", "ren", 6, seed=1448, aerial=False)
     fx.lock("ren", "drowned", d=1.6)
     t = fx.cur
     fx.mv("ren", "cast", 1.6, name="Keeper's Lamp: By Ear")
@@ -490,6 +576,8 @@ def episode():
     fx.attack("gao", "ren", "palm", "block", d=0.45, push=180, power=2.2, color=P_SEA, name="Tide: Undertow")
     fx.trade("gao", "ren", n=8, d=0.26)
     fx.phase("gao", "ren", 10, seed=1451, aerial=False)
+    fx.say("Narrator", "cold", "He didn't fight in the dark. He was the dark. The water leaned on me from everywhere at once.", hold=False)
+    fx.phase("ren", "gao", 8, seed=1456, aerial=False)
     fx.say("GaoTide", "velvet", "Burn black, Keeper. One flame, and you'd beat me. It'd only cost her a month. She'd say yes. She always says yes.", hold=False)
     fx.phase("ren", "gao", 10, seed=1452, aerial=False)
     fx.say("Ren", "hard", "That's why I'm not asking.", hold=False)
@@ -533,6 +621,18 @@ def episode():
     fx.say("Narrator", "cold", "He fought like a man paying off his own debt. Every blow was fair. None of them were slow.", hold=False)
     fx.phase("collector", "ren", 9, seed=1463, aerial=False)
     fx.wave("collector", "ren", "block", name="Bailiff's Chain: Seizure", charge=0.6, travel=0.4, power=2.2, color=P_IRON)
+    fx.say("Collector", "cold", "Four hundred years, Keeper. Do you know how many people asked me for one more line?", hold=False)
+    fx.phase("ren", "collector", 9, seed=1465, aerial=False)
+    fx.say("Ren", "hard", "How many got one?", hold=False)
+    fx.phase("collector", "ren", 9, seed=1466, aerial=False)
+    fx.say("Collector", "cold", "None. They asked. You're writing. Keep writing.", hold=False)
+    fx.attack("collector", "ren", "swing", "fall", d=0.5, push=150, power=2.4, color=P_IRON)
+    fx.guard(0.6)
+    fx.say("Lan", "quiet", "Brat. Left foot. His. He's got one too. Everybody does.", hold=True, circle=0)
+    fx.rise("ren", d=0.8)
+    fx.phase("ren", "collector", 10, seed=1467, aerial=False)
+    fx.say("Narrator", "cold", "His left foot landed half a breath before his chain. Four hundred years, and nobody had ever listened for it.", hold=False)
+    fx.phase("collector", "ren", 8, seed=1468, aerial=False)
     fx.say("SystemDemon", "calm", "Successor. A receipt must be written in the receiving lamp's own oil. Yours. Amber. The ink is you.", hold=True)
     fx.phase("ren", "collector", 9, seed=1464, aerial=False)
     fx.lock("collector", "ren", d=1.6)
@@ -575,6 +675,15 @@ def episode():
     sc.L("Collector", "quiet", "I'll remember. Keeper. You fought me without the black flame, with a pen in one hand. Next time I come to Moonwell, I'll knock.", shot="mcu")
     sc.end(0.4)
 
+    # ═══ The Auditor reads the receipt ═══
+    cast = {"ren": C(760, **REN), "auditor": C(1180, look="auditor", face=-1)}
+    sc = Talk("auditor_receipt", YARD("night"), cast, music=("mystery", 0.42), amb="night_calm", lead=1.0, narr=("wide", "ren"))
+    sc.L("Auditor", "cold", "Keeper. Your receipt arrived in Heaven an hour ago. It's very neat. It's also the first thing in your entry anyone up there has actually read.", shot="mcu")
+    sc.L("Auditor", "cold", "Bai Ren. Received, nineteen years of Hu Lan. Heaven has a question. What did you do with them?", shot="mcu", react=True)
+    sc.L("Ren", "cold", "I lived. I swept. I kept lamps.", shot="cu")
+    sc.L("Auditor", "quiet", "Then you'll have to show your working. Heaven audits gifts too, Keeper. Just more slowly. I'd keep the broom handy.", shot="mcu")
+    sc.end(0.4)
+
     # ═══ Home ═══
     cast = {"jun": C(320, s=0.9), "lan": C(620, weapon="sword"), "ren": C(920, face=-1, **REN), "feng": C(1240, look="feng", weapon="sword", face=-1),
             "patriarch": C(1560, look="crane", face=-1, weapon="broom")}
@@ -584,6 +693,8 @@ def episode():
     sc.L("Narrator", "warm", "Feng didn't speak to his father for three days. The Patriarch swept Moonwell's steps every morning of them. Badly. Nobody stopped him.", shot="wide")
     sc.L("Feng", "posh", "He's missed a bit, Keeper. He always misses that bit. I'm not going to tell him.", shot="mcu")
     sc.L("Narrator", "warm", "Nangong Che sent a letter of complaint to the Conclave, and a very large order to a belt maker.", shot="ren")
+    sc.L("Narrator", "warm", "Song Lian went home with Hu Lan written on his sword. Wudang has asked him, politely, to polish it off. He hasn't.", shot="wide")
+    sc.L("Jun", "fast", "And Ye Hua left for Emei this morning. She said to tell you she's going to be tried for being alive. She seemed quite cheerful about it.", shot="mcu")
     sc.end(0.4)
 
     # ═══ CLIFFHANGER — a dark lamp ═══
