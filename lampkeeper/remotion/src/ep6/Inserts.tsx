@@ -1354,6 +1354,245 @@ export const Insert: React.FC<{what: string; age: number; dur: number}> = ({what
         </AbsoluteFill>
       );
     }
+    case 'ledger_entry': {
+      // Heaven's Ledger, a page of names; BAI REN glows; the gold brush comes down and draws the first stroke through it
+      const down = clamp((age - 20) / 90, 0, 1);
+      const cut = clamp((age - 110) / 60, 0, 1);
+      return (
+        <AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 45%, #3a2e1a 0%, #0a0806 78%)'}}>
+          <Push k={k} from={1.02} to={1.12}>
+            {svg(
+              <>
+                <rect x={440} y={210} width={1040} height={660} fill="#f6eedc" stroke="#7a5a2a" strokeWidth={6} />
+                {['QIAO BAI', 'BAI LING', 'BAI REN', 'BAI SHU', 'BAI YUN'].map((n, i) => (
+                  <g key={n}>
+                    <text x={520} y={310 + i * 120} fontFamily={FONT.brush} fontSize={i === 2 ? 72 : 52} fill={i === 2 ? '#3a1a08' : '#8a7a5a'}>{n}</text>
+                    <line x1={520} y1={330 + i * 120} x2={1400} y2={330 + i * 120} stroke="#d8c8a0" strokeWidth={2} />
+                  </g>
+                ))}
+                <rect x={500} y={490} width={900} height={70} fill="#ffe08a" opacity={0.25 + 0.15 * Math.sin(t * 3)} />
+                <text x={1380} y={540} textAnchor="end" fontFamily={FONT.brush} fontSize={40} fill="#c2311f">under review</text>
+                <path d={`M510,520 L${510 + cut * 420},516`} stroke="#e8c060" strokeWidth={14} strokeLinecap="round" opacity={cut > 0 ? 1 : 0} />
+                <g transform={`translate(${520 + cut * 420},${lerp(-120, 500, EASE(down))}) rotate(-28)`}>
+                  <rect x={-14} y={-330} width={28} height={300} fill="#e8c060" stroke="#2a1a08" strokeWidth={4} />
+                  <path d="M-20,-30 L20,-30 L8,50 L0,74 L-8,50 Z" fill="#14141c" stroke="#2a1a08" strokeWidth={4} />
+                  <circle cx={0} cy={80} r={10} fill="#ffe8a0" opacity={cut > 0 ? 0.9 : 0.4} />
+                </g>
+              </>,
+            )}
+          </Push>
+        </AbsoluteFill>
+      );
+    }
+    case 'green_ink': {
+      // a witness line in Heaven's gold ink — and as it dries it turns the green of the sea, and one drop runs like seawater
+      const dry = clamp((age - 40) / 90, 0, 1);
+      const r = Math.round(lerp(232, 63, dry));
+      const g = Math.round(lerp(192, 200, dry));
+      const b = Math.round(lerp(96, 176, dry));
+      const run = clamp((age - 130) / 80, 0, 1);
+      return (
+        <AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 45%, #2a2418 0%, #050403 78%)'}}>
+          <Push k={k} from={1.04} to={1.16}>
+            {svg(
+              <>
+                <rect x={400} y={260} width={1120} height={560} fill="#f2e8d2" stroke="#7a5a2a" strokeWidth={6} />
+                <text x={460} y={380} fontFamily={FONT.brush} fontSize={44} fill="#8a7a5a">Witness, under her own name:</text>
+                <text x={460} y={520} fontFamily={FONT.brush} fontSize={92} fill={`rgb(${r},${g},${b})`}>Mei Ruyi</text>
+                <path d={`M470,545 L1100,545`} stroke={`rgb(${r},${g},${b})`} strokeWidth={6} />
+                <ellipse cx={1090} cy={560 + run * 200} rx={10} ry={14 + run * 6} fill={`rgb(${r},${g},${b})`} opacity={run > 0 ? 1 : 0} />
+                <path d={`M1090,548 L1090,${560 + run * 200}`} stroke={`rgb(${r},${g},${b})`} strokeWidth={5} opacity={run > 0 ? 0.8 : 0} />
+                <text x={1460} y={760} textAnchor="end" fontFamily={FONT.brush} fontSize={40} fill="#3fb8a8" opacity={clamp((age - 160) / 20, 0, 1)}>it smells of salt</text>
+              </>,
+            )}
+          </Push>
+        </AbsoluteFill>
+      );
+    }
+    case 'fading_roster': {
+      // Moonwell's roster on the gate: names in ink, and the last one going pale, stroke by stroke
+      const fade = clamp((age - 30) / 120, 0, 1);
+      return (
+        <AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 45%, #3a2a1a 0%, #0a0604 78%)'}}>
+          <Push k={k} from={1.02} to={1.12}>
+            {svg(
+              <>
+                <rect x={560} y={210} width={800} height={660} fill="#6a4426" stroke="#2a1608" strokeWidth={8} />
+                <rect x={600} y={250} width={720} height={580} fill="#efe2c4" />
+                <text x={960} y={330} textAnchor="middle" fontFamily={FONT.brush} fontSize={58} fill="#7a1a1a">MOONWELL</text>
+                {['Hu Lan — Elder', 'Lu Jun — disciple', 'Feng Tai — guest', 'Bai Ren — Keeper'].map((n, i) => (
+                  <text key={n} x={660} y={440 + i * 100} fontFamily={FONT.brush} fontSize={52} fill="#2a1a10" opacity={i === 3 ? 1 - fade * 0.85 : 1}>
+                    {i === 3 ? n.slice(0, Math.max(0, Math.ceil(n.length * (1 - fade * 0.7)))) : n}
+                  </text>
+                ))}
+              </>,
+            )}
+          </Push>
+        </AbsoluteFill>
+      );
+    }
+    case 'emei_record': {
+      // Emei's register: YE QING, heir — DECEASED forty years. The word is struck out; gold writes: alive. witness.
+      const strike = clamp((age - 50) / 40, 0, 1);
+      const gold = clamp((age - 100) / 50, 0, 1);
+      return (
+        <AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 45%, #2a1e2e 0%, #060408 78%)'}}>
+          <Push k={k} from={1.02} to={1.12}>
+            {svg(
+              <>
+                <rect x={460} y={220} width={1000} height={640} fill="#f0e6e8" stroke="#6a4a6a" strokeWidth={6} />
+                <text x={960} y={310} textAnchor="middle" fontFamily={FONT.brush} fontSize={54} fill="#6a3a7a">EMEI · REGISTER OF HEIRS</text>
+                <text x={540} y={440} fontFamily={FONT.brush} fontSize={72} fill="#2a1a2a">YE QING</text>
+                <text x={540} y={530} fontFamily={FONT.brush} fontSize={44} fill="#5a4a5a">heir — forty years ago</text>
+                <text x={1000} y={440} fontFamily={FONT.brush} fontSize={58} fill="#8a1a2a">DECEASED</text>
+                <path d={`M990,425 L${990 + strike * 290},420`} stroke="#14090c" strokeWidth={10} strokeLinecap="round" />
+                <text x={540} y={700} fontFamily={FONT.brush} fontSize={64} fill="#c8a040" opacity={gold}>alive · witness for the Keeper</text>
+              </>,
+            )}
+          </Push>
+        </AbsoluteFill>
+      );
+    }
+    case 'witness_burn': {
+      // the witness list, six signatures — black flame eats it from the corners
+      const burn = clamp((age - 40) / 140, 0, 1);
+      const names = ['Mei Ruyi', 'Hei Lang', 'Ye Qing', 'Qiao Bai', 'Feng Tai', 'Kong Jian'];
+      return (
+        <AbsoluteFill style={{background: '#050304'}}>
+          <Push k={k} from={1.02} to={1.1}>
+            {svg(
+              <>
+                <defs>
+                  <clipPath id="wbClip">
+                    <circle cx={960} cy={540} r={lerp(700, 0, burn)} />
+                  </clipPath>
+                </defs>
+                <circle cx={960} cy={540} r={lerp(700, 0, burn) + 30} fill="#ff2a4a" opacity={burn > 0 && burn < 1 ? 0.35 : 0} />
+                <g clipPath="url(#wbClip)">
+                  <rect x={560} y={220} width={800} height={640} fill="#f2e8d2" />
+                  <text x={960} y={300} textAnchor="middle" fontFamily={FONT.brush} fontSize={50} fill="#5a3a1a">WITNESSES FOR BAI REN</text>
+                  {names.map((n, i) => (
+                    <text key={n} x={640} y={390 + i * 78} fontFamily={FONT.brush} fontSize={50} fill="#3fb8a8">{i + 1}. {n}</text>
+                  ))}
+                </g>
+                <circle cx={960} cy={540} r={lerp(700, 0, burn)} fill="none" stroke="#14090c" strokeWidth={18} opacity={burn > 0 && burn < 1 ? 1 : 0} />
+              </>,
+            )}
+          </Push>
+        </AbsoluteFill>
+      );
+    }
+    case 'margin_name': {
+      // the Ledger's margin: a black brush writes, top to bottom — his own name, then ten small ones
+      const w = clamp((age - 20) / (dur - 60), 0, 1);
+      const lines = ['BAI REN · kept by his own hand', 'Mei Ruyi', 'Hei Lang', 'Ye Qing', 'Qiao Bai', 'Feng Tai', 'Kong Jian', 'the Patriarch', 'Lu Jun', 'Song Lian', 'Yin Yu'];
+      const shown = w * lines.length;
+      return (
+        <AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 45%, #3a2e1a 0%, #0a0806 78%)'}}>
+          <Push k={k} from={1.02} to={1.1}>
+            {svg(
+              <>
+                <rect x={420} y={200} width={1080} height={680} fill="#f6eedc" stroke="#7a5a2a" strokeWidth={6} />
+                <line x1={760} y1={200} x2={760} y2={880} stroke="#c2311f" strokeWidth={3} />
+                {Array.from({length: 8}, (_, i) => (
+                  <path key={i} d={`M800,${260 + i * 80} L${1440 - (i % 3) * 60},${260 + i * 80}`} stroke="#bcae90" strokeWidth={3} strokeDasharray="12 6" />
+                ))}
+                {lines.map((l, i) => (
+                  <text key={l} x={450} y={i === 0 ? 270 : 300 + i * 54} fontFamily={FONT.brush} fontSize={i === 0 ? 30 : 34} fill={i === 0 ? '#14090c' : '#3a1418'} opacity={clamp(shown - i, 0, 1)}>
+                    {l}
+                  </text>
+                ))}
+                <circle cx={600} cy={Math.min(860, 270 + Math.min(shown, lines.length - 0.01) * 54)} r={14} fill="#ff2a4a" opacity={w < 1 ? 0.8 : 0} />
+              </>,
+            )}
+          </Push>
+        </AbsoluteFill>
+      );
+    }
+    case 'lan_arrears': {
+      // the Ledger: HU LAN — paid nineteen years to an unregistered lamp — ARREARS — COLLECTION BEGUN; her name thinning
+      const fade = clamp((age - 120) / 120, 0, 1);
+      return (
+        <AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 40%, #1a1a26 0%, #030306 75%)'}}>
+          <Push k={k} from={1.02} to={1.12}>
+            {svg(
+              <>
+                <rect x={460} y={210} width={1000} height={680} fill="#14141c" stroke="#e8c060" strokeWidth={6} />
+                <text x={960} y={330} textAnchor="middle" fontFamily={FONT.brush} fontSize={88} fill="#e8dcc0" opacity={1 - fade * 0.7}>HU LAN</text>
+                {['Paid: nineteen years', 'to: a lamp Heaven cannot see'].map((l, i) => (
+                  <text key={l} x={960} y={450 + i * 70} textAnchor="middle" fontFamily={FONT.brush} fontSize={46} fill="#c8bca0" opacity={clamp((age - 20 - i * 15) / 15, 0, 1)}>{l}</text>
+                ))}
+                <text x={960} y={680} textAnchor="middle" fontFamily={FONT.brush} fontSize={76} fill="#ff4a5e" opacity={clamp((age - 70) / 15, 0, 1)}>ARREARS</text>
+                <text x={960} y={800} textAnchor="middle" fontFamily={FONT.brush} fontSize={44} fill="#e8c060" opacity={clamp((age - 95) / 15, 0, 1)}>Collection: begun</text>
+              </>,
+            )}
+          </Push>
+        </AbsoluteFill>
+      );
+    }
+    case 'forgotten_lamp': {
+      // a new lamp on the lowest shelf, beside the nameless one; its tag is blank; a Keeper's taper lights it
+      const lit = clamp((age - 60) / 30, 0, 1);
+      const fl = 1 + 0.06 * Math.sin(t * 9);
+      return (
+        <AbsoluteFill style={{background: '#0a0806'}}>
+          <Push k={k} from={1.02} to={1.14}>
+            {svg(
+              <>
+                <rect x={-200} y={640} width={2320} height={40} fill="#3a2414" stroke="#120a06" strokeWidth={5} />
+                <g transform="translate(700,640)" opacity={0.7}>
+                  <path d="M-46,0 L46,0 L58,60 L-58,60 Z" fill="#2a1a10" />
+                  <path d="M0,-60 C10,-40 10,-20 0,-8 C-10,-20 -10,-40 0,-60 Z" fill={P.amber} />
+                  <path d="M0,-44 C5,-32 5,-22 0,-14 C-5,-22 -5,-32 0,-44 Z" fill="#1a0a0e" />
+                  <rect x={-70} y={70} width={140} height={44} fill="#f1e6cc" />
+                </g>
+                <g transform="translate(1160,640)">
+                  <path d="M-46,0 L46,0 L58,60 L-58,60 Z" fill="#5a3418" stroke="#000" strokeWidth={4} />
+                  <circle cx={0} cy={-50} r={90} fill={P.amber} opacity={0.16 * lit} />
+                  <g transform={`scale(${lit},${lit * fl})`}>
+                    <path d="M0,-120 C20,-84 20,-36 0,-8 C-20,-36 -20,-84 0,-120 Z" fill={P.amber} />
+                  </g>
+                  <rect x={-80} y={70} width={160} height={52} fill="#f1e6cc" stroke="#3a1f0f" strokeWidth={4} />
+                </g>
+                <g transform={`translate(${1260 - lit * 40},${520 - lit * 30}) rotate(-40)`} opacity={1 - clamp((age - 120) / 30, 0, 1)}>
+                  <rect x={-6} y={-200} width={12} height={200} fill="#e8d8b0" stroke="#3a2414" strokeWidth={3} />
+                  <path d="M0,-226 C8,-212 8,-202 0,-196 C-8,-202 -8,-212 0,-226 Z" fill={P.amber} />
+                </g>
+              </>,
+            )}
+          </Push>
+        </AbsoluteFill>
+      );
+    }
+    case 'gold_stair': {
+      // dusk over Moonwell: the clouds open and a stair of gold light comes down into the yard
+      const d = clamp((age - 20) / 120, 0, 1);
+      return (
+        <AbsoluteFill style={{background: 'linear-gradient(#1c2a5a 0%, #a86a6a 60%, #f4c890 100%)'}}>
+          <Push k={k} from={1.02} to={1.1}>
+            {svg(
+              <>
+                <ellipse cx={960} cy={180} rx={420} ry={110} fill="#fff4c8" opacity={0.5 * d} />
+                {Array.from({length: 14}, (_, i) => {
+                  const u = i / 14;
+                  const show = clamp(d * 14 - i, 0, 1);
+                  return (
+                    <g key={i} opacity={show}>
+                      <rect x={960 - 110 - u * 260} y={200 + u * 560} width={220 + u * 520} height={24 + u * 18} fill="#ffe8a0" stroke="#c8a040" strokeWidth={2} />
+                    </g>
+                  );
+                })}
+                <path d="M-100,820 Q300,760 640,800 L700,880 L-100,880 Z" fill="#2a2030" />
+                <path d="M1280,800 Q1600,760 2020,820 L2020,880 L1220,880 Z" fill="#2a2030" />
+                {[300, 520, 1400, 1640].map((x) => (
+                  <path key={x} d={`M${x - 60},820 L${x},740 L${x + 60},820 Z`} fill="#3a2a3a" />
+                ))}
+              </>,
+            )}
+          </Push>
+        </AbsoluteFill>
+      );
+    }
     default:
       return <AbsoluteFill style={{background: '#000'}} />;
   }

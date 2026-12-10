@@ -321,6 +321,9 @@ export const Subtitle: React.FC<{text: string; speaker: string; opacity: number;
     Abbot: '#f0c890',
     MeiRuyi: '#ffb8cc',
     NangongAo: '#c8d4f0',
+    Auditor: '#fff2c8',
+    SongLian: '#b8e8e0',
+    Scraper: '#e4e4ec',
     SystemLan: '#ffc0b4',
   };
   if (!text || opacity <= 0.01) return null;

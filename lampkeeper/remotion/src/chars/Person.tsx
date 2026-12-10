@@ -99,6 +99,8 @@ export type Look = {
   beads?: string; // ep12: Shaolin prayer beads round the neck (bead colour)
   monkDots?: boolean; // ep12: ordination dots on a shaved head
   wet?: boolean; // ep12: drips from the hem and sleeves (the sea's people)
+  blankMask?: string; // ep13: Heaven's Scrapers — a featureless porcelain mask over the face (mask colour)
+  halo?: string; // ep13: Heaven's Auditor — a thin ring of light behind the head (ring colour)
   freckles?: boolean; // Lu Jun
   talismans?: boolean; // Lu Jun's paper talismans in the sash
   lips?: string;
@@ -319,6 +321,13 @@ const Head: React.FC<{pose: RenPose; t: number; windAmt: number}> = ({pose, t, w
   const mouthOpen = pose.mouth;
   return (
     <g>
+      {L.halo && (
+        <g>
+          <circle cx={4} cy={-46} r={104} fill={L.halo} opacity={0.1 + 0.04 * Math.sin(t * 1.6)} />
+          <circle cx={4} cy={-46} r={98} fill="none" stroke={L.halo} strokeWidth={5} opacity={0.85} />
+          <circle cx={4} cy={-46} r={88} fill="none" stroke={L.halo} strokeWidth={1.6} opacity={0.5} strokeDasharray="4 10" transform={`rotate(${t * 12},4,-46)`} />
+        </g>
+      )}
       {/* back hair mass */}
       {L.hairStyle === 'bald' ? (
         <path d="M-54,-30 C-58,-72 -30,-98 4,-98 C40,-98 60,-72 54,-30 C52,-6 48,10 44,22 L-46,26 C-54,6 -56,-10 -54,-30 Z" fill={L.skin} {...ink} />
@@ -466,6 +475,13 @@ const Head: React.FC<{pose: RenPose; t: number; windAmt: number}> = ({pose, t, w
           <path d="M-46,-14 L50,-22" strokeWidth={3} />
           <path d="M-40,30 L40,22" strokeWidth={4} />
           <path d="M-30,44 L20,40" strokeWidth={2.5} />
+        </g>
+      )}
+      {L.blankMask && (
+        <g>
+          <path d="M-50,-62 C-52,-86 -26,-96 4,-96 C34,-96 56,-86 54,-62 C56,-20 50,22 30,46 C18,58 -10,60 -24,48 C-44,28 -52,-14 -50,-62 Z" fill={L.blankMask} {...ink} strokeWidth={2.8} />
+          <path d="M-30,-8 Q-18,-14 -8,-8 M12,-8 Q24,-14 36,-8" stroke="#00000055" strokeWidth={2.4} fill="none" />
+          <path d="M4,-92 C2,-50 8,-10 2,52" stroke="#b8b0a4" strokeWidth={2} fill="none" opacity={0.7} />
         </g>
       )}
       {L.freckles && (

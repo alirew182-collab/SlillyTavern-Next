@@ -8,8 +8,9 @@ import {CaveFloor, ChamberFloor, HallFloor, HallPillars, LampShelves, LeaderCham
 import {P} from '../lib/palette';
 import {GapFloor, GapVoid, Sanctuary, SanctuaryFloor} from '../bg/Seat';
 import {ConclaveFloor, ConclaveHall, FreeRoads, RoadFloor} from '../bg/Conclave';
+import {DuckPond, HeavenCourt, HeavenFloor, LedgerStacks, StacksFloor} from '../bg/Heaven';
 
-export type SetSpec = {kind: string; tod?: Tod; view?: string; lanterns?: boolean; thread?: boolean; threads?: boolean; after?: boolean; next?: string; rain?: boolean; well?: number; drowned?: number; seal?: boolean; out?: number; tide?: number; flood?: number; salt?: number; lit?: number; votes?: string; draped?: number; crate?: boolean};
+export type SetSpec = {kind: string; tod?: Tod; view?: string; lanterns?: boolean; thread?: boolean; threads?: boolean; after?: boolean; next?: string; rain?: boolean; well?: number; drowned?: number; seal?: boolean; out?: number; tide?: number; flood?: number; salt?: number; lit?: number; votes?: string; draped?: number; crate?: boolean; brush?: boolean; margin?: number; witnesses?: number; ducks?: boolean};
 
 const svg = (c: React.ReactNode) => (
   <svg width="100%" height="100%" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice" style={{overflow: 'visible'}}>
@@ -155,6 +156,29 @@ export const SetBack: React.FC<{set: SetSpec; t: number; tc: number; rise?: numb
       </>
     );
   }
+  if (set.kind === 'heaven') {
+    if (set.view === 'stacks')
+      return (
+        <>
+          <Layer depth={0.5}>
+            <LedgerStacks t={t} />
+          </Layer>
+          <Layer depth={1}>
+            <StacksFloor t={tc} />
+          </Layer>
+        </>
+      );
+    return (
+      <>
+        <Layer depth={0.5}>
+          <HeavenCourt t={t} brush={set.brush} margin={set.margin ?? 0} witnesses={set.witnesses ?? 0} flood={set.flood ?? 0} />
+        </Layer>
+        <Layer depth={1}>
+          <HeavenFloor t={tc} flood={set.flood ?? 0} />
+        </Layer>
+      </>
+    );
+  }
   if (set.kind === 'seat') {
     if (set.view === 'sanctuary')
       return (
@@ -274,7 +298,12 @@ export const SetBack: React.FC<{set: SetSpec; t: number; tc: number; rise?: numb
               <MoonwellFloor t={tc} tod={tod} wet={wet} />
             </Layer>
             <Layer depth={1}>
-              {svg(<SacredWell t={t} tod={tod} rise={set.well ?? 0} drowned={set.drowned ?? 0} />)}
+              {svg(
+                <>
+                  <SacredWell t={t} tod={tod} rise={set.well ?? 0} drowned={set.drowned ?? 0} />
+                  {set.ducks && <DuckPond t={t} />}
+                </>,
+              )}
             </Layer>
           </>
         )}

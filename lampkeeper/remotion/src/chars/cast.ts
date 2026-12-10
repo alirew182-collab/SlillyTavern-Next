@@ -256,4 +256,40 @@ export const LOOKS: Record<string, Look> = {
     inner: '#2a4aa0', innerShade: '#1a3070', rope: '#e0b050', ropeShade: '#8a6a1a', pants: '#2a3458', shoe: '#14182a',
     hairStyle: 'tiedBack', build: 'elder', hairpin: '#e0b050', stubble: true, furCollar: '#e8dcc0',
   },
+  // ═══ ep13 — Heaven's Audit ═══
+  // Auditor Heng Yue of the Court of the Ledger: white-and-gold court robes, silver hair in buns, a gold-banded court cap, a thin halo. Fair. Terrifyingly fair.
+  auditor: {
+    id: 'auditor', ...SKIN, skin: '#f8ece4', skinShade: '#d8c2b4', skinDeep: '#ae9484',
+    hair: '#e8e4ec', hairShade: '#a8a2b4', hairHi: '#ffffff',
+    iris: '#f0c860', irisDeep: '#8a6a1a',
+    robe: '#f8f4ea', robeShade: '#dcd2bc', robeDeep: '#b89a5a', robeHi: '#ffffff',
+    inner: '#e8c060', innerShade: '#a8822a', rope: '#e8c060', ropeShade: '#8a6a1a', pants: '#d8ccb4', shoe: '#8a6a1a',
+    hairStyle: 'buns', build: 'woman', officialHat: '#e8c060', halo: '#ffe8a0', lips: '#b0706a', hairpin: '#e8c060',
+  },
+  // Heaven's Scrapers: grey-white clerks' robes, a blank porcelain mask, a brush-staff that erases what it touches
+  scraper: {
+    id: 'scraper', ...SKIN, skin: '#e8e4dc', skinShade: '#bcb6ac', skinDeep: '#8a847a',
+    hair: '#2a2a32', hairShade: '#16161c', hairHi: '#4a4a56',
+    iris: '#c8c8d0', irisDeep: '#6a6a74',
+    robe: '#d8d6d0', robeShade: '#aeaaa2', robeDeep: '#6a665e', robeHi: '#f4f2ec',
+    inner: '#8a867e', innerShade: '#5a564e', rope: '#e8c060', ropeShade: '#8a6a1a', pants: '#6a665e', shoe: '#3a3832',
+    hairStyle: 'tiedBack', build: 'man', blankMask: '#f6f2ea',
+  },
+  // Song Lian, "the Pure Sword of Wudang": blue-and-white Taoist robes, silver crown-pin, high tail, perfect posture, no sense of humour
+  songlian: {
+    id: 'songlian', ...SKIN, ...BLACK_HAIR,
+    iris: '#3a7a8a', irisDeep: '#163a44',
+    robe: '#eef4f6', robeShade: '#c8d4d8', robeDeep: '#3a6a7a', robeHi: '#ffffff',
+    inner: '#3a6a7a', innerShade: '#24485a', rope: '#c8ccd4', ropeShade: '#7a8090', pants: '#24485a', shoe: '#ffffff',
+    hairStyle: 'highTail', build: 'boy', hairpin: '#d8dee8',
+  },
+  // the Registrar, after the truth comes out: the same court robes, soaked — Gao's ink, all the way through
+  registrar_wet: {
+    id: 'registrar_wet', ...SKIN, skin: '#e4e2dc', skinShade: '#b4b2aa', skinDeep: '#8a8882',
+    hair: '#1a1a22', hairShade: '#0c0c12', hairHi: '#4a4a5e',
+    iris: '#6fe0d0', irisDeep: '#1e6a64',
+    robe: '#1e2e3a', robeShade: '#142028', robeDeep: '#0a1014', robeHi: '#4a6a7a',
+    inner: '#3fb8a8', innerShade: '#1e6a60', rope: '#3fb8a8', ropeShade: '#1e6a60', pants: '#14161e', shoe: '#0c0c10',
+    hairStyle: 'tiedBack', build: 'man', officialHat: '#3fb8a8', wet: true, lips: '#7a8a8a',
+  },
 };
