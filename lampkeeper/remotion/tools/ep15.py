@@ -533,7 +533,7 @@ def episode():
     cast = {"patriarch": C(1040, look="crane", pose="sit", face=-1), "feng": C(700, look="feng", weapon="sword"), "ren": C(420, **REN),
             "gao": C(1560, look="tidelord", face=-1)}
     sc = Talk("elder_brother", COURT(green=0.8, chained=1.0), cast, music=("villain", 0.46), amb="hall_flood", lead=1.0, narr=("wide", "ren"))
-    sc.L("Feng", "broken", "Father...", shot="mcu")
+    sc.L("Feng", "broken", "Father. You came down here alone.", shot="mcu")
     sc.L("Patriarch", "heavy", "I told you not to follow. I offered myself, Feng. He took me. He kept your pledge as well. He never trades one for one.", shot="mcu", react=True)
     sc.L("GaoTide", "velvet", "Little brother. You brought Master's lamp. All the way down. Carefully. I knew you would.", shot="mcu")
     sc.L("Ren", "cold", "You bought my ascension.", shot="cu")

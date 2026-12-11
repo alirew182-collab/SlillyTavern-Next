@@ -20,14 +20,14 @@ const BEATS: Beat[] = [
   {line: 'Young master of the chair.', dur: 3.0, cx: 1100, caption: 'THE DROWNED BOW TO HIM'},
   {line: 'The chair has two sons', dur: 3.2, cx: 1300, caption: 'WHO IS THE ELDER?'},
   {line: "And who's the old woman with the sword?", dur: 2.4, cx: 1260},
-  {line: 'Old?', dur: 1.4, cx: 460, caption: 'WRONG QUESTION'},
+  {line: 'Old?', dur: 1.4, cx: 700, caption: 'WRONG QUESTION'},
   {line: 'Successor. One spark of black', dur: 2.8, cx: 960, caption: 'THE SYSTEM WANTS HIM TO BURN'},
   {line: 'To Gao Chen, my successor.', dur: 4.2, cx: 960, caption: 'A LETTER 300 YEARS LATE'},
   {line: "I'm sorry, Successor. I run on the black flame.", dur: 3.2, cx: 960, caption: 'THE TRAITOR IS IN HIS HEAD'},
   {line: 'System. Off.', dur: 1.8, cx: 760},
-  {line: 'Somebody had to carry the flame', dur: 3.2, cx: 1560, caption: 'HIS ELDER BROTHER'},
+  {line: 'Somebody had to carry the flame', dur: 3.2, cx: 1190, caption: 'HIS ELDER BROTHER'},
   {line: 'His hand. That', dur: 3.0, cx: 1300, caption: 'RUN. DON’T WAIT.'},
-  {line: "Ah. Somebody's paid for the light.", dur: 3.0, cx: 520, caption: 'THE DEMON STANDS'},
+  {line: "Ah. Somebody's paid for the light.", dur: 3.0, cx: 1000, caption: 'THE DEMON STANDS'},
   {line: 'Nobody. Nobody', dur: 3.0, cx: 1000, caption: 'NEXT: THE FIRST KEEPER'},
 ];
 
