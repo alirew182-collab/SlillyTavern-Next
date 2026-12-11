@@ -155,6 +155,24 @@ export const Weapon: React.FC<{kind: string; glow?: string}> = ({kind, glow}) =>
         {glow && <path d="M430,-18 L560,0 L430,18 Z" fill={glow} opacity={0.5} />}
       </g>
     );
+  if (kind === 'abacus')
+    // Qian Bao's iron abacus: a short grip, then a heavy gold-rimmed frame with beads that rattle when he swings it
+    return (
+      <g>
+        <rect x={-40} y={-8} width={150} height={16} rx={6} fill="#3a2410" stroke={P.line} strokeWidth={2.5} />
+        <rect x={100} y={-62} width={230} height={124} rx={6} fill="#2a1a0e" stroke="#e0b24a" strokeWidth={8} />
+        <rect x={100} y={-20} width={230} height={8} fill="#e0b24a" />
+        {[0, 1, 2, 3, 4].map((c) => (
+          <g key={c}>
+            <line x1={128 + c * 44} y1={-56} x2={128 + c * 44} y2={56} stroke="#8a6a3a" strokeWidth={3} />
+            <ellipse cx={128 + c * 44} cy={-38} rx={16} ry={9} fill="#ffd860" stroke={P.line} strokeWidth={2} />
+            <ellipse cx={128 + c * 44} cy={10} rx={16} ry={9} fill="#c8932c" stroke={P.line} strokeWidth={2} />
+            <ellipse cx={128 + c * 44} cy={30} rx={16} ry={9} fill="#c8932c" stroke={P.line} strokeWidth={2} />
+          </g>
+        ))}
+        {glow && <rect x={92} y={-70} width={246} height={140} rx={10} fill={glow} opacity={0.35} />}
+      </g>
+    );
   if (kind === 'oar')
     // Wu Shen's ferry oar: a long shaft and a broad, iron-shod blade that sheds black water
     return (

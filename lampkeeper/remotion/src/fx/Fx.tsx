@@ -325,6 +325,7 @@ export const Subtitle: React.FC<{text: string; speaker: string; opacity: number;
     SongLian: '#b8e8e0',
     Scraper: '#e4e4ec',
     Collector: '#c8ccd8',
+    QianBao: '#ffd860',
     Auctioneer: '#ffd890',
     SystemLan: '#ffc0b4',
   };

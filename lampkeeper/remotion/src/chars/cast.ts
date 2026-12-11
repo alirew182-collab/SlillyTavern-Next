@@ -311,4 +311,14 @@ export const LOOKS: Record<string, Look> = {
     inner: '#a82a2a', innerShade: '#6a1414', rope: '#e8c060', ropeShade: '#8a6a1a', pants: '#6a1414', shoe: '#3a0a0a',
     hairStyle: 'buns', build: 'woman', hairpin: '#ffd860', lips: '#c83a3a',
   },
+  // ═══ ep15 — the Drowned Demon ═══
+  // Qian Bao, heir of the Golden Ledger: Madam Qian's son. Gold brocade over crimson, a gold hairpin, an iron abacus he
+  // fights with. Has never once paid for anything himself.
+  qianbao: {
+    id: 'qianbao', ...SKIN, ...BLACK_HAIR,
+    iris: '#c8932c', irisDeep: '#5a3a0a',
+    robe: '#f0c850', robeShade: '#c89a2a', robeDeep: '#8a1e1e', robeHi: '#fff4c8',
+    inner: '#b02a2a', innerShade: '#7a1414', rope: '#8a1e1e', ropeShade: '#5a0a0a', pants: '#7a1414', shoe: '#2a0a0a',
+    hairStyle: 'tiedBack', build: 'boy', hairpin: '#ffd860',
+  },
 };

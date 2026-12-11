@@ -78,6 +78,7 @@ CAST = {
     "Scraper": ("af_river", 0.82, "en-us"),        # ep13: Heaven's Scrapers (blank masks)
     "Collector": ("bm_fable", 0.8, "en-gb"),       # ep14: Collector Wen, Heaven's bailiff (deep, unhurried, courteous)
     "Auctioneer": ("af_jessica", 1.08, "en-us"),   # ep14: Madam Qian, auctioneer of the Golden Ledger (fast, bright)
+    "QianBao": ("am_puck", 1.1, "en-gb"),          # ep15: Qian Bao, heir of the Golden Ledger (posh, bratty, high)
 }
 
 EMO_SPEED = {"panic": 1.1, "urgent": 1.08, "fast": 1.12, "shout": 1.03, "scream": 1.0, "roar": 0.95,
@@ -129,7 +130,7 @@ def trim(x, thr_db=-48, pre=0.02, post=0.06):
 PRON = {"Bai Ren": "Bye Ren", "Hu Lan": "Hoo Lahn", "Yan Shu": "Yahn Shoo", "Wu Shen": "Woo Shen",
         "Feng Tai": "Fung Tie", "Ah-Mei": "Ah May", "Lu Jun": "Loo Joon", "Jun": "Joon", "Ren": "Ren",
         "taels": "tails", "dantian": "dan tee en", "qi": "chee", "Pei": "Pay", "Gao": "Gow", "Su": "Soo", "Qinghe": "Ching huh", "Qiao Bai": "Chyow Bye", "Qiao": "Chyow", "Gao Wen": "Gow Wen",
-        "Jin Hao": "Jin How", "Mo Ling": "Mo Ling", "Xiao Bo": "Shyao Bo", "Moon-Dew": "Moon Dew", "Feng Wuji": "Fung Woo Jee", "Wuji": "Woo Jee", "Gu Shan": "Goo Shahn", "Tao Ming": "Tao Ming", "Mei-Lin": "May Lin", "Pei Lang": "Pay Lahng", "Willow Ferry": "Willow Ferry", "Mei-Lin": "May Lin", "Mo Shou": "Mo Show", "Shen Ji": "Shen Jee", "Ye Hua": "Yeh Hwah", "Hei Lang": "Hay Lahng", "Nangong Che": "Nahn gong Chuh", "Nangong Ao": "Nahn gong Ow", "Nangong": "Nahn gong", "Murim": "Moo rim", "Kong Jian": "Kong Jyen", "Mei Ruyi": "May Roo-ee", "Shaolin": "Shao lin", "Kunlun": "Koon loon", "Emei": "Uh may", "Wudang": "Woo dahng", "Song Lian": "Song Lyen", "Heng Yue": "Hung Yweh", "Ye Qing": "Yeh Ching", "Qian": "Chyen", "Wen": "Wun"}
+        "Jin Hao": "Jin How", "Mo Ling": "Mo Ling", "Xiao Bo": "Shyao Bo", "Moon-Dew": "Moon Dew", "Feng Wuji": "Fung Woo Jee", "Wuji": "Woo Jee", "Gu Shan": "Goo Shahn", "Tao Ming": "Tao Ming", "Mei-Lin": "May Lin", "Pei Lang": "Pay Lahng", "Willow Ferry": "Willow Ferry", "Mei-Lin": "May Lin", "Mo Shou": "Mo Show", "Shen Ji": "Shen Jee", "Ye Hua": "Yeh Hwah", "Hei Lang": "Hay Lahng", "Nangong Che": "Nahn gong Chuh", "Nangong Ao": "Nahn gong Ow", "Nangong": "Nahn gong", "Murim": "Moo rim", "Kong Jian": "Kong Jyen", "Mei Ruyi": "May Roo-ee", "Shaolin": "Shao lin", "Kunlun": "Koon loon", "Emei": "Uh may", "Wudang": "Woo dahng", "Song Lian": "Song Lyen", "Heng Yue": "Hung Yweh", "Ye Qing": "Yeh Ching", "Qian Bao": "Chyen Bao", "Qian": "Chyen", "Wen": "Wun", "Gao Chen": "Gow Chun", "Tianmo": "Tyen mo"}
 
 
 def tts_text(text):
@@ -275,6 +276,9 @@ def chain_for(speaker, emotion=""):
     if speaker == "Auctioneer":
         return Pedalboard([PitchShift(0.6), HighpassFilter(160), COMP, PeakFilter(3200, 2.5, 1.0), HighShelfFilter(8000, 2),
                            Reverb(room_size=0.55, damping=0.5, wet_level=0.14, dry_level=0.95)])
+    if speaker == "QianBao":
+        return Pedalboard([PitchShift(2.2), HighpassFilter(180), COMP, PeakFilter(1700, 3, 1.4), HighShelfFilter(7000, 2.5),
+                           Reverb(room_size=0.35, damping=0.5, wet_level=0.1, dry_level=0.96)])
     if speaker == "Scraper":
         return Pedalboard([PitchShift(-5), HighpassFilter(140), COMP, Chorus(rate_hz=0.8, depth=0.4, mix=0.45), Distortion(2),
                            Delay(0.06, 0.1, 0.2), Reverb(room_size=0.8, damping=0.3, wet_level=0.28, dry_level=0.85)])

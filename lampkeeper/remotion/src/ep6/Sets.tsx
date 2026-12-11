@@ -10,8 +10,9 @@ import {GapFloor, GapVoid, Sanctuary, SanctuaryFloor} from '../bg/Seat';
 import {ConclaveFloor, ConclaveHall, FreeRoads, RoadFloor} from '../bg/Conclave';
 import {DuckPond, HeavenCourt, HeavenFloor, LedgerStacks, StacksFloor} from '../bg/Heaven';
 import {BankFloor, DarkOverlay, DebtVault, GoldenLedgerHall, VaultFloor} from '../bg/Bank';
+import {DrownedCourt, FerryDeck, FerrySea, SeabedFloor, TideRoad, UnderwaterWash} from '../bg/Sea';
 
-export type SetSpec = {kind: string; tod?: Tod; view?: string; lanterns?: boolean; thread?: boolean; threads?: boolean; after?: boolean; next?: string; rain?: boolean; well?: number; drowned?: number; seal?: boolean; out?: number; tide?: number; flood?: number; salt?: number; lit?: number; votes?: string; draped?: number; crate?: boolean; brush?: boolean; margin?: number; witnesses?: number; ducks?: boolean; lot?: number; bids?: number; ember?: number; dark?: number; light?: number};
+export type SetSpec = {kind: string; tod?: Tod; view?: string; lanterns?: boolean; thread?: boolean; threads?: boolean; after?: boolean; next?: string; rain?: boolean; well?: number; drowned?: number; seal?: boolean; out?: number; tide?: number; flood?: number; salt?: number; lit?: number; votes?: string; draped?: number; crate?: boolean; brush?: boolean; margin?: number; witnesses?: number; ducks?: boolean; lot?: number; bids?: number; ember?: number; dark?: number; light?: number; green?: number; chained?: number; low?: number; rows?: number};
 
 const svg = (c: React.ReactNode) => (
   <svg width="100%" height="100%" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice" style={{overflow: 'visible'}}>
@@ -153,6 +154,40 @@ export const SetBack: React.FC<{set: SetSpec; t: number; tc: number; rise?: numb
         </Layer>
         <Layer depth={1}>
           <ConclaveFloor t={tc} flood={set.flood ?? 0} night={tod === 'night'} />
+        </Layer>
+      </>
+    );
+  }
+  if (set.kind === 'sea') {
+    if (set.view === 'ferry')
+      return (
+        <>
+          <Layer depth={0.2}>
+            <FerrySea t={t} />
+          </Layer>
+          <Layer depth={1}>
+            <FerryDeck t={tc} />
+          </Layer>
+        </>
+      );
+    if (set.view === 'road')
+      return (
+        <>
+          <Layer depth={0.45}>
+            <TideRoad t={t} low={set.low ?? 1} />
+          </Layer>
+          <Layer depth={1}>
+            <SeabedFloor t={tc} />
+          </Layer>
+        </>
+      );
+    return (
+      <>
+        <Layer depth={0.5}>
+          <DrownedCourt t={t} green={set.green ?? 0} lit={set.lit ?? 0} rows={set.rows ?? 1} chained={set.chained ?? 1} />
+        </Layer>
+        <Layer depth={1}>
+          <SeabedFloor t={tc} green={set.green ?? 0} />
         </Layer>
       </>
     );
@@ -449,6 +484,7 @@ export const SetFront: React.FC<{set: SetSpec; t: number; rise?: number; drain?:
           <Particles t={t} kind={tod === 'dusk' ? 'petals' : 'embers'} count={tod === 'dusk' ? 14 : 6} seed={11} power={0.5} />
         </Layer>
       )}
+      {set.kind === 'sea' && set.view !== 'ferry' && <UnderwaterWash t={t} green={set.green ?? 0} />}
       {(set.dark ?? 0) > 0 && <DarkOverlay dark={set.dark ?? 0} light={set.light ?? 1} c={(set.ember ?? 0) > 0 ? '#ff6a7a' : '#ffd08a'} t={t} />}
       <TodTint tod={tod} />
     </>
