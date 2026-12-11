@@ -49,6 +49,17 @@ CH = [
     (S["first_student"], "The first student"),
     (S["well_lamp"], "A lamp at the bottom of the well"),
     (S["endcard"], "Next time: The First Keeper"),
+    (S["madam_qian"], "Madam Qian's ledger"),
+    (S["gao_parley"], "An offer from family"),
+    (S["qiao_flats"], "Two words on the flats"),
+    (S["jun_lamps"], "Every lamp on one rope"),
+    (S["gao_memory"], "Ten years of sweeping"),
+    (S["feng_stairs"], "Are you angry?"),
+    (S["courier_oath"], "Delivered by hand"),
+    (S["topside"], "Meanwhile, up top"),
+    (S["the_rows"], "Count the rest"),
+    (S["gao_alone"], "Let them meet my little brother"),
+    (S["auditor_after"], "A column for friends"),
 ]
 CH.sort(key=lambda c: c[0])
 
@@ -94,8 +105,8 @@ out.write_text(
     "# The Lamp Keeper Returns — Episode 15 · YouTube package\n\n"
     f"Runtime: {ts(total)}\n\n"
     "## Titles\n" + "\n".join(f"{i + 1}. {t}{'  ← PICK' if i + 1 == PICK else ''}" for i, t in enumerate(TITLES)) +
-    f"\n\nPick: #{PICK} — the twist and the stakes in one line (Gao is the Heavenly Demon's elder successor); pairs with thumbnail THUMB_PICK.\n\n"
-    "## Thumbnail\nTHUMB_NOTE\n\n"
+    f"\n\nPick: #{PICK} — the twist and the stakes in one line (Gao is the Heavenly Demon's elder successor); pairs with thumbnail A (“HIS ELDER BROTHER”).\n\n"
+    "## Thumbnail\nThree options rendered at 1280×720 from real episode frames:\n- **A (PICK)** — Gao Chen smiling in the Drowned Court beside the green lamp: “HIS ELDER BROTHER / THE VILLAIN”. Clear face, strong contrast, matches title #1.\n- **B** — Ren and Qiao on the Tide Road: “THE TRAITOR WAS THE SYSTEM”. Good for A/B testing against title #3.\n- **C** — Qian Bao arriving at Moonwell: “THE BANK’S SON / HUMILIATED”. Bright daylight palette, stands out in a dark feed.\n\n"
     "## Description\n```\n" + desc + "```\n\n## Tags\n" + ", ".join(TAGS) + "\n\n## " + AI + "\n"
 )
 print(out)

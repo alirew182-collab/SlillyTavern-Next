@@ -42,7 +42,7 @@ export const Thumb15: React.FC<ThumbProps> = ({src, zoom, cx, cy, top, big, badg
 };
 
 export const THUMBS15: Record<string, ThumbProps> = {
-  A: {src: 49417, zoom: 1.3, cx: 1180, cy: 430, top: 'Every spark cost her a month', big: 'HIS POWER IS HER LIFE', badge: 'THE DEBT', side: 'right', tint: '#ff4a5e'},
-  B: {src: 33174, zoom: 1.3, cx: 1000, cy: 450, top: 'The world is forgetting her', big: 'WHO CUT HIS BELT?', badge: 'SHE’S BEING ERASED', side: 'right', tint: '#ffe8a0'},
-  C: {src: 97605, zoom: 1.3, cx: 790, cy: 420, top: 'Heaven sent a debt collector', big: 'RECEIVED, WITH THANKS', badge: 'PAID IN HIS OWN OIL', side: 'left', tint: '#5fd6e8'},
+  A: {src: 74751, zoom: 1.4, cx: 1180, cy: 420, top: 'Three hundred years at the bottom of the sea', big: 'HIS ELDER BROTHER', badge: 'THE VILLAIN', side: 'left', tint: '#5fe8c0'},
+  B: {src: 65300, zoom: 1.6, cx: 780, cy: 420, top: 'I run on the black flame', big: 'THE TRAITOR WAS THE SYSTEM', badge: 'SORRY, SUCCESSOR', side: 'right', tint: '#7dffb0'},
+  C: {src: 18864, zoom: 1.3, cx: 1180, cy: 420, top: 'He bet the bank against a broom', big: 'THE BANK’S SON', badge: 'HUMILIATED', side: 'left', tint: '#ffd860'},
 };
