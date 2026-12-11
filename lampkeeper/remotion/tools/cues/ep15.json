@@ -7899,11 +7899,6 @@
    "gain": 0.8
   },
   {
-   "name": "low_boom",
-   "at": 1561.107,
-   "gain": 0.55
-  },
-  {
    "name": "whoosh",
    "at": 1561.107,
    "gain": 0.6
@@ -7937,6 +7932,11 @@
    "name": "water_splash_big",
    "at": 1562.777,
    "gain": 0.9
+  },
+  {
+   "name": "low_boom",
+   "at": 1562.777,
+   "gain": 0.55
   },
   {
    "name": "glitch",

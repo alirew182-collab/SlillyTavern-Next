@@ -654,10 +654,10 @@ def episode():
     fx.fx("aura", t + 0.3, fx.pos["ren"], who="ren", c=P_AMBER, d=F(2.4), p=1.6)
     fx.sfx("nova", 0.8, at=t + 0.6)
     fx.cur = t + 1.8
-    fx.sys("OWNERSHIP REVIEW", ["Master: LIT (amber, registered)", "Transfer: CANCELLED", "Gao Chen: revoked"], d=4.6, theme=DM)
     fx.attack("ren", "gao", "sweep", "stagger", d=0.5, push=160, power=2.6, color=P_BLACK, name="Broom Form: Coming Home")
     fx.attack("demon", "gao", "palm", "fall", d=0.5, push=240, power=2.8, color=P_BLACK)
     fx.sfx("water_splash_big", 0.9)
+    fx.sys("OWNERSHIP REVIEW", ["Master: LIT (amber, registered)", "Transfer: CANCELLED", "Gao Chen: revoked"], d=4.6, theme=DM)
     fx.cur += 0.6
     fx.say("GaoTide", "velvet", "Well played, little brother. Keep the old man. I'm very good at waiting. I've had the practice.", hold=True, circle=0)
     fx.mv("gao", "dissolve", 1.4)

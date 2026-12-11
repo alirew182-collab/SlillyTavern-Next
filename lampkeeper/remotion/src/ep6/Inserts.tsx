@@ -2061,27 +2061,27 @@ export const Insert: React.FC<{what: string; age: number; dur: number}> = ({what
       const seal = clamp((age - 160) / 30, 0, 1);
       return (
         <AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 45%, #24161c 0%, #050203 80%)'}}>
-          <Push k={k} from={1.03} to={1.14}>
+          <Push k={k} from={1.0} to={1.04}>
             {svg(
               <>
-                <rect x={420} y={150} width={1080} height={780} rx={18} fill="#140a0e" stroke="#c8283c" strokeWidth={6} />
-                <text x={960} y={250} textAnchor="middle" fontFamily={FONT.brush} fontSize={56} fill="#ff4a5e">BLACK FLAME · OWNERS ON RECORD</text>
-                <path d="M480,290 L1440,290" stroke="#c8283c" strokeWidth={3} />
+                <rect x={420} y={140} width={1080} height={680} rx={18} fill="#140a0e" stroke="#c8283c" strokeWidth={6} />
+                <text x={960} y={220} textAnchor="middle" fontFamily={FONT.brush} fontSize={56} fill="#ff4a5e">BLACK FLAME · OWNERS ON RECORD</text>
+                <path d="M480,255 L1440,255" stroke="#c8283c" strokeWidth={3} />
                 {rows.map(([n, s, c], i) => (
                   <g key={n} opacity={clamp((age - 20 - i * 35) / 15, 0, 1)}>
-                    <text x={520} y={400 + i * 110} fontFamily={FONT.title} fontWeight={700} fontSize={56} fill={c} textDecoration={s === 'revoked' ? 'line-through' : undefined}>{n}</text>
-                    <text x={1400} y={400 + i * 110} textAnchor="end" fontFamily={FONT.brush} fontSize={48} fill={c}>{s}</text>
+                    <text x={520} y={350 + i * 95} fontFamily={FONT.title} fontWeight={700} fontSize={56} fill={c} textDecoration={s === 'revoked' ? 'line-through' : undefined}>{n}</text>
+                    <text x={1400} y={350 + i * 95} textAnchor="end" fontFamily={FONT.brush} fontSize={48} fill={c}>{s}</text>
                   </g>
                 ))}
                 <g opacity={clamp((age - 125) / 15, 0, 1)}>
-                  <rect x={510} y={680} width={560} height={80} fill="#2a1a10" />
-                  <text x={1400} y={740} textAnchor="end" fontFamily={FONT.brush} fontSize={48} fill="#ffd08a">eldest</text>
-                  <g transform="translate(790,720)" opacity={0.95}>
+                  <rect x={510} y={595} width={560} height={80} fill="#2a1a10" />
+                  <text x={1400} y={655} textAnchor="end" fontFamily={FONT.brush} fontSize={48} fill="#ffd08a">eldest</text>
+                  <g transform="translate(790,635)" opacity={0.95}>
                     <rect x={-120} y={-56} width={240} height={112} fill="#c8a24a" transform="rotate(-5)" />
                     <text x={0} y={14} textAnchor="middle" fontFamily={FONT.title} fontWeight={700} fontSize={40} fill="#3a2410" transform="rotate(-5)">MOONWELL</text>
                   </g>
                 </g>
-                <text x={960} y={870} textAnchor="middle" fontFamily={FONT.title} fontWeight={700} fontSize={64} fill="#ffd08a" opacity={seal} style={{filter: 'drop-shadow(0 0 12px #ffb347)'}}>STATUS: ALIVE</text>
+                <text x={960} y={770} textAnchor="middle" fontFamily={FONT.title} fontWeight={700} fontSize={64} fill="#ffd08a" opacity={seal} style={{filter: 'drop-shadow(0 0 12px #ffb347)'}}>STATUS: ALIVE</text>
               </>,
             )}
           </Push>
