@@ -6,7 +6,7 @@ cd "$(dirname "$0")/.."
 list=out/.concat15.txt
 : > "$list"
 n=0
-for f in $(ls out/chunks/Episode-15/c*.mp4 | grep -v part | sort); do echo "file '$PWD/$f'" >> "$list"; n=$((n+1)); done
+for f in $(ls out/chunks/Episode-15/c*.mp4 | grep -E '/c[0-9]+\.mp4$' | sort); do echo "file '$PWD/$f'" >> "$list"; n=$((n+1)); done
 need=$(python3 -c "import json,math;print(math.ceil(json.load(open('src/gen/ep15.json'))['frames']/3000))")
 [ "$n" = "$need" ] || { echo "only $n of $need chunks rendered"; exit 1; }
 dur=$(python3 -c "import json;print(json.load(open('src/gen/ep15.json'))['frames']/60)")
